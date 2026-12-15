@@ -22,9 +22,18 @@ export function contract(level=1) {
  level=clamp(Math.trunc(level),1,10000);
  const rand=random(level*7919), tier=Math.floor((level-1)/1000);
  const type=level===1?'delivery':['delivery','race','getaway','heist'][(level-1)%4];
- const routeIndex=level===1?0:Math.floor(rand()*ROUTES.length);
+ const routeIndex=level<=8?Math.floor((level-1)/4):Math.floor(rand()*ROUTES.length);
  let points=ROUTES[routeIndex].slice(0,level===1?3:undefined).map(([x,z])=>({x,z}));
- if(level>8) { const offset=GRID[Math.floor(rand()*5)+1]; points=points.map(p=>({x:clamp(p.x+offset,-216,216),z:p.z})); }
+ if(level>8) {
+  // Fourteen binary road choices uniquely encode levels 9–10,000 in actual gate sequences.
+  // Every grid node has at least two valid neighbors; no two bit values select the same edge.
+  const digits=level-9;let x=0,z=72;points=[{x,z}];
+  for(let step=0;step<14+Math.min(3,tier);step++){
+   const choices=[[1,0],[0,1],[-1,0],[0,-1]].filter(([dx,dz])=>Math.abs(x+dx*72)<=216&&Math.abs(z+dz*72)<=216);
+   const bit=step<14?Math.floor(digits/2**step)%2:Math.floor(rand()*2);
+   const [dx,dz]=choices[bit];x+=dx*72;z+=dz*72;points.push({x,z});
+  }
+ }
  const length=points.reduce((d,p,i)=>d+(i?distance(p,points[i-1]):100),0);
  return {id:level,type,routeIndex,title:{delivery:'Harbor express',race:'Midnight circuit',getaway:'Lose the tail',heist:'The gold reserve'}[type],points,seconds:Math.ceil(length/(7+tier*.35))+65+(type==='heist'?25:0),reward:Math.round(750+level*3+length*2),hold:type==='heist'?25:0,stars:type==='delivery'?0:type==='race'?1:type==='getaway'?2:4};
 }

@@ -1,0 +1,14 @@
+# Reference provenance and rights
+
+- branding: `8d748f687bc875b24e108499d2e7a3cce3e6ecfb`. Read-only reference.
+- game-rules: `02bf81e08672da4cb428bf21e7a1fd3157985165`. Read-only reference.
+
+Branding source: https://github.com/HephzibahBehulahHQ/Hephzibah-Behulah-Global, `packages/shared-ui/assets/hb-logo.svg`, copied unmodified to `public/brand/hb-logo.svg` for the owner-authorized product. This corporate artwork is not relicensed by this game.
+
+Game rules source: https://github.com/HephzibahBehulahHQ/AdigunGamesBank, `docs/GAME_TEMPLATE.md`, `docs/STANDARDS.md` and `Adigun Game bank pursuing goals and template.md`. Inherited references are recorded as provenance, not proof this product has met every gate.
+
+Original game geometry, procedural city, vehicles, textures/signs and synthesized audio: authored for this product by Codex under the owner's request. No third-party game assets, player likenesses or commercial audio recordings. System fonts only.
+
+Runtime dependency: Three.js 0.183.2, MIT. Build dependency: Vite 6.4.1, MIT; test dependency: Playwright 1.58.2, Apache-2.0. Installed license files are in each package; Three.js license is shipped in `public/licenses/three-LICENSE.txt`. Dependency lockfile pins the resolved packages.
+
+The uploaded source documents are owner-supplied reference material, preserved in `docs/source-specifications` without adopting their unverified production claims. Rights to those documents remain with their respective owners.
