@@ -2,6 +2,9 @@ name: Validate playable city
 on:
   pull_request:
   workflow_dispatch:
+concurrency:
+  group: playable-city-${{ github.ref }}
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:

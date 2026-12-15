@@ -4,12 +4,14 @@ import {spawn} from 'node:child_process';
 import {mkdir,writeFile} from 'node:fs/promises';
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','4175','--strictPort'],{stdio:'ignore'});
 let browser;const receipts={checks:[],errors:[],render:null,performance:null};
+const responsiveOnly=process.env.BROWSER_PHASE==='responsive';
 const check=(name,detail={})=>{receipts.checks.push({name,passed:true,...detail});console.log('PASS',name);};
 try{
  for(let i=0;i<100;i++){try{if((await fetch('http://127.0.0.1:4175')).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
  browser=await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE_PATH||'/usr/bin/chromium',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
  const context=await browser.newContext({viewport:{width:1440,height:900}}),p=await context.newPage();
  p.on('pageerror',e=>receipts.errors.push(e.message));const diag=()=>p.evaluate(()=>window.__ADIGUN_DIAGNOSTICS__());
+ if(!responsiveOnly){
  await p.goto('http://127.0.0.1:4175');await p.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__);await p.waitForTimeout(1000);
  assert.equal(await p.locator('#welcome').isVisible(),true);assert.equal(await p.locator('#hud').isVisible(),false);await mkdir('docs/previews',{recursive:true});await p.screenshot({path:'docs/previews/landing.png'});check('branded landing page is distinct from game studio');
  await p.locator('#start').click();await p.waitForTimeout(400);assert.equal(await p.locator('#welcome').isVisible(),false);assert.equal(await p.locator('#hud').isVisible(),true);check('Enter City opens a real 3D play surface');
@@ -26,10 +28,11 @@ try{
  await p.keyboard.press('Escape');await p.locator('#settings').click();await p.selectOption('#quality','auto');await p.locator('#apply').click();await p.waitForTimeout(400);await p.screenshot({path:'docs/previews/studio.png'});
  await p.keyboard.press('Tab');await p.locator('[data-contract="2"]').click();assert.equal((await diag()).state.rivals.length,3);await p.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().state.result?.won===false,{},{timeout:90000});check('rival race has an observed loss state');await p.locator('#next').click();assert.equal((await diag()).state.mission.type,'race');assert.equal((await diag()).state.result,null);check('failed contract restarts through Retry');
  await p.keyboard.press('Escape');
+ }
  for(const viewport of [{width:390,height:844},{width:844,height:390},{width:320,height:640}]){
   const mobile=await browser.newContext({viewport,hasTouch:true,isMobile:true}),mp=await mobile.newPage();mp.on('pageerror',e=>receipts.errors.push(e.message));await mp.goto('http://127.0.0.1:4175');await mp.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__);await mp.locator('#start').click();const layout=await mp.evaluate(()=>({scrollX:document.documentElement.scrollWidth>innerWidth,scrollY:document.documentElement.scrollHeight>innerHeight,buttons:[...document.querySelectorAll('#hud button')].map(e=>{const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height};})}));assert.equal(layout.scrollX,false);assert.equal(layout.scrollY,false);for(const r of layout.buttons){assert.ok(r.x>=0&&r.y>=0&&r.x+r.w<=viewport.width+1&&r.y+r.h<=viewport.height+1);}const touch=mp.locator('[data-key="up"]'),rect=await touch.boundingBox(),cdp=await mobile.newCDPSession(mp);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:rect.x+rect.width/2,y:rect.y+rect.height/2}]});await mp.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().state.speed>2,{},{timeout:20000});await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});assert.ok((await mp.evaluate(()=>window.__ADIGUN_DIAGNOSTICS__())).state.speed>0);await mp.locator('#help').click();assert.equal(await mp.locator('#modal').isVisible(),true);await mp.locator('#close').click();if(viewport.width===390)await mp.screenshot({path:'docs/previews/mobile.png'});const coverage=await mp.evaluate(()=>{const ids=['.pill','.tools button','.location','.minimap','.speed','.action-dock button','#touch button','.mission-strip'];return ids.flatMap(s=>[...document.querySelectorAll(s)]).reduce((a,e)=>{const r=e.getBoundingClientRect();return a+r.width*r.height;},0)/(innerWidth*innerHeight);});assert.ok(coverage<=.15,'HUD covers '+(coverage*100).toFixed(1)+'%');check('touch input, dialog reachability and no scrolling',{...viewport,hudCoverage:coverage});await mobile.close();
  }
  const isolated=await browser.newContext(),ip=await isolated.newPage();await ip.goto('http://127.0.0.1:4175');await ip.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__);assert.equal(await ip.locator('#continue').isVisible(),false);await ip.evaluate(()=>localStorage.setItem('hb-adigungta2027-save-v1','{"version":1,"cash":999999}'));await ip.reload();assert.equal(await ip.locator('#continue').isVisible(),false);check('fresh browser has no save; malformed progress is rejected');await isolated.close();
  assert.deepEqual(receipts.errors,[]);check('no uncaught browser errors');
- await writeFile('docs/previews/browser-evidence.json',JSON.stringify(receipts,null,2)+'\n');
+ await writeFile(responsiveOnly?'docs/previews/responsive-evidence.json':'docs/previews/browser-evidence.json',JSON.stringify(receipts,null,2)+'\n');
 }finally{await browser?.close();server.kill();}
