@@ -1,0 +1,7 @@
+# Playable city approach
+
+The supplied README, README1/2/3/9 describe a Unity 6 third-person crime/driving sandbox. The separate pasted file describes a different 2D Gran Turismo-style racer. GamesBank requires actual 3D and its Universal Game Studio layout. This milestone therefore uses Three.js/WebGL for a directly reviewable browser city, with original vehicles, city geometry and synthesized audio. It incorporates driving/racing mechanics without copying either commercial game's assets, map, characters or branding.
+
+Architecture: pure deterministic simulation and contract generation in src/simulation.js; original procedural 3D scene in src/world.js; browser/input/audio/HUD integration in src/main.js. Unit tests cover physics, collisions, ordered checkpoints, rewards, progression and save validation. Browser checks cover real controls, completion/failure, pause, persistence, screen sizes and an actual 3840 × 2160 drawing buffer. Public preview images must be captures of the running game.
+
+This is a finite playable first milestone, not a claim of AAA production quality. Unity native builds, weapons/combat, helicopter boss, all seven advanced scenarios and platform certification require separate implementation/qualification. The original source documents are preserved unmodified in docs/source-specifications; their claims of production-readiness have not been independently established. Modules 4–8 were not supplied.
