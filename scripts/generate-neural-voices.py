@@ -12,3 +12,5 @@ for lang,key in models.items():
   subprocess.run(['ffmpeg','-loglevel','error','-y','-i',str(wav),'-codec:a','libmp3lame','-b:a','64k',str(pathlib.Path('public/voices')/clip['file'])],check=True)
   print(clip['id'],flush=True)
 pathlib.Path('public/voices/manifest.json').write_text(json.dumps({'engine':'Piper 1.9.2 / ONNX Runtime (offline generation)','performances':'Distinct licensed multispeaker neural synthetic voices; not human actors or live AI','scriptOwner':'Original AdigunGTA2027 dialogue','sources':sources,'clips':clips},ensure_ascii=False,indent=2)+'\n')
+
+subprocess.run(['python3','scripts/normalize-voice-pacing.py'],check=True)

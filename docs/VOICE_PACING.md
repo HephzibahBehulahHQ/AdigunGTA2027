@@ -1,0 +1,7 @@
+# Conversational speech pacing
+
+The first neural-cast release exposed uneven stock-model pace: for example, the German chapter introduction measured about 56 script words/minute, while the English express reply measured about 261. This follow-up adjusts only outliers with pitch-preserving FFmpeg atempo. Six character-specific target pairs retain role differences. Guard ranges are English 110–220 and German 90–190 script words/minute. These are engineering pace guards, not guarantees of actor-quality performance, emotional delivery or native-language review.
+
+34 of 54 recordings were adjusted. Scripts, stock speaker identities, model provenance and CC BY 4.0 credits are preserved. The manifest records output duration, actual word rate, adjustment and audio SHA-256. The offline generation pipeline applies the same normalization after regenerating raw speech, so a rebuild retains this policy. Model weights and generation tools are not downloaded by players.
+
+An independent unit test reads MPEG Layer III frame headers to measure each shipped MP3's duration, checks actual script-word pace against the guard ranges and verifies provenance hashes. Browser checks decode real English/German recordings, alternate characters and exercise stop/replay/language controls. The full mission and previous gameplay checks remain required before merging. Existing mission terms, saved progress, UI and geometry are unchanged by this audio-only production adjustment.
