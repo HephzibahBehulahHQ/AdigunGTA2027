@@ -1,4 +1,4 @@
 import {execFileSync} from 'node:child_process';
 import {writeFile} from 'node:fs/promises';
 const sourceCommit=process.env.GITHUB_SHA||execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim();
-await writeFile('dist/release.json',JSON.stringify({product:'AdigunGTA2027',sourceCommit,entry:'index.html',studio:'Enter Hamburg',chapter:'Earn Your Place',storyObjectives:5,sideMissions:['Harbor lights'],voiceClips:54,walkingPeople:48,civilianTraffic:36,regions:['hamburg','legacy'],spokenLanguages:['en','de'],textLanguages:['en','de','yo','pcm'],build:'production'},null,2)+'\n');
+await writeFile('dist/release.json',JSON.stringify({product:'AdigunGTA2027',sourceCommit,entry:'index.html',studio:'Enter Hamburg',chapter:'Earn Your Place',storyObjectives:5,sideMissions:['Harbor lights'],voiceClips:54,walkingPeople:48,civilianTraffic:36,hamburgDistrictTravel:['hafencity','jungfernstieg','berliner-tor'],populationFollowsPlayer:true,regions:['hamburg','legacy'],spokenLanguages:['en','de'],textLanguages:['en','de','yo','pcm'],build:'production'},null,2)+'\n');
