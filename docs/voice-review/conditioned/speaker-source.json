@@ -1,0 +1,23 @@
+{
+  "kind": "embedding of the existing licensed stock-synthetic Nia clip, not the owner voice",
+  "reference": {
+    "file": "chapter-0-en.mp3",
+    "sha256": "4ed2c372aef7e7be47c9c7a4b468322d52f60a03d05b691492861af388a2188b",
+    "synthetic": true,
+    "voiceId": 0,
+    "license": "CC BY 4.0",
+    "model": "en_US-libritts_r-medium",
+    "modelSource": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium",
+    "modelSHA256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "encoder": {
+    "model": "speechbrain/spkrec-xvect-voxceleb",
+    "revision": "56895a2df401be4150a159f3a1c653f00051d477",
+    "license": "Apache-2.0",
+    "checkpointSHA256": "9d96cafa0ede1a84799b67dc9b5645f31f5b7d094e7e4775e5d5c12547883a93",
+    "nMels": 24,
+    "speakerData": "No downloaded example voices or identity classifier were used"
+  },
+  "embeddingSHA256": "b2706047899b53b8cc75c66c9f0e100caebf323c843a3ccc672bf8fa7cf28456"
+}

@@ -1,6 +1,6 @@
 # Connected published regions
 
-The pause menu in Hamburg, Berlin and Frankfurt has **Connected regions**. Select one of the other published pilot regions to transfer. This is free fast travel through a new page, not continuous intercity driving or streaming. Unimplemented regions are not offered.
+The pause menu in Hamburg, Berlin, Frankfurt and Lübeck has **Connected regions**. Select one of the other published pilot regions to transfer. This is free fast travel through a new page, not continuous intercity driving or streaming. Unimplemented regions are not offered.
 
 ## Player and city progression
 
@@ -12,7 +12,7 @@ Active jobs, chapter objectives, GPS routes, pursuit, disabled player/vehicle, m
 
 ## Save consistency
 
-Once connected, `hb-adigungta2027-world-v1` is authoritative: one JSON record contains the current region, a transfer epoch, arrival marker, shared player and all three city snapshots. A single storage write changes regions, so city progress and player state cannot be half-written to different authoritative keys. Standalone keys remain compatibility mirrors; failure to update a mirror does not invalidate the successful world write.
+Once connected, `hb-adigungta2027-world-v1` is authoritative: one JSON record contains the current region, a transfer epoch, arrival marker, shared player and all city snapshots. A single storage write changes regions, so city progress and player state cannot be half-written to different authoritative keys. Standalone keys remain compatibility mirrors; failure to update a mirror does not invalidate the successful world write.
 
 Web Locks serialize connected saves, imports and transfers across tabs. Epoch checks run inside the lock. The most recently entered connected game tab claims a fresh epoch, even in the same city. A stale page cannot overwrite that owner or redirect its journey; reload resumes the current region. Direct city links resume the connected current city rather than forking its finances. The main branded landing remains available. Training uses a separate local key after connection and cannot contribute money to the journey.
 
@@ -22,6 +22,10 @@ An interrupted arrival is replayable without a second charge or reward. The arri
 
 ## Verification
 
-Four pure tests verify shared player/damage and city progression, repeatable arrivals, stale-tab rejection, all travel guards, invalid profiles and storage failure without overwriting the authoritative record. The browser suite uses real navigation across all three maps, an owned/tuned vehicle, damage, existing chapter/courier progress, reload, active-mission locks and a complete exported/imported journey. The six previous city/browser suites remain required. Captures/receipts under `docs/previews/world-*` describe only completed checks.
+The initial four pure tests verify shared player/damage and city progression, repeatable arrivals, stale-tab rejection, all travel guards, invalid profiles and storage failure without overwriting the authoritative record. The original browser suite uses real navigation across its first three maps, an owned/tuned vehicle, damage, existing chapter/courier progress, reload, active-mission locks and a complete exported/imported journey. A further pure test validates older three-city saves entering Lübeck without losing their older slots or shared profile. The Lübeck browser suite additionally checks guarded actual Lübeck–Hamburg round trips, reload and four-language controls. All ten current browser suites remain required. Captures/receipts under `docs/previews/world-*` describe only completed checks.
 
-Hamburg, Berlin and Frankfurt remain bounded source extracts with approximate models. Connected progression does not complete their cities/states, Germany or the global objective. Physical character customization, seamless streaming, native builds and broader regional content remain unfinished.
+Hamburg, Berlin, Frankfurt and Lübeck remain bounded source extracts with approximate models. Connected progression does not complete their cities/states, Germany or the global objective. Physical character customization, seamless streaming, native builds and broader regional content remain unfinished.
+
+## Fourth destination: Lübeck
+
+Lübeck Altstadt adds a bounded Schleswig-Holstein pilot and independent courier slot using the same schema version. Existing valid saves without a Lübeck slot remain valid; the destination creates it on first arrival. No stored balances are combined or reset. Native-language connected-travel descriptions and messages now support German, Yorùbá and Nigerian Pidgin as well as English, without hardcoded three-city counts. [Lübeck scope](LUBECK_PILOT.md).

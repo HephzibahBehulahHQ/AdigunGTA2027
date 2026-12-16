@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-16T20:43:17.435472+00:00",
+  "status": "owner confirms introduction words; rejects its audio quality; Hamburg line unapproved",
+  "records": [
+    {
+      "file": "pcm-introduction.mp3",
+      "sha256": "f8c73406c45ba3e42de7d50563bd14378bec470717617ce21f290b519cda274c",
+      "decodedSeconds": 3.648,
+      "decodedRMS": 0.12288286720176028,
+      "decodedPeak": 0.7573685646057129,
+      "gameIntegration": false
+    },
+    {
+      "file": "pcm-hamburg.mp3",
+      "sha256": "b5a49cfc42486b969f7e90004a1181874b204d638f8f9d214e0d9eb3cba7f469",
+      "decodedSeconds": 3.008,
+      "decodedRMS": 0.12981092498341992,
+      "decodedPeak": 0.7520105838775635,
+      "gameIntegration": false
+    }
+  ]
+}

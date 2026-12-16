@@ -1,4 +1,4 @@
-# Lübeck Altstadt pilot — candidate awaiting publication checks
+# Lübeck Altstadt pilot — published and verified
 
 This bounded original 3D browser pilot adds a Schleswig-Holstein destination. It is not the whole state or city and does not complete the Germany/world target. The separate branded landing links to `lubeck.html`; the full-viewport studio reuses the real-map renderer, directed civilian traffic, walking population, nearby licensed human rigs, physical collisions, touch/keyboard controls and Adigun Energy service.
 
@@ -23,3 +23,7 @@ The standalone key is `hb-adigungta2027-lubeck-v1`. Local save/reload and valida
 ## Acceptance
 
 Five Lübeck simulation/data tests cover source streets/connectivity, two complete input-driven laps through actual building/water collision geometry using braking/vehicle exit/on-foot handoffs, first-only payment, active route restoration and malformed-save rejection, failure/recovery, and four-language text. A connected-save test exercises older three-city data entering the new destination. The local browser suite checks actual landing navigation/map rendering, four distinct written briefings, keyboard motion/braking/save/reload, mission travel guards and real Lübeck–Hamburg transfers, and Yorùbá/Pidgin phone controls/layout. Public acceptance records are added only after the actual deployed release is checked.
+
+## Published receipt
+
+PR #17 merged as `743ed1485567045edbe5921b40cc9fbd45a61e97`. CI run 49898618904 passed 65 pure tests and ten browser suites; Pages run 49901187955 succeeded. At `2026-12-16T20:54:12.468Z`, 91 public game files plus release.json matched the candidate byte for byte. All four public browser checks passed without uncaught errors, including native-language phone controls and actual connected round trips. See `docs/previews/lubeck-live-files.json` and `lubeck-live-browser-evidence.json`.

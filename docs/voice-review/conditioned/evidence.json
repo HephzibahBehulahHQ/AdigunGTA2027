@@ -1,0 +1,198 @@
+{
+  "status": "candidate samples only; no fluent-speaker approval or game integration",
+  "speaker": {
+    "kind": "embedding of the existing licensed stock-synthetic Nia clip, not the owner voice",
+    "reference": {
+      "file": "chapter-0-en.mp3",
+      "sha256": "4ed2c372aef7e7be47c9c7a4b468322d52f60a03d05b691492861af388a2188b",
+      "synthetic": true,
+      "voiceId": 0,
+      "license": "CC BY 4.0",
+      "model": "en_US-libritts_r-medium",
+      "modelSource": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium",
+      "modelSHA256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "encoder": {
+      "model": "speechbrain/spkrec-xvect-voxceleb",
+      "revision": "56895a2df401be4150a159f3a1c653f00051d477",
+      "license": "Apache-2.0",
+      "checkpointSHA256": "9d96cafa0ede1a84799b67dc9b5645f31f5b7d094e7e4775e5d5c12547883a93",
+      "nMels": 24,
+      "speakerData": "No downloaded example voices or identity classifier were used"
+    },
+    "embeddingSHA256": "b2706047899b53b8cc75c66c9f0e100caebf323c843a3ccc672bf8fa7cf28456",
+    "sha256": "b2706047899b53b8cc75c66c9f0e100caebf323c843a3ccc672bf8fa7cf28456"
+  },
+  "components": [
+    {
+      "language": "yo",
+      "model": "oyemade/speecht5_tts_cv_16_1_yoruba",
+      "revision": "4f0c3af57650659e59f65f498b38d5fcf3f127ad",
+      "files": [
+        {
+          "file": "README.md",
+          "sha256": "12bc244730f5be841501117e51af805ca5f290eb79a2a97c6a8fbe91d1609ce9",
+          "bytes": 1880,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/README.md"
+        },
+        {
+          "file": "added_tokens.json",
+          "sha256": "74be21ecff0a1fb1f304fe7c72ab21e4f0c046f8359fdf2852eb1b80967069ad",
+          "bytes": 40,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/added_tokens.json"
+        },
+        {
+          "file": "config.json",
+          "sha256": "2d48e4826115f3c1eb0927807dbf644d43e96b6a354681bb241d156e9792ed9e",
+          "bytes": 2108,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/config.json"
+        },
+        {
+          "file": "model.safetensors",
+          "sha256": "f7c04f44d0ca202bec0d0c0b00fb2b949d55428d95bf48d5e7ef8cb83be16ee8",
+          "bytes": 577789320,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/model.safetensors"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "sha256": "2a098b61fe8ec4cfd7674832ca00b4268c07569743a4ad15c8164e8f60ebf981",
+          "bytes": 234,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/special_tokens_map.json"
+        },
+        {
+          "file": "spm_char.model",
+          "sha256": "7fcc48f3e225f627b1641db410ceb0c8649bd2b0c982e150b03f8be3728ab560",
+          "bytes": 238473,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/spm_char.model"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "sha256": "5e2baa8eec3e48db106624f59cb63be493f400a2a1fa01897303980d13277af7",
+          "bytes": 1358,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/tokenizer_config.json"
+        }
+      ]
+    },
+    {
+      "language": "pcm",
+      "model": "olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0",
+      "revision": "02abe32b9efb189f29aa3a852ed3efe39590414a",
+      "files": [
+        {
+          "file": "README.md",
+          "sha256": "ddc2447599f79e581880539237ba66300906109c8fe001ab3d9d35169f2c70af",
+          "bytes": 1887,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/README.md"
+        },
+        {
+          "file": "added_tokens.json",
+          "sha256": "74be21ecff0a1fb1f304fe7c72ab21e4f0c046f8359fdf2852eb1b80967069ad",
+          "bytes": 40,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/added_tokens.json"
+        },
+        {
+          "file": "config.json",
+          "sha256": "3ecd2b28f109959fff5efbd95642f5cacc750b737d92d961b8d217038adf373d",
+          "bytes": 2060,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/config.json"
+        },
+        {
+          "file": "model.safetensors",
+          "sha256": "9e87cadfaa1e950bec7eb4497d908a8f0a0a41aef1cd9d5943277db646cd5ce2",
+          "bytes": 577789320,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/model.safetensors"
+        },
+        {
+          "file": "processor_config.json",
+          "sha256": "ee8ebb48f9e907ed0a304f3f58e863f1c5cd23668c01bb4954749fff6eaeaddb",
+          "bytes": 492,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/processor_config.json"
+        },
+        {
+          "file": "spm_char.model",
+          "sha256": "7fcc48f3e225f627b1641db410ceb0c8649bd2b0c982e150b03f8be3728ab560",
+          "bytes": 238473,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/spm_char.model"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "sha256": "2f3b53ce170261e7cc8dce167dcec6606e5d218896ce5e05baea00cf0a3fb1d8",
+          "bytes": 1408,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/tokenizer_config.json"
+        }
+      ]
+    },
+    {
+      "language": "vocoder",
+      "model": "microsoft/speecht5_hifigan",
+      "revision": "bb6f429406e86a9992357a972c0698b22043307d",
+      "files": [
+        {
+          "file": "README.md",
+          "sha256": "584efba0761096170573cdcb1454be9dd31a5e6ea981275a38a53b0b9dac05ff",
+          "bytes": 1143,
+          "url": "https://huggingface.co/microsoft/speecht5_hifigan/resolve/bb6f429406e86a9992357a972c0698b22043307d/README.md"
+        },
+        {
+          "file": "config.json",
+          "sha256": "ac281bbb65c617a3fe7c5c082c8106f5a35b14d236b6a12f99cbbb12e576ab96",
+          "bytes": 636,
+          "url": "https://huggingface.co/microsoft/speecht5_hifigan/resolve/bb6f429406e86a9992357a972c0698b22043307d/config.json"
+        },
+        {
+          "file": "pytorch_model.bin",
+          "sha256": "b171e9bcd8a2b50dc9780040478dfa26783a9ee4be012cf5776914f091d6887b",
+          "bytes": 50672453,
+          "url": "https://huggingface.co/microsoft/speecht5_hifigan/resolve/bb6f429406e86a9992357a972c0698b22043307d/pytorch_model.bin"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "language": "pcm",
+      "id": "introduction",
+      "text": "My name na Isaac. I come from Ikare Akoko for Nigeria.",
+      "inferenceText": "My name na Isaac. I come from Ikare Akoko for Nigeria.",
+      "unknownTokens": 0,
+      "inputTokens": 56,
+      "status": "generated; pronunciation and intelligibility unreviewed",
+      "file": "pcm-introduction.mp3",
+      "sampleRate": 16000,
+      "durationSeconds": 3.648,
+      "apparentWordsPerMinute": 180.9,
+      "reviewFlags": [],
+      "rawPeak": 0.4497058093547821,
+      "rawRMS": 0.06776098161935806,
+      "rawClippedFraction": 0.0,
+      "generationSeconds": 5.242,
+      "loudnessNormalization": "FFmpeg loudnorm I=-18 TP=-2 LRA=7",
+      "sha256": "f8c73406c45ba3e42de7d50563bd14378bec470717617ce21f290b519cda274c",
+      "bytes": 30284
+    },
+    {
+      "language": "pcm",
+      "id": "hamburg",
+      "text": "I dey live for Hamburg. I learn German, and now I dey work.",
+      "inferenceText": "I dey live for Hamburg. I learn German, and now I dey work.",
+      "unknownTokens": 0,
+      "inputTokens": 61,
+      "status": "generated; pronunciation and intelligibility unreviewed",
+      "file": "pcm-hamburg.mp3",
+      "sampleRate": 16000,
+      "durationSeconds": 3.008,
+      "apparentWordsPerMinute": 259.3,
+      "reviewFlags": [
+        "Fast apparent pace: check for skipped words/truncation"
+      ],
+      "rawPeak": 0.3219830393791199,
+      "rawRMS": 0.05092921108007431,
+      "rawClippedFraction": 0.0,
+      "generationSeconds": 5.115,
+      "loudnessNormalization": "FFmpeg loudnorm I=-18 TP=-2 LRA=7",
+      "sha256": "b5a49cfc42486b969f7e90004a1181874b204d638f8f9d214e0d9eb3cba7f469",
+      "bytes": 25100
+    }
+  ]
+}

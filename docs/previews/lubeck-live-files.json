@@ -1,0 +1,540 @@
+{
+  "checkedAt": "2026-12-16T20:54:12.468Z",
+  "release": {
+    "product": "AdigunGTA2027",
+    "publicAssetRevision": "1818ad91e5addd0d1ea3",
+    "sourceCommit": "d036118a03146ea460bff62467e934351cd9b42d",
+    "entry": "index.html",
+    "studio": "Enter Hamburg",
+    "chapter": "Earn Your Place",
+    "storyObjectives": 5,
+    "sideMissions": [
+      "Harbor lights"
+    ],
+    "voiceClips": 58,
+    "walkingPeople": 48,
+    "civilianTraffic": 36,
+    "hamburgDistrictTravel": [
+      "hafencity",
+      "jungfernstieg",
+      "berliner-tor"
+    ],
+    "populationFollowsPlayer": true,
+    "regions": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "legacy"
+    ],
+    "frankfurt": {
+      "entry": "frankfurt.html",
+      "mission": "Main river dispatch",
+      "stops": 3,
+      "progress": "separate local save"
+    },
+    "berlin": {
+      "entry": "berlin.html",
+      "mission": "Mitte exhibition courier",
+      "stops": 3,
+      "progress": "separate local save"
+    },
+    "spokenLanguages": [
+      "en",
+      "de"
+    ],
+    "textLanguages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "connectedRegions": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck"
+    ],
+    "lubeck": {
+      "entry": "lubeck.html",
+      "mission": "Trave courier",
+      "stops": 3,
+      "briefing": "written in en/de/yo/pcm"
+    },
+    "characterModels": {
+      "baseModels": 2,
+      "files": 4,
+      "uniqueMotionClips": 5,
+      "detailedPedestrianLimit": 8,
+      "playerName": "Isaac",
+      "source": "CC0 Quaternius standard bases with original street clothing"
+    },
+    "worldSaveVersion": 1,
+    "vehicleEnergy": {
+      "perVehicle": true,
+      "electricCar": 2,
+      "service": "city entrance",
+      "topUpPoints": 25,
+      "reservePoints": 20
+    },
+    "build": "production"
+  },
+  "transport": "Actual public HTTPS bytes via curl with normal CA validation; no fixture game responses.",
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 5304,
+      "sha256": "8aeffb324eb7afb4a767b307aed06dbc0f0278badcbf7e80bfe24496f8b45103"
+    },
+    {
+      "path": "berlin.html",
+      "bytes": 3396,
+      "sha256": "ec438ee5ff8e66bb9fe09c973463213e80932781e87841a08a9e2a6309c76f05"
+    },
+    {
+      "path": "frankfurt.html",
+      "bytes": 3434,
+      "sha256": "0033b921d248c7c411b8578db7452c024f5b8830a2679e7b33c8a3c1b5bcb13c"
+    },
+    {
+      "path": "lubeck.html",
+      "bytes": 3413,
+      "sha256": "96476e3f43115f7970de49f2ca821515df694fd5a5fce6faebe461d21fde2584"
+    },
+    {
+      "path": "assets/berlin-oMwP2HxY.js",
+      "bytes": 14473,
+      "sha256": "445abbf931c7a44e3954f27f10e49dea4827324ff6389e3059df03d3e1f01abb"
+    },
+    {
+      "path": "assets/frankfurt-B5-A1-5j.js",
+      "bytes": 14583,
+      "sha256": "369d4569242dd490e94d40e65dbcad1f683fc51575737bb1b14f4f0592ae4d3a"
+    },
+    {
+      "path": "assets/hamburg-world-DH5bSyZX.css",
+      "bytes": 14838,
+      "sha256": "bda51d4891b1abbe1b53eca77ac158efecfe9e1d5319b4c38bb4e03e1499665b"
+    },
+    {
+      "path": "assets/hamburg-world-DK08uPjc.js",
+      "bytes": 163209,
+      "sha256": "c2dd5435953a12df96912a8a2d1f14212de7650a9804bb66dfab121e8f19c44f"
+    },
+    {
+      "path": "assets/lubeck-DZWbbwr0.js",
+      "bytes": 17233,
+      "sha256": "9ff3e6491a13c5d540d823496f1df6b0d122ed4504741f88c6c04617a6a3a3ef"
+    },
+    {
+      "path": "assets/main-BYrabAjd.js",
+      "bytes": 42424,
+      "sha256": "78bb3904430d43c5d0528d49453b8fc79d42fdb4e55d8a0faa2902691eee7201"
+    },
+    {
+      "path": "assets/region-text-nOjxiAoD.js",
+      "bytes": 7320,
+      "sha256": "32fbacfefe74c7613f017abdc7b7e234e3b40f5f544717545e5f90c7d5abe341"
+    },
+    {
+      "path": "assets/three-C3Nq8ijW.js",
+      "bytes": 597150,
+      "sha256": "32fcf4147514c2e869c1a3a1ed8b984968666acec0734a5eb6c1c3c677c3c523"
+    },
+    {
+      "path": "maps/berlin.json",
+      "bytes": 3169254,
+      "sha256": "70e64bd54f646ac732e77d5deeadc81d2a0ecd7af4c83ceaefbe475850fc6a68"
+    },
+    {
+      "path": "maps/frankfurt.json",
+      "bytes": 3090756,
+      "sha256": "a17c0a0e452403ab0cb53d351a9c9662d5974510a6519c49fe027b7b8e102949"
+    },
+    {
+      "path": "maps/hamburg.json",
+      "bytes": 4740567,
+      "sha256": "382ca51be9f0f5aa350965796a77d45918e919679b5496897dc4ff16b7a8fa1d"
+    },
+    {
+      "path": "maps/lubeck.json",
+      "bytes": 2230090,
+      "sha256": "de61137b7fbdf92660bbc2f2f9d798338d2548bb1ba8989f3a2b69f386da9189"
+    },
+    {
+      "path": "voices/berlin-credits.json",
+      "bytes": 1987,
+      "sha256": "f5613cd257e437b16526b9e956cd3f4ef0b69832e4bc0b7efee41e36daa31992"
+    },
+    {
+      "path": "voices/berlin-de.mp3",
+      "bytes": 142985,
+      "sha256": "eeba5911943cd650b44c6efedb67e843c7efe4a350e07faeb023c70fbf9eb2e0"
+    },
+    {
+      "path": "voices/berlin-en.mp3",
+      "bytes": 102860,
+      "sha256": "e9e007e1c1eab44e19612e71bbf37916b4ca0e5b49a04bff740a11c14bc36eff"
+    },
+    {
+      "path": "voices/chapter-0-de.mp3",
+      "bytes": 76111,
+      "sha256": "962114716702c219afded945645b86e293c9c7ba20e88bbf1fdb6c24c747e708"
+    },
+    {
+      "path": "voices/chapter-0-en.mp3",
+      "bytes": 60647,
+      "sha256": "4ed2c372aef7e7be47c9c7a4b468322d52f60a03d05b691492861af388a2188b"
+    },
+    {
+      "path": "voices/chapter-1-de.mp3",
+      "bytes": 127729,
+      "sha256": "9635898c9a849f298b585c0e1029eb588d838c41b1a190e5de6004043800ba6e"
+    },
+    {
+      "path": "voices/chapter-1-en.mp3",
+      "bytes": 92620,
+      "sha256": "6d684f18cdbf2fe1ab06a724215b25625a5492df8ff9d14d6d06602c1f818602"
+    },
+    {
+      "path": "voices/chapter-2-de.mp3",
+      "bytes": 81127,
+      "sha256": "218986d09851a4f4d40d4c3c7726d58840119b6afcefc832aef00e0ac63ad24f"
+    },
+    {
+      "path": "voices/chapter-2-en.mp3",
+      "bytes": 71723,
+      "sha256": "67eb23d6d0b6551b0948aa507375da5d963c192258a094be88bfc9f75530e25d"
+    },
+    {
+      "path": "voices/chapter-3-de.mp3",
+      "bytes": 117280,
+      "sha256": "afb66761bee05c5056a05e1209bcb9145c4f8ca0b41b44d3d4b88e281075a4b2"
+    },
+    {
+      "path": "voices/chapter-3-en.mp3",
+      "bytes": 101607,
+      "sha256": "209ed9025e54704f019ccb8ee8fa8bfdc7999384770b1653dac02a3cfc5a3218"
+    },
+    {
+      "path": "voices/chapter-4-de.mp3",
+      "bytes": 114354,
+      "sha256": "10215a044c080cb35addbe3690fdb3da448848ee444d477f2f2685f02e1c75df"
+    },
+    {
+      "path": "voices/chapter-4-en.mp3",
+      "bytes": 102025,
+      "sha256": "4a03a772bfeeaacaaa930d56ba5e6b60728b46ef44242fa38252af567c894638"
+    },
+    {
+      "path": "voices/frankfurt-credits.json",
+      "bytes": 2004,
+      "sha256": "fd5c8276e5463142805708ee9d6e9d6a99448acc174366e29071dcdef9ba4f2c"
+    },
+    {
+      "path": "voices/frankfurt-de.mp3",
+      "bytes": 149045,
+      "sha256": "b2aaffc7c46343930a1a484036513777185ec597db7d8fcc2ba549f329655ee4"
+    },
+    {
+      "path": "voices/frankfurt-en.mp3",
+      "bytes": 106622,
+      "sha256": "0fcba433d8833c38405bd747b920f2d9f81895b2245e2b95364f044369560b60"
+    },
+    {
+      "path": "voices/harbor-careful-nia-de.mp3",
+      "bytes": 52078,
+      "sha256": "0cf758217ee6a68a2e937df9e891a2989d6492d94f6ea9048ddab93160bd45c7"
+    },
+    {
+      "path": "voices/harbor-careful-nia-en.mp3",
+      "bytes": 40376,
+      "sha256": "4465948c2a36c8d50e49ab3fdb69f67fd2333aa161a2e72d24f5ddc231124335"
+    },
+    {
+      "path": "voices/harbor-careful-player-de.mp3",
+      "bytes": 55840,
+      "sha256": "49c7563d8d7a91a87f68eb9809f2ad29f89463798522e623f8f9e817dbf6293a"
+    },
+    {
+      "path": "voices/harbor-careful-player-en.mp3",
+      "bytes": 36614,
+      "sha256": "d1df150b3af0aa27b9b156aca5cf73be6388d6c54a5f89bdb64784b553cf7cde"
+    },
+    {
+      "path": "voices/harbor-express-emil-de.mp3",
+      "bytes": 48526,
+      "sha256": "cce69585038ed58d5a01daa9fdc8f164ced836bcd5c9cbd92bdb54fa8772f847"
+    },
+    {
+      "path": "voices/harbor-express-emil-en.mp3",
+      "bytes": 31807,
+      "sha256": "de14a692215b0411f40044b2caa0500242672559b057164b2e41249dfc342c07"
+    },
+    {
+      "path": "voices/harbor-express-player-de.mp3",
+      "bytes": 36823,
+      "sha256": "4bd1502d70b01f93bb819198fac95039e5ff8dbe33d16d5bd0b4f5bddec4a9eb"
+    },
+    {
+      "path": "voices/harbor-express-player-en.mp3",
+      "bytes": 28046,
+      "sha256": "d22c0a12d2d17acd4f40d9d86afcdb723224a4537176c3a255e2086d9b3d3893"
+    },
+    {
+      "path": "voices/harbor-intro-emil-de.mp3",
+      "bytes": 87396,
+      "sha256": "9d89773db57810b9f9798342cadad975d89d4e9ccbefa3b6f332c952700ebb6e"
+    },
+    {
+      "path": "voices/harbor-intro-emil-en.mp3",
+      "bytes": 38704,
+      "sha256": "2f6c26f55c444586ff560fb780acacf4c1698fb070e8116af2996173348f5c6c"
+    },
+    {
+      "path": "voices/harbor-intro-leonie-de.mp3",
+      "bytes": 60020,
+      "sha256": "bc297e5171d68f9997279f15533fa47a7b87cb1dc7cf625d67673b7c89976f3c"
+    },
+    {
+      "path": "voices/harbor-intro-leonie-en.mp3",
+      "bytes": 50616,
+      "sha256": "6b98bf413bbae0d79902b63842d4416739aa854bdceff66fcd1a44fdc50f76e9"
+    },
+    {
+      "path": "voices/harbor-intro-nia-de.mp3",
+      "bytes": 86142,
+      "sha256": "34a74d658e2608ffd261baf31e64b8ae1e1ee2337ff1551910239d30067e0360"
+    },
+    {
+      "path": "voices/harbor-intro-nia-en.mp3",
+      "bytes": 86978,
+      "sha256": "6e593e094966d5513b04c469b224dfa390be7941ec43acb72c92c6ba71787f34"
+    },
+    {
+      "path": "voices/harbor-intro-nia-end-de.mp3",
+      "bytes": 93247,
+      "sha256": "7b72aa76d6f5c5bafaabf7af44385d5a8391cb1e6212b8e03bbc7706fcd964e9"
+    },
+    {
+      "path": "voices/harbor-intro-nia-end-en.mp3",
+      "bytes": 95964,
+      "sha256": "b2a79c7fcbdbb45ce4e99c35c29490ac6a1c359d19626ecb355eaa70d9aaab5c"
+    },
+    {
+      "path": "voices/harbor-intro-player-de.mp3",
+      "bytes": 46645,
+      "sha256": "a1ce76a5e44f8205ef99c89e266827415dc00100e6326d97a810809a11d77ba1"
+    },
+    {
+      "path": "voices/harbor-intro-player-en.mp3",
+      "bytes": 30972,
+      "sha256": "bfc97ac9a9f05d3f578789c227f5465bdd86a643c1d84f4b0bc53612d314aa9d"
+    },
+    {
+      "path": "voices/harbor-museum-emil-de.mp3",
+      "bytes": 109757,
+      "sha256": "a689b5edefb7e832020df7866d47c9c3c90b47f6b4773d6a4d887fdfa227f2fe"
+    },
+    {
+      "path": "voices/harbor-museum-emil-en.mp3",
+      "bytes": 52705,
+      "sha256": "fc352a720b950f0a46dc705d5d4251c62f5243307aab63c7269d738f4868d63e"
+    },
+    {
+      "path": "voices/harbor-museum-player-de.mp3",
+      "bytes": 37032,
+      "sha256": "c6073844422d5f2e6d4c762a7b97772840896004b5fab6963a4e2a98b6d51813"
+    },
+    {
+      "path": "voices/harbor-museum-player-en.mp3",
+      "bytes": 25120,
+      "sha256": "07c0424c1ba0067a6fe32bcaa26bda693842c72c87152cde7289fc8264b28b61"
+    },
+    {
+      "path": "voices/harbor-park-leonie-de.mp3",
+      "bytes": 82172,
+      "sha256": "4ed247292ef7bc150d3ba8545f4c565f33db28d8da661748a48eb8328f9f431b"
+    },
+    {
+      "path": "voices/harbor-park-leonie-en.mp3",
+      "bytes": 45182,
+      "sha256": "29c84fb7dcd0f7989f6c0b86228305337b50e61f668f96672a3866b33eba21d6"
+    },
+    {
+      "path": "voices/harbor-park-leonie-next-de.mp3",
+      "bytes": 46645,
+      "sha256": "bdd0c6b1ebb39ff8a1765e579c9dd002228066b076bc7a610e913e58d77b97c2"
+    },
+    {
+      "path": "voices/harbor-park-leonie-next-en.mp3",
+      "bytes": 36196,
+      "sha256": "affa6658871116109233387d3a8828ed753fbad0c97d0a6df13cef11893e22eb"
+    },
+    {
+      "path": "voices/harbor-park-player-de.mp3",
+      "bytes": 30345,
+      "sha256": "5ae2211d8ca1e8790262194de1e578eac5c12d00aabd524096c5612310a19540"
+    },
+    {
+      "path": "voices/harbor-park-player-en.mp3",
+      "bytes": 36196,
+      "sha256": "cb5e744fef1a7da771cd05eda2da8bc45b5ea197ddf043b3e9b38f1080e22bbb"
+    },
+    {
+      "path": "voices/harbor-press-nia-de.mp3",
+      "bytes": 62318,
+      "sha256": "aa54f33505c2cd161b285fea42765336b6f171585f22995ab63a63fbd134b80e"
+    },
+    {
+      "path": "voices/harbor-press-nia-en.mp3",
+      "bytes": 57930,
+      "sha256": "28b8a61c2cdf472ed58b0d801c3843380ec1bb3fee0b06216ea6c50658751046"
+    },
+    {
+      "path": "voices/harbor-press-player-de.mp3",
+      "bytes": 36823,
+      "sha256": "dc18a8303009fefec95b9e05f6eec6e32d131ca2c220e824e2b1eb146b09b2be"
+    },
+    {
+      "path": "voices/harbor-press-player-en.mp3",
+      "bytes": 33688,
+      "sha256": "148f84c7e1fbfdf164578b89ca83b22acf352b41f851c5c7de1f940fbf38f3e4"
+    },
+    {
+      "path": "voices/harbor-return-nia-de.mp3",
+      "bytes": 62318,
+      "sha256": "468214282d544b361730dc3c7cef87fa0bcef1a580dc6ea0db80721b47c52fa1"
+    },
+    {
+      "path": "voices/harbor-return-nia-en.mp3",
+      "bytes": 40167,
+      "sha256": "c58decc07004cebd0631125d3df931f57d6c97a910dcd211c49722f03d6f6a03"
+    },
+    {
+      "path": "voices/harbor-return-player-de.mp3",
+      "bytes": 32643,
+      "sha256": "37475b48c70b8999b3d76a5bdb7acedd2b84f015564ffe6c693c6eba6ebf8973"
+    },
+    {
+      "path": "voices/harbor-return-player-en.mp3",
+      "bytes": 22403,
+      "sha256": "d3615a39e337fca6bfbf87157717b149cd5e6e11995ddc28eca79a5f00225580"
+    },
+    {
+      "path": "voices/identity-emil-de.mp3",
+      "bytes": 81754,
+      "sha256": "5896dc0c07e9bf5828013090de38e4fa2178da012b6cb35d8853d3bafc185c15"
+    },
+    {
+      "path": "voices/identity-emil-en.mp3",
+      "bytes": 68797,
+      "sha256": "2710d8f8b54adf3324665a650216189d9a84174efd957c36241a3a163d73eab3"
+    },
+    {
+      "path": "voices/identity-kade-de.mp3",
+      "bytes": 86351,
+      "sha256": "0bd866030ab6f922d897e501d15ab4580f5430205aca90b20718e7f36814701b"
+    },
+    {
+      "path": "voices/identity-kade-en.mp3",
+      "bytes": 58557,
+      "sha256": "82f8adfcba7c5ecbd64585fedd6f3d5ab1cdbbf368bf16c04a3462c3e364433d"
+    },
+    {
+      "path": "voices/identity-mara-de.mp3",
+      "bytes": 110384,
+      "sha256": "01545e669bc34afee2911fc0c778bb28802e9a6829fc9c0962d4bb2f25ab91d9"
+    },
+    {
+      "path": "voices/identity-mara-en.mp3",
+      "bytes": 98681,
+      "sha256": "c27686deea5c1b5dd54550cde4a4d037a7ab381a9c08e57ed9cb486e786c44b8"
+    },
+    {
+      "path": "voices/identity-nia-de.mp3",
+      "bytes": 93038,
+      "sha256": "90e043677e2b861e2a3a097f7d5c096fd83a928af6208021c5894d847471a0cd"
+    },
+    {
+      "path": "voices/identity-nia-en.mp3",
+      "bytes": 78619,
+      "sha256": "eaa7e8d57483f5aec88c8bf6138614148b4ffc7fe10d028a154b7dd2aaea8a4d"
+    },
+    {
+      "path": "voices/manifest.json",
+      "bytes": 35312,
+      "sha256": "e45e263804c5dd1b0678eb71c428f3353cc5907a248a9ab957e41ef14877187c"
+    },
+    {
+      "path": "licenses/characters.md",
+      "bytes": 1744,
+      "sha256": "8a9877401ec610533db38cc578b3ac8fef41399acc653a2625b1aeed7531fe7e"
+    },
+    {
+      "path": "licenses/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "licenses/voices.md",
+      "bytes": 2480,
+      "sha256": "196335eb842753949f75669ea11723ae6b687a33087bb1ab4e1e73555a48ab1a"
+    },
+    {
+      "path": "brand/hb-logo.svg",
+      "bytes": 1464,
+      "sha256": "edaff63c4e4f6b1a0401d5cb10bab1354291d363354c02a4c6553557d010272a"
+    },
+    {
+      "path": "photos/credits.json",
+      "bytes": 2623,
+      "sha256": "bcbd312b26dab4de7bde3e837c5855c99f3b700eb1c0be2985ce67b8adb7b618"
+    },
+    {
+      "path": "photos/lohsepark.jpg",
+      "bytes": 467342,
+      "sha256": "af42bf76c16ba6b65aaaa831a2bd682f7dfe31c1fba96a672ba86eb29c8c52ff"
+    },
+    {
+      "path": "photos/museum.jpg",
+      "bytes": 335958,
+      "sha256": "25a0ec642982402e0c3e0ed5d2e228f81889a5bd7b2d7e1f1f0640c8cd9a15ef"
+    },
+    {
+      "path": "photos/shanghaiallee.jpg",
+      "bytes": 275537,
+      "sha256": "0c2ae5abe7ae247332d0a19decda2b8619cd3b3954a0fe2120acc276c24c747b"
+    },
+    {
+      "path": "photos/spiegel.jpg",
+      "bytes": 225437,
+      "sha256": "1b4b6fed21974dca74069edfa8315c3ae1499431c9c92bf4d823c5a93840460f"
+    },
+    {
+      "path": "characters/adigun-man-mobile.glb",
+      "bytes": 874112,
+      "sha256": "97024a94a9a6a3c7d73d65d463d4924561a812ab86cae9b09ee8892b87b8e641"
+    },
+    {
+      "path": "characters/adigun-man.glb",
+      "bytes": 1678692,
+      "sha256": "0a35b1dfec6c4aa662caa4bb3d4f2d7f288acdb0da8fae9a74beb542c8c5790b"
+    },
+    {
+      "path": "characters/behulah-woman-mobile.glb",
+      "bytes": 954236,
+      "sha256": "07aa20765a558eaea081c759b1501bbd5161587f9f0964be9e9fb19fdd55389a"
+    },
+    {
+      "path": "characters/behulah-woman.glb",
+      "bytes": 1902532,
+      "sha256": "5a160d85a4e93666eeb827676e4bf5b8712f1f86511120354f9a7e78fcfdcff6"
+    },
+    {
+      "path": "characters/manifest.json",
+      "bytes": 3901,
+      "sha256": "d68b83dfd3942fa7b8a3bf86425a890fe1118632860ba2f9c592700c44ce7374"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reviewedAt": "2026-12-16T20:38:13.646301+00:00",
+  "reviewer": "project owner",
+  "result": "rejected",
+  "feedback": "Not clear; cannot hear or understand the voice.",
+  "files": [
+    "pcm-introduction.mp3",
+    "pcm-hamburg.mp3"
+  ],
+  "gameIntegration": false,
+  "nextCheck": "Evaluate valid stock-synthetic speaker conditioning rather than the seeded random vector; require a new listening review before integration.",
+  "followUp": {
+    "reviewedAt": "2026-12-16T20:56:04.813375+00:00",
+    "file": "conditioned/pcm-introduction.mp3",
+    "wording": "owner confirms words are right",
+    "audioQuality": "rejected: audio is bad",
+    "gameIntegration": false
+  },
+  "voiceDirection": "Owner recording is pronunciation/quality reference only; use a different character voice for Isaac."
+}

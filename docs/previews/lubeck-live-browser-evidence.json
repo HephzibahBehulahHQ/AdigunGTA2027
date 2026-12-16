@@ -1,0 +1,476 @@
+{
+  "checks": [
+    "Actual Lübeck map renders from landing navigation; four distinct complete written briefings and truthful absence of unapproved speech controls",
+    "Actual keyboard driving, braking, active mission deadline/position and Pidgin preference survive save/reload",
+    "Active objective blocks connected travel; recovery permits actual Lübeck → Hamburg → Lübeck transfers with retained money/language and independent city slots",
+    "Yorùbá and Pidgin phone briefings, actual touch acceleration, no document overflow and HUD below 15 percent"
+  ],
+  "errors": [],
+  "briefings": {
+    "en": "I am Behulah, your Lübeck coordinator. Collect the parcels at the road access near Holstentor, take them to Wahmstraße, then deliver on An der Untertrave and return to the Holstentor access for the last handoff. Park near each gold marker, step out with F and hand over with E. You have fifteen minutes. First completion pays $1,400; replays pay nothing. This is a fictional delivery job on a bounded real map.",
+    "de": "Ich bin Behulah, deine Koordinatorin in Lübeck. Hole die Pakete an der Straßenzufahrt nahe dem Holstentor ab, bringe sie zur Wahmstraße liefere danach an der Untertrave und kehre für die letzte Übergabe zur Holstentor-Zufahrt zurück. Parke an jeder Goldmarkierung, steige mit F aus und übergib mit E. Du hast fünfzehn Minuten. Der erste Abschluss bringt 1.400 $; Wiederholungen zahlen nichts. Dies ist ein fiktiver Lieferauftrag auf einem begrenzten echten Kartenausschnitt.",
+    "yo": "Èmi ni Behulah, olùdarí iṣẹ́ rẹ ní Lübeck. Gba àwọn ẹrù ní ọ̀nà ìwọlé nítòsí Holstentor, mú wọn lọ sí Wahmstraße, fi wọ́n ránṣẹ́ ní An der Untertrave, kí o padà sí ọ̀nà ìwọlé Holstentor fún ìfijiṣẹ́ tó kẹ́yìn. Dúró nítòsí àmì wúrà kọ̀ọ̀kan, jáde pẹ̀lú F, kí o fi ẹrù ránṣẹ́ pẹ̀lú E. O ní ìṣẹ́jú mẹ́ẹ̀ẹ́dógún. Ìparí àkọ́kọ́ san $1,400; ìtúnṣe iṣẹ́ kò san owó. Iṣẹ́ àròsọ ni lórí máàpù gidi tó ní ààlà.",
+    "pcm": "Na Behulah, your Lübeck coordinator. Collect parcels for the road access near Holstentor, carry am go Wahmstraße, then deliver for An der Untertrave and return Holstentor access for the last handover. Park near each gold marker, comot with F and hand over with E. You get fifteen minutes. First finish pays $1,400; replay no pay. Na fictional delivery work on a bounded real map."
+  },
+  "render": {
+    "renderer": "Three.js WebGLRenderer",
+    "characters": {
+      "state": "ready",
+      "active": 2,
+      "allocated": 2,
+      "playerName": "Isaac",
+      "detailedPedestrianLimit": 8,
+      "models": [
+        "adigun-man",
+        "behulah-woman"
+      ],
+      "materialMode": "standard PBR",
+      "actors": [
+        {
+          "role": "pedestrian",
+          "sex": 0,
+          "clip": "Idle_Loop",
+          "time": 0,
+          "visible": true,
+          "head": [
+            -0.054485474048878095,
+            0.09572889702748841,
+            -0.007864004970888433,
+            0.9938840318756448
+          ]
+        },
+        {
+          "role": "pedestrian",
+          "sex": 1,
+          "clip": "Idle_Loop",
+          "time": 0,
+          "visible": true,
+          "head": [
+            -0.1274950640208977,
+            0.09489036253901587,
+            -0.014889057572618708,
+            0.9871773618312571
+          ]
+        }
+      ],
+      "cameraDistance": 24.414561631128905,
+      "cameraHeight": 16
+    },
+    "region": "Lübeck Altstadt OSM district",
+    "width": 1440,
+    "height": 900,
+    "buildings": 5765,
+    "roadSegments": 2553,
+    "parks": 27,
+    "streetFeatures": {
+      "tree": 515,
+      "lamp": 1013,
+      "bench": 226
+    },
+    "landmarkProfiles": [],
+    "storyCharacters": 0,
+    "traffic": 36,
+    "pedestrians": 48,
+    "streetSigns": 124,
+    "signalHeads": 78,
+    "ambient": {
+      "cars": 36,
+      "walkers": 48,
+      "walkableSegments": 2217,
+      "sourceControls": 89,
+      "populationCenter": {
+        "x": -267.28,
+        "z": 417.14
+      },
+      "refreshes": 1,
+      "recycledCars": 34,
+      "recycledPeople": 44,
+      "residentCars": 36,
+      "residentWalkers": 48,
+      "nearbyCars": 21,
+      "nearbyWalkers": 29,
+      "seconds": 0,
+      "carMeters": 0,
+      "walkMeters": 0,
+      "stoppedSeconds": 0,
+      "carsSample": [
+        {
+          "id": 0,
+          "x": -79.16504760761737,
+          "z": 514.5568725119864,
+          "speed": 0,
+          "reason": "",
+          "from": "25344107",
+          "to": "496825530"
+        },
+        {
+          "id": 1,
+          "x": -348.9633259520638,
+          "z": 474.65369237731943,
+          "speed": 0,
+          "reason": "",
+          "from": "3632349107",
+          "to": "3632349110"
+        },
+        {
+          "id": 2,
+          "x": -482.0400415725031,
+          "z": 524.0451755606223,
+          "speed": 0,
+          "reason": "",
+          "from": "1598870608",
+          "to": "1598870609"
+        },
+        {
+          "id": 3,
+          "x": -207.87220781587374,
+          "z": 552.1661617563828,
+          "speed": 0,
+          "reason": "",
+          "from": "46848872",
+          "to": "1082228274"
+        },
+        {
+          "id": 4,
+          "x": -291.20545939713566,
+          "z": 267.259065502815,
+          "speed": 0,
+          "reason": "",
+          "from": "1644102360",
+          "to": "340009286"
+        },
+        {
+          "id": 5,
+          "x": -481.5982928486967,
+          "z": 320.5979428010397,
+          "speed": 0,
+          "reason": "",
+          "from": "1475068589",
+          "to": "1475068588"
+        },
+        {
+          "id": 6,
+          "x": -498.6987504134589,
+          "z": 342.4473971934653,
+          "speed": 0,
+          "reason": "",
+          "from": "2059913102",
+          "to": "21775549"
+        },
+        {
+          "id": 7,
+          "x": -376.1469525979333,
+          "z": 512.3312001579138,
+          "speed": 0,
+          "reason": "",
+          "from": "13513933641",
+          "to": "13513933645"
+        },
+        {
+          "id": 8,
+          "x": -470.9209219351445,
+          "z": 289.04342405951496,
+          "speed": 0,
+          "reason": "",
+          "from": "295557794",
+          "to": "295557755"
+        },
+        {
+          "id": 9,
+          "x": -78.94810213309606,
+          "z": 501.18215499436013,
+          "speed": 0,
+          "reason": "",
+          "from": "496825530",
+          "to": "46848852"
+        },
+        {
+          "id": 10,
+          "x": -291.5540954113622,
+          "z": 416.14031012393406,
+          "speed": 0,
+          "reason": "",
+          "from": "275452710",
+          "to": "1644102351"
+        },
+        {
+          "id": 11,
+          "x": -486.20687872346457,
+          "z": 285.91848303452093,
+          "speed": 0,
+          "reason": "",
+          "from": "295557794",
+          "to": "1462399137"
+        },
+        {
+          "id": 12,
+          "x": -481.00326590891433,
+          "z": 148.6119203664721,
+          "speed": 0,
+          "reason": "",
+          "from": "1462399185",
+          "to": "1462399186"
+        },
+        {
+          "id": 13,
+          "x": -160.96940594094656,
+          "z": -204.2887739666115,
+          "speed": 0,
+          "reason": "",
+          "from": "1644102372",
+          "to": "12151275100"
+        },
+        {
+          "id": 14,
+          "x": -179.06915944709752,
+          "z": 992.1671803964673,
+          "speed": 0,
+          "reason": "",
+          "from": "316977844",
+          "to": "316977842"
+        },
+        {
+          "id": 15,
+          "x": 334.8325877444101,
+          "z": 495.9948584717545,
+          "speed": 0,
+          "reason": "",
+          "from": "679651654",
+          "to": "1598662535"
+        },
+        {
+          "id": 16,
+          "x": -437.7137293049261,
+          "z": -34.9633624059766,
+          "speed": 0,
+          "reason": "",
+          "from": "519655860",
+          "to": "14074135066"
+        },
+        {
+          "id": 17,
+          "x": -151.3307285370691,
+          "z": 406.65899272760026,
+          "speed": 0,
+          "reason": "",
+          "from": "1486074350",
+          "to": "46848771"
+        },
+        {
+          "id": 18,
+          "x": 259.29250858633446,
+          "z": 763.2899468373564,
+          "speed": 0,
+          "reason": "",
+          "from": "281128720",
+          "to": "1475562927"
+        },
+        {
+          "id": 19,
+          "x": -386.0743037782854,
+          "z": 955.5841824401219,
+          "speed": 0,
+          "reason": "",
+          "from": "275452152",
+          "to": "21834186"
+        },
+        {
+          "id": 20,
+          "x": -233.0119886926644,
+          "z": 561.7116675596399,
+          "speed": 0,
+          "reason": "",
+          "from": "1494598452",
+          "to": "1082228274"
+        },
+        {
+          "id": 21,
+          "x": -263.38384947662223,
+          "z": -27.728941043570828,
+          "speed": 0,
+          "reason": "",
+          "from": "939572237",
+          "to": "1444391151"
+        },
+        {
+          "id": 22,
+          "x": -546.718040576982,
+          "z": 147.56788408862346,
+          "speed": 0,
+          "reason": "",
+          "from": "10212847993",
+          "to": "294068880"
+        },
+        {
+          "id": 23,
+          "x": -624.9130109721536,
+          "z": 794.0029569360356,
+          "speed": 0,
+          "reason": "",
+          "from": "5105662646",
+          "to": "12008950388"
+        },
+        {
+          "id": 24,
+          "x": -129.91121509303633,
+          "z": 625.3501538436282,
+          "speed": 0,
+          "reason": "",
+          "from": "14172841545",
+          "to": "14172841546"
+        },
+        {
+          "id": 25,
+          "x": -215.18943245246524,
+          "z": 412.6567735068687,
+          "speed": 0,
+          "reason": "",
+          "from": "4964233513",
+          "to": "22339639"
+        },
+        {
+          "id": 26,
+          "x": -428.7055380368455,
+          "z": -93.20018124955745,
+          "speed": 0,
+          "reason": "",
+          "from": "519655874",
+          "to": "14074135069"
+        },
+        {
+          "id": 27,
+          "x": -703.3935668064854,
+          "z": -82.56503765686925,
+          "speed": 0,
+          "reason": "",
+          "from": "122194767",
+          "to": "122194772"
+        },
+        {
+          "id": 28,
+          "x": -370.24744072204663,
+          "z": -131.63639785371544,
+          "speed": 0,
+          "reason": "",
+          "from": "519655894",
+          "to": "519655901"
+        },
+        {
+          "id": 29,
+          "x": -168.90398049092784,
+          "z": 535.808175672,
+          "speed": 0,
+          "reason": "",
+          "from": "1494598454",
+          "to": "1082228268"
+        },
+        {
+          "id": 30,
+          "x": -58.76322154840175,
+          "z": -51.33391459041308,
+          "speed": 0,
+          "reason": "",
+          "from": "7404537946",
+          "to": "7404537947"
+        },
+        {
+          "id": 31,
+          "x": -442.29026197288096,
+          "z": -160.19632991054706,
+          "speed": 0,
+          "reason": "",
+          "from": "122037659",
+          "to": "122037653"
+        },
+        {
+          "id": 32,
+          "x": -564.0463597498677,
+          "z": 178.7701807920971,
+          "speed": 0,
+          "reason": "",
+          "from": "296068867",
+          "to": "296068868"
+        },
+        {
+          "id": 33,
+          "x": -387.9406743596593,
+          "z": 393.2505595598168,
+          "speed": 0,
+          "reason": "",
+          "from": "13511314651",
+          "to": "13511314650"
+        },
+        {
+          "id": 34,
+          "x": -514.3420577418452,
+          "z": 191.49974008923556,
+          "speed": 0,
+          "reason": "",
+          "from": "294068890",
+          "to": "294068885"
+        },
+        {
+          "id": 35,
+          "x": -211.99111427242957,
+          "z": 684.6109979604682,
+          "speed": 0,
+          "reason": "",
+          "from": "3506892124",
+          "to": "46849119"
+        }
+      ],
+      "peopleSample": [
+        {
+          "id": 0,
+          "x": -377.41736567151503,
+          "z": 333.8883144202596,
+          "gait": 2.8936570019088688,
+          "speed": 0
+        },
+        {
+          "id": 1,
+          "x": -122.48319367553225,
+          "z": 446.04661047116696,
+          "gait": 5.1921651643980296,
+          "speed": 0
+        },
+        {
+          "id": 2,
+          "x": -157.4062804601219,
+          "z": 271.93173651401173,
+          "gait": 1.6041386733204126,
+          "speed": 0
+        },
+        {
+          "id": 3,
+          "x": -373.4047783630458,
+          "z": 344.6770041276375,
+          "gait": 3.250324901631102,
+          "speed": 0
+        },
+        {
+          "id": 4,
+          "x": -431.2500750983111,
+          "z": 452.30175789706175,
+          "gait": 3.3097018852271143,
+          "speed": 0
+        }
+      ]
+    },
+    "drawCalls": 194,
+    "triangles": 90532
+  },
+  "mobile": [
+    {
+      "language": "yo",
+      "hud": 0.13177026370154332
+    },
+    {
+      "language": "pcm",
+      "hud": 0.13246141694008992
+    }
+  ],
+  "checkedAt": "2026-12-16T20:54:11.540Z",
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "transport": "Actual public HTTPS bytes via curl with normal CA validation; no fixture game responses."
+}

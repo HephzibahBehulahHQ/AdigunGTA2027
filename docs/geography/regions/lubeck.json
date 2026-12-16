@@ -1,7 +1,7 @@
 {
   "id": "lubeck",
   "name": "Lübeck Altstadt",
-  "status": "bounded playable candidate; publication requires recorded passing release checks",
+  "status": "bounded published pilot; verified in PR 17 and recorded live browser checks",
   "state": "Schleswig-Holstein",
   "origin": [
     10.685,

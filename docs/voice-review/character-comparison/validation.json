@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-16T20:59:26.290545+00:00",
+  "status": "owner approves introduction sound and pronunciation; Hamburg comparison remains unreviewed",
+  "gameIntegration": false,
+  "records": [
+    {
+      "file": "pcm-introduction.mp3",
+      "sha256": "f11a0287e619ff9be41a41c39afdbdab015a43083869392b910e3b0763ad4e64",
+      "decodedSeconds": 3.46,
+      "decodedRMS": 0.12192611030416783,
+      "decodedPeak": 0.7584512829780579
+    },
+    {
+      "file": "pcm-hamburg.mp3",
+      "sha256": "e4dfc2bf5effb8d48533f5f419976fd00316b722693374949cd8bcbe95f72500",
+      "decodedSeconds": 2.984,
+      "decodedRMS": 0.12112416626932283,
+      "decodedPeak": 0.7217338681221008
+    }
+  ],
+  "ownerReview": {
+    "checkedAt": "2026-12-16T21:00:53.156343+00:00",
+    "approvedFile": "pcm-introduction.mp3",
+    "sha256": "f11a0287e619ff9be41a41c39afdbdab015a43083869392b910e3b0763ad4e64",
+    "feedback": "super",
+    "scope": "introduction sound quality and Isaac/Ikare Akoko pronunciation; not all future lines",
+    "gameIntegration": false
+  }
+}

@@ -1,6 +1,6 @@
-# AdigunGTA2027 · Hamburg, Berlin and Frankfurt pilots
+# AdigunGTA2027 · Hamburg, Berlin, Frankfurt and Lübeck pilots
 
-An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and separate bounded Berlin Mitte and Frankfurt Innenstadt courier studios. **Playable first milestone; the full Unity/open-world specification is not complete.**
+An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and separate bounded Berlin Mitte, Frankfurt Innenstadt and Lübeck Altstadt courier studios. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
 ![Actual game landing screen](docs/previews/district-live-landing.png)
 
@@ -142,3 +142,9 @@ The mapped-city player **Isaac**, nearby Hamburg crew and nearest pedestrians no
 English, German, Yorùbá and Nigerian Pidgin remain required text languages for new work. Available recorded speech is English/German; native Yorùbá/Pidgin speech remains unfinished.
 
 [Native voice candidate review](docs/voice-review/README.md): actual token/audio measurements and two Pidgin listening samples. These are developer review artifacts, not additional gameplay voices.
+
+## Lübeck Altstadt / Schleswig-Holstein
+
+The new bounded pilot is available from the landing or [lubeck.html](https://adigungta2027.hephzibahbehulah.com/lubeck.html). **Trave courier** has three parked/on-foot handoffs, a fifteen-minute deadline, save/reload, failure/recovery and a first-only $1,400 reward. Behulah's written briefing and controls support English, German, Yorùbá and Nigerian Pidgin. No approved voice recording exists for this briefing. The fourth connected destination preserves older city slots and shared progress; shared travel explanations now support all four languages.
+
+The sourced extract contains 2,553 road segments and 5,765 building footprints. Buildings remain approximate and the Holstentor/Wahmstraße/Untertrave hubs are connected road-access points offset from landmark references. This adds a finite Schleswig-Holstein pilot, not the complete city or state. [Scope and checks](docs/LUBECK_PILOT.md).

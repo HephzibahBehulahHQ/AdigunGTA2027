@@ -21,6 +21,11 @@ from transformers import (SpeechT5ForTextToSpeech,
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--models', type=Path, required=True)
 parser.add_argument('--out', type=Path, required=True)
+parser.add_argument('--language', choices=['yo', 'pcm', 'both'], default='both')
+parser.add_argument('--speaker-embedding', type=Path)
+parser.add_argument('--speaker-provenance', type=Path)
+parser.add_argument('--lowercase', action='store_true')
+parser.add_argument('--loudness-normalize', action='store_true')
 args = parser.parse_args()
 args.out.mkdir(parents=True, exist_ok=True)
 components = json.loads((args.models / 'downloads.json').read_text())
@@ -33,6 +38,14 @@ torch.set_num_threads(2)
 torch.manual_seed(2027)
 # A constructed unit vector: no person's recording/identity is supplied.
 speaker = torch.nn.functional.normalize(torch.randn(1, 512), dim=-1)
+speaker_info = {'kind': 'seeded synthetic unit vector, not a recorded person', 'seed': 2027}
+if args.speaker_embedding:
+    assert args.speaker_provenance, 'A stock-synthetic source provenance record is required'
+    vector = np.load(args.speaker_embedding, allow_pickle=False)
+    assert vector.shape == (1, 512) and np.isfinite(vector).all()
+    assert abs(float(np.linalg.norm(vector)) - 1) < 0.001
+    speaker = torch.from_numpy(vector.astype(np.float32))
+    speaker_info = json.loads(args.speaker_provenance.read_text())
 speaker_hash = hashlib.sha256(speaker.numpy().tobytes()).hexdigest()
 vocoder_path = args.models / 'vocoder'
 vocoder = SpeechT5HifiGan(SpeechT5HifiGanConfig.from_pretrained(vocoder_path, local_files_only=True))
@@ -51,19 +64,21 @@ lines = {
     ]
 }
 receipt = {'status': 'candidate samples only; no fluent-speaker approval or game integration',
-           'speaker': {'kind': 'seeded synthetic unit vector, not a recorded person',
-                       'seed': 2027, 'sha256': speaker_hash},
+           'speaker': {**speaker_info, 'sha256': speaker_hash},
            'components': components,
            'clips': []}
 for language, entries in lines.items():
+    if args.language != 'both' and language != args.language:
+        continue
     path = args.models / language
     tokenizer = SpeechT5Tokenizer.from_pretrained(path, local_files_only=True)
     model = SpeechT5ForTextToSpeech.from_pretrained(path, local_files_only=True, use_safetensors=True).eval()
     for key, text in entries:
         text = unicodedata.normalize('NFC', text)
-        inputs = tokenizer(text, return_tensors='pt')
+        inference_text = text.lower() if args.lowercase else text
+        inputs = tokenizer(inference_text, return_tensors='pt')
         unknown = int((inputs.input_ids == tokenizer.unk_token_id).sum())
-        record = {'language': language, 'id': key, 'text': text, 'unknownTokens': unknown,
+        record = {'language': language, 'id': key, 'text': text, 'inferenceText': inference_text, 'unknownTokens': unknown,
                   'inputTokens': inputs.input_ids.shape[1]}
         if unknown:
             record['status'] = 'rejected: tokenizer loses characters; no audio generated'
@@ -84,7 +99,8 @@ for language, entries in lines.items():
         wav = args.out / (language + '-' + key + '.wav')
         mp3 = wav.with_suffix('.mp3')
         sf.write(wav, samples, 16000, subtype='PCM_16')
-        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(wav),
+        filters = ['-af', 'loudnorm=I=-18:TP=-2:LRA=7', '-ar', '16000'] if args.loudness_normalize else []
+        subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', str(wav), *filters,
                         '-codec:a', 'libmp3lame', '-b:a', '64k', str(mp3)], check=True)
         duration = len(samples) / 16000
         pace = len(text.split()) * 60 / duration
@@ -100,6 +116,7 @@ for language, entries in lines.items():
                        'rawPeak': peak, 'rawRMS': rms,
                        'rawClippedFraction': float(np.mean(np.abs(speech.numpy()) >= 1)),
                        'generationSeconds': round(time.monotonic() - started, 3),
+                       'loudnessNormalization': 'FFmpeg loudnorm I=-18 TP=-2 LRA=7' if args.loudness_normalize else 'none',
                        'sha256': hashlib.sha256(mp3.read_bytes()).hexdigest(),
                        'bytes': mp3.stat().st_size})
         wav.unlink()

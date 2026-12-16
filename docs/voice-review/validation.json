@@ -6,6 +6,6 @@
     "pcm-introduction.mp3: hash, decodable mono 16kHz MP3",
     "pcm-hamburg.mp3: hash, decodable mono 16kHz MP3"
   ],
-  "fluentSpeakerReview": "pending",
+  "fluentSpeakerReview": "owner rejects audibility/intelligibility",
   "gameIntegration": false
 }
