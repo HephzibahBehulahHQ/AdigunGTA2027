@@ -22,13 +22,24 @@
     "role": "Real location/reference photograph; not a game screenshot or photogrammetry asset."
   },
   {
+    "file": "spiegel.jpg",
+    "title": "File:2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg/1280px-2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg",
+    "modification": "Unmodified Wikimedia thumbnail.",
+    "role": "Real location/reference photograph; not a game screenshot or photogrammetry asset."
+  },
+  {
     "file": "lohsepark.jpg",
-    "title": "File:Hamburg-lohsepark-Informationstafel.JPG",
+    "title": "File:Hamburg-lohsepark-l\u00e4ngsweg.JPG",
     "author": "Roland.h.bueb",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hamburg-lohsepark-Informationstafel.JPG",
-    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hamburg-lohsepark-Informationstafel.JPG/1280px-Hamburg-lohsepark-Informationstafel.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburg-lohsepark-l%C3%A4ngsweg.JPG",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hamburg-lohsepark-l%C3%A4ngsweg.JPG/1280px-Hamburg-lohsepark-l%C3%A4ngsweg.JPG",
     "modification": "Unmodified Wikimedia thumbnail.",
     "role": "Real location/reference photograph; not a game screenshot or photogrammetry asset."
   }
