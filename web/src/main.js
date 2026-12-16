@@ -1,3 +1,4 @@
+import {setupLandingMenu} from './landing-menu.js';
 import {ISAAC_INTRO} from './isaac-intro.js';
 import {characterDownloadMessage} from './characters.js';
 import {energyMenu,energyLabel} from './energy-ui.js';
@@ -120,3 +121,5 @@ function isaacIntro(){
  action('intro-pause',()=>{if(phase==='playing'){voice.pause();world?.pauseSpeaker?.();voiceState='paused';phase='paused';controls();}else if(phase==='paused'){const token=conversationToken;phase='playing';controls();voice.play().catch(()=>{if(token===conversationToken&&phase!=='paused'){stop();toast('Voice recording could not be played. Subtitles remain available.');}});}});
  action('intro-stop',stop);controls();
 }
+
+setupLandingMenu({settings,onLanguage:()=>{const link=$('scenario-library');link.href='./scenarios.html?lang='+encodeURIComponent(state.language);}});
