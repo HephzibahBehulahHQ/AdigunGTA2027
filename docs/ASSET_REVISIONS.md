@@ -1,0 +1,7 @@
+# Versioned public game data
+
+Replacing `maps/hamburg.json` or a voice MP3 under an unchanged URL can leave an earlier browser-cached copy in use after an app update. Production builds now fingerprint the names and bytes of the public directory and put the same 20-character content revision into the client and release.json. Map, voice and location-photo requests append that revision as a query parameter. New public bytes therefore produce a new client bundle/cache identity, while repeated playback within one release can still use the cache.
+
+This does not hot-replace a running session or add a service worker. Load the new application version to use the new data identity. Rebuild after public-data changes; restart the development server if its build-time revision changes. Documentation/source-only changes outside public do not change the data fingerprint. Existing progress, content, pricing, geography and voice licensing remain unchanged.
+
+Unit checks replace map/voice contents under identical filenames and verify the identity changes, including filename changes and stable repeat hashing. A focused browser check loads the actual map, plays English/German voices and loads all three journal photos, then verifies every request uses release.json's revision. The staged-file gate also compares public revisions. Existing game/browser regression suites remain required before merging, followed by exact public-response verification after publication.
