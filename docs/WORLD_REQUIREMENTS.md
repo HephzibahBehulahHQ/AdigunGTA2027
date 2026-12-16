@@ -45,3 +45,7 @@ The next sourced region is a bounded Berlin Mitte studio with its own courier mi
 ## Frankfurt milestone scope
 
 Frankfurt Innenstadt is a bounded sourced studio with its own courier mission, EN/DE recordings and independent local save. Read docs/FRANKFURT_PILOT.md and the verification records. This does not complete Frankfurt/Hesse or shared regional streaming/travel. Hamburg and Berlin progress remain separate. Only tested, published entries may be offered as available destinations.
+
+## Connected progression milestone
+
+The three published region pilots can be connected through guarded fast transfers with one shared player profile and an atomic local world save containing per-city progress. Legacy standalone balances are not summed. Read docs/WORLD_TRAVEL.md. This connects the existing extracts; it adds no geographic coverage and does not complete citywide/state/global streaming, shared multiplayer or the remaining world scope.

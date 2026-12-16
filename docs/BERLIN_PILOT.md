@@ -1,5 +1,7 @@
 # Berlin Mitte playable pilot
 
+Connected progression is available through the pause menu after the connection release; see [WORLD_TRAVEL.md](WORLD_TRAVEL.md). The separate-save descriptions below document standalone mode and the original city milestone. Connected mode preserves those city objectives while sharing the departing player profile; it does not add seamless streaming.
+
 The second sourced region is a bounded Mitte extract, not the whole Berlin city/state. Open `berlin.html` from the main landing page. Hamburg keeps its existing chapter and local save; Berlin runs in its own studio and separate validated local save slot. This release adds navigation between the two studio entries, not a shared-currency or seamless regional streaming system.
 
 ## Source and appearance

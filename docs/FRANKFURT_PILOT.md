@@ -1,5 +1,7 @@
 # Frankfurt Innenstadt pilot
 
+Connected progression is available through the pause menu after the connection release; see [WORLD_TRAVEL.md](WORLD_TRAVEL.md). The separate-save descriptions below document standalone mode and the original city milestone. Connected mode preserves those city objectives while sharing the departing player profile; it does not add seamless streaming.
+
 Open `frankfurt.html` from the branded main landing. This is a bounded Innenstadt extract, not the whole Frankfurt city or Hesse state. Hamburg and Berlin remain separate playable studios with independent local saves. This milestone provides navigation between studio entries, not a shared regional economy or seamless streaming.
 
 ## Sourced region

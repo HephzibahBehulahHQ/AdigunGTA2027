@@ -120,3 +120,7 @@ Choose **Berlin Mitte** on the landing page for the second sourced studio. Compl
 Choose **Frankfurt** on the main landing or open `frankfurt.html`. Main river dispatch is a three-handoff permit courier mission between the opera road approach, Hauptwache and Mainkai, with EN/DE neural audio, a fifteen-minute deadline, failure/recovery, first-completion $1,600 and a separate local save/export/import slot. Actual source geometry; approximate models; bounded pilot rather than the whole city/state. [Source, scope and controls](docs/FRANKFURT_PILOT.md).
 
 [Actual live Frankfurt frame](docs/previews/frankfurt-live-studio.png) · [Actual touch-screen capture](docs/previews/frankfurt-mobile.png) · [Live publication audit](docs/previews/frankfurt-live-evidence.json).
+
+## Connected journey
+
+Pause → **Connected regions** transfers between Hamburg, Berlin and Frankfurt with your cash, owned/selected vehicle, tuning, health and vehicle condition. City mission progress stays in its own slot. Active objectives/pursuit/movement block travel. The first connection uses the player and balance of the region you leave; separate legacy balances are not merged. **World saves** on the landing exports/imports the whole journey. [Consistency, migration and limits](docs/WORLD_TRAVEL.md). This is fast transfer, not seamless streaming or wider map coverage.
