@@ -41,7 +41,7 @@ export function contract(level=1) {
 }
 export function createState() {return {x:0,z:112,heading:0,speed:0,inCar:true,car:0,carX:0,carZ:112,carHeading:0,health:100,vehicle:100,cash:1500,armor:0,wanted:0,heat:0,level:1,completed:0,bestTime:null,owned:[0],tuning:0,property:false,elapsed:0,clock:17.65,weather:'clear',city:'legacy',language:'en',voiceLanguage:'en',story:chapterState(),mission:null,result:null,police:[],rivals:[],collisionCooldown:0,cheated:false};}
 export function startMission(s,level=s.level) {
- const spec=s.city==='hamburg'?cityOperatorSpec(level):contract(level);s.story.active=false;
+ const spec=s.city==='hamburg'?cityOperatorSpec(level,s):contract(level);s.story.active=false;
  s.mission={...spec,index:0,remaining:spec.seconds,elapsed:0,holdRemaining:spec.hold,phase:spec.hold?'hold':'route'};
  s.result=null;s.wanted=Math.max(s.wanted,spec.stars);s.heat=0;
  s.rivals=makeRivals(s,spec);
@@ -85,7 +85,7 @@ export function tick(s,input,dt,colliders=[]) {
   s.heading-=steer*car.grip*dt*clamp(Math.abs(s.speed)/12,0,1)*Math.sign(s.speed)*(input.brake?1.5:1);
   s.x-=Math.sin(s.heading)*s.speed*dt;s.z-=Math.cos(s.heading)*s.speed*dt;
  } else {const v=input.boost?12:7,dx=(input.right?1:0)-(input.left?1:0),dz=(input.down?1:0)-(input.up?1:0),d=Math.hypot(dx,dz);s.speed=d?v:0;if(d){s.x+=dx/d*v*dt;s.z+=dz/d*v*dt;s.heading=Math.atan2(-dx,-dz);}}
- const radius=s.inCar?2:1;
+ const radius=s.inCar?(s.city==='hamburg'?1.25:2):.5;
  const bounds=s.city==='hamburg'?hamburg().bounds:[[-LIMIT,-LIMIT],[LIMIT,LIMIT]];
  let hit=s.x<bounds[0][0]||s.x>bounds[1][0]||s.z<bounds[0][1]||s.z>bounds[1][1];
  for(const c of colliders)if(c.hit?c.hit(s,radius):(s.x>c.x-c.w/2-radius&&s.x<c.x+c.w/2+radius&&s.z>c.z-c.d/2-radius&&s.z<c.z+c.d/2+radius))hit=true;
@@ -106,6 +106,7 @@ export function tick(s,input,dt,colliders=[]) {
   else if(m.phase==='hold'){m.holdRemaining-=dt;if(m.holdRemaining<=0)m.phase='route';}
   else {const target=m.points[m.index];if(target&&distance(s,target)<11){m.index++;if(m.index===m.points.length){if(m.type==='getaway'||m.type==='heist')m.phase='evade';else finish(s,true,'Contract complete.');}}else if(m.phase==='evade'&&s.wanted===0)finish(s,true,'Pursuit escaped.');}
  }
+ if(s.city==='hamburg'&&s.story.active&&[1,4].includes(s.story.step)){if(!s.navigation){s.navigation=routeBetween(s,s.story.step===1?workshop():safehouse());s.navIndex=0;}while(s.navigation[s.navIndex]&&distance(s,s.navigation[s.navIndex])<11)s.navIndex++;}
  if(s.city==='hamburg'&&s.story.active&&s.story.step===1&&!s.mission&&atService(s,workshop())){if(s.tuning>0)s.story.upgraded=true;if(s.story.repaired&&s.story.upgraded){s.result={won:true,storyStep:1,reward:0,reason:'Your car is ready for the rival race.'};advanceStory(s);}}
  if(!s.mission&&(s.health<=0||s.vehicle<=0)&&!s.result)s.result={won:false,reason:'Busted. Recover at the safehouse.',reward:0};
 }
@@ -124,12 +125,12 @@ export function validateSave(value) {
  return fresh;
 }
 
-function makeRivals(s,spec){const p=spec.points[0];return spec.type==='race'?[0,1,2].map(n=>({x:s.city==='hamburg'?p.x:0,z:s.city==='hamburg'?p.z:118+n*6,index:0,speed:14+n*2,finished:false})):[];}
+function makeRivals(s,spec){const p=spec.points[0];return spec.type==='race'?[0,1,2].map(n=>({x:s.city==='hamburg'?p.x:0,z:s.city==='hamburg'?p.z:118+n*6,index:0,speed:spec.storyStep===2?11+n*1.5:14+n*2,finished:false})):[];}
 function advanceRival(r,points,seconds){let budget=r.speed*seconds;while(r.index<points.length){const p=points[r.index],d=distance(r,p);if(budget<d){if(d){r.x+=(p.x-r.x)*budget/d;r.z+=(p.z-r.z)*budget/d;}return;}budget-=d;r.x=p.x;r.z=p.z;r.index++;}r.finished=true;}
 function chaseHamburg(s,p,dt){p.repath=(p.repath||0)-dt;if(!p.path||p.repath<=0){p.path=routeBetween(p,s);p.pathIndex=0;p.repath=3;}const target=p.path[p.pathIndex];if(!target)return;const d=distance(p,target),step=Math.min(d,(18+s.wanted*2)*dt);if(d){p.heading=Math.atan2(-(target.x-p.x),-(target.z-p.z));p.x+=(target.x-p.x)*step/d;p.z+=(target.z-p.z)*step/d;}if(d<4)p.pathIndex++;}
 export function roadHeading(s){const p=routeBetween(s,hub(s.story.step===2?'berliner-tor':'jungfernstieg'));const next=p.find(v=>distance(v,s)>5);return next?Math.atan2(-(next.x-s.x),-(next.z-s.z)):0;}
 export function enterHamburg(s){s.city='hamburg';recover(s);s.story.active=false;return s;}
-export function startStory(s){if(s.story.completed)return false;s.city='hamburg';const step=s.story.step;s.result=null;s.mission=null;s.rivals=[];s.story.active=true;
+export function startStory(s){if(s.story.completed)return false;s.city='hamburg';const step=s.story.step;s.result=null;s.mission=null;s.rivals=[];s.story.active=true;s.navigation=[1,4].includes(step)?routeBetween(s,step===1?workshop():safehouse()):null;s.navIndex=0;
  if([0,2,3].includes(step)){const spec=chapterSpec(step),p=spec.points[0];s.x=s.carX=p.x;s.z=s.carZ=p.z;s.speed=0;s.inCar=true;s.heading=s.carHeading=roadHeading(s);s.wanted=spec.stars;s.police=[];s.heat=0;s.mission={...spec,index:0,remaining:spec.seconds,elapsed:0,holdRemaining:0,phase:'route'};s.rivals=makeRivals(s,spec);}return true;}
 function advanceStory(s){s.story.step++;s.story.active=false;s.story.reputation=[0,5,10,25,45,65][s.story.step];s.story.completed=s.story.step===5;}
 export function atService(s,p){return s.city==='hamburg'&&distance(s,p)<16&&Math.abs(s.speed)<4;}

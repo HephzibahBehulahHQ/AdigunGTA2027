@@ -13,6 +13,11 @@ export function workshop(){const p=hub('hafencity');return {x:p.x,z:p.z};}
 export function safehouse(){const p=hub('hafencity');return {x:p.x,z:p.z};}
 export function chapterRoute(step){const a=step===2?'jungfernstieg':step===3?'berliner-tor':'hafencity',b=step===2?'berliner-tor':step===3?'hafencity':'jungfernstieg';return routeBetween(hub(a),hub(b));}
 export function chapterSpec(step){const row=CHAPTER[step],points=chapterRoute(step),length=routeLength(points);return {id:10001+step,storyStep:step,title:row.title.en,type:step===2?'race':step===3?'getaway':'delivery',points,seconds:Math.ceil(length/8)+90,reward:row.reward,hold:0,stars:step===3?2:0};}
-export function storyTarget(s){if(s.city!=='hamburg'||!s.story.active)return null;if(s.story.step===1)return workshop();if(s.story.step===4)return safehouse();return s.mission?.points[s.mission.index]||null;}
+export function storyTarget(s){if(s.city!=='hamburg'||!s.story.active)return null;if([1,4].includes(s.story.step))return s.navigation?.[s.navIndex||0]||(s.story.step===1?workshop():safehouse());return s.mission?.points[s.mission.index]||null;}
 export function characterFor(s){return CHAPTER[Math.min(s.story.step,4)].speaker;}
-export function cityOperatorSpec(level){const keys=['hafencity','jungfernstieg','berliner-tor'];const start=keys[(level-1)%3],end=keys[level%3],points=routeBetween(hub(start),hub(end));return {id:level,type:level%3===0?'getaway':level%3===2?'race':'delivery',title:'City Operator',points,seconds:Math.ceil(routeLength(points)/9)+90,reward:1700+level*80,hold:0,stars:level%3===0?2:0};}
+export function cityOperatorSpec(level,from){
+ const keys=['hafencity','jungfernstieg','berliner-tor'],start=keys[(level-1)%3];let end=keys[level%3];
+ if(from&&Math.hypot(from.x-hub(end).x,from.z-hub(end).z)<100)end=keys[(level+1)%3];
+ const points=routeBetween(from||hub(start),hub(end));
+ return {id:level,type:level%3===0?'getaway':level%3===2?'race':'delivery',title:'City Operator',points,seconds:Math.ceil(routeLength(points)/9)+90,reward:1700+level*80,hold:0,stars:level%3===0?2:0};
+}

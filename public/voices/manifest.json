@@ -13,7 +13,7 @@
     {
       "id": "chapter-0-de",
       "lang": "de",
-      "text": "Willkommen in der HafenCity. Ich bin Nia, deine Disponentin. Bring diese Lieferung zum Jungfernstieg. Folge der Stra\u00dfenroute und halte den Wagen heil.",
+      "text": "Willkommen in der HafenCity. Ich bin Nia, deine Disponentin. Bring diese Lieferung zum Jungfernstieg. Folge der Straßenroute und halte den Wagen heil.",
       "speaker": "Nia",
       "file": "chapter-0-de.mp3"
     },
@@ -41,7 +41,7 @@
     {
       "id": "chapter-2-de",
       "lang": "de",
-      "text": "Ich bin Kade. Dein Wagen ist getunt. Jetzt zeig, dass du fahren kannst. Vom Jungfernstieg zum Berliner Tor. Drei Gegner, ein Ziel. Nur der Sieg z\u00e4hlt.",
+      "text": "Ich bin Kade. Dein Wagen ist getunt. Jetzt zeig, dass du fahren kannst. Vom Jungfernstieg zum Berliner Tor. Drei Gegner, ein Ziel. Nur der Sieg zählt.",
       "speaker": "Kade",
       "file": "chapter-2-de.mp3"
     },
@@ -55,7 +55,7 @@
     {
       "id": "chapter-3-de",
       "lang": "de",
-      "text": "Die letzte Lieferung beginnt am Berliner Tor. Bring die Fracht zur\u00fcck in die HafenCity. Eine Streife sucht den Wagen. Schaffe die Route und sch\u00fcttle die Verfolger ab. Danach reicht dein Geld f\u00fcrs erste Zuhause.",
+      "text": "Die letzte Lieferung beginnt am Berliner Tor. Bring die Fracht zurück in die HafenCity. Eine Streife sucht den Wagen. Schaffe die Route und schüttle die Verfolger ab. Danach reicht dein Geld fürs erste Zuhause.",
       "speaker": "Nia",
       "file": "chapter-3-de.mp3"
     },
@@ -69,9 +69,65 @@
     {
       "id": "chapter-4-de",
       "lang": "de",
-      "text": "Ich bin Mara. Du hast dir deinen Platz in der HafenCity verdient. Komm zum Immobilienb\u00fcro und kaufe dein erstes Zuhause f\u00fcr zehntausend. Dann ist das Kapitel geschafft und die City-Operator-Auftr\u00e4ge werden freigeschaltet.",
+      "text": "Ich bin Mara. Du hast dir deinen Platz in der HafenCity verdient. Komm zum Immobilienbüro und kaufe dein erstes Zuhause für zehntausend. Dann ist das Kapitel geschafft und die City-Operator-Aufträge werden freigeschaltet.",
       "speaker": "Mara",
       "file": "chapter-4-de.mp3"
+    },
+    {
+      "id": "identity-nia-en",
+      "lang": "en",
+      "text": "I am Nia, your HafenCity dispatcher. Finish the first delivery on time and you will earn your workshop money. Around here, a reliable driver gets called again.",
+      "speaker": "Nia",
+      "file": "identity-nia-en.mp3"
+    },
+    {
+      "id": "identity-nia-de",
+      "lang": "de",
+      "text": "Ich bin Nia, deine Disponentin in der HafenCity. Schaff die erste Lieferung pünktlich und verdiene das Geld für die Werkstatt. Zuverlässige Fahrer bekommen hier den nächsten Auftrag.",
+      "speaker": "Nia",
+      "file": "identity-nia-de.mp3"
+    },
+    {
+      "id": "identity-emil-en",
+      "lang": "en",
+      "text": "I am Emil. I keep this workshop running. Repair first, then upgrade. Come here with your car so I can check the work.",
+      "speaker": "Emil",
+      "file": "identity-emil-en.mp3"
+    },
+    {
+      "id": "identity-emil-de",
+      "lang": "de",
+      "text": "Ich bin Emil. Ich leite diese Werkstatt. Erst reparieren, dann verbessern. Komm mit deinem Wagen hierher, damit ich die Arbeit prüfen kann.",
+      "speaker": "Emil",
+      "file": "identity-emil-de.mp3"
+    },
+    {
+      "id": "identity-kade-en",
+      "lang": "en",
+      "text": "I am Kade. My rivals know the streets between Jungfernstieg and Berliner Tor. If you want the next delivery, beat us fairly.",
+      "speaker": "Kade",
+      "file": "identity-kade-en.mp3"
+    },
+    {
+      "id": "identity-kade-de",
+      "lang": "de",
+      "text": "Ich bin Kade. Meine Gegner kennen die Straßen zwischen Jungfernstieg und Berliner Tor. Willst du den nächsten Auftrag, musst du uns schlagen.",
+      "speaker": "Kade",
+      "file": "identity-kade-de.mp3"
+    },
+    {
+      "id": "identity-mara-en",
+      "lang": "en",
+      "text": "I am Mara. I handle the safehouse contract in HafenCity. You have earned a quiet place to recover after a long run. Buy it and start the next part of your career.",
+      "speaker": "Mara",
+      "file": "identity-mara-en.mp3"
+    },
+    {
+      "id": "identity-mara-de",
+      "lang": "de",
+      "text": "Ich bin Mara. Ich betreue den Kauf deines Zuhauses in der HafenCity. Du hast dir einen ruhigen Ort zum Erholen verdient. Kaufe ihn und beginne den nächsten Abschnitt deiner Laufbahn.",
+      "speaker": "Mara",
+      "file": "identity-mara-de.mp3"
     }
   ]
 }

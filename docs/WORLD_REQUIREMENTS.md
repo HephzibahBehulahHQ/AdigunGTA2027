@@ -13,7 +13,7 @@ The owner requests an original Adigun GTA-style game with a real, recognizable w
 
 This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic import covers only the documented Hamburg extract. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
 
-A residential reference supplied privately by the owner is intentionally not recorded in this public repository. Use the public Shanghaiallee/HafenCity neighborhood as geographic context without identifying the owner's residence or placing a personal home marker.
+Personal residential addresses and home markers must not be published. Shanghaiallee/HafenCity is the public neighborhood reference.
 
 ## Visual and dialogue requirements
 

@@ -1,6 +1,6 @@
-# AdigunGTA2027 · Behulah City
+# AdigunGTA2027 · Hamburg: Earn Your Place
 
-An original Hephzibah Behulah 3D city-driving browser game. **Playable first milestone; the full Unity/open-world specification is not complete.**
+An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
 ![Actual game landing screen](docs/previews/landing.png)
 
@@ -15,7 +15,7 @@ npm ci
 npm run dev -- --port 3000
 ```
 
-Open http://localhost:3000. Choose **Enter the city** for a fresh game or **Continue saved game** for local progress. The landing page and the full-viewport studio are separate views. Gameplay has a compact HUD; help, settings and detailed information open in dialogs. No browser account or cloud service is required.
+Open http://localhost:3000. Choose **Enter Hamburg** for the real-map chapter, **Training city** for the original sandbox, or **Continue saved game** for local progress. In Hamburg, press **Tab → Story briefing** to begin; **E** talks to nearby characters and opens the current workshop/property service. The landing page and the full-viewport studio are separate views. Gameplay has a compact HUD; help, settings and detailed information open in dialogs. No browser account or cloud service is required.
 
 ```sh
 npm test
@@ -26,7 +26,13 @@ npm run preview
 
 Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. The editable game lives in `web/`. `npm run stage:pages` copies a verified production build to the existing main/root Pages site. Root `index.html`, `assets/`, `brand/`, `licenses/`, and `release.json` are generated deployment files; edit `web/` and rebuild rather than editing those outputs.
 
-## Playable now
+## Hamburg chapter
+
+Five linked objectives: first delivery, workshop repair/upgrade, rival race, pursued delivery, and the first safehouse. English/German voiced NPC conversations, authored subtitles in all four HB languages, real OSM street/footprint geometry around Shanghaiallee/HafenCity, Jungfernstieg and Berliner Tor, and a licensed real Shanghaiallee photograph in the map guide. Chapter progress and active route saves persist; completing the chapter unlocks Hamburg City Operator jobs. [Chapter rules and acceptance](docs/HAMBURG_CHAPTER.md).
+
+The full geographical target—Germany, Europe, the Americas, Africa and Asia—is recorded in [the owner requirements](docs/WORLD_REQUIREMENTS.md). It is not delivered by this bounded Hamburg district. Current building facades are procedural and heights can be estimated; this is not yet a photoreal city replica.
+
+## Original training city
 
 - Actual Three.js/WebGL 3D city: 136 buildings, waterfront, parks, street markings, pedestrians and 32 moving traffic vehicles.
 - Keyboard and touch driving, braking, reverse, boost and handbrake. Six original vehicles with different stats, purchases and three engine upgrades.
@@ -48,6 +54,7 @@ Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed.
 | Stop then enter/exit car | F |
 | Contract board | Tab |
 | City map | M |
+| Hamburg character / service interaction | E |
 | Switch camera | C |
 | Synthesized radio station | Q |
 | Pause / close dialog | Escape |

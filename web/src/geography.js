@@ -1,6 +1,6 @@
 // Real OSM coordinates. No network request or map-provider key is required during play.
 let map=null,adj=null;
-export function setHamburg(data){map=data;adj=new Map(Object.keys(data.nodes).map(id=>[id,[]]));for(const edge of data.roads){const a=data.nodes[edge.a],b=data.nodes[edge.b],cost=Math.hypot(a[0]-b[0],a[1]-b[1]);adj.get(edge.a).push({id:edge.b,cost});adj.get(edge.b).push({id:edge.a,cost});}return map;}
+export function setHamburg(data){map=data;adj=new Map(Object.keys(data.nodes).map(id=>[id,[]]));for(const edge of data.roads){if(edge.drive===false)continue;const a=data.nodes[edge.a],b=data.nodes[edge.b],cost=Math.hypot(a[0]-b[0],a[1]-b[1]);adj.get(edge.a).push({id:edge.b,cost});adj.get(edge.b).push({id:edge.a,cost});}return map;}
 export function hamburg(){if(!map)throw Error('Hamburg geographic data not loaded');return map;}
 export function point(id){const p=hamburg().nodes[id];return {x:p[0],z:p[1]};}
 export function nearestNode(p){let best=null,d=Infinity;for(const [id,v] of Object.entries(hamburg().nodes)){const q=(p.x-v[0])**2+(p.z-v[1])**2;if(q<d){best=id;d=q;}}return best;}
