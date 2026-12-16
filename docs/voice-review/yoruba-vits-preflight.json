@@ -1,0 +1,56 @@
+{
+  "checkedAt": "2026-12-16T20:01:25.796061+00:00",
+  "status": "configuration preflight only; no weights downloaded, inference or pronunciation approval",
+  "model": "multilingual-tts/VITS-OpenBible-Yoruba",
+  "revision": "411ab9ad66b91ca353744dc730ee6a3830423c96",
+  "configURL": "https://huggingface.co/multilingual-tts/VITS-OpenBible-Yoruba/raw/411ab9ad66b91ca353744dc730ee6a3830423c96/config.json",
+  "configSHA256": "b55e7eecb8cb482f38a5fac683c34a586c445dc5da0e08ee7c60b836af90cf2d",
+  "declaredModelLicense": "CC BY-SA 4.0",
+  "cleaningAssumption": "NFC and lowercase only; character-coverage preflight is not a full Coqui tokenizer/inference test",
+  "checks": [
+    {
+      "text": "Ẹ kú àárọ̀. Báwo ni?",
+      "unsupportedCharacters": [],
+      "allCharactersCovered": true
+    },
+    {
+      "text": "Mo ń gbé ní Hamburg. Mo kọ́ èdè Jámánì, mo sì rí iṣẹ́.",
+      "unsupportedCharacters": [],
+      "allCharactersCovered": true
+    },
+    {
+      "text": "Orúkọ mi ni Isaac. Mo wá láti Ikare Akoko ní Nigeria.",
+      "unsupportedCharacters": [
+        "c"
+      ],
+      "allCharactersCovered": false
+    },
+    {
+      "text": "Adigun Isaac Oluwole Hephzibah Behulah",
+      "unsupportedCharacters": [
+        "c",
+        "z"
+      ],
+      "allCharactersCovered": false
+    },
+    {
+      "text": "St Thomas Primary School, Victory College, Ikare Akoko.",
+      "unsupportedCharacters": [
+        "c",
+        "v"
+      ],
+      "allCharactersCovered": false
+    }
+  ],
+  "speakerConfiguration": {
+    "use_speaker_embedding": false,
+    "num_speakers": 0,
+    "use_d_vector_file": false,
+    "speakers_file": "outputs/yoruba/vits_yoruba-April-29-2026_11+52PM-fd8dd03/speakers.pth"
+  },
+  "unresolved": [
+    "Card describes multiple speakers while config reports zero; checkpoint shape/speaker restoration must be checked before synthesis",
+    "Exact source recordings and attribution need verification; dataset card does not provide an explicit licence declaration",
+    "No fluent-speaker review or quality measurement has been performed"
+  ]
+}
