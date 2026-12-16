@@ -6,7 +6,7 @@ for path in sorted(glob.glob('/tmp/hamburg-osm-tiles/*.osm')):
  for event,e in ET.iterparse(path,events=('end',)):
   if e.tag=='node':
    nodes[e.attrib['id']]=(float(e.attrib['lon']),float(e.attrib['lat']));tags={t.attrib['k']:t.attrib['v'] for t in e.findall('tag')};
-   if tags.get('natural')=='tree' or tags.get('highway') in ['street_lamp','crossing'] or tags.get('amenity')=='bench':node_tags[e.attrib['id']]=tags
+   if tags.get('natural')=='tree' or tags.get('highway') in ['street_lamp','crossing','traffic_signals','stop','give_way'] or tags.get('amenity')=='bench':node_tags[e.attrib['id']]=tags
    e.clear()
   elif e.tag=='way':
    ways[e.attrib['id']]={'refs':[n.attrib['ref'] for n in e.findall('nd')],'tags':{t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}};e.clear()
@@ -17,7 +17,7 @@ origin=(9.996,53.5418);sx=111320*math.cos(math.radians(origin[1]));sz=111320
 project=lambda p:[round((p[0]-origin[0])*sx,2),round(-(p[1]-origin[1])*sz+112,2)]
 inside=lambda p:9.985<=p[0]<=10.033 and 53.536<=p[1]<=53.561
 roadtypes={'primary','primary_link','secondary','secondary_link','tertiary','tertiary_link','residential','service','unclassified','living_street','pedestrian'}
-roads=[];buildings=[];water=[];parks=[];graphnodes={}
+roads=[];buildings=[];water=[];parks=[];walkways=[];graphnodes={}
 for id,w in ways.items():
  tags=w['tags'];refs=[r for r in w['refs'] if r in nodes];points=[nodes[r] for r in refs]
  if not points or not any(inside(p) for p in points):continue
@@ -28,7 +28,10 @@ for id,w in ways.items():
    a,b=refs[i:i+2]
    if a==b:continue
    graphnodes[a]=project(nodes[a]);graphnodes[b]=project(nodes[b]);
-   roads.append({'a':a,'b':b,'name':tags.get('name',tags.get('highway','Street')),'width':max(6,min(18,float(tags.get('lanes','2').split(';')[0])*3.3 if tags.get('lanes','2').split(';')[0].isdigit() else 7)),'kind':tags['highway'],'drive':tags['highway']!='pedestrian' and tags.get('tunnel') not in ['yes','building_passage'] and tags.get('covered')!='yes' and tags.get('access') not in ['private','no']})
+   roads.append({'a':a,'b':b,'name':tags.get('name',tags.get('highway','Street')),'width':max(6,min(18,float(tags.get('lanes','2').split(';')[0])*3.3 if tags.get('lanes','2').split(';')[0].isdigit() else 7)),'kind':tags['highway'],'way':id,'oneway':-1 if tags.get('oneway')=='-1' else 1 if tags.get('oneway') in ['yes','1','true'] or tags.get('junction')=='roundabout' and tags.get('oneway') not in ['no','0','false'] else 0,'maxKph':float(tags['maxspeed']) if tags.get('maxspeed','').isdigit() else 7 if tags['highway']=='living_street' else 20 if tags['highway']=='service' else 30 if tags['highway']=='residential' else 50,'drive':tags['highway']!='pedestrian' and tags.get('tunnel') not in ['yes','building_passage'] and tags.get('covered')!='yes' and tags.get('access') not in ['private','no']})
+ if tags.get('highway') in ['footway','path','pedestrian'] and tags.get('access') not in ['private','no'] and tags.get('indoor')!='yes' and tags.get('tunnel') not in ['yes','building_passage'] and tags.get('covered')!='yes':
+  for a,b in zip(points,points[1:]):
+   if inside(a) and inside(b):walkways.append({'a':project(a),'b':project(b),'way':id,'name':tags.get('name',''),'kind':tags['highway']})
  if tags.get('building') and len(points)>=4 and refs[0]==refs[-1]:
   poly=[project(p) for p in points[:-1]]
   if len(poly)>90:poly=poly[::max(1,len(poly)//70)]
@@ -90,11 +93,12 @@ for key,label,lon,lat in [('hafencity','HafenCity',9.996,53.5418),('jungfernstie
  id=min(candidates or graphnodes,key=lambda n:math.dist(graphnodes[n],p));hubs[key]={'name':label,'lon':round(origin[0]+graphnodes[id][0]/sx,7),'lat':round(origin[1]-(graphnodes[id][1]-112)/sz,7),'node':id,'point':graphnodes[id],'sourceStreet':next((r['name'] for r in roads if id in [r['a'],r['b']]),''),'distanceToRequestedReference':round(math.dist(graphnodes[id],p),1)}
 features=[]
 for id,tags in node_tags.items():
- if inside(nodes[id]) and tags.get('indoor')!='yes':
+ if inside(nodes[id]) and tags.get('indoor')!='yes' and tags.get('highway') not in ['traffic_signals','stop','give_way']:
   kind='tree' if tags.get('natural')=='tree' else 'lamp' if tags.get('highway')=='street_lamp' else 'crossing' if tags.get('highway')=='crossing' else 'bench'
   features.append({'id':id,'kind':kind,'p':project(nodes[id]),'crossing':tags.get('crossing','')})
+trafficControls=[{'id':id,'p':project(nodes[id]),'kind':tags['highway']} for id,tags in node_tags.items() if tags.get('highway') in ['traffic_signals','stop','give_way'] and id in graphnodes]
 spawn=hubs['hafencity']['point'];bounds=[project((9.985,53.561)),project((10.033,53.536))]
-data={'id':'hamburg','name':'Hamburg','origin':origin,'scale':'local meters, east x / south z','bounds':bounds,'spawn':spawn,'roads':roads,'nodes':graphnodes,'buildings':buildings,'water':water,'parks':parks,'features':features,'hubs':hubs,'attribution':'© OpenStreetMap contributors','license':'ODbL 1.0','source':'https://api.openstreetmap.org/api/0.6/map','sourceBounds':[9.985,53.536,10.033,53.561]}
+data={'id':'hamburg','name':'Hamburg','origin':origin,'scale':'local meters, east x / south z','bounds':bounds,'spawn':spawn,'roads':roads,'nodes':graphnodes,'buildings':buildings,'water':water,'parks':parks,'features':features,'walkways':walkways,'trafficControls':trafficControls,'hubs':hubs,'attribution':'© OpenStreetMap contributors','license':'ODbL 1.0','source':'https://api.openstreetmap.org/api/0.6/map','sourceBounds':[9.985,53.536,10.033,53.561]}
 Path('public/maps/hamburg.json').write_text(json.dumps(data,separators=(',',':'))+'\n')
-provenance={'counts':{k:len(data[k]) for k in ['roads','nodes','buildings','water','parks','features']},'hubs':hubs,'tileHashes':{Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in glob.glob('/tmp/hamburg-osm-tiles/*.osm')},'bounds':data['sourceBounds'],'license':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'https://www.openstreetmap.org/copyright','limits':'Bounded district, not all Hamburg. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.'}
+provenance={'counts':{k:len(data[k]) for k in ['roads','nodes','buildings','water','parks','features','walkways','trafficControls']},'hubs':hubs,'tileHashes':{Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in glob.glob('/tmp/hamburg-osm-tiles/*.osm')},'bounds':data['sourceBounds'],'license':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'https://www.openstreetmap.org/copyright','limits':'Bounded district, not all Hamburg. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.'}
 Path('docs/geography/hamburg-source.json').write_text(json.dumps(provenance,indent=2)+'\n');print(json.dumps(provenance['counts']));print(json.dumps(hubs))

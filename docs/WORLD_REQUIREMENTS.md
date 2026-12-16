@@ -26,6 +26,14 @@ Personal residential addresses and home markers must not be published. Shanghaia
 
 ## Delivery approach
 
-Use bounded, playable releases, with real success/failure, saved progression, tested controls and deployed verification. Chapter One remains the immediate gameplay milestone. Wider geography requires real region datasets, content, asset rights and tested streaming/travel, not an unconditional promise that the entire world is built in one increment.
+Use bounded, playable releases, with real success/failure, saved progression, tested controls and deployed verification. Chapter One and landmark exploration are live. The active next milestone adds source-based street detail, walking pedestrians, directed traffic and a new playable English/German mission. Wider geography requires real region datasets, content, asset rights and tested streaming/travel, not an unconditional promise that the entire world is built in one increment.
 
 Keep this document and `PROJECT_STATUS.md` current. All future agents working in this project must read this scope before expanding the world. The owner authorizes incremental merge/deploy of verified progress; keep real source and live evidence in this repository. Do not purchase services or alter the reference repositories.
+
+## Active owner goal and completion gates
+
+The owner explicitly requests continuing from Hamburg through **all 16 German states**, then Europe and global regions, with verified incremental merging and deployment. The thread-level Codex Goal is active. This document records the same scope for future project work; it does not mark the long-term objective complete.
+
+Every region requires bounded licensed geographic data, identifiable streets/landmarks, a playable mission loop, English/German dialogue, saved progression, controls/performance/accessibility checks and verified publication before it becomes an available destination. Hamburg's existing extract is a pilot, not the whole city. Germany requires Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern, Bremen, Lower Saxony, Brandenburg, Berlin, Saxony-Anhalt, North Rhine-Westphalia, Hesse, Thuringia, Saxony, Rhineland-Palatinate, Saarland, Baden-Württemberg and Bavaria. Berlin and Frankfurt remain explicit early destinations after Hamburg quality and regional streaming gates. Europe and subsequent world regions require the same acceptance process. Do not populate a destination selector with unavailable places.
+
+The full-world objective is complete only when these sourced regions and their playable content, travel/streaming, persistence, languages and publication have been verified. A single Hamburg release must never be reported as completion of that goal.
