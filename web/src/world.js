@@ -58,7 +58,7 @@ export function createWorld(canvas){
  const containers=[mat(0x9e593c),mat(0x346378),mat(0x688266)];for(let i=0;i<12;i++)box(scene,239,2.5,-198+i*13,12,5,7,containers[i%3]);
  for(let i=0;i<15;i++){const m=new THREE.Mesh(new THREE.ConeGeometry(50+rand()*50,70+rand()*100,5),mat(0x586776));m.position.set(-520+i*75,15,-460-rand()*80);scene.add(m);}
  // Garage and headquarters signs face the approach roads.
- sign(scene,'HB MOTOR WORKS',34,11,101,'#22d3ee',31);sign(scene,'BEHULAH / 2027',-36,48,-98,'#d4af37',26);sign(scene,'THE GOLD RESERVE',104,15,29,'#d4af37',30);
+ sign(scene,'ADIGUN MOTOR WORKS',34,11,101,'#22d3ee',31);sign(scene,'BEHULAH / 2027',-36,48,-98,'#d4af37',26);sign(scene,'THE GOLD RESERVE',104,15,29,'#d4af37',30);
  for(const x of [-216,-72,72,216])for(const z of [-216,-72,72,216]){box(scene,x+12,5,z+12,.35,10,.35,dark);box(scene,x+10,10,z+12,4,.3,.5,gold);box(scene,x+8.5,9.7,z+12,1.5,.25,1,mat(0xffe3ab,{emissive:0xffd09a,emissiveIntensity:2}));}
  batch(scene);
  addEnergyMarker(scene,[0,112]);const player=carMesh(CARS[0].color);scene.add(player);

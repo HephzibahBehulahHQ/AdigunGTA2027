@@ -8,11 +8,11 @@ export const GRID = [-216,-144,-72,0,72,144,216];
 export const LIMIT = 250;
 export const CARS = [
  {name:'Adigun S1',class:'SPORT',color:0xd4af37,price:0,max:45,accel:23,grip:2.6},
- {name:'Royal GT',class:'GRAND TOURER',color:0x2563eb,price:3500,max:51,accel:25,grip:2.4},
- {name:'Volt R',class:'ELECTRIC',color:0x22d3ee,price:5500,max:48,accel:31,grip:2.8},
+ {name:'Oluwole GT',class:'GRAND TOURER',color:0x2563eb,price:3500,max:51,accel:25,grip:2.4},
+ {name:'Isaac Volt R',class:'ELECTRIC',color:0x22d3ee,price:5500,max:48,accel:31,grip:2.8},
  {name:'Behulah V8',class:'MUSCLE',color:0xc9513d,price:6500,max:57,accel:28,grip:2.1},
- {name:'Night Runner',class:'SUPERCAR',color:0xa78bfa,price:10000,max:64,accel:33,grip:2.7},
- {name:'HB Sentinel',class:'UTILITY',color:0xf8fafc,price:4200,max:39,accel:19,grip:2.9}
+ {name:'Hephzibah Runner',class:'SUPERCAR',color:0xa78bfa,price:10000,max:64,accel:33,grip:2.7},
+ {name:'Behulah Sentinel',class:'UTILITY',color:0xf8fafc,price:4200,max:39,accel:19,grip:2.9}
 ];
 export const ROUTES = [
  [[0,72],[72,72],[72,0],[0,0],[0,72]],
