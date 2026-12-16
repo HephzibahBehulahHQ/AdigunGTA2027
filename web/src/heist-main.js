@@ -1,12 +1,13 @@
 import {freshHeist,tickHeist,toggleHeistCar,saveHeist,loadHeist,HEIST_KEY,distance,CARGO,STASH} from './heist-game.js';
 import {characterDownloadMessage} from './characters.js';
+import {RACE_TEXT} from './race-text.js';
 import {HEIST_TEXT} from './heist-text.js';
 import {createHeistWorld} from './heist-world.js';
 const $=id=>document.getElementById(id);let language='en',state=null,world=null,keys={},last=performance.now(),saveClock=0,resultShown=false,noticeTimer;
 try{language=loadHeist(storage())?.language||new URLSearchParams(location.search).get('lang')||'en';}catch{}if(!HEIST_TEXT[language])language='en';
 function storage(){try{return localStorage;}catch{return null;}}
 const t=k=>HEIST_TEXT[language][k];
-function localize(){document.documentElement.lang=language;for(const e of document.querySelectorAll('[data-text]'))e.textContent=t(e.dataset.text);$('language').value=language;document.title=t('library')+' · AdigunGTA2027';$('pause').setAttribute('aria-label',t('pause'));$('scene').setAttribute('aria-label',t('title'));for(const b of document.querySelectorAll('[data-key]'))b.setAttribute('aria-label',t(b.dataset.key==='brake'?'brake':'move'));}
+function localize(){document.documentElement.lang=language;for(const e of document.querySelectorAll('[data-text]'))e.textContent=t(e.dataset.text);$('language').value=language;for(const k of ['type','title','setting'])$('race-'+k).textContent=RACE_TEXT[language][k];$('race-link').textContent=t('start');$('race-link').href='./race.html?lang='+language;document.title=t('library')+' · AdigunGTA2027';$('pause').setAttribute('aria-label',t('pause'));$('scene').setAttribute('aria-label',t('title'));for(const b of document.querySelectorAll('[data-key]'))b.setAttribute('aria-label',t(b.dataset.key==='brake'?'brake':'move'));}
 function records(s){return s?`${t('wins')}: ${s.record.wins} · ${t('best')}: ${s.record.best?s.record.best.toFixed(1)+'s':'—'}`:'';}
 function notice(message){$('notice').textContent=message;$('notice').classList.add('show');clearTimeout(noticeTimer);noticeTimer=setTimeout(()=>$('notice').classList.remove('show'),6000);}
 function save(){if(state&&!saveHeist(storage(),state)){notice(t('saveError'));if($('modal').open)$('modal-stats').textContent=t('saveError');return false;}return true;}

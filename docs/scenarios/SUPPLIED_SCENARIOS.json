@@ -486,7 +486,7 @@
       "description": "Underground street racing through Vice City neon district at night.",
       "objective": "Win the 5-lap street race against 7 AI racers through the neon district.",
       "rewards": "$500,000 + 5,000 RP + \"Neon Racer\" livery",
-      "implementationStatus": "requires-browser-implementation",
+      "implementationStatus": "original-closed-course-variant-source-requirements-partial",
       "playableInCurrentRelease": false,
       "sourceLine": 510,
       "sourceSyntaxValid": true,
@@ -519,7 +519,19 @@
         "Drift tires equipped",
         "No wanted level before race start"
       ],
-      "sourceConfigurationReference": "// Scenario 03 - Neon District Street Race\nconst scenario = {\n  id: \"neon_street_race_03\",\n  location: \"neon_district\",\n  difficulty: \"medium\",\n  players: { min: 1, max: 1 },\n  timer: 300, // 5 minutes\n  laps: 5,\n  opponents: 7,\n  vehicle: \"sports_car\",\n  shortcuts: [\"nightclub_alley\", \"hotel_parking\"],\n  rewards: {\n    cash: 500000,\n    rp: 5000,\n    unlock: \"neon_racer_livery\"\n  }"
+      "sourceConfigurationReference": "// Scenario 03 - Neon District Street Race\nconst scenario = {\n  id: \"neon_street_race_03\",\n  location: \"neon_district\",\n  difficulty: \"medium\",\n  players: { min: 1, max: 1 },\n  timer: 300, // 5 minutes\n  laps: 5,\n  opponents: 7,\n  vehicle: \"sports_car\",\n  shortcuts: [\"nightclub_alley\", \"hotel_parking\"],\n  rewards: {\n    cash: 500000,\n    rp: 5000,\n    unlock: \"neon_racer_livery\"\n  }",
+      "browserAdaptation": {
+        "entry": "race.html",
+        "variant": "five-lap original closed course with seven rivals",
+        "documentation": "docs/NEON_CIRCUIT.md",
+        "remainingSourceRequirements": [
+          "named city/shortcuts",
+          "car selection/tuning",
+          "full drift/tire model",
+          "source cash/RP/livery rewards",
+          "police pursuit"
+        ]
+      }
     },
     {
       "id": "js-04",
