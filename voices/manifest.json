@@ -1,13 +1,36 @@
 {
-  "engine": "eSpeak NG 1.51",
-  "performances": "Offline synthesized voices, not human actors",
+  "engine": "Piper 1.9.2 / ONNX Runtime (offline generation)",
+  "performances": "Distinct licensed multispeaker neural synthetic voices; not human actors or live AI",
   "scriptOwner": "Original AdigunGTA2027 dialogue",
+  "sources": [
+    {
+      "language": "en",
+      "model": "en_US-libritts_r-medium",
+      "modelSha256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium",
+      "dataset": "LibriTTS-R / OpenSLR 141",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modelCard": "# Model card for libritts_r (medium)\n\n* Language: en_US (English, United States)\n* Speakers: 904\n* Quality: medium\n* Samplerate: 22,050Hz\n\n## Dataset\n\n* URL: http://www.openslr.org/141/\n* License: CC BY 4.0\n\n## Training\n\nFine-tuned from English lessac medium on train-clean-360.\n"
+    },
+    {
+      "language": "de",
+      "model": "de_DE-mls-medium",
+      "modelSha256": "69cd1d2aa5a35839a518966fcc4924b5f93e5f8c948ed0752b1a616ad53f65bf",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/mls/medium",
+      "dataset": "Multilingual LibriSpeech / OpenSLR 94",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "modelCard": "# Model card for mls (medium)\n\n* Language: de_DE (German, Germany)\n* Speakers: 236\n* Quality: medium\n* Samplerate: 22,050Hz\n\n## Dataset\n\n* URL: http://openslr.org/94/\n* License: CC-BY 4.0\n\n## Training\n\nTrained from scratch\n"
+    }
+  ],
   "clips": [
     {
       "id": "chapter-0-en",
       "lang": "en",
       "text": "Welcome to HafenCity. I am Nia, your dispatcher. Deliver this consignment to Jungfernstieg. Follow the actual street route and bring the car back in one piece.",
       "speaker": "Nia",
+      "voiceId": 0,
       "file": "chapter-0-en.mp3"
     },
     {
@@ -15,6 +38,7 @@
       "lang": "de",
       "text": "Willkommen in der HafenCity. Ich bin Nia, deine Disponentin. Bring diese Lieferung zum Jungfernstieg. Folge der Straßenroute und halte den Wagen heil.",
       "speaker": "Nia",
+      "voiceId": 0,
       "file": "chapter-0-de.mp3"
     },
     {
@@ -22,6 +46,7 @@
       "lang": "en",
       "text": "Emil here. Bring your car to the HafenCity workshop. Pay for a repair and fit your first engine upgrade. A quick car is no use if it cannot finish the job.",
       "speaker": "Emil",
+      "voiceId": 1,
       "file": "chapter-1-en.mp3"
     },
     {
@@ -29,6 +54,7 @@
       "lang": "de",
       "text": "Hier ist Emil. Komm mit deinem Wagen zur Werkstatt in der HafenCity. Bezahle die Reparatur und baue das erste Motor-Upgrade ein. Schnell allein reicht nicht.",
       "speaker": "Emil",
+      "voiceId": 1,
       "file": "chapter-1-de.mp3"
     },
     {
@@ -36,6 +62,7 @@
       "lang": "en",
       "text": "I am Kade. You have a tuned car; now prove you can drive it. Race from Jungfernstieg to Berliner Tor. Three rivals. One finish. First place earns the next contract.",
       "speaker": "Kade",
+      "voiceId": 4,
       "file": "chapter-2-en.mp3"
     },
     {
@@ -43,6 +70,7 @@
       "lang": "de",
       "text": "Ich bin Kade. Dein Wagen ist getunt. Jetzt zeig, dass du fahren kannst. Vom Jungfernstieg zum Berliner Tor. Drei Gegner, ein Ziel. Nur der Sieg zählt.",
       "speaker": "Kade",
+      "voiceId": 4,
       "file": "chapter-2-de.mp3"
     },
     {
@@ -50,6 +78,7 @@
       "lang": "en",
       "text": "Your last delivery starts at Berliner Tor. Get the consignment back to HafenCity. A patrol is looking for this vehicle. Finish the route, lose the pursuit, and I will pay enough for your first safehouse.",
       "speaker": "Nia",
+      "voiceId": 0,
       "file": "chapter-3-en.mp3"
     },
     {
@@ -57,6 +86,7 @@
       "lang": "de",
       "text": "Die letzte Lieferung beginnt am Berliner Tor. Bring die Fracht zurück in die HafenCity. Eine Streife sucht den Wagen. Schaffe die Route und schüttle die Verfolger ab. Danach reicht dein Geld fürs erste Zuhause.",
       "speaker": "Nia",
+      "voiceId": 0,
       "file": "chapter-3-de.mp3"
     },
     {
@@ -64,6 +94,7 @@
       "lang": "en",
       "text": "I am Mara. You have earned your place in HafenCity. Reach the property office and buy your first safehouse for ten thousand. Your chapter will be complete, and City Operator contracts will open.",
       "speaker": "Mara",
+      "voiceId": 5,
       "file": "chapter-4-en.mp3"
     },
     {
@@ -71,6 +102,7 @@
       "lang": "de",
       "text": "Ich bin Mara. Du hast dir deinen Platz in der HafenCity verdient. Komm zum Immobilienbüro und kaufe dein erstes Zuhause für zehntausend. Dann ist das Kapitel geschafft und die City-Operator-Aufträge werden freigeschaltet.",
       "speaker": "Mara",
+      "voiceId": 5,
       "file": "chapter-4-de.mp3"
     },
     {
@@ -78,6 +110,7 @@
       "lang": "en",
       "text": "I am Nia, your HafenCity dispatcher. Finish the first delivery on time and you will earn your workshop money. Around here, a reliable driver gets called again.",
       "speaker": "Nia",
+      "voiceId": 0,
       "file": "identity-nia-en.mp3"
     },
     {
@@ -85,6 +118,7 @@
       "lang": "de",
       "text": "Ich bin Nia, deine Disponentin in der HafenCity. Schaff die erste Lieferung pünktlich und verdiene das Geld für die Werkstatt. Zuverlässige Fahrer bekommen hier den nächsten Auftrag.",
       "speaker": "Nia",
+      "voiceId": 0,
       "file": "identity-nia-de.mp3"
     },
     {
@@ -92,6 +126,7 @@
       "lang": "en",
       "text": "I am Emil. I keep this workshop running. Repair first, then upgrade. Come here with your car so I can check the work.",
       "speaker": "Emil",
+      "voiceId": 1,
       "file": "identity-emil-en.mp3"
     },
     {
@@ -99,6 +134,7 @@
       "lang": "de",
       "text": "Ich bin Emil. Ich leite diese Werkstatt. Erst reparieren, dann verbessern. Komm mit deinem Wagen hierher, damit ich die Arbeit prüfen kann.",
       "speaker": "Emil",
+      "voiceId": 1,
       "file": "identity-emil-de.mp3"
     },
     {
@@ -106,6 +142,7 @@
       "lang": "en",
       "text": "I am Kade. My rivals know the streets between Jungfernstieg and Berliner Tor. If you want the next delivery, beat us fairly.",
       "speaker": "Kade",
+      "voiceId": 4,
       "file": "identity-kade-en.mp3"
     },
     {
@@ -113,6 +150,7 @@
       "lang": "de",
       "text": "Ich bin Kade. Meine Gegner kennen die Straßen zwischen Jungfernstieg und Berliner Tor. Willst du den nächsten Auftrag, musst du uns schlagen.",
       "speaker": "Kade",
+      "voiceId": 4,
       "file": "identity-kade-de.mp3"
     },
     {
@@ -120,6 +158,7 @@
       "lang": "en",
       "text": "I am Mara. I handle the safehouse contract in HafenCity. You have earned a quiet place to recover after a long run. Buy it and start the next part of your career.",
       "speaker": "Mara",
+      "voiceId": 5,
       "file": "identity-mara-en.mp3"
     },
     {
@@ -127,7 +166,296 @@
       "lang": "de",
       "text": "Ich bin Mara. Ich betreue den Kauf deines Zuhauses in der HafenCity. Du hast dir einen ruhigen Ort zum Erholen verdient. Kaufe ihn und beginne den nächsten Abschnitt deiner Laufbahn.",
       "speaker": "Mara",
+      "voiceId": 5,
       "file": "identity-mara-de.mp3"
+    },
+    {
+      "id": "harbor-intro-nia-en",
+      "lang": "en",
+      "text": "You picked an interesting evening. The park event starts soon, and our lighting cases are still at the museum. I need a driver who can bring them in one piece.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-intro-nia-en.mp3"
+    },
+    {
+      "id": "harbor-intro-nia-de",
+      "lang": "de",
+      "text": "Du hast dir einen interessanten Abend ausgesucht. Das Parkfest beginnt bald, und unsere Lichtkoffer stehen noch am Museum. Ich brauche jemanden, der sie heil abliefert.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-intro-nia-de.mp3"
+    },
+    {
+      "id": "harbor-intro-player-en",
+      "lang": "en",
+      "text": "Lighting cases? I thought you said this was a simple pickup.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-intro-player-en.mp3"
+    },
+    {
+      "id": "harbor-intro-player-de",
+      "lang": "de",
+      "text": "Lichtkoffer? Du hast doch gesagt, das wird eine einfache Abholung.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-intro-player-de.mp3"
+    },
+    {
+      "id": "harbor-intro-emil-en",
+      "lang": "en",
+      "text": "It is simple. Unless you take every corner like Kade. Those batteries are packed, not indestructible.",
+      "speaker": "Emil",
+      "voiceId": 1,
+      "file": "harbor-intro-emil-en.mp3"
+    },
+    {
+      "id": "harbor-intro-emil-de",
+      "lang": "de",
+      "text": "Ist es auch. Solange du nicht jede Kurve wie Kade nimmst. Die Akkus sind verpackt, nicht unzerstörbar.",
+      "speaker": "Emil",
+      "voiceId": 1,
+      "file": "harbor-intro-emil-de.mp3"
+    },
+    {
+      "id": "harbor-intro-leonie-en",
+      "lang": "en",
+      "text": "And please remember the press kit at Ericusspitze. I can improvise a speech. I cannot improvise a working battery.",
+      "speaker": "Leonie",
+      "voiceId": 2,
+      "file": "harbor-intro-leonie-en.mp3"
+    },
+    {
+      "id": "harbor-intro-leonie-de",
+      "lang": "de",
+      "text": "Und denk bitte an das Pressepaket an der Ericusspitze. Eine Rede kann ich improvisieren. Einen funktionierenden Akku nicht.",
+      "speaker": "Leonie",
+      "voiceId": 2,
+      "file": "harbor-intro-leonie-de.mp3"
+    },
+    {
+      "id": "harbor-intro-nia-end-en",
+      "lang": "en",
+      "text": "Your call. Take the careful run for fourteen hundred, or the express job for twenty-two hundred. Park near each gold marker, step out, and hand the case over. Then come back to me.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-intro-nia-end-en.mp3"
+    },
+    {
+      "id": "harbor-intro-nia-end-de",
+      "lang": "de",
+      "text": "Du entscheidest. Die ruhige Tour bringt vierzehnhundert, der Expressauftrag zweiundzwanzighundert. Park an jeder goldenen Markierung, steig aus und übergib den Koffer. Danach kommst du zu mir zurück.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-intro-nia-end-de.mp3"
+    },
+    {
+      "id": "harbor-careful-player-en",
+      "lang": "en",
+      "text": "I would rather bring the equipment back working. Give me the careful run.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-careful-player-en.mp3"
+    },
+    {
+      "id": "harbor-careful-player-de",
+      "lang": "de",
+      "text": "Lieber liefere ich das Zeug funktionierend ab. Ich nehme die ruhige Tour.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-careful-player-de.mp3"
+    },
+    {
+      "id": "harbor-careful-nia-en",
+      "lang": "en",
+      "text": "Twelve minutes. Fourteen hundred when every handoff is done. No prize for arriving with a broken case.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-careful-nia-en.mp3"
+    },
+    {
+      "id": "harbor-careful-nia-de",
+      "lang": "de",
+      "text": "Zwölf Minuten. Vierzehnhundert, wenn alles übergeben ist. Für einen kaputten Koffer gibt es keinen Preis.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-careful-nia-de.mp3"
+    },
+    {
+      "id": "harbor-express-player-en",
+      "lang": "en",
+      "text": "I can make the express run. Keep the crew ready.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-express-player-en.mp3"
+    },
+    {
+      "id": "harbor-express-player-de",
+      "lang": "de",
+      "text": "Ich schaffe die Expressrunde. Sag der Crew, sie soll bereit sein.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-express-player-de.mp3"
+    },
+    {
+      "id": "harbor-express-emil-en",
+      "lang": "en",
+      "text": "Seven minutes, then. Fast is fine. Crashing into the first lamppost is not.",
+      "speaker": "Emil",
+      "voiceId": 1,
+      "file": "harbor-express-emil-en.mp3"
+    },
+    {
+      "id": "harbor-express-emil-de",
+      "lang": "de",
+      "text": "Dann sieben Minuten. Schnell ist gut. Den ersten Laternenpfahl mitzunehmen ist weniger gut.",
+      "speaker": "Emil",
+      "voiceId": 1,
+      "file": "harbor-express-emil-de.mp3"
+    },
+    {
+      "id": "harbor-museum-player-en",
+      "lang": "en",
+      "text": "Emil? These the lighting cases? They are heavier than they look.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-museum-player-en.mp3"
+    },
+    {
+      "id": "harbor-museum-player-de",
+      "lang": "de",
+      "text": "Emil? Sind das die Lichtkoffer? Die sind schwerer, als sie aussehen.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-museum-player-de.mp3"
+    },
+    {
+      "id": "harbor-museum-emil-en",
+      "lang": "en",
+      "text": "That is the batteries. Cases are ready. Take them to Leonie at Lohsepark. And use the brakes before the corner, not during the conversation.",
+      "speaker": "Emil",
+      "voiceId": 1,
+      "file": "harbor-museum-emil-en.mp3"
+    },
+    {
+      "id": "harbor-museum-emil-de",
+      "lang": "de",
+      "text": "Das sind die Akkus. Alles ist bereit. Bring die Koffer zu Leonie am Lohsepark. Und brems vor der Kurve, nicht mitten im Gespräch.",
+      "speaker": "Emil",
+      "voiceId": 1,
+      "file": "harbor-museum-emil-de.mp3"
+    },
+    {
+      "id": "harbor-park-leonie-en",
+      "lang": "en",
+      "text": "There you are! Put the case here. The sound crew were about to start singing without microphones.",
+      "speaker": "Leonie",
+      "voiceId": 2,
+      "file": "harbor-park-leonie-en.mp3"
+    },
+    {
+      "id": "harbor-park-leonie-de",
+      "lang": "de",
+      "text": "Da bist du ja! Stell den Koffer hier ab. Die Toncrew wollte schon ohne Mikrofone anfangen zu singen.",
+      "speaker": "Leonie",
+      "voiceId": 2,
+      "file": "harbor-park-leonie-de.mp3"
+    },
+    {
+      "id": "harbor-park-player-en",
+      "lang": "en",
+      "text": "I would have paid to hear that. Where does the press kit go?",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-park-player-en.mp3"
+    },
+    {
+      "id": "harbor-park-player-de",
+      "lang": "de",
+      "text": "Dafür hätte ich Eintritt bezahlt. Wohin mit dem Pressepaket?",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-park-player-de.mp3"
+    },
+    {
+      "id": "harbor-park-leonie-next-en",
+      "lang": "en",
+      "text": "Ericusspitze. Follow the next marker. After that, Nia wants you back at the dispatch point.",
+      "speaker": "Leonie",
+      "voiceId": 2,
+      "file": "harbor-park-leonie-next-en.mp3"
+    },
+    {
+      "id": "harbor-park-leonie-next-de",
+      "lang": "de",
+      "text": "Zur Ericusspitze. Folge der nächsten Markierung. Danach will Nia dich wieder am Treffpunkt sehen.",
+      "speaker": "Leonie",
+      "voiceId": 2,
+      "file": "harbor-park-leonie-next-de.mp3"
+    },
+    {
+      "id": "harbor-press-player-en",
+      "lang": "en",
+      "text": "Press kit delivered. Please tell me that was the last heavy box.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-press-player-en.mp3"
+    },
+    {
+      "id": "harbor-press-player-de",
+      "lang": "de",
+      "text": "Pressepaket ist abgegeben. Sag bitte, das war die letzte schwere Kiste.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-press-player-de.mp3"
+    },
+    {
+      "id": "harbor-press-nia-en",
+      "lang": "en",
+      "text": "That was the last one. Bring the car back to dispatch. I will check the manifest and settle your payment.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-press-nia-en.mp3"
+    },
+    {
+      "id": "harbor-press-nia-de",
+      "lang": "de",
+      "text": "Das war die letzte. Bring den Wagen zurück zum Treffpunkt. Ich prüfe den Lieferschein und mache die Abrechnung.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-press-nia-de.mp3"
+    },
+    {
+      "id": "harbor-return-nia-en",
+      "lang": "en",
+      "text": "Every case signed for. Equipment still working. That is how you get called again. Your payment is ready.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-return-nia-en.mp3"
+    },
+    {
+      "id": "harbor-return-nia-de",
+      "lang": "de",
+      "text": "Alle Koffer quittiert. Die Ausrüstung funktioniert noch. Genau so bekommt man den nächsten Auftrag. Dein Geld ist bereit.",
+      "speaker": "Nia",
+      "voiceId": 0,
+      "file": "harbor-return-nia-de.mp3"
+    },
+    {
+      "id": "harbor-return-player-en",
+      "lang": "en",
+      "text": "Next time, tell Emil he can carry his own batteries.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-return-player-en.mp3"
+    },
+    {
+      "id": "harbor-return-player-de",
+      "lang": "de",
+      "text": "Sag Emil, beim nächsten Mal kann er seine Akkus selbst tragen.",
+      "speaker": "Player",
+      "voiceId": 3,
+      "file": "harbor-return-player-de.mp3"
     }
   ]
 }
