@@ -21,3 +21,8 @@ The setting is intentionally fictional and bounded. Vehicles/buildings are origi
 ## Verification
 
 `tests/heist.test.js` tests tool interruption, cargo collection, physical driving/collision/braking, success eligibility and one-time records, timeout/capture, replay reset, malformed saves, save isolation and four-language keys. `tests/heist-browser.mjs` exercises the game through keyboard/touch UI, full successful and failed runs, reload, pause, replay, cancellation, teardown, campaign save-byte isolation and mobile language layouts. Captures/receipts are stored in `docs/previews/heist-*`; public verification uses the `heist-live-*` prefix after deployment. See release receipts for actual pass results, rather than treating this test list as proof of execution.
+
+
+## Published verification
+
+PR #20 merged as `5d50cfcba51fd692d52a37a6ddaf3ea9d26172b3` after CI `49918591643` passed 73 pure tests and all eleven browser suites. Pages `49920030465` succeeded. The public file audit verified 98 game files and the release marker against the exact staged bytes; the actual public game passed success, capture, replay, reload, cancellation, teardown, save isolation and four-language touch/layout/storage-recovery checks with no page errors. See `heist-live-files.json` and `heist-live-evidence.json` under `docs/previews`. HUD measurements remain under 15% for all four languages on a 390×844 touch viewport. This is one independent game, not completion of the full supplied collection or every Lua 07 requirement.

@@ -149,7 +149,10 @@
           "thermal particles",
           "police wanted level",
           "cash loot reward"
-        ]
+        ],
+        "playableVariant": true,
+        "pullRequest": 20,
+        "publicEvidence": "docs/previews/heist-live-evidence.json"
       }
     },
     {

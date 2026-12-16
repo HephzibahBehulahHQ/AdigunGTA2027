@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-16T22:27:25.412Z",
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "checks": [
+    "Main landing shows the translated Scenario Library link within the phone viewport",
+    "Actual touch navigation preserves German selection in the standalone library"
+  ],
+  "linkBounds": {
+    "x": 27.296875,
+    "y": 601.046875,
+    "width": 156.09375,
+    "height": 38
+  }
+}

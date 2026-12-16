@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "Actual keyboard run: interrupted tool decay, four-second opening, separate collection, enter getaway, drive/brake/exit, evade pursuing actors and stash to win",
+    "Won state and records survive reload; replay resets actors/cargo/health; actual pursuing guards catch a stationary player; cancellation and studio teardown work",
+    "Campaign and connected-world save bytes remain unchanged through success, failure, replay, reload and cancellation",
+    "Four authored languages on phone; touch movement; pause freezes timer; viewport stays fixed; malformed saves recover through New run"
+  ],
+  "errors": [],
+  "origin": "http://127.0.0.1:4194",
+  "checkedAt": "2026-12-16T22:16:26.213Z"
+}
