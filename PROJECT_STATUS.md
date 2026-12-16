@@ -33,3 +33,9 @@ Tests use headless Chromium and SwiftShader, not representative gaming hardware.
 ## Next bounded work
 
 Review the playable milestone and requirements ledger, then qualify real-device driving and add spatial mission/traffic interactions. External branding/rules repositories, billing and repository visibility are unchanged. The owner explicitly authorized merging and publication after reviewing the playable preview.
+
+## Hamburg chapter candidate
+
+The next release adds five linked story objectives, real OSM-derived Hamburg district geometry, four named story characters, 18 English/German voiced clips, four-language authored chapter text and active chapter save/resume. Source accuracy, assets/rights and limits: `docs/HAMBURG_CHAPTER.md`. Long-term world scope: `docs/WORLD_REQUIREMENTS.md`.
+
+18 unit/simulation checks pass, including an input-only complete driving playthrough with real building/water collisions and the chapter economy. A local 22-check browser run passes both voice languages, four text languages, real-map movement and save/resume, attributed location photography, the original training regressions and phone layouts. Final combined CI adds actual 4K rendering of the Hamburg scene and remains the release gate. This paragraph records the pre-publication checkpoint; the release PR owns the final merge and live receipt.
