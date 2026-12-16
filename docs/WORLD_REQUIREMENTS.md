@@ -26,7 +26,7 @@ Personal residential addresses and home markers must not be published. Shanghaia
 
 ## Delivery approach
 
-Use bounded, playable releases, with real success/failure, saved progression, tested controls and deployed verification. Chapter One, landmark exploration, living HafenCity streets and the English/German Harbor lights crew mission are live. The current increment extends the bounded population across the existing Hamburg district and adds guarded travel between its three actual mapped hubs. Wider geography requires real region datasets, content, asset rights and tested streaming/travel, not an unconditional promise that the entire world is built in one increment.
+Use bounded, playable releases, with real success/failure, saved progression, tested controls and deployed verification. Chapter One, landmark exploration, living HafenCity streets and the English/German Harbor lights crew mission are live. The latest verified increment extends the bounded population across the existing Hamburg district and adds guarded travel between its three actual mapped hubs. Wider geography requires real region datasets, content, asset rights and tested streaming/travel, not an unconditional promise that the entire world is built in one increment.
 
 Keep this document and `PROJECT_STATUS.md` current. All future agents working in this project must read this scope before expanding the world. The owner authorizes incremental merge/deploy of verified progress; keep real source and live evidence in this repository. Do not purchase services or alter the reference repositories.
 

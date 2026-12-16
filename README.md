@@ -1,12 +1,12 @@
-# AdigunGTA2027 · Hamburg and HafenCity exploration
+# AdigunGTA2027 · Living Hamburg pilot
 
-An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living HafenCity streets and the Harbor lights crew mission. **Playable first milestone; the full Unity/open-world specification is not complete.**
+An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts and the Harbor lights crew mission. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
-![Actual game landing screen](docs/previews/harbor-final-live-landing.png)
+![Actual game landing screen](docs/previews/district-live-landing.png)
 
-![Actual game studio](docs/previews/harbor-final-live-studio.png)
+![Actual game studio](docs/previews/district-live-studio.png)
 
-**Play live:** https://adigungta2027.hephzibahbehulah.com/?chapter=hamburg
+**Play live:** https://adigungta2027.hephzibahbehulah.com/?v=district-travel
 
 **Start the story:** Enter Hamburg → Tab → Story briefing. E interacts with a nearby story contact or the current workshop/property service.
 
@@ -35,6 +35,12 @@ Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed.
 Five linked objectives: first delivery, workshop repair/upgrade, rival race, pursued delivery, and the first safehouse. English/German voiced NPC conversations, authored subtitles in all four HB languages, real OSM street/footprint geometry around Shanghaiallee/HafenCity, Jungfernstieg and Berliner Tor, and a licensed real Shanghaiallee photograph in the map guide. Chapter progress and active route saves persist; completing the chapter unlocks Hamburg City Operator jobs. [Chapter rules and acceptance](docs/HAMBURG_CHAPTER.md).
 
 The full geographical target—Germany, Europe, the Americas, Africa and Asia—is recorded in [the owner requirements](docs/WORLD_REQUIREMENTS.md). It is not delivered by this bounded Hamburg district. Current building facades are procedural and heights can be estimated; this is not yet a photoreal city replica.
+
+## Explore the three mapped districts
+
+Press **M → Hamburg district travel** to transfer between HafenCity, Jungfernstieg and Berliner Tor for $100 of game cash. You and your selected vehicle arrive at the actual source hub, facing permitted traffic. Position/payment save immediately; damage and progression are preserved. Active jobs/GPS, pursuit and invalid states block travel. Walking/driving also shifts the fixed ambient population around you across the existing extract. [Scope and rules](docs/DISTRICT_TRAVEL.md).
+
+[Actual Jungfernstieg arrival](docs/previews/district-live-jungfernstieg.png) · [Actual Berliner Tor arrival](docs/previews/district-live-berliner-tor.png) · [Latest public 3840×2160 frame](docs/previews/district-live-4k.png).
 
 ## Living streets and Harbor lights
 
