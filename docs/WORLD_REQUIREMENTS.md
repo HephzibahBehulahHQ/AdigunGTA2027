@@ -37,3 +37,7 @@ The owner explicitly requests continuing from Hamburg through **all 16 German st
 Every region requires bounded licensed geographic data, identifiable streets/landmarks, a playable mission loop, English/German dialogue, saved progression, controls/performance/accessibility checks and verified publication before it becomes an available destination. Hamburg's existing extract is a pilot, not the whole city. Germany requires Hamburg, Schleswig-Holstein, Mecklenburg-Vorpommern, Bremen, Lower Saxony, Brandenburg, Berlin, Saxony-Anhalt, North Rhine-Westphalia, Hesse, Thuringia, Saxony, Rhineland-Palatinate, Saarland, Baden-Württemberg and Bavaria. Berlin and Frankfurt remain explicit early destinations after Hamburg quality and regional streaming gates. Europe and subsequent world regions require the same acceptance process. Do not populate a destination selector with unavailable places.
 
 The full-world objective is complete only when these sourced regions and their playable content, travel/streaming, persistence, languages and publication have been verified. A single Hamburg release must never be reported as completion of that goal.
+
+## Berlin milestone scope
+
+The next sourced region is a bounded Berlin Mitte studio with its own courier mission and independent local save. See docs/BERLIN_PILOT.md and its verification records. This does not complete Berlin state/city coverage or shared regional streaming/travel. Hamburg progress remains separate. Only tested published entries may be offered as available destinations.

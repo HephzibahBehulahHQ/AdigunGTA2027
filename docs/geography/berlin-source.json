@@ -1,0 +1,68 @@
+{
+  "importedAt": "2026-12-16T16:16:42.321490+00:00",
+  "region": "berlin",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 4626,
+    "nodes": 4443,
+    "buildings": 3826,
+    "water": 15,
+    "parks": 21,
+    "features": 7464,
+    "walkways": 9442,
+    "trafficControls": 276
+  },
+  "hubs": {
+    "gate": {
+      "name": "Brandenburger Tor / Ebertstra\u00dfe",
+      "lon": 13.3769543,
+      "lat": 52.5161076,
+      "node": "10827447159",
+      "point": [
+        -680.53,
+        44.36
+      ],
+      "sourceStreet": "Ebertstra\u00dfe",
+      "distanceToRequestedReference": 25.6
+    },
+    "friedrich": {
+      "name": "Friedrichstra\u00dfe",
+      "lon": 13.3888484,
+      "lat": 52.5168653,
+      "node": "2264199819",
+      "point": [
+        125.22,
+        -39.99
+      ],
+      "sourceStreet": "Unter den Linden",
+      "distanceToRequestedReference": 51.2
+    },
+    "market": {
+      "name": "Gendarmenmarkt / Franz\u00f6sische Stra\u00dfe",
+      "lon": 13.3923207,
+      "lat": 52.5149555,
+      "node": "13421374835",
+      "point": [
+        360.44,
+        172.61
+      ],
+      "sourceStreet": "Franz\u00f6sische Stra\u00dfe",
+      "distanceToRequestedReference": 50.7
+    }
+  },
+  "tileHashes": {
+    "2.osm": "fbbf6cad67ff7a1090ec9d2bd40277d24dd9bc74fd260c8c3bbc1837fe214b21",
+    "0.osm": "d2c4dce51a1a55652aed189ac14f26c1d34c53223ca3dbe7a8370db0292ea743",
+    "3.osm": "cf74469cfcca226790364946fadbc7d961b8438af9798ff22bc6eeae27d77ee6",
+    "1.osm": "16e2d63675c4017faf6e24718f4131acb78ffe8cfd50a0b520230b164eb4ecb9"
+  },
+  "bounds": [
+    13.369,
+    52.508,
+    13.405,
+    52.523
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice."
+}

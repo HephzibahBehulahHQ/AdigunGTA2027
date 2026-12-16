@@ -1,6 +1,6 @@
-# AdigunGTA2027 · Living Hamburg pilot
+# AdigunGTA2027 · Hamburg and Berlin pilots
 
-An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts and the Harbor lights crew mission. **Playable first milestone; the full Unity/open-world specification is not complete.**
+An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and a separate bounded Berlin Mitte courier studio. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
 ![Actual game landing screen](docs/previews/district-live-landing.png)
 
@@ -108,3 +108,7 @@ Map, voice and reference-photo requests use a build-time content revision so a n
 ## Harbor conversation playback
 
 Enter Hamburg → Escape → Harbor crew mission. Play conversation runs the existing cast scene. Pause/Resume keeps your place in the recording; each Replay line button plays just that numbered speaker turn. Stop or changing spoken language cancels playback. Text language remains a separate setting. See [conversation controls](docs/CONVERSATION_CONTROLS.md).
+
+## Berlin Mitte
+
+Choose **Berlin Mitte** on the landing page for the second sourced studio. Complete three parked, on-foot exhibition handoffs within fifteen minutes. First completion pays $1,200 once. English/German briefings, source geometry, traffic, walkers, collisions, failure/retry and separate local save/export/import are included. Hamburg progress is preserved. This is bounded Mitte with approximate models; it does not complete Berlin or provide seamless intercity travel. [Scope, sources and controls](docs/BERLIN_PILOT.md).
