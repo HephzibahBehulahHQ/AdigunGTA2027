@@ -24,7 +24,7 @@ npm run test:browser
 npm run preview
 ```
 
-Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. Saving code on a review branch does not deploy it.
+Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. The editable game lives in `web/`. `npm run stage:pages` copies a verified production build to the existing main/root Pages site. Root `index.html`, `assets/`, `brand/`, `licenses/`, and `release.json` are generated deployment files; edit `web/` and rebuild rather than editing those outputs.
 
 ## Playable now
 
