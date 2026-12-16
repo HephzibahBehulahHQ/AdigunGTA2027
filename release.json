@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "55b226e50d8a3ef17d84",
-  "sourceCommit": "3407137425864209d1926510edd5e535209bdedf",
+  "sourceCommit": "2e860544989487d19ad274c0cde55f6b9c8bd387",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -46,5 +46,11 @@
     "yo",
     "pcm"
   ],
+  "connectedRegions": [
+    "hamburg",
+    "berlin",
+    "frankfurt"
+  ],
+  "worldSaveVersion": 1,
   "build": "production"
 }
