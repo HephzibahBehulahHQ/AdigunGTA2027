@@ -1,0 +1,14 @@
+import {readFile,readdir,stat} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+async function verify(path){
+ const info=await stat('dist/'+path);
+ if(info.isDirectory()){for(const name of await readdir('dist/'+path))await verify(path+'/'+name);}
+ else assert.ok((await readFile('dist/'+path)).equals(await readFile(path)),'Published file differs from the verified build: '+path);
+}
+for(const path of ['index.html','assets','brand','licenses'])await verify(path);
+assert.equal((await readFile('.nojekyll','utf8')).length,0);
+const release=JSON.parse(await readFile('release.json','utf8'));
+assert.equal(release.product,'AdigunGTA2027');
+assert.match(release.sourceCommit,/^[0-9a-f]{40}$/);
+assert.equal((await readFile('CNAME','utf8')).trim(),'adigungta2027.hephzibahbehulah.com');
+console.log('Main/root Pages files match the production game build; domain and release marker are present.');

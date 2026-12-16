@@ -1,0 +1,76 @@
+{
+  "playing": true,
+  "paused": true,
+  "state": {
+    "x": 0,
+    "z": 112,
+    "heading": 0,
+    "speed": 0,
+    "inCar": true,
+    "car": 0,
+    "carX": 0,
+    "carZ": 112,
+    "carHeading": 0,
+    "health": 100,
+    "vehicle": 100,
+    "cash": 1500,
+    "armor": 0,
+    "wanted": 0,
+    "heat": 0,
+    "level": 1,
+    "completed": 0,
+    "bestTime": null,
+    "owned": [
+      0
+    ],
+    "tuning": 0,
+    "property": false,
+    "elapsed": 3.2332999999999887,
+    "clock": 17.667962777777607,
+    "weather": "clear",
+    "mission": {
+      "id": 1,
+      "type": "delivery",
+      "routeIndex": 0,
+      "title": "Harbor express",
+      "points": [
+        {
+          "x": 0,
+          "z": 72
+        },
+        {
+          "x": 72,
+          "z": 72
+        },
+        {
+          "x": 72,
+          "z": 0
+        }
+      ],
+      "seconds": 100,
+      "reward": 1241,
+      "hold": 0,
+      "stars": 0,
+      "index": 0,
+      "remaining": 97.16669999999937,
+      "elapsed": 2.83329999999999,
+      "holdRemaining": 0,
+      "phase": "route"
+    },
+    "result": null,
+    "police": [],
+    "rivals": [],
+    "collisionCooldown": 0,
+    "cheated": false
+  },
+  "render": {
+    "renderer": "Three.js WebGLRenderer",
+    "width": 1440,
+    "height": 900,
+    "buildings": 136,
+    "traffic": 32,
+    "drawCalls": 137,
+    "triangles": 199440
+  },
+  "frameMs": 550.6902439024254
+}

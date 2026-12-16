@@ -1,0 +1,14 @@
+{
+  "sourceCommit": "5dbbc344141017ffa73901c76f3215d816eb5d03",
+  "files": {
+    "index.html": "5aa5ac0faaa6c773a3bda0560f0331bd69ebb2fa306c4113bd2a40f706bfeb57",
+    "package-lock.json": "426fec8f9e8065b747e85c5ba13f12e5029a3af979abbd2a98f51eb04185c691",
+    "package.json": "959fa11d842f67589bd9da68f5030858dcda7c1927432e0f5ba8ee1b0e57697d",
+    "src/audio.js": "bd9ccd4f9d38baf4fbf586a986100d1cfd434a161c54e44e1a4423f194c939f6",
+    "src/main.js": "465bbc67879b7a43108a3c95fe84b2beebfa25df2f12809350b3be9dc9607264",
+    "src/simulation.js": "c157f231854d7e3cba54efce287f50604e6a05c1941ce6e30be0ea2ab74978f8",
+    "src/style.css": "d7bb8e2ac7fc0e6b9d31569ecefc01ac2e2dda0ebc4288cdff32b17a1cf08096",
+    "src/world.js": "27afe9bc0b73de2d7b63892152e7f37ce3a20a5f2fc0847d4e8bdb6be111e1fc"
+  },
+  "scope": "Runtime source at the tested candidate; documentation and captures may be committed afterward."
+}

@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "name": "touch input, dialog reachability and no scrolling",
+      "passed": true,
+      "width": 390,
+      "height": 844,
+      "hudCoverage": 0.12916206214303075
+    },
+    {
+      "name": "touch input, dialog reachability and no scrolling",
+      "passed": true,
+      "width": 844,
+      "height": 390,
+      "hudCoverage": 0.1437781493042897
+    },
+    {
+      "name": "touch input, dialog reachability and no scrolling",
+      "passed": true,
+      "width": 320,
+      "height": 640,
+      "hudCoverage": 0.13078765869140624
+    },
+    {
+      "name": "fresh browser has no save; malformed progress is rejected",
+      "passed": true
+    },
+    {
+      "name": "no uncaught browser errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "render": null,
+  "performance": null
+}

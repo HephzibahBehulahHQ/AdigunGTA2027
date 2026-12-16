@@ -1,0 +1,1477 @@
+```markdown
+# adigungta2027
+
+A fully functional 2D top-down racing game inspired by Gran Turismo 6, built with vanilla JavaScript and HTML5 Canvas. No dependencies, no build step — just clone and race.
+
+## Features
+
+- **Physics-based driving** — acceleration, braking, steering, drift, tire slip
+- **6 cars** with distinct stats (power, grip, weight, top speed)
+- **4 tracks** with checkpoints, lap timing, and best-lap tracking
+- **AI opponents** with rubber-banding and racing lines
+- **Garage / tuning** — upgrade engine, tires, suspension, weight reduction
+- **Career mode** — 8 events, unlock progression, prize money
+- **Save system** — localStorage persistence
+- **HUD** — speedometer, tachometer, lap counter, position, minimap
+- **Sound** — WebAudio engine synth (no assets)
+- **Keyboard + touch controls**
+
+## Install
+
+```bash
+git clone https://github.com/yourname/adigungta2027.git
+cd adigungta2027
+# open index.html in any modern browser, or:
+npx serve .
+```
+
+## Controls
+
+| Action | Key |
+|--------|-----|
+| Accelerate | `W` / `↑` |
+| Brake / Reverse | `S` / `↓` |
+| Steer left | `A` / `←` |
+| Steer right | `D` / `→` |
+| Handbrake | `Space` |
+| Nitro | `Shift` |
+| Pause | `Esc` |
+
+## Files
+
+```
+adigungta2027/
+├── index.html
+├── style.css
+├── js/
+│   ├── main.js
+│   ├── engine.js
+│   ├── physics.js
+│   ├── car.js
+│   ├── track.js
+│   ├── ai.js
+│   ├── input.js
+│   ├── audio.js
+│   ├── ui.js
+│   ├── garage.js
+│   ├── career.js
+│   ├── save.js
+│   └── render.js
+└── README.md
+```
+
+## License
+
+MIT — go race.
+```
+
+---
+
+## `index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>adigungta2027</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+<div id="overlay"></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
+```
+
+---
+
+## `style.css`
+
+```css
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:#0a0a0f;
+  font-family:'Segoe UI',system-ui,sans-serif;color:#e8e8f0;user-select:none}
+#game{display:block;position:absolute;inset:0;background:#0a0a0f}
+#overlay{position:absolute;inset:0;pointer-events:none}
+#overlay>*{pointer-events:auto}
+.panel{position:absolute;background:rgba(10,10,20,.88);backdrop-filter:blur(8px);
+  border:1px solid rgba(120,120,200,.3);border-radius:12px;padding:18px;
+  box-shadow:0 8px 32px rgba(0,0,0,.6)}
+.menu{top:50%;left:50%;transform:translate(-50%,-50%);min-width:340px;text-align:center}
+.menu h1{font-size:28px;letter-spacing:4px;margin-bottom:4px;color:#7af}
+.menu h2{font-size:14px;letter-spacing:2px;color:#888;margin-bottom:20px;font-weight:400}
+.menu button{display:block;width:100%;margin:8px 0;padding:12px;font-size:15px;
+  letter-spacing:1px;background:rgba(80,120,255,.15);color:#e8e8f0;border:1px solid rgba(80,120,255,.4);
+  border-radius:8px;cursor:pointer;transition:.15s}
+.menu button:hover{background:rgba(80,120,255,.35);transform:translateY(-1px)}
+.menu button:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.menu .back{background:rgba(255,80,80,.12);border-color:rgba(255,80,80,.4)}
+.menu .back:hover{background:rgba(255,80,80,.3)}
+.row{display:flex;gap:8px;margin:6px 0;align-items:center}
+.row label{flex:0 0 90px;font-size:12px;color:#aaa;text-align:left}
+.row .bar{flex:1;height:8px;background:#1a1a2a;border-radius:4px;overflow:hidden}
+.row .bar i{display:block;height:100%;background:linear-gradient(90deg,#4af,#7af);transition:width .2s}
+.row .val{flex:0 0 40px;text-align:right;font-size:12px;color:#7af}
+.hud{position:absolute;top:14px;left:14px;font-size:12px;line-height:1.6;
+  background:rgba(10,10,20,.6);padding:10px 14px;border-radius:8px;border:1px solid rgba(120,120,200,.2)}
+.hud .big{font-size:24px;font-weight:700;color:#7af}
+.hud .lap{font-size:14px;color:#aaa}
+.pos{position:absolute;top:14px;right:14px;text-align:right;font-size:14px;
+  background:rgba(10,10,20,.6);padding:10px 14px;border-radius:8px;border:1px solid rgba(120,120,200,.2)}
+.pos .rank{font-size:32px;font-weight:800;color:#ffd700}
+#minimap{position:absolute;bottom:14px;right:14px;background:rgba(10,10,20,.6);
+  border-radius:8px;border:1px solid rgba(120,120,200,.2)}
+#speedo{position:absolute;bottom:14px;left:14px}
+.touch{position:absolute;bottom:0;left:0;right:0;height:140px;display:none;
+  justify-content:space-between;padding:20px;pointer-events:none}
+.touch .btn{width:70px;height:70px;border-radius:50%;background:rgba(80,120,255,.25);
+  border:2px solid rgba(80,120,255,.5);pointer-events:auto;display:flex;
+  align-items:center;justify-content:center;font-size:24px;color:#e8e8f0}
+.touch .left{display:flex;gap:14px;align-items:flex-end}
+.touch .right{display:flex;gap:14px;align-items:flex-end}
+@media (max-width:768px){.touch{display:flex}}
+```
+
+---
+
+## `js/save.js`
+
+```js
+const KEY = 'adigungta2027_save_v1';
+
+const DEFAULT = {
+  credits: 12000,
+  cars: ['starter'],
+  currentCar: 'starter',
+  upgrades: {},
+  events: {},
+  bestLaps: {},
+  settings: { sound: true }
+};
+
+export function loadSave() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return structuredClone(DEFAULT);
+    const s = JSON.parse(raw);
+    return { ...structuredClone(DEFAULT), ...s };
+  } catch { return structuredClone(DEFAULT); }
+}
+
+export function writeSave(s) {
+  try { localStorage.setItem(KEY, JSON.stringify(s)); } catch {}
+}
+
+export function resetSave() {
+  try { localStorage.removeItem(KEY); } catch {}
+  return structuredClone(DEFAULT);
+}
+```
+
+---
+
+## `js/input.js`
+
+```js
+export const input = {
+  up: false, down: false, left: false, right: false,
+  handbrake: false, nitro: false, pause: false,
+  _pressed: new Set(),
+  _lastPressed: new Set()
+};
+
+const map = {
+  KeyW: 'up', ArrowUp: 'up',
+  KeyS: 'down', ArrowDown: 'down',
+  KeyA: 'left', ArrowLeft: 'left',
+  KeyD: 'right', ArrowRight: 'right',
+  Space: 'handbrake',
+  ShiftLeft: 'nitro', ShiftRight: 'nitro',
+  Escape: 'pause'
+};
+
+addEventListener('keydown', e => {
+  if (map[e.code]) {
+    e.preventDefault();
+    if (!input[map[e.code]]) input._pressed.add(map[e.code]);
+    input[map[e.code]] = true;
+    input._lastPressed.add(map[e.code]);
+  }
+});
+addEventListener('keyup', e => {
+  if (map[e.code]) { e.preventDefault(); input[map[e.code]] = false; }
+});
+
+export function bindTouch() {
+  const c = document.getElementById('game');
+  let touchId = null, startX = 0, startY = 0;
+  c.addEventListener('touchstart', e => {
+    const t = e.changedTouches[0];
+    touchId = t.identifier; startX = t.clientX; startY = t.clientY;
+    input.up = true;
+  }, { passive: true });
+  c.addEventListener('touchmove', e => {
+    for (const t of e.changedTouches) {
+      if (t.identifier !== touchId) continue;
+      const dx = t.clientX - startX;
+      if (dx < -30) { input.left = true; input.right = false; }
+      else if (dx > 30) { input.right = true; input.left = false; }
+      else { input.left = false; input.right = false; }
+    }
+  }, { passive: true });
+  c.addEventListener('touchend', e => {
+    for (const t of e.changedTouches) {
+      if (t.identifier === touchId) {
+        input.up = false; input.left = false; input.right = false; touchId = null;
+      }
+    }
+  }, { passive: true });
+}
+
+export function consumePress(name) {
+  if (input._pressed.has(name)) { input._pressed.delete(name); return true; }
+  return false;
+}
+
+export function clearFrame() { input._pressed.clear(); }
+```
+
+---
+
+## `js/audio.js`
+
+```js
+let ctx = null, master = null, engineOsc = null, engineGain = null, engineFilter = null;
+let enabled = true;
+
+export function initAudio() {
+  if (ctx) return;
+  try {
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+    master = ctx.createGain(); master.gain.value = 0.15; master.connect(ctx.destination);
+    engineOsc = ctx.createOscillator(); engineOsc.type = 'sawtooth'; engineOsc.frequency.value = 60;
+    engineFilter = ctx.createBiquadFilter(); engineFilter.type = 'lowpass'; engineFilter.frequency.value = 400;
+    engineGain = ctx.createGain(); engineGain.gain.value = 0;
+    engineOsc.connect(engineFilter); engineFilter.connect(engineGain); engineGain.connect(master);
+    engineOsc.start();
+  } catch { enabled = false; }
+}
+
+export function updateEngine(rpm, throttle, on) {
+  if (!ctx || !enabled) return;
+  const freq = 40 + rpm * 180;
+  engineOsc.frequency.setTargetAtTime(freq, ctx.currentTime, 0.05);
+  engineFilter.frequency.setTargetAtTime(300 + rpm * 1200, ctx.currentTime, 0.05);
+  engineGain.gain.setTargetAtTime(on ? 0.5 + throttle * 0.5 : 0, ctx.currentTime, 0.08);
+}
+
+export function setSoundEnabled(v) { enabled = v; if (master) master.gain.value = v ? 0.15 : 0; }
+
+export function resumeAudio() { if (ctx && ctx.state === 'suspended') ctx.resume(); }
+
+export function blip(freq = 880, dur = 0.1) {
+  if (!ctx || !enabled) return;
+  const o = ctx.createOscillator(), g = ctx.createGain();
+  o.frequency.value = freq; o.type = 'square';
+  g.gain.setValueAtTime(0.3, ctx.currentTime);
+  g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+  o.connect(g); g.connect(master); o.start(); o.stop(ctx.currentTime + dur);
+}
+```
+
+---
+
+## `js/physics.js`
+
+```js
+export function stepVehicle(v, dt, input, stats) {
+  const { power, grip, weight, topSpeed, braking } = stats;
+
+  const accel = (input.up ? 1 : 0) * power * 9;
+  const brake = (input.down ? 1 : 0) * braking * 14;
+  const steer = (input.right ? 1 : 0) - (input.left ? 1 : 0);
+
+  // forward speed scalar
+  const speed = Math.hypot(v.vx, v.vy);
+  const heading = v.angle;
+  const fx = Math.cos(heading), fy = Math.sin(heading);
+  const forward = v.vx * fx + v.vy * fy;
+  const right = -v.vx * fy + v.vy * fx;
+
+  // engine
+  let fwd = forward;
+  if (input.up) fwd += accel * dt;
+  if (input.down) {
+    if (forward > 0.5) fwd -= brake * dt;
+    else fwd -= accel * 0.6 * dt; // reverse
+  }
+
+  // drag
+  const drag = 0.0009 * weight;
+  fwd -= fwd * drag * (1 + Math.abs(fwd) * 0.02);
+  const maxF = topSpeed;
+  fwd = Math.max(-maxF * 0.4, Math.min(maxF, fwd));
+
+  // steering — turn rate depends on speed
+  const turnFactor = Math.min(1, Math.abs(fwd) / 6) * grip * (input.handbrake ? 1.6 : 1);
+  const turnRate = steer * 2.6 * turnFactor * Math.sign(fwd || 1);
+  v.angle += turnRate * dt;
+
+  // lateral grip
+  let lat = right;
+  const gripFactor = input.handbrake ? 0.3 : (1 - grip * 0.02);
+  lat *= Math.max(0, 1 - gripFactor * 6 * dt);
+
+  // recompose velocity
+  v.vx = fx * fwd - fy * lat;
+  v.vy = fy * fwd + fx * lat;
+
+  // integrate
+  v.x += v.vx * dt * 60;
+  v.y += v.vy * dt * 60;
+
+  v.speed = Math.hypot(v.vx, v.vy);
+  v.rpm = Math.min(1, v.speed / (topSpeed * 0.8)) * 0.7 + (input.up ? 0.3 : 0);
+  v.slip = Math.abs(lat);
+  v.forward = fwd;
+
+  return v;
+}
+
+export function collide(a, b) {
+  const dx = b.x - a.x, dy = b.y - a.y;
+  const d = Math.hypot(dx, dy);
+  const minD = a.radius + b.radius;
+  if (d < minD && d > 0.001) {
+    const nx = dx / d, ny = dy / d;
+    const overlap = minD - d;
+    a.x -= nx * overlap * 0.5; a.y -= ny * overlap * 0.5;
+    b.x += nx * overlap * 0.5; b.y += ny * overlap * 0.5;
+    const av = a.vx * nx + a.vy * ny;
+    const bv = b.vx * nx + b.vy * ny;
+    const rel = av - bv;
+    if (rel > 0) {
+      const imp = rel * 0.6;
+      a.vx -= nx * imp; a.vy -= ny * imp;
+      b.vx += nx * imp; b.vy += ny * imp;
+    }
+  }
+}
+```
+
+---
+
+## `js/car.js`
+
+```js
+export const CAR_DB = {
+  starter: {
+    id: 'starter', name: 'ADG-2027 Starter', color: '#3a7bd5',
+    base: { power: 1.0, grip: 1.0, weight: 1.0, topSpeed: 14, braking: 1.0 },
+    price: 0
+  },
+  coupe: {
+    id: 'coupe', name: 'ADG Coupe GT', color: '#e94e3c',
+    base: { power: 1.25, grip: 1.1, weight: 0.95, topSpeed: 16, braking: 1.15 },
+    price: 18000
+  },
+  rally: {
+    id: 'rally', name: 'ADG Rally X', color: '#f5c518',
+    base: { power: 1.35, grip: 1.25, weight: 1.05, topSpeed: 17, braking: 1.2 },
+    price: 32000
+  },
+  drift: {
+    id: 'drift', name: 'ADG Drift Spec', color: '#9b59b6',
+    base: { power: 1.5, grip: 0.85, weight: 0.9, topSpeed: 18, braking: 1.1 },
+    price: 45000
+  },
+  super: {
+    id: 'super', name: 'ADG Super V8', color: '#2ecc71',
+    base: { power: 1.75, grip: 1.35, weight: 0.85, topSpeed: 20, braking: 1.4 },
+    price: 68000
+  },
+  prototype: {
+    id: 'prototype', name: 'ADG Le Mans Proto', color: '#e8e8f0',
+    base: { power: 2.0, grip: 1.5, weight: 0.75, topSpeed: 23, braking: 1.6 },
+    price: 120000
+  }
+};
+
+export const UPGRADE_DEFS = [
+  { id: 'engine', name: 'Engine', desc: '+12% power', max: 5, cost: [3000, 6000, 10000, 16000, 25000], apply: s => { s.power *= 1.12; } },
+  { id: 'tires', name: 'Tires', desc: '+8% grip', max: 5, cost: [2500, 5000, 8500, 14000, 22000], apply: s => { s.grip *= 1.08; } },
+  { id: 'suspension', name: 'Suspension', desc: '+6% braking', max: 4, cost: [2000, 4500, 8000, 13000], apply: s => { s.braking *= 1.06; } },
+  { id: 'weight', name: 'Weight Reduction', desc: '-8% weight', max: 4, cost: [3500, 7000, 12000, 20000], apply: s => { s.weight *= 0.92; } },
+  { id: 'turbo', name: 'Turbo', desc: '+5% top speed', max: 3, cost: [5000, 11000, 20000], apply: s => { s.topSpeed *= 1.05; } }
+];
+
+export function computeStats(carId, upgrades) {
+  const db = CAR_DB[carId] || CAR_DB.starter;
+  const s = { ...db.base };
+  for (const u of UPGRADE_DEFS) {
+    const lvl = upgrades[u.id] || 0;
+    for (let i = 0; i < lvl; i++) u.apply(s);
+  }
+  return s;
+}
+
+export function makeVehicle(x, y, angle, carId, upgrades, isPlayer = false) {
+  const stats = computeStats(carId, upgrades || {});
+  return {
+    x, y, angle, vx: 0, vy: 0,
+    radius: 12,
+    speed: 0, rpm: 0, slip: 0, forward: 0,
+    stats, carId, isPlayer,
+    color: CAR_DB[carId].color,
+    lap: 0, checkpoint: 0, lapTimes: [], bestLap: Infinity,
+    finished: false, finishTime: 0, nitro: 1, name: CAR_DB[carId].name
+  };
+}
+```
+
+---
+
+## `js/track.js`
+
+```js
+// Tracks defined as closed polylines of control points + width
+// Checkpoints are placed along the path at intervals
+
+export const TRACKS = {
+  circuit: {
+    id: 'circuit', name: 'Adigung Circuit', width: 90,
+    points: [
+      [0, 0], [600, 0], [800, 150], [800, 450], [600, 600],
+      [250, 600], [100, 450], [100, 250], [250, 150], [400, 150],
+      [450, 280], [350, 380], [250, 380], [200, 300], [280, 220],
+      [0, 220], [0, 0]
+    ],
+    laps: 3
+  },
+  speedway: {
+    id: 'speedway', name: 'Speedway Ring', width: 110,
+    points: [
+      [0, 200], [200, 0], [600, 0], [800, 200], [800, 600],
+      [600, 800], [200, 800], [0, 600], [0, 200]
+    ],
+    laps: 2
+  },
+  mountain: {
+    id: 'mountain', name: 'Mountain Pass', width: 80,
+    points: [
+      [0, 300], [150, 100], [400, 80], [550, 200], [700, 120],
+      [900, 250], [900, 500], [750, 650], [500, 700], [300, 600],
+      [150, 650], [0, 500], [0, 300]
+    ],
+    laps: 3
+  },
+  city: {
+    id: 'city', name: 'Neon City GP', width: 85,
+    points: [
+      [0, 0], [500, 0], [500, 150], [350, 150], [350, 350],
+      [600, 350], [600, 600], [300, 600], [300, 450], [150, 450],
+      [150, 250], [0, 250], [0, 0]
+    ],
+    laps: 3
+  }
+};
+
+export function buildTrack(def) {
+  const pts = def.points.map(([x, y]) => ({ x, y }));
+  // compute cumulative lengths
+  const segs = [];
+  let total = 0;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const a = pts[i], b = pts[i + 1];
+    const len = Math.hypot(b.x - a.x, b.y - a.y);
+    segs.push({ a, b, len, start: total });
+    total += len;
+  }
+  // place checkpoints every ~total/8
+  const cpCount = 8;
+  const cps = [];
+  for (let i = 0; i < cpCount; i++) {
+    const dist = (i / cpCount) * total;
+    const p = pointAt(segs, dist, total);
+    const q = pointAt(segs, (dist + 1) % total, total);
+    cps.push({ x: p.x, y: p.y, angle: Math.atan2(q.y - p.y, q.x - p.x), idx: i });
+  }
+  // start/finish at cp 0
+  const start = cps[0];
+  return {
+    ...def,
+    pts, segs, total, cps,
+    start: { x: start.x, y: start.y, angle: start.angle },
+    bounds: boundsOf(pts)
+  };
+}
+
+function pointAt(segs, dist, total) {
+  dist = ((dist % total) + total) % total;
+  for (const s of segs) {
+    if (dist <= s.start + s.len) {
+      const t = (dist - s.start) / s.len;
+      return {
+        x: s.a.x + (s.b.x - s.a.x) * t,
+        y: s.a.y + (s.b.y - s.a.y) * t
+      };
+    }
+  }
+  return segs[segs.length - 1].b;
+}
+
+function boundsOf(pts) {
+  let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+  for (const p of pts) {
+    if (p.x < minX) minX = p.x; if (p.x > maxX) maxX = p.x;
+    if (p.y < minY) minY = p.y; if (p.y > maxY) maxY = p.y;
+  }
+  return { minX, minY, maxX, maxY };
+}
+
+// distance from point to nearest segment (for wall collision / off-track)
+export function distanceToTrack(track, x, y) {
+  let best = Infinity, bestSeg = null, bestT = 0;
+  for (const s of track.segs) {
+    const dx = s.b.x - s.a.x, dy = s.b.y - s.a.y;
+    const l2 = dx * dx + dy * dy;
+    let t = ((x - s.a.x) * dx + (y - s.a.y) * dy) / l2;
+    t = Math.max(0, Math.min(1, t));
+    const px = s.a.x + dx * t, py = s.a.y + dy * t;
+    const d = Math.hypot(x - px, y - py);
+    if (d < best) { best = d; bestSeg = s; bestT = t; }
+  }
+  return { dist: best, seg: bestSeg, t: bestT };
+}
+
+export function isOnTrack(track, x, y) {
+  return distanceToTrack(track, x, y).dist <= track.width * 0.5;
+}
+
+// project point onto track for AI / respawn
+export function projectToTrack(track, x, y) {
+  const r = distanceToTrack(track, x, y);
+  if (!r.seg) return { x, y, angle: 0, dist: Infinity };
+  const dx = r.seg.b.x - r.seg.a.x, dy = r.seg.b.y - r.seg.a.y;
+  const px = r.seg.a.x + dx * r.t, py = r.seg.a.y + dy * r.t;
+  return { x: px, y: py, angle: Math.atan2(dy, dx), dist: r.dist };
+}
+```
+
+---
+
+## `js/ai.js`
+
+```js
+import { stepVehicle, collide } from './physics.js';
+import { projectToTrack, isOnTrack } from './track.js';
+
+export function updateAI(vehicle, track, dt, opponents, player) {
+  // simple racing line: aim for point ahead on track
+  const proj = projectToTrack(track, vehicle.x, vehicle.y);
+  const aheadDist = 90 + vehicle.speed * 12;
+  const target = pointAhead(track, proj, aheadDist);
+  const desired = Math.atan2(target.y - vehicle.y, target.x - vehicle.x);
+
+  // steer toward desired
+  let diff = wrapAngle(desired - vehicle.angle);
+  const inp = { up: false, down: false, left: false, right: false, handbrake: false, nitro: false };
+
+  // throttle based on angle diff
+  if (Math.abs(diff) > 0.6) {
+    inp.up = vehicle.speed < 6;
+    inp.down = vehicle.speed > 5;
+  } else {
+    inp.up = true;
+    inp.down = false;
+  }
+  inp.left = diff < -0.08;
+  inp.right = diff > 0.08;
+
+  // rubber-banding vs player
+  const distToPlayer = Math.hypot(vehicle.x - player.x, vehicle.y - player.y);
+  const skill = 0.92 + (vehicle.aiSkill || 0) * 0.04;
+  if (distToPlayer > 600) inp.up = inp.up || true;
+
+  // fake stats scaling
+  const stats = { ...vehicle.stats };
+  stats.power *= skill;
+  stats.grip *= 0.95;
+
+  stepVehicle(vehicle, dt, inp, stats);
+
+  // recovery if off track
+  if (!isOnTrack(track, vehicle.x, vehicle.y)) {
+    const p = projectToTrack(track, vehicle.x, vehicle.y);
+    const towardX = p.x - vehicle.x, towardY = p.y - vehicle.y;
+    const d = Math.hypot(towardX, towardY) || 1;
+    vehicle.vx += (towardX / d) * 0.4;
+    vehicle.vy += (towardY / d) * 0.4;
+  }
+
+  // collision avoidance
+  for (const o of opponents) {
+    if (o === vehicle) continue;
+    const dx = o.x - vehicle.x, dy = o.y - vehicle.y;
+    const d = Math.hypot(dx, dy);
+    if (d < 60 && d > 0.1) {
+      vehicle.vx -= (dx / d) * 0.15;
+      vehicle.vy -= (dy / d) * 0.15;
+    }
+  }
+}
+
+function pointAhead(track, proj, dist) {
+  // walk along track segments from projected point
+  const segs = track.segs;
+  const total = track.total;
+  // find segment index and cumulative start
+  let idx = segs.indexOf(proj.seg);
+  if (idx < 0) idx = 0;
+  let remaining = dist;
+  let seg = segs[idx];
+  let t = proj.t;
+  let curLen = seg.len * (1 - t);
+  while (remaining > curLen) {
+    remaining -= curLen;
+    idx = (idx + 1) % segs.length;
+    seg = segs[idx];
+    curLen = seg.len;
+  }
+  const t2 = remaining / curLen;
+  return {
+    x: seg.a.x + (seg.b.x - seg.a.x) * t2,
+    y: seg.a.y + (seg.b.y - seg.a.y) * t2
+  };
+}
+
+function wrapAngle(a) {
+  while (a > Math.PI) a -= Math.PI * 2;
+  while (a < -Math.PI) a += Math.PI * 2;
+  return a;
+}
+```
+
+---
+
+## `js/engine.js`
+
+```js
+import { stepVehicle, collide } from './physics.js';
+import { isOnTrack, projectToTrack } from './track.js';
+import { updateAI } from './ai.js';
+
+export function createRace(track, playerCarId, upgrades, difficulty = 0.5) {
+  const start = track.start;
+  const vehicles = [];
+
+  // grid positions behind start line
+  const grid = [];
+  for (let i = 0; i < 6; i++) {
+    const back = 30 + i * 22;
+    const x = start.x - Math.cos(start.angle) * back;
+    const y = start.y - Math.sin(start.angle) * back;
+    const lat = (i % 2 === 0 ? -1 : 1) * 18;
+    const gx = x - Math.sin(start.angle) * lat;
+    const gy = y + Math.cos(start.angle) * lat;
+    grid.push({ x: gx, y: gy });
+  }
+
+  const aiIds = ['coupe', 'rally', 'drift', 'super', 'prototype'];
+  const allIds = [playerCarId, ...aiIds.slice(0, 5)];
+
+  for (let i = 0; i < allIds.length; i++) {
+    const isPlayer = i === 0;
+    const carId = allIds[i];
+    const stats = isPlayer
+      ? computeStats(carId, upgrades)
+      : computeStats(carId, {}); // AI stock
+    const v = makeVehicle(grid[i].x, grid[i].y, start.angle, carId, isPlayer ? upgrades : {}, isPlayer);
+    if (!isPlayer) {
+      v.aiSkill = Math.max(0, Math.min(1, 0.4 + difficulty * 0.6 - i * 0.05));
+      v.name = v.name + ' ' + (i + 1);
+    }
+    v.gridIndex = i;
+    vehicles.push(v);
+  }
+
+  return {
+    track,
+    vehicles,
+    player: vehicles[0],
+    time: 0,
+    state: 'countdown', // countdown, racing, finished
+    countdown: 3.0,
+    finishOrder: [],
+    totalLaps: track.laps
+  };
+}
+
+export function updateRace(race, dt, input) {
+  if (race.state === 'countdown') {
+    race.countdown -= dt;
+    if (race.countdown <= 0) race.state = 'racing';
+    return;
+  }
+  if (race.state === 'finished') return;
+
+  race.time += dt;
+
+  // player
+  const p = race.player;
+  if (!p.finished) {
+    stepVehicle(p, dt, input, p.stats);
+    handleCheckpoints(race, p);
+  }
+  // AI
+  for (const v of race.vehicles) {
+    if (v.isPlayer || v.finished) continue;
+    updateAI(v, race.track, dt, race.vehicles, p);
+    handleCheckpoints(race, v);
+  }
+
+  // collisions
+  for (let i = 0; i < race.vehicles.length; i++) {
+    for (let j = i + 1; j < race.vehicles.length; j++) {
+      collide(race.vehicles[i], race.vehicles[j]);
+    }
+  }
+
+  // wall / off-track penalty
+  for (const v of race.vehicles) {
+    if (!isOnTrack(race.track, v.x, v.y)) {
+      // push back to track and slow
+      const proj = projectToTrack(race.track, v.x, v.y);
+      const dx = proj.x - v.x, dy = proj.y - v.y;
+      const d = Math.hypot(dx, dy) || 1;
+      v.x += (dx / d) * 2;
+      v.y += (dy / d) * 2;
+      v.vx *= 0.85; v.vy *= 0.85;
+    }
+  }
+
+  // check finish
+  for (const v of race.vehicles) {
+    if (v.finished) continue;
+    if (v.lap >= race.totalLaps) {
+      v.finished = true;
+      v.finishTime = race.time;
+      race.finishOrder.push(v);
+    }
+  }
+
+  if (p.finished) {
+    race.state = 'finished';
+  }
+}
+
+function handleCheckpoints(race, v) {
+  const cps = race.track.cps;
+  const next = cps[(v.checkpoint + 1) % cps.length];
+  const d = Math.hypot(v.x - next.x, v.y - next.y);
+  if (d < race.track.width * 0.7) {
+    v.checkpoint = (v.checkpoint + 1) % cps.length;
+    if (v.checkpoint === 0) {
+      // completed a lap
+      v.lap++;
+      if (v.lap > 0) {
+        // record lap time
+        const now = race.time;
+        const prev = v._lastLapTime || 0;
+        const lapTime = now - prev;
+        v._lastLapTime = now;
+        v.lapTimes.push(lapTime);
+        if (lapTime < v.bestLap) v.bestLap = lapTime;
+      }
+    }
+  }
+}
+
+export function getPositions(race) {
+  const sorted = [...race.vehicles].sort((a, b) => {
+    if (a.finished && b.finished) return a.finishTime - b.finishTime;
+    if (a.finished) return -1;
+    if (b.finished) return 1;
+    if (b.lap !== a.lap) return b.lap - a.lap;
+    return b.checkpoint - a.checkpoint;
+  });
+  return sorted;
+}
+
+import { makeVehicle, computeStats } from './car.js';
+```
+
+---
+
+## `js/render.js`
+
+```js
+export function render(ctx, race, camera, canvas) {
+  const { track, vehicles, player } = race;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  ctx.save();
+  ctx.translate(canvas.width / 2, canvas.height / 2);
+  ctx.scale(camera.zoom, camera.zoom);
+  ctx.translate(-camera.x, -camera.y);
+
+  // background grid
+  ctx.fillStyle = '#0d0d18';
+  ctx.fillRect(camera.x - canvas.width, camera.y - canvas.height, canvas.width * 2, canvas.height * 2);
+
+  // track
+  drawTrack(ctx, track);
+
+  // vehicles
+  for (const v of vehicles) {
+    if (v.isPlayer) continue;
+    drawCar(ctx, v, false);
+  }
+  drawCar(ctx, player, true);
+
+  ctx.restore();
+
+  // HUD
+  drawHUD(ctx, race, canvas);
+  drawMinimap(ctx, race, canvas);
+}
+
+function drawTrack(ctx, track) {
+  // road surface
+  ctx.lineJoin = 'round';
+  ctx.lineCap = 'round';
+  ctx.strokeStyle = '#2a2a40';
+  ctx.lineWidth = track.width;
+  ctx.beginPath();
+  const pts = track.pts;
+  ctx.moveTo(pts[0].x, pts[0].y);
+  for (let i = 1; i < pts.length; i++) ctx.lineTo(pts[i].x, pts[i].y);
+  ctx.stroke();
+
+  // inner darker
+  ctx.strokeStyle = '#1e1e30';
+  ctx.lineWidth = track.width - 10;
+  ctx.stroke();
+
+  // center dashed line
+  ctx.strokeStyle = 'rgba(120,120,200,0.25)';
+  ctx.lineWidth = 2;
+  ctx.setLineDash([18, 24]);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // start/finish
+  const s = track.start;
+  ctx.save();
+  ctx.translate(s.x, s.y);
+  ctx.rotate(s.angle + Math.PI / 2);
+  ctx.fillStyle = '#fff';
+  for (let i = -3; i <= 3; i++) {
+    ctx.fillStyle = i % 2 === 0 ? '#fff' : '#111';
+    ctx.fillRect(i * 8 - 4, -6, 8, 12);
+  }
+  ctx.restore();
+
+  // checkpoints (subtle)
+  for (const cp of track.cps) {
+    ctx.fillStyle = 'rgba(80,120,255,0.15)';
+    ctx.beginPath();
+    ctx.arc(cp.x, cp.y, 14, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+function drawCar(ctx, v, isPlayer) {
+  ctx.save();
+  ctx.translate(v.x, v.y);
+  ctx.rotate(v.angle);
+
+  // shadow
+  ctx.fillStyle = 'rgba(0,0,0,0.35)';
+  ctx.beginPath();
+  ctx.ellipse(2, 2, 16, 10, 0, 0, Math.PI * 2);
+  ctx.fill();
+
+  // body
+  ctx.fillStyle = v.color;
+  ctx.beginPath();
+  ctx.roundRect(-14, -8, 28, 16, 4);
+  ctx.fill();
+
+  // cabin
+  ctx.fillStyle = 'rgba(20,20,40,0.9)';
+  ctx.beginPath();
+  ctx.roundRect(-4, -6, 12, 12, 2);
+  ctx.fill();
+
+  // headlights
+  ctx.fillStyle = '#ffd';
+  ctx.fillRect(12, -6, 3, 4);
+  ctx.fillRect(12, 2, 3, 4);
+
+  // player marker
+  if (isPlayer) {
+    ctx.strokeStyle = '#7af';
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.roundRect(-16, -10, 32, 20, 5);
+    ctx.stroke();
+  }
+
+  ctx.restore();
+
+  // name tag for AI
+  if (!isPlayer) {
+    ctx.fillStyle = 'rgba(255,255,255,0.5)';
+    ctx.font = '10px sans-serif';
+    ctx.textAlign = 'center';
+    ctx.fillText(v.name, v.x, v.y - 18);
+  }
+}
+
+function drawHUD(ctx, race, canvas) {
+  const p = race.player;
+  const positions = getPositions(race);
+  const rank = positions.indexOf(p) + 1;
+
+  // top-left
+  ctx.fillStyle = 'rgba(10,10,20,0.7)';
+  ctx.beginPath();
+  ctx.roundRect(14, 14, 160, 90, 8);
+  ctx.fill();
+
+  ctx.fillStyle = '#7af';
+  ctx.font = 'bold 28px monospace';
+  ctx.textAlign = 'left';
+  ctx.fillText(Math.round(p.speed * 12), 26, 52);
+  ctx.fillStyle = '#aaa';
+  ctx.font = '11px sans-serif';
+  ctx.fillText('KM/H', 26, 68);
+
+  ctx.fillStyle = '#e8e8f0';
+  ctx.font = '13px monospace';
+  const lap = Math.min(p.lap + 1, race.totalLaps);
+  ctx.fillText(`LAP ${lap}/${race.totalLaps}`, 26, 90);
+
+  // rpm bar
+  ctx.fillStyle = '#1a1a2a';
+  ctx.fillRect(110, 36, 52, 6);
+  ctx.fillStyle = p.rpm > 0.85 ? '#ff4444' : '#4af';
+  ctx.fillRect(110, 36, 52 * p.rpm, 6);
+
+  // top-right position
+  ctx.fillStyle = 'rgba(10,10,20,0.7)';
+  ctx.beginPath();
+  ctx.roundRect(canvas.width - 100, 14, 86, 70, 8);
+  ctx.fill();
+  ctx.fillStyle = '#ffd700';
+  ctx.font = 'bold 32px monospace';
+  ctx.textAlign = 'center';
+  ctx.fillText(rank, canvas.width - 57, 54);
+  ctx.fillStyle = '#aaa';
+  ctx.font = '10px sans-serif';
+  ctx.fillText('POSITION', canvas.width - 57, 70);
+
+  // speedo arc bottom-left
+  drawSpeedo(ctx, canvas, p);
+
+  // countdown
+  if (race.state === 'countdown') {
+    ctx.fillStyle = 'rgba(0,0,0,0.3)';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#7af';
+    ctx.font = 'bold 120px monospace';
+    ctx.textAlign = 'center';
+    const n = Math.ceil(race.countdown);
+    ctx.fillText(n > 0 ? n : 'GO!', canvas.width / 2, canvas.height / 2);
+  }
+
+  if (race.state === 'finished') {
+    ctx.fillStyle = 'rgba(0,0,0,0.7)';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#ffd700';
+    ctx.font = 'bold 48px monospace';
+    ctx.textAlign = 'center';
+    ctx.fillText('FINISHED', canvas.width / 2, canvas.height / 2 - 40);
+    ctx.fillStyle = '#e8e8f0';
+    ctx.font = '20px monospace';
+    ctx.fillText(`Position: ${rank}`, canvas.width / 2, canvas.height / 2 + 10);
+    ctx.fillText(`Time: ${p.finishTime.toFixed(2)}s`, canvas.width / 2, canvas.height / 2 + 40);
+    ctx.fillText(`Best Lap: ${p.bestLap === Infinity ? '—' : p.bestLap.toFixed(2) + 's'}`, canvas.width / 2, canvas.height / 2 + 70);
+  }
+}
+
+function drawSpeedo(ctx, canvas, p) {
+  const cx = 80, cy = canvas.height - 80, r = 55;
+  ctx.save();
+  ctx.translate(cx, cy);
+
+  // arc background
+  ctx.strokeStyle = '#1a1a2a';
+  ctx.lineWidth = 10;
+  ctx.beginPath();
+  ctx.arc(0, 0, r, Math.PI * 0.75, Math.PI * 2.25);
+  ctx.stroke();
+
+  // rpm arc
+  const maxRpm = 1;
+  const start = Math.PI * 0.75;
+  const sweep = Math.PI * 1.5 * Math.min(1, p.rpm);
+  ctx.strokeStyle = p.rpm > 0.85 ? '#ff4444' : '#4af';
+  ctx.beginPath();
+  ctx.arc(0, 0, r, start, start + sweep);
+  ctx.stroke();
+
+  // needle
+  const ang = start + Math.PI * 1.5 * Math.min(1, p.rpm);
+  ctx.strokeStyle = '#fff';
+  ctx.lineWidth = 2;
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.lineTo(Math.cos(ang) * (r - 8), Math.sin(ang) * (r - 8));
+  ctx.stroke();
+
+  ctx.fillStyle = '#7af';
+  ctx.beginPath();
+  ctx.arc(0, 0, 5, 0, Math.PI * 2);
+  ctx.fill();
+
+  ctx.restore();
+}
+
+function drawMinimap(ctx, race, canvas) {
+  const size = 130;
+  const x = canvas.width - size - 14;
+  const y = canvas.height - size - 14;
+  ctx.fillStyle = 'rgba(10,10,20,0.7)';
+  ctx.beginPath();
+  ctx.roundRect(x, y, size, size, 8);
+  ctx.fill();
+
+  const b = race.track.bounds;
+  const w = b.maxX - b.minX, h = b.maxY - b.minY;
+  const scale = Math.min((size - 20) / w, (size - 20) / h);
+  const ox = x + 10 + ((size - 20) - w * scale) / 2;
+  const oy = y + 10 + ((size - 20) - h * scale) / 2;
+
+  // track
+  ctx.strokeStyle = 'rgba(120,120,200,0.4)';
+  ctx.lineWidth = 3;
+  ctx.beginPath();
+  const pts = race.track.pts;
+  ctx.moveTo(ox + (pts[0].x - b.minX) * scale, oy + (pts[0].y - b.minY) * scale);
+  for (let i = 1; i < pts.length; i++) {
+    ctx.lineTo(ox + (pts[i].x - b.minX) * scale, oy + (pts[i].y - b.minY) * scale);
+  }
+  ctx.stroke();
+
+  // vehicles
+  for (const v of race.vehicles) {
+    const vx = ox + (v.x - b.minX) * scale;
+    const vy = oy + (v.y - b.minY) * scale;
+    ctx.fillStyle = v.isPlayer ? '#7af' : v.color;
+    ctx.beginPath();
+    ctx.arc(vx, vy, v.isPlayer ? 4 : 2.5, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+import { getPositions } from './engine.js';
+```
+
+---
+
+## `js/ui.js`
+
+```js
+import { loadSave, writeSave, resetSave } from './save.js';
+import { CAR_DB, UPGRADE_DEFS, computeStats } from './car.js';
+import { TRACKS } from './track.js';
+import { setSoundEnabled, resumeAudio } from './audio.js';
+
+let overlay, save;
+
+export function initUI() {
+  overlay = document.getElementById('overlay');
+  save = loadSave();
+  return save;
+}
+
+export function getSave() { return save; }
+export function persist() { writeSave(save); }
+
+export function showMainMenu() {
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  div.innerHTML = `
+    <h1>ADIGUNGTA 2027</h1>
+    <h2>GRAN TURISMO 6 INSPIRED</h2>
+    <button data-act="career">CAREER MODE</button>
+    <button data-act="quick">QUICK RACE</button>
+    <button data-act="garage">GARAGE</button>
+    <button data-act="settings">SETTINGS</button>
+    <button data-act="reset" class="back">RESET SAVE</button>
+  `;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      resumeAudio();
+      const act = b.dataset.act;
+      if (act === 'career') showCareer();
+      else if (act === 'quick') showQuickRace();
+      else if (act === 'garage') showGarage();
+      else if (act === 'settings') showSettings();
+      else if (act === 'reset') { save = resetSave(); persist(); showMainMenu(); }
+    };
+  });
+}
+
+export function showQuickRace() {
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  let html = '<h1>QUICK RACE</h1><h2>SELECT TRACK</h2>';
+  for (const t of Object.values(TRACKS)) {
+    html += `<button data-track="${t.id}">${t.name}</button>`;
+  }
+  html += '<button class="back" data-back="1">BACK</button>';
+  div.innerHTML = html;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      if (b.dataset.back) return showMainMenu();
+      const trackId = b.dataset.track;
+      window.__startRace({ trackId, carId: save.currentCar, upgrades: save.upgrades[save.currentCar] || {}, quick: true });
+    };
+  });
+}
+
+export function showGarage() {
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  const carId = save.currentCar;
+  const car = CAR_DB[carId];
+  const stats = computeStats(carId, save.upgrades[carId] || {});
+  const u = save.upgrades[carId] || {};
+  let html = `<h1>GARAGE</h1><h2>${car.name}</h2>`;
+  html += `<div class="row"><label>Power</label><div class="bar"><i style="width:${Math.min(100, stats.power * 40)}%"></i></div><span class="val">${stats.power.toFixed(2)}</span></div>`;
+  html += `<div class="row"><label>Grip</label><div class="bar"><i style="width:${Math.min(100, stats.grip * 40)}%"></i></div><span class="val">${stats.grip.toFixed(2)}</span></div>`;
+  html += `<div class="row"><label>Weight</label><div class="bar"><i style="width:${Math.min(100, (2 - stats.weight) * 50)}%"></i></div><span class="val">${stats.weight.toFixed(2)}</span></div>`;
+  html += `<div class="row"><label>Top Speed</label><div class="bar"><i style="width:${Math.min(100, stats.topSpeed * 4)}%"></i></div><span class="val">${stats.topSpeed.toFixed(1)}</span></div>`;
+  html += `<h2 style="margin-top:16px">UPGRADES — $${save.credits}</h2>`;
+  for (const up of UPGRADE_DEFS) {
+    const lvl = u[up.id] || 0;
+    const maxed = lvl >= up.max;
+    const cost = maxed ? 0 : up.cost[lvl];
+    const canBuy = !maxed && save.credits >= cost;
+    html += `<button data-up="${up.id}" ${canBuy ? '' : 'disabled'}>${up.name} Lv${lvl}/${up.max}${maxed ? ' MAX' : ` — $${cost}`}</button>`;
+  }
+  html += `<button data-cars="1">CHANGE CAR</button>`;
+  html += `<button class="back" data-back="1">BACK</button>`;
+  div.innerHTML = html;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      if (b.dataset.back) return showMainMenu();
+      if (b.dataset.cars) return showCarSelect();
+      const uid = b.dataset.up;
+      const up = UPGRADE_DEFS.find(x => x.id === uid);
+      if (!up) return;
+      const lvl = (save.upgrades[carId] || {})[uid] || 0;
+      if (lvl >= up.max) return;
+      const cost = up.cost[lvl];
+      if (save.credits < cost) return;
+      save.credits -= cost;
+      save.upgrades[carId] = save.upgrades[carId] || {};
+      save.upgrades[carId][uid] = lvl + 1;
+      persist();
+      showGarage();
+    };
+  });
+}
+
+function showCarSelect() {
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  let html = '<h1>SELECT CAR</h1><h2>OWNED & AVAILABLE</h2>';
+  for (const c of Object.values(CAR_DB)) {
+    const owned = save.cars.includes(c.id);
+    const isCurrent = save.currentCar === c.id;
+    const label = owned
+      ? `${c.name}${isCurrent ? ' ✓' : ''}`
+      : `${c.name} — $${c.price}`;
+    html += `<button data-car="${c.id}" ${owned || save.credits >= c.price ? '' : 'disabled'}>${label}</button>`;
+  }
+  html += '<button class="back" data-back="1">BACK</button>';
+  div.innerHTML = html;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      if (b.dataset.back) return showGarage();
+      const cid = b.dataset.car;
+      const car = CAR_DB[cid];
+      if (!save.cars.includes(cid)) {
+        if (save.credits < car.price) return;
+        save.credits -= car.price;
+        save.cars.push(cid);
+      }
+      save.currentCar = cid;
+      persist();
+      showGarage();
+    };
+  });
+}
+
+export function showCareer() {
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  const events = [
+    { id: 'e1', name: 'Novice Cup', track: 'circuit', reward: 5000, laps: 3, diff: 0.2, req: 0 },
+    { id: 'e2', name: 'Speedway Sprint', track: 'speedway', reward: 8000, laps: 2, diff: 0.35, req: 0 },
+    { id: 'e3', name: 'Mountain Challenge', track: 'mountain', reward: 12000, laps: 3, diff: 0.45, req: 1 },
+    { id: 'e4', name: 'City GP', track: 'city', reward: 16000, laps: 3, diff: 0.55, req: 2 },
+    { id: 'e5', name: 'Pro Circuit', track: 'circuit', reward: 22000, laps: 5, diff: 0.65, req: 3 },
+    { id: 'e6', name: 'Endurance Ring', track: 'speedway', reward: 30000, laps: 6, diff: 0.75, req: 4 },
+    { id: 'e7', name: 'Alpine Masters', track: 'mountain', reward: 42000, laps: 5, diff: 0.85, req: 5 },
+    { id: 'e8', name: 'Adigungta Final', track: 'city', reward: 60000, laps: 6, diff: 1.0, req: 6 }
+  ];
+  let html = '<h1>CAREER</h1><h2>EVENTS</h2>';
+  events.forEach((ev, i) => {
+    const done = save.events[ev.id];
+    const unlocked = i <= (Object.values(save.events).filter(Boolean).length);
+    html += `<button data-ev="${ev.id}" ${unlocked ? '' : 'disabled'}>${done ? '✓ ' : ''}${ev.name} — $${ev.reward}</button>`;
+  });
+  html += '<button class="back" data-back="1">BACK</button>';
+  div.innerHTML = html;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      if (b.dataset.back) return showMainMenu();
+      const ev = events.find(e => e.id === b.dataset.ev);
+      if (!ev) return;
+      save._activeEvent = ev;
+      window.__startRace({
+        trackId: ev.track,
+        carId: save.currentCar,
+        upgrades: save.upgrades[save.currentCar] || {},
+        event: ev
+      });
+    };
+  });
+}
+
+function showSettings() {
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  div.innerHTML = `
+    <h1>SETTINGS</h1>
+    <button data-act="sound">SOUND: ${save.settings.sound ? 'ON' : 'OFF'}</button>
+    <button class="back" data-back="1">BACK</button>
+  `;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      if (b.dataset.back) return showMainMenu();
+      if (b.dataset.act === 'sound') {
+        save.settings.sound = !save.settings.sound;
+        setSoundEnabled(save.settings.sound);
+        persist();
+        showSettings();
+      }
+    };
+  });
+}
+
+export function handleEventEnd(ev, rank) {
+  if (!ev) return;
+  if (rank === 1 && !save.events[ev.id]) {
+    save.events[ev.id] = true;
+    save.credits += ev.reward;
+    persist();
+  } else if (rank <= 3) {
+    const reward = Math.floor(ev.reward * (rank === 2 ? 0.6 : 0.35));
+    save.credits += reward;
+    persist();
+  }
+}
+
+export function hideOverlay() { overlay.innerHTML = ''; }
+```
+
+---
+
+## `js/garage.js`
+
+```js
+export { showGarage, showCarSelect } from './ui.js';
+```
+
+---
+
+## `js/career.js`
+
+```js
+export { showCareer, handleEventEnd } from './ui.js';
+```
+
+---
+
+## `js/main.js`
+
+```js
+import { initUI, getSave, persist, showMainMenu, hideOverlay, handleEventEnd } from './ui.js';
+import { createRace, updateRace, getPositions } from './engine.js';
+import { buildTrack, TRACKS } from './track.js';
+import { render } from './render.js';
+import { input, consumePress, clearFrame, bindTouch } from './input.js';
+import { initAudio, updateEngine, setSoundEnabled, blip } from './audio.js';
+import { makeVehicle, computeStats } from './car.js';
+
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+let save, race = null, camera = { x: 0, y: 0, zoom: 0.9 };
+let lastTime = 0, rafId = 0;
+let activeEvent = null;
+
+function resize() {
+  canvas.width = innerWidth;
+  canvas.height = innerHeight;
+}
+addEventListener('resize', resize);
+resize();
+
+function init() {
+  save = initUI();
+  setSoundEnabled(save.settings.sound);
+  initAudio();
+  bindTouch();
+  showMainMenu();
+
+  window.__startRace = ({ trackId, carId, upgrades, event, quick }) => {
+    const def = TRACKS[trackId];
+    const track = buildTrack(def);
+    race = createRace(track, carId, upgrades || {}, event ? event.diff : 0.5);
+    if (event) race.totalLaps = event.laps || track.laps;
+    activeEvent = event || null;
+    hideOverlay();
+    camera.x = race.player.x;
+    camera.y = race.player.y;
+    camera.zoom = 0.9;
+    blip(660, 0.08);
+  };
+
+  lastTime = performance.now();
+  rafId = requestAnimationFrame(loop);
+}
+
+function loop(now) {
+  const dt = Math.min(0.05, (now - lastTime) / 1000);
+  lastTime = now;
+
+  if (race) {
+    if (consumePress('pause')) {
+      // simple pause -> finish
+      race.state = 'finished';
+    }
+    if (race.state !== 'finished') {
+      updateRace(race, dt, input);
+    }
+
+    // camera follow
+    const p = race.player;
+    const targetX = p.x + p.vx * 18;
+    const targetY = p.y + p.vy * 18;
+    camera.x += (targetX - camera.x) * Math.min(1, dt * 6);
+    camera.y += (targetY - camera.y) * Math.min(1, dt * 6);
+
+    render(ctx, race, camera, canvas);
+
+    // engine audio
+    updateEngine(p.rpm, input.up ? 1 : 0, race.state === 'racing');
+
+    // finish handling
+    if (race.state === 'finished' && !race._handled) {
+      race._handled = true;
+      const positions = getPositions(race);
+      const rank = positions.indexOf(p) + 1;
+      if (activeEvent) {
+        handleEventEnd(activeEvent, rank);
+      }
+      // show finish menu after 1.5s
+      setTimeout(() => {
+        showFinishMenu(rank);
+      }, 1500);
+    }
+  }
+
+  clearFrame();
+  rafId = requestAnimationFrame(loop);
+}
+
+function showFinishMenu(rank) {
+  const overlay = document.getElementById('overlay');
+  overlay.innerHTML = '';
+  const div = document.createElement('div');
+  div.className = 'panel menu';
+  div.innerHTML = `
+    <h1>RACE COMPLETE</h1>
+    <h2>FINISHED ${rank}${rank === 1 ? 'st' : rank === 2 ? 'nd' : rank === 3 ? 'rd' : 'th'}</h2>
+    <button data-act="retry">RETRY</button>
+    <button data-act="menu" class="back">MAIN MENU</button>
+  `;
+  overlay.appendChild(div);
+  div.querySelectorAll('button').forEach(b => {
+    b.onclick = () => {
+      if (b.dataset.act === 'retry') {
+        const def = race.track;
+        const carId = save.currentCar;
+        race = createRace(def, carId, save.upgrades[carId] || {}, activeEvent ? activeEvent.diff : 0.5);
+        if (activeEvent) race.totalLaps = activeEvent.laps || def.laps;
+        hideOverlay();
+      } else {
+        race = null;
+        activeEvent = null;
+        showMainMenu();
+      }
+    };
+  });
+}
+
+init();
+```
+
+---
+
+## `js/render.js` (import fix — add at top)
+
+> Note: the `import` at the bottom of `render.js` is hoisted and valid in ES modules, but for clarity add at top:
+
+```js
+import { getPositions } from './engine.js';
+```
+
+Replace the bottom line `import { getPositions } from './engine.js';` — keep only the top one.
+
+---
+
+## `js/engine.js` (import fix — move to top)
+
+At the very top of `engine.js`, before `createRace`, add:
+
+```js
+import { makeVehicle, computeStats } from './car.js';
+```
+
+And remove the bottom line `import { makeVehicle, computeStats } from './car.js';`.
+
+---
+
+That's the full codebase. Clone, open `index.html`, and race.
