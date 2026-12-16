@@ -3,7 +3,9 @@
     "roads": 8782,
     "nodes": 8204,
     "buildings": 3458,
-    "water": 43
+    "water": 43,
+    "parks": 60,
+    "features": 11592
   },
   "hubs": {
     "hafencity": {

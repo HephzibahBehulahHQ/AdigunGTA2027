@@ -9,5 +9,38 @@
     "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Hamburg-HafenCity_Shanghaiallee.jpg/1280px-Hamburg-HafenCity_Shanghaiallee.jpg",
     "modification": "Unmodified Wikimedia thumbnail; no filters or cropping applied.",
     "role": "Real location photograph; not a screenshot or proof of exact 3D facade reconstruction."
+  },
+  {
+    "file": "museum.jpg",
+    "title": "File:Hamburg-Mitte - Kaispeicher B - 20170910165223.jpg",
+    "author": "Anita Janda",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburg-Mitte_-_Kaispeicher_B_-_20170910165223.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Hamburg-Mitte_-_Kaispeicher_B_-_20170910165223.jpg/1280px-Hamburg-Mitte_-_Kaispeicher_B_-_20170910165223.jpg",
+    "modification": "Unmodified Wikimedia thumbnail.",
+    "role": "Real location/reference photograph; not a game screenshot or photogrammetry asset."
+  },
+  {
+    "file": "spiegel.jpg",
+    "title": "File:2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg",
+    "author": "Gunnar Klack",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg/1280px-2015-02-14-Spiegel-Ericusspitze-Hamburg.jpg",
+    "modification": "Unmodified Wikimedia thumbnail.",
+    "role": "Real location/reference photograph; not a game screenshot or photogrammetry asset."
+  },
+  {
+    "file": "lohsepark.jpg",
+    "title": "File:Hamburg-lohsepark-l\u00e4ngsweg.JPG",
+    "author": "Roland.h.bueb",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburg-lohsepark-l%C3%A4ngsweg.JPG",
+    "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Hamburg-lohsepark-l%C3%A4ngsweg.JPG/1280px-Hamburg-lohsepark-l%C3%A4ngsweg.JPG",
+    "modification": "Unmodified Wikimedia thumbnail.",
+    "role": "Real location/reference photograph; not a game screenshot or photogrammetry asset."
   }
 ]

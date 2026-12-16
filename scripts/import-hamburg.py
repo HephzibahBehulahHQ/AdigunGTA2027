@@ -1,11 +1,13 @@
 """Import the four owner-requested Hamburg OSM map API extracts; preserve ODbL attribution."""
 import xml.etree.ElementTree as ET,json,math,glob,hashlib
 from pathlib import Path
-nodes={};ways={};relations={}
+nodes={};ways={};relations={};node_tags={}
 for path in sorted(glob.glob('/tmp/hamburg-osm-tiles/*.osm')):
  for event,e in ET.iterparse(path,events=('end',)):
   if e.tag=='node':
-   nodes[e.attrib['id']]=(float(e.attrib['lon']),float(e.attrib['lat']));e.clear()
+   nodes[e.attrib['id']]=(float(e.attrib['lon']),float(e.attrib['lat']));tags={t.attrib['k']:t.attrib['v'] for t in e.findall('tag')};
+   if tags.get('natural')=='tree' or tags.get('highway') in ['street_lamp','crossing'] or tags.get('amenity')=='bench':node_tags[e.attrib['id']]=tags
+   e.clear()
   elif e.tag=='way':
    ways[e.attrib['id']]={'refs':[n.attrib['ref'] for n in e.findall('nd')],'tags':{t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}};e.clear()
   elif e.tag=='relation':
@@ -15,7 +17,7 @@ origin=(9.996,53.5418);sx=111320*math.cos(math.radians(origin[1]));sz=111320
 project=lambda p:[round((p[0]-origin[0])*sx,2),round(-(p[1]-origin[1])*sz+112,2)]
 inside=lambda p:9.985<=p[0]<=10.033 and 53.536<=p[1]<=53.561
 roadtypes={'primary','primary_link','secondary','secondary_link','tertiary','tertiary_link','residential','service','unclassified','living_street','pedestrian'}
-roads=[];buildings=[];water=[];graphnodes={}
+roads=[];buildings=[];water=[];parks=[];graphnodes={}
 for id,w in ways.items():
  tags=w['tags'];refs=[r for r in w['refs'] if r in nodes];points=[nodes[r] for r in refs]
  if not points or not any(inside(p) for p in points):continue
@@ -37,7 +39,8 @@ for id,w in ways.items():
   try:base=float(tags.get('min_height','0').replace(' m',''))
   except ValueError:base=0
   if roof and not base:base=4.7;h=5
-  buildings.append({'id':id,'p':poly,'h':round(max(3,min(160,h)),1),'base':base,'type':tags.get('building'),'heightKnown':bool(height or levels),'name':tags.get('name','')})
+  buildings.append({'id':id,'p':poly,'h':round(max(3,min(160,h)),1),'base':base,'type':tags.get('building'),'heightKnown':bool(height),'heightSource':'height tag' if height else 'levels × 3.2m' if levels else 'estimated default','name':tags.get('name','')})
+ if tags.get('leisure')=='park' and len(refs)>3 and refs[0]==refs[-1] and all(inside(p) for p in points):parks.append({'id':id,'name':tags.get('name','Park'),'p':[project(p) for p in points[:-1]]})
  if tags.get('natural')=='water' and len(refs)>3 and refs[0]==refs[-1]:water.append([project(p) for p in points[:-1]])
 for rel in relations.values():
  if rel['tags'].get('natural')!='water':continue
@@ -85,8 +88,13 @@ for key,label,lon,lat in [('hafencity','HafenCity',9.996,53.5418),('jungfernstie
  p=project((lon,lat));terms={'hafencity':['Shanghaiallee'],'jungfernstieg':['Jungfernstieg'],'berliner-tor':['Beim Berliner Tor','Berliner Tor']}[key]
  candidates={n for r in roads if r['drive'] and any(t==r['name'] for t in terms) for n in [r['a'],r['b']]}
  id=min(candidates or graphnodes,key=lambda n:math.dist(graphnodes[n],p));hubs[key]={'name':label,'lon':round(origin[0]+graphnodes[id][0]/sx,7),'lat':round(origin[1]-(graphnodes[id][1]-112)/sz,7),'node':id,'point':graphnodes[id],'sourceStreet':next((r['name'] for r in roads if id in [r['a'],r['b']]),''),'distanceToRequestedReference':round(math.dist(graphnodes[id],p),1)}
+features=[]
+for id,tags in node_tags.items():
+ if inside(nodes[id]) and tags.get('indoor')!='yes':
+  kind='tree' if tags.get('natural')=='tree' else 'lamp' if tags.get('highway')=='street_lamp' else 'crossing' if tags.get('highway')=='crossing' else 'bench'
+  features.append({'id':id,'kind':kind,'p':project(nodes[id]),'crossing':tags.get('crossing','')})
 spawn=hubs['hafencity']['point'];bounds=[project((9.985,53.561)),project((10.033,53.536))]
-data={'id':'hamburg','name':'Hamburg','origin':origin,'scale':'local meters, east x / south z','bounds':bounds,'spawn':spawn,'roads':roads,'nodes':graphnodes,'buildings':buildings,'water':water,'hubs':hubs,'attribution':'© OpenStreetMap contributors','license':'ODbL 1.0','source':'https://api.openstreetmap.org/api/0.6/map','sourceBounds':[9.985,53.536,10.033,53.561]}
+data={'id':'hamburg','name':'Hamburg','origin':origin,'scale':'local meters, east x / south z','bounds':bounds,'spawn':spawn,'roads':roads,'nodes':graphnodes,'buildings':buildings,'water':water,'parks':parks,'features':features,'hubs':hubs,'attribution':'© OpenStreetMap contributors','license':'ODbL 1.0','source':'https://api.openstreetmap.org/api/0.6/map','sourceBounds':[9.985,53.536,10.033,53.561]}
 Path('public/maps/hamburg.json').write_text(json.dumps(data,separators=(',',':'))+'\n')
-provenance={'counts':{k:len(data[k]) for k in ['roads','nodes','buildings','water']},'hubs':hubs,'tileHashes':{Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in glob.glob('/tmp/hamburg-osm-tiles/*.osm')},'bounds':data['sourceBounds'],'license':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'https://www.openstreetmap.org/copyright','limits':'Bounded district, not all Hamburg. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.'}
+provenance={'counts':{k:len(data[k]) for k in ['roads','nodes','buildings','water','parks','features']},'hubs':hubs,'tileHashes':{Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in glob.glob('/tmp/hamburg-osm-tiles/*.osm')},'bounds':data['sourceBounds'],'license':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'https://www.openstreetmap.org/copyright','limits':'Bounded district, not all Hamburg. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.'}
 Path('docs/geography/hamburg-source.json').write_text(json.dumps(provenance,indent=2)+'\n');print(json.dumps(provenance['counts']));print(json.dumps(hubs))
