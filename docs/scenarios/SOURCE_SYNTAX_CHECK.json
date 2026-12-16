@@ -1,0 +1,142 @@
+{
+  "checkedAt": "2026-12-16T18:01:18.147622+00:00",
+  "check": "node --check on all extracted JavaScript fences; syntax only, no execution/import of uploaded code",
+  "node": "v24.22.3",
+  "blocks": 22,
+  "passing": 17,
+  "failing": 5,
+  "results": [
+    {
+      "block": "block00.mjs",
+      "scenarioNumber": null,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block01.mjs",
+      "scenarioNumber": null,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block02.mjs",
+      "scenarioNumber": 1,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block03.mjs",
+      "scenarioNumber": 2,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block04.mjs",
+      "scenarioNumber": 3,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block05.mjs",
+      "scenarioNumber": 4,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block06.mjs",
+      "scenarioNumber": 5,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block07.mjs",
+      "scenarioNumber": 6,
+      "syntaxPass": false,
+      "diagnostic": "SyntaxError: Unexpected identifier 's'"
+    },
+    {
+      "block": "block08.mjs",
+      "scenarioNumber": 7,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block09.mjs",
+      "scenarioNumber": 8,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block10.mjs",
+      "scenarioNumber": 9,
+      "syntaxPass": false,
+      "diagnostic": "SyntaxError: Unexpected identifier 's'"
+    },
+    {
+      "block": "block11.mjs",
+      "scenarioNumber": 10,
+      "syntaxPass": false,
+      "diagnostic": "SyntaxError: Unexpected identifier 'patrol'"
+    },
+    {
+      "block": "block12.mjs",
+      "scenarioNumber": 11,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block13.mjs",
+      "scenarioNumber": 12,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block14.mjs",
+      "scenarioNumber": 13,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block15.mjs",
+      "scenarioNumber": 14,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block16.mjs",
+      "scenarioNumber": 15,
+      "syntaxPass": false,
+      "diagnostic": "SyntaxError: Unexpected identifier 's'"
+    },
+    {
+      "block": "block17.mjs",
+      "scenarioNumber": 16,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block18.mjs",
+      "scenarioNumber": 17,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block19.mjs",
+      "scenarioNumber": 18,
+      "syntaxPass": false,
+      "diagnostic": "SyntaxError: Unexpected identifier 's'"
+    },
+    {
+      "block": "block20.mjs",
+      "scenarioNumber": 19,
+      "syntaxPass": true,
+      "diagnostic": null
+    },
+    {
+      "block": "block21.mjs",
+      "scenarioNumber": 20,
+      "syntaxPass": true,
+      "diagnostic": null
+    }
+  ]
+}

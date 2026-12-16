@@ -1,0 +1,1247 @@
+{
+  "schemaVersion": 1,
+  "product": "AdigunGTA2027",
+  "scope": "Inventory of supplied requirements, not a playable mission manifest. Source titles retained for traceability; new game writing/assets must use original Adigun branding.",
+  "sourceEntries": 40,
+  "sources": [
+    {
+      "id": "uploaded-readme",
+      "fileName": "README.md",
+      "sha256": "46e4a5acd565ddf37b60c1fd277a8741589af0d3e65f2bdcb1ec0f141b59e1dd",
+      "entries": 20,
+      "runtime": "FiveM Lua / external engine natives, not browser JavaScript"
+    },
+    {
+      "id": "uploaded-pasted-text",
+      "fileName": "Pasted text.txt",
+      "sha256": "b6659aee592a1e6fd72da85c3e05539ba1c4aaf3bd01eef4daede0d1ac793a8a",
+      "entries": 20,
+      "runtime": "Browser reference-card UI and mission config strings, not a playable scenario engine"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "lua-01",
+      "source": "uploaded-readme",
+      "sourceNumber": 1,
+      "title": "Dynamic Hurricane & Storm Surge System",
+      "description": "Simulates extreme tropical storms with high winds, screen shake, waves, vehicle/ped physics push, and elevated water levels.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 7,
+      "requiredSystems": [
+        "weather transitions",
+        "wind/wet-road physics",
+        "water level boundaries",
+        "weather cleanup"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-02",
+      "source": "uploaded-readme",
+      "sourceNumber": 2,
+      "title": "Vice City Nightclub VIP & Bouncer AI Logic",
+      "description": "Evaluates player attire and server-side bank/cash balance before granting VIP door access or triggering bouncer hostility.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 62,
+      "requiredSystems": [
+        "original club interior",
+        "outfit/inventory state",
+        "validated access rules",
+        "bouncer animation"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-03",
+      "source": "uploaded-readme",
+      "sourceNumber": 3,
+      "title": "Everglades Airboat Smuggling Ambush",
+      "description": "Detects when a player enters a swamp zone on a watercraft and spawns armed AI pursuers on airboats/dinghies.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 138,
+      "requiredSystems": [
+        "water navigation",
+        "boat physics",
+        "pursuit boat AI",
+        "combat",
+        "spawn cleanup"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-04",
+      "source": "uploaded-readme",
+      "sourceNumber": 4,
+      "title": "Social Media (Snapmatic/Live) Viral Wanted System",
+      "description": "Monitors player gunfire/crimes; nearby civilian NPCs pull out phones to record, alerting police dispatch after a short delay unless interrupted.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 194,
+      "requiredSystems": [
+        "witness perception",
+        "phone/reaction animation",
+        "report delay/cancellation",
+        "police escalation"
+      ],
+      "plannedBatch": "first-dependency-batch"
+    },
+    {
+      "id": "lua-05",
+      "source": "uploaded-readme",
+      "sourceNumber": 5,
+      "title": "High-Speed Coast Guard Intercept",
+      "description": "Spawns maritime patrol vessels and a police helicopter to pursue and engage a target vessel at sea.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 260,
+      "requiredSystems": [
+        "boats",
+        "helicopter physics/AI",
+        "pursuit",
+        "combat"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-06",
+      "source": "uploaded-readme",
+      "sourceNumber": 6,
+      "title": "Dynamic Gator & Wildlife Attack Trigger",
+      "description": "Monitors when players swim in swamp/marsh zones and spawns hostile predators that stalk and attack the player.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 301,
+      "requiredSystems": [
+        "regional wildlife assets",
+        "swimming",
+        "animal AI",
+        "encounter cleanup"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-07",
+      "source": "uploaded-readme",
+      "sourceNumber": 7,
+      "title": "Armored Bank Truck Heist with Thermal Drill",
+      "description": "Allows players to thermal-weld the rear doors of a `STOCKADE` armored truck, triggering a particle effect, wanted level, and lootable cash props.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 336,
+      "requiredSystems": [
+        "moving armored truck",
+        "breach interaction",
+        "loot inventory",
+        "wanted response",
+        "one-time reward"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-08",
+      "source": "uploaded-readme",
+      "sourceNumber": 8,
+      "title": "Ocean Drive Street Race & Police Roadblock Trap",
+      "description": "Tracks street race checkpoints and deploys physical spike strips (`p_ld_stinger_s`) and police cruiser blockades at a designated ambush checkpoint.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 397,
+      "requiredSystems": [
+        "race checkpoints/laps",
+        "rival drivers",
+        "roadblock geometry",
+        "tire damage",
+        "pursuit"
+      ],
+      "plannedBatch": "first-dependency-batch"
+    },
+    {
+      "id": "lua-09",
+      "source": "uploaded-readme",
+      "sourceNumber": 9,
+      "title": "Cartel Yacht Infiltration & Stealth Alarm",
+      "description": "Checks guard vision cones, distance, and player stealth posture; triggers a loud alarm and alerts all guards if the player is spotted.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 459,
+      "requiredSystems": [
+        "original yacht interior",
+        "guard navigation/vision/occlusion",
+        "stealth",
+        "alarm response"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-10",
+      "source": "uploaded-readme",
+      "sourceNumber": 10,
+      "title": "Dynamic Vehicle Fuel & Electric Charging Station",
+      "description": "Depletes vehicle fuel/battery proportional to RPM and speed, shuts off the engine at zero, and allows refueling/recharging at designated pumps.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 516,
+      "requiredSystems": [
+        "per-owned-vehicle energy state",
+        "save migration",
+        "engine cutoff",
+        "priced fuel/charging",
+        "stranded recovery"
+      ],
+      "plannedBatch": "first-dependency-batch"
+    },
+    {
+      "id": "lua-11",
+      "source": "uploaded-readme",
+      "sourceNumber": 11,
+      "title": "Pawn Shop Fencing & Stolen Goods Appraisal",
+      "description": "Evaluates stolen inventory items on the server; pays out dynamic market rates for clean loot or triggers a silent police GPS alarm for tracked items.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 574,
+      "requiredSystems": [
+        "validated item inventory",
+        "owned prices",
+        "tracked-item alarms",
+        "atomic sale/payment"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-12",
+      "source": "uploaded-readme",
+      "sourceNumber": 12,
+      "title": "Leonida Keys Drawbridge Jump Event",
+      "description": "Rotates a bridge deck prop upwards to create a functional stunt ramp, flashes traffic warnings, and applies a slight boost to airborne vehicles.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 635,
+      "requiredSystems": [
+        "bridge deck collision",
+        "moving geometry",
+        "traffic closure",
+        "vehicle airborne physics"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-13",
+      "source": "uploaded-readme",
+      "sourceNumber": 13,
+      "title": "Dual-Protagonist Seamless Switch & Tactical Assist",
+      "description": "Commands the outgoing character to lay down suppressing fire while smoothly transitioning camera and player control to a partner ped.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 682,
+      "requiredSystems": [
+        "two controllable original characters",
+        "partner AI",
+        "camera blend",
+        "inventory/state transfer"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-14",
+      "source": "uploaded-readme",
+      "sourceNumber": 14,
+      "title": "Underground Fight Club Betting & Combat Loop",
+      "description": "Spawns two NPC fighters, locks them into bare-knuckle melee combat, tracks health until knockout, and resolves player wagers.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 726,
+      "requiredSystems": [
+        "melee animation/physics",
+        "fighter AI",
+        "validated wager/debit",
+        "win/loss resolution",
+        "cleanup"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-15",
+      "source": "uploaded-readme",
+      "sourceNumber": 15,
+      "title": "Cargo Plane Mid-Air Vehicle Drop",
+      "description": "Opens the rear cargo ramp of a `TITAN` or `CARGOPLANE` in flight, spawns an off-road vehicle behind the bay, and deploys a functional vehicle parachute.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 774,
+      "requiredSystems": [
+        "aircraft physics",
+        "cargo ramp",
+        "vehicle boarding",
+        "parachute physics",
+        "landing recovery"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-16",
+      "source": "uploaded-readme",
+      "sourceNumber": 16,
+      "title": "Police K-9 Drug & Contraband Sniffing Check",
+      "description": "Spawns a police K-9 unit that navigates around a target vehicle, inspects it, and triggers a bark/indication animation if contraband flags are detected.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 813,
+      "requiredSystems": [
+        "dog asset/navigation/animation",
+        "actual cargo flags",
+        "inspection cancellation",
+        "police response"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-17",
+      "source": "uploaded-readme",
+      "sourceNumber": 17,
+      "title": "Dynamic Real Estate & Safe House Raid Defense",
+      "description": "Initiates a timed wave-defense encounter at a player's safehouse against waves of armed rival gang attackers.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 856,
+      "requiredSystems": [
+        "property ownership/interior",
+        "wave controller",
+        "combat AI",
+        "defense success/failure",
+        "cleanup"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-18",
+      "source": "uploaded-readme",
+      "sourceNumber": 18,
+      "title": "Deep Sea Shipwreck Salvage & Shark Encounter",
+      "description": "Spawns underwater salvage crates at deep ocean depths, gives players the ability to collect them, and periodically spawns hostile Tiger Sharks.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 911,
+      "requiredSystems": [
+        "swimming/diving",
+        "oxygen/depth",
+        "underwater navigation",
+        "salvage inventory",
+        "wildlife AI"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-19",
+      "source": "uploaded-readme",
+      "sourceNumber": 19,
+      "title": "Radio Station Hijack & Custom Broadcast",
+      "description": "Allows a player at a broadcast tower console to override the active radio station across all connected clients while triggering a police response.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 961,
+      "requiredSystems": [
+        "tower interaction",
+        "licensed original radio audio",
+        "broadcast state",
+        "police response",
+        "server for shared broadcast"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "lua-20",
+      "source": "uploaded-readme",
+      "sourceNumber": 20,
+      "title": "Strip Mall Car Meet & Lowrider Hydraulics Sync",
+      "description": "Synchronizes individual wheel hydraulic suspension heights across all nearby players on the network using state bags and native hydraulic controls.",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1010,
+      "requiredSystems": [
+        "vehicle suspension",
+        "bounded hydraulic controls",
+        "ownership checks",
+        "authoritative multiplayer server"
+      ],
+      "plannedBatch": "after-required-systems"
+    },
+    {
+      "id": "js-01",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 1,
+      "title": "Vice City Bank Heist",
+      "description": "A high-stakes bank robbery in downtown Vice City with multiple escape routes.",
+      "objective": "Rob the Mainland National Bank and escape with $2M+ before the 5-star wanted level locks down the city.",
+      "rewards": "$2,500,000 split 4 ways + 15,000 RP + Exclusive \"Vault Cracker\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 406,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "bank interior/security",
+        "crew roles",
+        "breach/loot",
+        "pursuit",
+        "boat escape",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Gather a crew of 4 players (Hacker, Driver, Gunner, Inside Man)",
+        "Acquire thermal charges from the black market",
+        "Steal a getaway boat from the marina",
+        "Scout the bank during daytime to mark camera positions"
+      ],
+      "steps": [
+        "Enter through the service entrance disguised as maintenance",
+        "Hacker disables the alarm system within 45 seconds",
+        "Gunner controls the lobby while civilians are restrained",
+        "Inside Man cracks the vault using the thermal charge",
+        "Load cash into duffel bags — max 4 bags per player",
+        "Trigger the silent alarm intentionally to create chaos",
+        "Escape via the sewer tunnel to the marina",
+        "Use the boat to reach the Caribbean extraction point"
+      ],
+      "requirements": [
+        "Minimum 4 players",
+        "Level 30+ recommended",
+        "Thermal charges x2",
+        "Silenced weapons only"
+      ],
+      "sourceConfigurationReference": "// Scenario 01 - Vice City Bank Heist\nconst scenario = {\n  id: \"vc_bank_heist_01\",\n  location: \"downtown_vice_city\",\n  difficulty: \"hard\",\n  players: { min: 2, max: 4 },\n  timer: 900, // 15 minutes\n  wantedLevel: 5,\n  phases: [\n    { name: \"infiltration\", duration: 120 },\n    { name: \"vault_crack\", duration: 180 },\n    { name: \"escape\", duration: 600 }\n  ],\n  rewards: {\n    cash: 2500000,\n    rp: 15000,\n    unlock: \"vault_cracker_outfit\"\n  }"
+    },
+    {
+      "id": "js-02",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 2,
+      "title": "Everglades Swamp Chase",
+      "description": "High-speed airboat pursuit through the Everglades with alligator hazards.",
+      "objective": "Evade a 6-star pursuit through the swamp and deliver the contraband to the drop point.",
+      "rewards": "$850,000 + 8,000 RP + \"Swamp Runner\" vehicle skin",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 460,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "airboat/water route",
+        "wildlife",
+        "helicopter pursuit",
+        "cargo inventory",
+        "multiplayer if two players"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Load contraband into the airboat at the dock",
+        "Upgrade airboat engine to max speed",
+        "Stock up on Molotov cocktails for alligator diversion",
+        "Set GPS to the hidden drop point in the deep swamp"
+      ],
+      "steps": [
+        "Launch the airboat at midnight for cover of darkness",
+        "Navigate through the marked channel — avoid shallow water",
+        "Use Molotovs to scare off alligators blocking the path",
+        "Deploy smoke grenades when helicopters spot you",
+        "Jump the airboat over the small waterfall shortcut",
+        "Reach the drop point and transfer cargo to the waiting truck",
+        "Destroy the airboat to eliminate evidence"
+      ],
+      "requirements": [
+        "Airboat with max engine upgrade",
+        "Molotov cocktails x10",
+        "Smoke grenades x5",
+        "Night vision goggles"
+      ],
+      "sourceConfigurationReference": "// Scenario 02 - Everglades Swamp Chase\nconst scenario = {\n  id: \"everglades_chase_02\",\n  location: \"everglades_swamp\",\n  difficulty: \"medium\",\n  players: { min: 1, max: 2 },\n  timer: 720, // 12 minutes\n  wantedLevel: 6,\n  vehicle: \"airboat\",\n  hazards: [\"alligators\", \"shallow_water\", \"helicopters\"],\n  rewards: {\n    cash: 850000,\n    rp: 8000,\n    unlock: \"swamp_runner_skin\"\n  }"
+    },
+    {
+      "id": "js-03",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 3,
+      "title": "Neon District Street Race",
+      "description": "Underground street racing through Vice City neon district at night.",
+      "objective": "Win the 5-lap street race against 7 AI racers through the neon district.",
+      "rewards": "$500,000 + 5,000 RP + \"Neon Racer\" livery",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 510,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "five-lap route",
+        "seven rival drivers",
+        "race placement",
+        "nitro/drift state",
+        "roadblocks",
+        "valid finish/reward"
+      ],
+      "plannedBatch": "first-dependency-batch",
+      "setup": [
+        "Select a tuned sports car (max acceleration)",
+        "Nitrous tank full — 3 charges",
+        "Disable traction control for drifting",
+        "Study the track map for shortcut locations"
+      ],
+      "steps": [
+        "Launch at the starting line on Ocean Drive",
+        "Use nitro on the first straightaway",
+        "Drift through the 180-degree turn at Neon Plaza",
+        "Take the alley shortcut behind the nightclub",
+        "Avoid police roadblocks on lap 3",
+        "Use the final nitro boost on the home stretch",
+        "Cross the finish line first to win"
+      ],
+      "requirements": [
+        "Sports car with nitro upgrade",
+        "Drift tires equipped",
+        "No wanted level before race start"
+      ],
+      "sourceConfigurationReference": "// Scenario 03 - Neon District Street Race\nconst scenario = {\n  id: \"neon_street_race_03\",\n  location: \"neon_district\",\n  difficulty: \"medium\",\n  players: { min: 1, max: 1 },\n  timer: 300, // 5 minutes\n  laps: 5,\n  opponents: 7,\n  vehicle: \"sports_car\",\n  shortcuts: [\"nightclub_alley\", \"hotel_parking\"],\n  rewards: {\n    cash: 500000,\n    rp: 5000,\n    unlock: \"neon_racer_livery\"\n  }"
+    },
+    {
+      "id": "js-04",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 4,
+      "title": "Port Gellhorn Drug Deal",
+      "description": "A tense drug deal at the Port Gellhorn docks that goes wrong.",
+      "objective": "Complete the deal or survive the ambush and escape with the product.",
+      "rewards": "$1,200,000 + 10,000 RP + \"Port Boss\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 560,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "dock interaction/dialogue choices",
+        "cover/combat AI",
+        "cargo",
+        "escape pursuit",
+        "server for crew"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Arrive at the dock at 2 AM with the cash",
+        "Position a sniper on the warehouse roof",
+        "Wear plain clothes — no weapons visible",
+        "Have a getaway car parked with engine running"
+      ],
+      "steps": [
+        "Approach the dock and signal the buyers",
+        "Negotiate the price — or accept the offered deal",
+        "When the ambush triggers, take cover behind crates",
+        "Sniper takes out the roof shooters first",
+        "Eliminate all hostiles while protecting the product",
+        "Grab the product and run to the getaway car",
+        "Lose the police tail through the industrial district"
+      ],
+      "requirements": [
+        "Sniper rifle with suppressor",
+        "Body armor",
+        "Getaway car with turbo",
+        "Medkit x3"
+      ],
+      "sourceConfigurationReference": "// Scenario 04 - Port Gellhorn Drug Deal\nconst scenario = {\n  id: \"port_drug_deal_04\",\n  location: \"port_gellhorn_docks\",\n  difficulty: \"hard\",\n  players: { min: 2, max: 3 },\n  timer: 600, // 10 minutes\n  timeOfDay: \"02:00\",\n  ambush: { trigger: \"after_negotiation\", enemies: 8 },\n  rewards: {\n    cash: 1200000,\n    rp: 10000,\n    unlock: \"port_boss_title\"\n  }"
+    },
+    {
+      "id": "js-05",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 5,
+      "title": "Skyscraper Rooftop Escape",
+      "description": "Escape a downtown skyscraper after a failed assassination attempt.",
+      "objective": "Escape from the 60th floor to street level while evading security teams.",
+      "rewards": "$750,000 + 7,500 RP + \"Rooftop Phantom\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 609,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "multi-floor interior",
+        "elevator/stairs",
+        "ladder/grapple/parkour",
+        "fall handling",
+        "security AI",
+        "motorcycle"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Enter the building through the lobby disguised as a delivery driver",
+        "Carry a concealed pistol and grappling hook",
+        "Identify the maintenance elevator override code",
+        "Wear lightweight clothing for parkour"
+      ],
+      "steps": [
+        "Take the service elevator to the 60th floor",
+        "Eliminate the target — but the alarm triggers",
+        "Fight through 3 security checkpoints on the way down",
+        "Use the grappling hook to cross to the adjacent building",
+        "Descend the external stairwell to the 30th floor",
+        "Jump through the window to the construction scaffold",
+        "Slide down the crane cable to the ground",
+        "Steal a motorcycle and escape into traffic"
+      ],
+      "requirements": [
+        "Grappling hook",
+        "Silenced pistol",
+        "Light armor (no heavy gear)",
+        "Parkour skill level 3+"
+      ],
+      "sourceConfigurationReference": "// Scenario 05 - Skyscraper Rooftop Escape\nconst scenario = {\n  id: \"skyscraper_escape_05\",\n  location: \"downtown_vice_city\",\n  difficulty: \"hard\",\n  players: { min: 1, max: 1 },\n  timer: 480, // 8 minutes\n  floors: 60,\n  checkpoints: [60, 45, 30, 15, 0],\n  tools: [\"grappling_hook\", \"silenced_pistol\"],\n  rewards: {\n    cash: 750000,\n    rp: 7500,\n    unlock: \"rooftop_phantom_outfit\"\n  }"
+    },
+    {
+      "id": "js-06",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 6,
+      "title": "Cayo Perico Style Island Infiltration",
+      "description": "Solo infiltration of a private island to steal classified documents.",
+      "objective": "Infiltrate the private island, steal the documents from the vault, and escape undetected.",
+      "rewards": "$1,800,000 + 18,000 RP + \"Island Ghost\" achievement",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 660,
+      "sourceSyntaxValid": false,
+      "requiredSystems": [
+        "original island",
+        "boat navigation",
+        "disguise/guard vision",
+        "radar/vault interactions",
+        "escape"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Scout the island from a helicopter at high altitude",
+        "Acquire a patrol boat with silent engines",
+        "Wear the guard uniform (stolen from the mainland)",
+        "Disable the island's radar tower before approach"
+      ],
+      "steps": [
+        "Approach the island from the north cove at 3 AM",
+        "Disable the radar tower with a silenced shot",
+        "Walk through the main gate dressed as a guard",
+        "Crack the vault in the compound basement",
+        "Take the documents and leave the vault untouched otherwise",
+        "Return to the cove and escape by patrol boat",
+        "Avoid the coast guard patrol on the way back"
+      ],
+      "requirements": [
+        "Patrol boat with silent engine",
+        "Guard uniform",
+        "Silenced sniper rifle",
+        "Vault cracking tool"
+      ],
+      "sourceConfigurationReference": "// Scenario 06 - Island Infiltration\nconst scenario = {\n  id: \"island_infiltration_06\",\n  location: \"private_island\",\n  difficulty: \"very_hard\",\n  players: { min: 1, max: 1 },\n  timer: 1200, // 20 minutes\n  timeOfDay: \"03:00\",\n  stealth: true,\n  detectionRadius: 15,\n  rewards: {\n    cash: 1800000,\n    rp: 18000,\n    unlock: \"island_ghost_achievement\"\n  }"
+    },
+    {
+      "id": "js-07",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 7,
+      "title": "Little Haiti Gang War",
+      "description": "Defend your turf against three rival gangs in a 3-wave survival battle.",
+      "objective": "Survive 3 waves of gang attacks and eliminate all rival leaders.",
+      "rewards": "$900,000 + 9,000 RP + \"Haiti Boss\" turf control",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 710,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "barricades",
+        "three-wave AI controller",
+        "combat",
+        "recruitment",
+        "turf persistence",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Fortify the warehouse with barricades",
+        "Stock up on ammo and medkits",
+        "Recruit 2 gang members for support",
+        "Place mines at all entry points"
+      ],
+      "steps": [
+        "Wave 1: Defend the front entrance from 10 attackers",
+        "Wave 2: Snipers on the roof — take them out first",
+        "Wave 3: Rival leader arrives with a armored truck",
+        "Use the RPG to destroy the truck",
+        "Eliminate the rival leader in close combat",
+        "Claim the turf and collect the reward"
+      ],
+      "requirements": [
+        "RPG with 5 rockets",
+        "Proximity mines x10",
+        "Body armor x3",
+        "2 gang members recruited"
+      ],
+      "sourceConfigurationReference": "// Scenario 07 - Little Haiti Gang War\nconst scenario = {\n  id: \"haiti_gang_war_07\",\n  location: \"little_haiti\",\n  difficulty: \"hard\",\n  players: { min: 2, max: 4 },\n  timer: 900, // 15 minutes\n  waves: [\n    { enemies: 10, type: \"gang_members\" },\n    { enemies: 6, type: \"snipers\" },\n    { enemies: 1, type: \"boss\", vehicle: \"armored_truck\" }\n  ],\n  rewards: {\n    cash: 900000,\n    rp: 9000,\n    unlock: \"haiti_boss_turf\"\n  }"
+    },
+    {
+      "id": "js-08",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 8,
+      "title": "Miami Marina Yacht Heist",
+      "description": "Infiltrate a luxury yacht party and steal the diamond necklace.",
+      "objective": "Attend the yacht party, steal the diamond necklace, and escape by jet ski.",
+      "rewards": "$1,500,000 + 15,000 RP + \"Diamond Thief\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 761,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "yacht interior/party",
+        "invitation/disguise",
+        "guards/safe",
+        "jet-ski physics",
+        "maritime pursuit"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Acquire a formal outfit for the party",
+        "Get an invitation from the black market",
+        "Hide a jet ski near the yacht stern",
+        "Study the yacht layout — necklace is in the master cabin"
+      ],
+      "steps": [
+        "Arrive at the yacht via water taxi",
+        "Blend in at the party — avoid suspicious behavior",
+        "Distract the guards with a fake fight on deck",
+        "Sneak into the master cabin and crack the safe",
+        "Take the necklace and hide it in your jacket",
+        "Trigger the fire alarm to create chaos",
+        "Jump off the stern to the waiting jet ski",
+        "Escape to the marina before the coast guard arrives"
+      ],
+      "requirements": [
+        "Formal outfit",
+        "Invitation",
+        "Lockpick set",
+        "Jet ski parked at stern"
+      ],
+      "sourceConfigurationReference": "// Scenario 08 - Yacht Heist\nconst scenario = {\n  id: \"yacht_heist_08\",\n  location: \"miami_marina\",\n  difficulty: \"hard\",\n  players: { min: 1, max: 2 },\n  timer: 600, // 10 minutes\n  socialStealth: true,\n  target: \"diamond_necklace\",\n  escapeVehicle: \"jet_ski\",\n  rewards: {\n    cash: 1500000,\n    rp: 15000,\n    unlock: \"diamond_thief_outfit\"\n  }"
+    },
+    {
+      "id": "js-09",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 9,
+      "title": "Highway Convoy Ambush",
+      "description": "Ambush an armored convoy on the highway and steal the cargo.",
+      "objective": "Stop the armored convoy, eliminate the guards, and steal the cargo truck.",
+      "rewards": "$1,100,000 + 11,000 RP + \"Convoy Buster\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 812,
+      "sourceSyntaxValid": false,
+      "requiredSystems": [
+        "convoy drivers",
+        "physical blocking",
+        "combat",
+        "cargo transfer",
+        "tracker item state",
+        "escape",
+        "server for crew"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Park a dump truck across the highway to block the convoy",
+        "Position 2 players on the overpass with RPGs",
+        "Have a getaway car waiting on the side road",
+        "Disable the convoy's GPS tracker before escape"
+      ],
+      "steps": [
+        "Block the highway with the dump truck",
+        "When the convoy stops, take out the lead escort",
+        "RPG the armored truck's tires to immobilize it",
+        "Eliminate the guards and breach the cargo door",
+        "Transfer the cargo to the getaway car",
+        "Disable the GPS tracker in the cargo",
+        "Escape through the side road before reinforcements arrive"
+      ],
+      "requirements": [
+        "Dump truck",
+        "RPG with 10 rockets",
+        "Getaway car with turbo",
+        "GPS jammer"
+      ],
+      "sourceConfigurationReference": "// Scenario 09 - Highway Convoy Ambush\nconst scenario = {\n  id: \"highway_convoy_09\",\n  location: \"vice_city_highway\",\n  difficulty: \"hard\",\n  players: { min: 3, max: 4 },\n  timer: 480, // 8 minutes\n  convoy: {\n    vehicles: [\"armored_truck\", \"escort_car\", \"escort_car\"],\n    guards: 12\n  },\n  rewards: {\n    cash: 1100000,\n    rp: 11000,\n    unlock: \"convoy_buster_title\"\n  }"
+    },
+    {
+      "id": "js-10",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 10,
+      "title": "Art Gallery Heist",
+      "description": "Steal a priceless painting from a high-security art gallery during a gala.",
+      "objective": "Swap the real painting with a forgery during the gala and escape undetected.",
+      "rewards": "$1,300,000 + 13,000 RP + \"Art Thief\" achievement",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 863,
+      "sourceSyntaxValid": false,
+      "requiredSystems": [
+        "gallery interior",
+        "disguise/inventory",
+        "guard patrol/vision",
+        "power/painting swap",
+        "getaway van"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Acquire a forgery of the target painting",
+        "Get a catering job at the gallery for access",
+        "Disable the laser grid with a power cut",
+        "Have a getaway van parked in the alley"
+      ],
+      "steps": [
+        "Enter the gallery as a catering worker",
+        "Scope out the security guards' patrol routes",
+        "Trigger a power cut in the east wing",
+        "Swap the painting with the forgery in the chaos",
+        "Walk out with the painting hidden in a catering box",
+        "Load the painting into the getaway van",
+        "Drive away before the alarm triggers"
+      ],
+      "requirements": [
+        "Forgery painting",
+        "Catering uniform",
+        "Power cut tool",
+        "Getaway van"
+      ],
+      "sourceConfigurationReference": "// Scenario 10 - Art Gallery Heist\nconst scenario = {\n  id: \"art_gallery_heist_10\",\n  location: \"vice_city_art_gallery\",\n  difficulty: \"medium\",\n  players: { min: 2, max: 3 },\n  timer: 600, // 10 minutes\n  socialStealth: true,\n  target: \"priceless_painting\",\n  disguise: \"catering_worker\",\n  rewards: {\n    cash: 1300000,\n    rp: 13000,\n    unlock: \"art_thief_achievement\"\n  }"
+    },
+    {
+      "id": "js-11",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 11,
+      "title": "Submarine Smuggling Run",
+      "description": "Use a submarine to smuggle contraband past the coast guard blockade.",
+      "objective": "Navigate the submarine past the coast guard and deliver the contraband to the drop point.",
+      "rewards": "$2,000,000 + 20,000 RP + \"Silent Runner\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 913,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "submarine physics",
+        "sonar/stealth",
+        "underwater hazards",
+        "cargo transfer",
+        "speedboat",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Load contraband into the submarine at the secret dock",
+        "Chart the coast guard patrol routes",
+        "Equip the submarine with silent running mode",
+        "Have a speedboat waiting at the drop point"
+      ],
+      "steps": [
+        "Dive to periscope depth and leave the dock",
+        "Navigate through the marked safe channel",
+        "When the coast guard sonar pings, go silent and deep",
+        "Avoid the underwater mines near the naval base",
+        "Surface at the drop point and transfer the cargo",
+        "Scuttle the submarine and escape by speedboat",
+        "Reach the mainland before the coast guard responds"
+      ],
+      "requirements": [
+        "Submarine with silent running",
+        "Coast guard patrol map",
+        "Speedboat at drop point",
+        "Sonar jammer"
+      ],
+      "sourceConfigurationReference": "// Scenario 11 - Submarine Smuggling\nconst scenario = {\n  id: \"submarine_smuggling_11\",\n  location: \"vice_city_coast\",\n  difficulty: \"very_hard\",\n  players: { min: 2, max: 4 },\n  timer: 900, // 15 minutes\n  vehicle: \"submarine\",\n  stealth: true,\n  hazards: [\"coast_guard\", \"underwater_mines\"],\n  rewards: {\n    cash: 2000000,\n    rp: 20000,\n    unlock: \"silent_runner_title\"\n  }"
+    },
+    {
+      "id": "js-12",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 12,
+      "title": "Prison Break",
+      "description": "Break a crew member out of the maximum security prison.",
+      "objective": "Infiltrate the prison, free the crew member, and escape by helicopter.",
+      "rewards": "$1,600,000 + 16,000 RP + \"Prison Breaker\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 963,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "prison interior/doors",
+        "guard disguise",
+        "escort companion",
+        "combat",
+        "helicopter extraction",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Acquire a prison guard uniform and ID",
+        "Hide a helicopter on the roof of a nearby building",
+        "Bring a lockpick and a disguise for the prisoner",
+        "Study the prison schedule for the guard change"
+      ],
+      "steps": [
+        "Enter the prison through the visitor entrance",
+        "Use the guard uniform to access the cell block",
+        "Pick the lock on the cell and free the prisoner",
+        "Disguise the prisoner as a guard",
+        "Fight through the yard to the roof access",
+        "Signal the helicopter for extraction",
+        "Escape by helicopter before the lockdown"
+      ],
+      "requirements": [
+        "Guard uniform and ID",
+        "Lockpick",
+        "Prisoner disguise",
+        "Helicopter on standby"
+      ],
+      "sourceConfigurationReference": "// Scenario 12 - Prison Break\nconst scenario = {\n  id: \"prison_break_12\",\n  location: \"vice_city_prison\",\n  difficulty: \"very_hard\",\n  players: { min: 3, max: 4 },\n  timer: 720, // 12 minutes\n  stealth: true,\n  extraction: \"helicopter\",\n  rewards: {\n    cash: 1600000,\n    rp: 16000,\n    unlock: \"prison_breaker_outfit\"\n  }"
+    },
+    {
+      "id": "js-13",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 13,
+      "title": "Casino Vault Robbery",
+      "description": "Rob the casino vault during a high-roller poker tournament.",
+      "objective": "Rob the casino vault while the tournament distracts security.",
+      "rewards": "$2,200,000 + 22,000 RP + \"Casino King\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1012,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "original casino interior",
+        "validated buy-in",
+        "social stealth",
+        "vault/distraction",
+        "loot/escape",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Buy into the poker tournament for cover",
+        "Acquire the vault override code from a corrupt employee",
+        "Plant a distraction device in the kitchen",
+        "Have a getaway car waiting in the valet area"
+      ],
+      "steps": [
+        "Enter the casino and join the poker tournament",
+        "When the distraction triggers, slip away to the vault",
+        "Use the override code to open the vault",
+        "Load the cash into the duffel bags",
+        "Return to the tournament before anyone notices",
+        "Trigger the fire alarm and escape in the chaos",
+        "Reach the getaway car and drive away"
+      ],
+      "requirements": [
+        "Tournament buy-in ($50,000)",
+        "Vault override code",
+        "Distraction device",
+        "Getaway car"
+      ],
+      "sourceConfigurationReference": "// Scenario 13 - Casino Vault Robbery\nconst scenario = {\n  id: \"casino_vault_13\",\n  location: \"vice_city_casino\",\n  difficulty: \"very_hard\",\n  players: { min: 2, max: 4 },\n  timer: 900, // 15 minutes\n  socialStealth: true,\n  target: \"vault_cash\",\n  distraction: \"kitchen_fire\",\n  rewards: {\n    cash: 2200000,\n    rp: 22000,\n    unlock: \"casino_king_title\"\n  }"
+    },
+    {
+      "id": "js-14",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 14,
+      "title": "Cargo Ship Hijack",
+      "description": "Hijack a cargo ship in the port and steal the military weapons.",
+      "objective": "Board the cargo ship, eliminate the security, and steal the weapons crate.",
+      "rewards": "$1,400,000 + 14,000 RP + \"Ship Hijacker\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1062,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "moving/boardable ship",
+        "climbing",
+        "combat",
+        "cargo crane",
+        "truck handoff",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Approach the ship in a speedboat at night",
+        "Bring climbing gear to board the hull",
+        "Coordinate with a sniper on the dock for cover",
+        "Have a truck waiting at the dock to load the crate"
+      ],
+      "steps": [
+        "Board the ship using the climbing gear",
+        "Take out the deck guards silently",
+        "Fight through the crew quarters to the cargo hold",
+        "Locate the weapons crate and load it onto the crane",
+        "Lower the crate to the waiting truck on the dock",
+        "Escape the ship before the coast guard arrives",
+        "Drive the truck to the safehouse"
+      ],
+      "requirements": [
+        "Speedboat",
+        "Climbing gear",
+        "Silenced weapons",
+        "Truck at dock"
+      ],
+      "sourceConfigurationReference": "// Scenario 14 - Cargo Ship Hijack\nconst scenario = {\n  id: \"cargo_ship_hijack_14\",\n  location: \"vice_city_port\",\n  difficulty: \"hard\",\n  players: { min: 3, max: 4 },\n  timer: 600, // 10 minutes\n  vehicle: \"speedboat\",\n  target: \"weapons_crate\",\n  rewards: {\n    cash: 1400000,\n    rp: 14000,\n    unlock: \"ship_hijacker_outfit\"\n  }"
+    },
+    {
+      "id": "js-15",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 15,
+      "title": "Penthouse Party Heist",
+      "description": "Steal a rare diamond from a penthouse party while the host sleeps.",
+      "objective": "Attend the penthouse party, steal the diamond, and escape via the balcony.",
+      "rewards": "$1,700,000 + 17,000 RP + \"Penthouse Phantom\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1111,
+      "sourceSyntaxValid": false,
+      "requiredSystems": [
+        "penthouse interior/party",
+        "host schedule",
+        "safe/inventory",
+        "balcony/grapple",
+        "getaway"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Get an invite to the party from a social contact",
+        "Learn the host's sleep schedule",
+        "Bring a grappling hook for the balcony escape",
+        "Have a getaway car waiting in the alley below"
+      ],
+      "steps": [
+        "Attend the party and blend in",
+        "Wait for the host to retire to the bedroom",
+        "Slip into the study and crack the safe",
+        "Take the diamond and leave the safe untouched otherwise",
+        "Exit via the balcony and use the grappling hook",
+        "Descend to the alley and reach the getaway car",
+        "Drive away before the theft is discovered"
+      ],
+      "requirements": [
+        "Party invitation",
+        "Grappling hook",
+        "Lockpick set",
+        "Getaway car in alley"
+      ],
+      "sourceConfigurationReference": "// Scenario 15 - Penthouse Party Heist\nconst scenario = {\n  id: \"penthouse_heist_15\",\n  location: \"vice_city_penthouse\",\n  difficulty: \"hard\",\n  players: { min: 1, max: 2 },\n  timer: 600, // 10 minutes\n  socialStealth: true,\n  target: \"rare_diamond\",\n  escape: \"balcony_grapple\",\n  rewards: {\n    cash: 1700000,\n    rp: 17000,\n    unlock: \"penthouse_phantom_title\"\n  }"
+    },
+    {
+      "id": "js-16",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 16,
+      "title": "Train Robbery",
+      "description": "Rob a moving train carrying cash and escape on a motorcycle.",
+      "objective": "Board the moving train, steal the cash from the armored car, and escape.",
+      "rewards": "$1,500,000 + 15,000 RP + \"Train Robber\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1161,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "moving train/boarding",
+        "motorcycle",
+        "grapple",
+        "combat",
+        "helicopter extraction",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Acquire a motorcycle with a turbo boost",
+        "Bring a grappling hook to board the train",
+        "Coordinate with a helicopter for extraction",
+        "Study the train route for the perfect boarding point"
+      ],
+      "steps": [
+        "Ride the motorcycle alongside the train",
+        "Use the grappling hook to board the train",
+        "Fight through the security to the armored car",
+        "Crack the armored car and grab the cash",
+        "Jump from the train to the waiting helicopter",
+        "Escape while the train continues moving",
+        "Land at the safehouse and split the cash"
+      ],
+      "requirements": [
+        "Motorcycle with turbo",
+        "Grappling hook",
+        "Helicopter on standby",
+        "Crowbar"
+      ],
+      "sourceConfigurationReference": "// Scenario 16 - Train Robbery\nconst scenario = {\n  id: \"train_robbery_16\",\n  location: \"vice_city_railway\",\n  difficulty: \"very_hard\",\n  players: { min: 3, max: 4 },\n  timer: 720, // 12 minutes\n  vehicles: [\"motorcycle\", \"helicopter\"],\n  target: \"cash\",\n  rewards: {\n    cash: 1500000,\n    rp: 15000,\n    unlock: \"train_robber_outfit\"\n  }"
+    },
+    {
+      "id": "js-17",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 17,
+      "title": "Oil Rig Sabotage",
+      "description": "Sabotage an offshore oil rig and escape before the explosion.",
+      "objective": "Plant explosives on the oil rig and escape before detonation.",
+      "rewards": "$2,500,000 + 25,000 RP + \"Rig Destroyer\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1210,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "original offshore rig",
+        "helicopter/rappel",
+        "guard AI",
+        "objective charges/effects",
+        "boat extraction",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Approach the rig by helicopter at night",
+        "Bring explosive charges and a remote detonator",
+        "Have a getaway boat waiting at the base of the rig",
+        "Study the rig layout — plant charges at the four corners"
+      ],
+      "steps": [
+        "Approach the rig by helicopter and rappel down",
+        "Plant the four explosive charges undetected",
+        "Fight through the guards on the way to the boat",
+        "Detonate the charges when you reach the boat",
+        "Escape the blast radius at full speed",
+        "Reach the mainland before the coast guard responds"
+      ],
+      "requirements": [
+        "Helicopter",
+        "Explosive charges x4",
+        "Remote detonator",
+        "Getaway boat"
+      ],
+      "sourceConfigurationReference": "// Scenario 17 - Oil Rig Sabotage\nconst scenario = {\n  id: \"oil_rig_sabotage_17\",\n  location: \"offshore_oil_rig\",\n  difficulty: \"very_hard\",\n  players: { min: 3, max: 4 },\n  timer: 600, // 10 minutes\n  stealth: true,\n  explosives: 4,\n  extraction: \"boat\",\n  rewards: {\n    cash: 2500000,\n    rp: 25000,\n    unlock: \"rig_destroyer_title\"\n  }"
+    },
+    {
+      "id": "js-18",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 18,
+      "title": "Celebrity Kidnapping Rescue",
+      "description": "Rescue a kidnapped celebrity from a mansion before time runs out.",
+      "objective": "Infiltrate the mansion, rescue the celebrity, and escape before the kidnappers flee.",
+      "rewards": "$1,900,000 + 19,000 RP + \"Hero\" achievement",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1259,
+      "sourceSyntaxValid": false,
+      "requiredSystems": [
+        "original mansion",
+        "stealth/doors",
+        "escort AI",
+        "combat",
+        "helicopter extraction",
+        "server for co-op"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Acquire the mansion's security codes",
+        "Bring a silenced sniper rifle",
+        "Have a getaway helicopter on standby",
+        "Coordinate with the police to delay the kidnappers"
+      ],
+      "steps": [
+        "Enter the mansion through the basement",
+        "Take out the guards silently",
+        "Locate the celebrity in the upstairs bedroom",
+        "Free the celebrity and give them a disguise",
+        "Fight through the guards to the roof",
+        "Signal the helicopter for extraction",
+        "Escape before the kidnappers' reinforcements arrive"
+      ],
+      "requirements": [
+        "Mansion security codes",
+        "Silenced sniper rifle",
+        "Disguise for celebrity",
+        "Helicopter on standby"
+      ],
+      "sourceConfigurationReference": "// Scenario 18 - Celebrity Rescue\nconst scenario = {\n  id: \"celebrity_rescue_18\",\n  location: \"vice_city_mansion\",\n  difficulty: \"hard\",\n  players: { min: 2, max: 3 },\n  timer: 480, // 8 minutes\n  stealth: true,\n  extraction: \"helicopter\",\n  rewards: {\n    cash: 1900000,\n    rp: 19000,\n    unlock: \"hero_achievement\"\n  }"
+    },
+    {
+      "id": "js-19",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 19,
+      "title": "Street Gang Takeover",
+      "description": "Take over three street gang territories in a single night.",
+      "objective": "Eliminate the rival gangs and claim all three territories before sunrise.",
+      "rewards": "$3,000,000 + 30,000 RP + \"Gang Lord\" title",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1308,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "persistent territories",
+        "gang AI/counterattacks",
+        "combat",
+        "crew transport",
+        "server for four players"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Bring a crew of 4 gang members",
+        "Stock up on ammo and armor",
+        "Use a van for transport between territories",
+        "Plan the attack order — start with the weakest gang"
+      ],
+      "steps": [
+        "Attack the first territory and eliminate the leader",
+        "Defend the territory from counter-attacks",
+        "Move to the second territory and repeat",
+        "Use the van to block escape routes",
+        "Attack the final territory and eliminate the boss",
+        "Claim all three territories before sunrise"
+      ],
+      "requirements": [
+        "Crew of 4 gang members",
+        "Ammo and armor",
+        "Transport van",
+        "RPG for boss fights"
+      ],
+      "sourceConfigurationReference": "// Scenario 19 - Street Gang Takeover\nconst scenario = {\n  id: \"gang_takeover_19\",\n  location: \"vice_city_streets\",\n  difficulty: \"very_hard\",\n  players: { min: 4, max: 4 },\n  timer: 900, // 15 minutes\n  territories: 3,\n  gangs: [\"gang_a\", \"gang_b\", \"gang_c\"],\n  rewards: {\n    cash: 3000000,\n    rp: 30000,\n    unlock: \"gang_lord_title\"\n  }"
+    },
+    {
+      "id": "js-20",
+      "source": "uploaded-pasted-text",
+      "sourceNumber": 20,
+      "title": "Final Score — The Ultimate Heist",
+      "description": "The ultimate heist: rob the Federal Reserve, the casino, and the port in one night.",
+      "objective": "Complete all three heists in one night and escape with over $10M.",
+      "rewards": "$10,500,000 split 4 ways + 50,000 RP + \"Legend of Vice City\" outfit",
+      "implementationStatus": "requires-browser-implementation",
+      "playableInCurrentRelease": false,
+      "sourceLine": 1356,
+      "sourceSyntaxValid": true,
+      "requiredSystems": [
+        "completed linked heist systems",
+        "cross-scene phase persistence",
+        "crew roles",
+        "loot ledger",
+        "flight",
+        "server for four players"
+      ],
+      "plannedBatch": "after-required-systems",
+      "setup": [
+        "Assemble the ultimate crew of 4 specialists",
+        "Acquire all necessary equipment: thermal charges, override codes, getaway vehicles",
+        "Plan the route: Federal Reserve → Casino → Port",
+        "Have a helicopter waiting at the final extraction point"
+      ],
+      "steps": [
+        "Phase 1: Rob the Federal Reserve using the thermal charges",
+        "Escape the Reserve and drive to the casino",
+        "Phase 2: Rob the casino vault during the tournament distraction",
+        "Escape the casino and drive to the port",
+        "Phase 3: Hijack the cargo ship and steal the weapons crate",
+        "Load all the loot into the helicopter",
+        "Escape by helicopter before the military responds",
+        "Split the $10M+ score four ways"
+      ],
+      "requirements": [
+        "Crew of 4 specialists",
+        "Thermal charges, override codes, grappling hooks",
+        "Getaway vehicles for each phase",
+        "Helicopter at final extraction"
+      ],
+      "sourceConfigurationReference": "// Scenario 20 - Final Score Ultimate Heist\nconst scenario = {\n  id: \"final_score_20\",\n  location: \"vice_city\",\n  difficulty: \"legendary\",\n  players: { min: 4, max: 4 },\n  timer: 2400, // 40 minutes\n  phases: [\n    { name: \"federal_reserve\", location: \"federal_reserve\", duration: 600 },\n    { name: \"casino\", location: \"casino\", duration: 600 },\n    { name: \"port\", location: \"port\", duration: 600 },\n    { name: \"extraction\", location: \"helipad\", duration: 600 }\n  ],\n  rewards: {\n    cash: 10500000,\n    rp: 50000,\n    unlock: \"legend_of_vice_city_outfit\"\n  }"
+    }
+  ]
+}

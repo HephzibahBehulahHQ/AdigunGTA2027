@@ -49,3 +49,7 @@ Frankfurt Innenstadt is a bounded sourced studio with its own courier mission, E
 ## Connected progression milestone
 
 The three published region pilots can be connected through guarded fast transfers with one shared player profile and an atomic local world save containing per-city progress. Legacy standalone balances are not summed. Read docs/WORLD_TRAVEL.md. This connects the existing extracts; it adds no geographic coverage and does not complete citywide/state/global streaming, shared multiplayer or the remaining world scope.
+
+## New scenario/video references
+
+The owner supplies further scenarios and ten gameplay-style video references as targets for inhabited environments, responsive characters, interactive interiors and multi-stage missions. Follow [scenarios/REFERENCE_REVIEW.md](scenarios/REFERENCE_REVIEW.md) and its 40-entry inventory. Retain the more-than-50 target without inventing absent source entries or advertising unfinished missions. Adapt external-engine snippets into the current runtime with original branding/assets and EN/DE interactions; require actual gameplay evidence and incremental publication. Visual sampling does not authenticate footage or establish supported features.

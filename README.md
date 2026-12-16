@@ -124,3 +124,7 @@ Choose **Frankfurt** on the main landing or open `frankfurt.html`. Main river di
 ## Connected journey
 
 Pause → **Connected regions** transfers between Hamburg, Berlin and Frankfurt with your cash, owned/selected vehicle, tuning, health and vehicle condition. City mission progress stays in its own slot. Active objectives/pursuit/movement block travel. The first connection uses the player and balance of the region you leave; separate legacy balances are not merged. **World saves** on the landing exports/imports the whole journey. [Consistency, migration and limits](docs/WORLD_TRAVEL.md). This is fast transfer, not seamless streaming or wider map coverage.
+
+## New supplied scenario references
+
+The 40 numbered entries in the latest two uploaded texts are inventoried in [docs/scenarios/SUPPLIED_SCENARIOS.json](docs/scenarios/SUPPLIED_SCENARIOS.json). See [docs/scenarios/REFERENCE_REVIEW.md](docs/scenarios/REFERENCE_REVIEW.md) for code defects, timestamped visual observations from all ten clips, implementation dependencies and release gates. This is a requirements inventory, not 40 newly playable missions.

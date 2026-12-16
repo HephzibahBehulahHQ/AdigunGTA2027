@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Actual Hamburg → Berlin → Frankfurt transfer preserves cash, selected car, tuning, damage, health and completed Berlin mission",
+    "Connected vehicle survives reload; active objective disables transfers; return restores Hamburg chapter progress and shared finances",
+    "Exported connected JSON contains shared vehicle and all three city slots",
+    "Invalid import leaves the journey unchanged; exported world restores all slots with a fresh stale-tab guard"
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-16T17:42:02.198Z",
+  "player": {
+    "cash": 8750,
+    "health": 100,
+    "vehicle": 100,
+    "armor": 31,
+    "car": 2,
+    "owned": [
+      0,
+      2
+    ],
+    "tuning": 2,
+    "language": "de",
+    "voiceLanguage": "de"
+  }
+}
