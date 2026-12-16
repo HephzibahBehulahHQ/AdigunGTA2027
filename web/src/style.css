@@ -13,3 +13,5 @@
 .crew-transcript{display:grid;gap:10px;margin:18px 0}.crew-transcript article{border-left:3px solid var(--crew-color);padding:10px 14px;background:#ffffff04;border-radius:4px}.crew-transcript b{font-size:12px;color:var(--crew-color)}.crew-transcript p{font-size:13px;line-height:1.75;margin:7px 0}.crew-transcript .speaking{background:#ffffff10;outline:1px solid #ffffff30}
 .crew-controls{position:sticky;top:0;z-index:2;background:#0b1220;padding:10px 0}.crew-controls a{color:var(--cyan)}
 .district-travel{margin:24px 0;padding-top:16px;border-top:1px solid var(--line)}.district-option{flex:1;min-width:145px}.district-option button{width:100%}.district-option small{display:block;color:var(--muted);font-size:10px;line-height:1.6;margin:7px 0}
+
+.crew-replay{float:right;padding:5px 8px;font-size:10px;margin-left:12px}.crew-transcript article::after{content:"";display:block;clear:both}
