@@ -1,0 +1,37 @@
+{
+  "engine": "Piper 1.3.0 offline neural synthesis",
+  "character": "Ada, fictional Berlin dispatcher",
+  "performances": "Synthetic recordings, not a human actor or live AI",
+  "clips": [
+    {
+      "file": "berlin-en.mp3",
+      "language": "en",
+      "script": "I am Ada, your Berlin dispatcher. Pick up the exhibition plans on Friedrichstraße, deliver them beside Gendarmenmarkt, then return to Ebertstraße. Park, step out and press E at each handoff. Keep the vehicle intact. You have fifteen minutes. First completion pays twelve hundred.",
+      "durationSeconds": 12.826,
+      "words": 43,
+      "wordsPerMinute": 201.2,
+      "speakerId": 0,
+      "model": "en_US-libritts_r-medium",
+      "modelSha256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195",
+      "sha256": "e9e007e1c1eab44e19612e71bbf37916b4ca0e5b49a04bff740a11c14bc36eff",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "berlin-de.mp3",
+      "language": "de",
+      "script": "Ich bin Ada, deine Disponentin in Berlin. Hole die Ausstellungspläne an der Friedrichstraße ab, liefere sie am Gendarmenmarkt ab und kehre zur Ebertstraße zurück. Parke, steige aus und drücke bei jeder Übergabe E. Halte das Fahrzeug intakt. Du hast fünfzehn Minuten. Der erste Abschluss bringt zwölfhundert.",
+      "durationSeconds": 17.842,
+      "words": 46,
+      "wordsPerMinute": 154.7,
+      "speakerId": 0,
+      "model": "de_DE-mls-medium",
+      "modelSha256": "69cd1d2aa5a35839a518966fcc4924b5f93e5f8c948ed0752b1a616ad53f65bf",
+      "sha256": "eeba5911943cd650b44c6efedb67e843c7efe4a350e07faeb023c70fbf9eb2e0",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/mls/medium",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

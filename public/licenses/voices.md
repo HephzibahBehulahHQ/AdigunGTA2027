@@ -7,3 +7,7 @@ Generated with Piper 1.9.2 and ONNX Runtime. The generation tool is not included
 The voice models and generation dependencies are not downloaded by players. Only generated MP3s and their provenance manifest ship. Regenerate with `scripts/generate-neural-voices.py --models /path/to/models` using a local environment containing piper-tts==1.9.2 and ffmpeg. Model cards are preserved in the manifest. Earlier eSpeak-generated performances were replaced in this release.
 
 Pacing modification: conversational-pace outliers are adjusted using pitch-preserving FFmpeg atempo, with per-character targets. Script-word rates, output duration, adjustment factor and resulting audio SHA-256 are retained in the voice manifest. These adjustments do not turn synthetic speech into actor performances.
+
+## Berlin dispatcher Ada
+
+Two additional original EN/DE briefings use the same CC BY 4.0 LibriTTS-R and MLS medium models above, generated offline with Piper 1.3.0, speaker ID 0. See [Berlin script, model/output hashes and source URLs](../voices/berlin-credits.json). These are synthetic recordings, not a human actor or live AI service. Reproduce with scripts/generate-berlin-voices.py and the documented model files; no service key is needed.

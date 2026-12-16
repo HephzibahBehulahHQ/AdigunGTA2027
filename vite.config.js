@@ -8,6 +8,6 @@ export default defineConfig({
   build: {
     outDir: '../dist',
     emptyOutDir: true,
-    rollupOptions: {output: {manualChunks: {three: ['three']}}}
+    rollupOptions: {input: {main:'web/index.html',berlin:'web/berlin.html'},output: {manualChunks: {three: ['three']}}}
   }
 });

@@ -1,0 +1,11 @@
+{
+  "id": "berlin",
+  "name": "Berlin Mitte",
+  "origin": [13.387, 52.5155],
+  "bounds": [13.369, 52.508, 13.405, 52.523],
+  "hubs": [
+    {"id":"gate","name":"Brandenburger Tor / Ebertstraße","lon":13.3773,"lat":52.5162,"streets":["Ebertstraße"]},
+    {"id":"friedrich","name":"Friedrichstraße","lon":13.3881,"lat":52.5168,"streets":["Friedrichstraße"]},
+    {"id":"market","name":"Gendarmenmarkt / Französische Straße","lon":13.3923,"lat":52.5145,"streets":["Französische Straße"]}
+  ]
+}
