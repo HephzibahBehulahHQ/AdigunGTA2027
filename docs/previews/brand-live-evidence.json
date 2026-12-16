@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "name": "desktop",
+      "src": "/brand/hephzibah-behulah-banner.jpg",
+      "width": 280,
+      "height": 100.625,
+      "ratio": 2.782608695652174,
+      "withinViewport": true,
+      "selectorClear": true,
+      "fit": "contain"
+    },
+    {
+      "name": "phone",
+      "src": "/brand/hephzibah-behulah-banner.jpg",
+      "width": 180,
+      "height": 64.6875,
+      "ratio": 2.782608695652174,
+      "withinViewport": true,
+      "selectorClear": true,
+      "fit": "contain"
+    },
+    {
+      "name": "landscape",
+      "src": "/brand/hephzibah-behulah-banner.jpg",
+      "width": 110,
+      "height": 39.53125,
+      "ratio": 2.782608695652174,
+      "withinViewport": true,
+      "selectorClear": true,
+      "fit": "contain"
+    },
+    {
+      "name": "studio-phone",
+      "src": "/brand/hephzibah-behulah-banner.jpg",
+      "width": 90,
+      "height": 32.34375,
+      "ratio": 2.782608695652174,
+      "withinViewport": true,
+      "selectorClear": true,
+      "fit": "contain"
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-16T22:00:00.280Z"
+}
