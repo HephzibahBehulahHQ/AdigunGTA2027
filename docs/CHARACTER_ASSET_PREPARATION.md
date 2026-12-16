@@ -1,6 +1,6 @@
-# Character asset preparation — not yet a runtime replacement
+# Historical character asset preparation
 
-A free licensed base has been checked for the next character increment:
+This historical note records source inspection before implementation. The mapped-city replacement is documented in [RIGGED_CHARACTERS.md](RIGGED_CHARACTERS.md); PROJECT_STATUS.md records publication. A free licensed base was checked:
 
 - Creator: Quaternius.
 - Product: Universal Base Characters, **Standard FREE** edition.

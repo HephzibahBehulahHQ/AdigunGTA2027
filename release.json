@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "55b226e50d8a3ef17d84",
-  "sourceCommit": "2beb00ac626b83effe21d0b031f3592aff1138cd",
+  "publicAssetRevision": "fd3e77e3f63b9809aebf",
+  "sourceCommit": "6bed63d3324b5a1fb027ec0696d7e9385a8046ee",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -51,6 +51,14 @@
     "berlin",
     "frankfurt"
   ],
+  "characterModels": {
+    "baseModels": 2,
+    "files": 4,
+    "uniqueMotionClips": 5,
+    "detailedPedestrianLimit": 8,
+    "playerName": "Isaac",
+    "source": "CC0 Quaternius standard bases with original street clothing"
+  },
   "worldSaveVersion": 1,
   "vehicleEnergy": {
     "perVehicle": true,

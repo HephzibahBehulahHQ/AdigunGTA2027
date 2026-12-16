@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "file": "adigun-man.glb",
+      "bytes": 1678692,
+      "sha256": "0a35b1dfec6c4aa662caa4bb3d4f2d7f288acdb0da8fae9a74beb542c8c5790b",
+      "triangles": 15256,
+      "joints": 65,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "tracks": 66
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333,
+          "tracks": 66
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Idle_Talking_Loop",
+          "duration": 2.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Interact",
+          "duration": 2.0,
+          "tracks": 66
+        }
+      ]
+    },
+    {
+      "file": "behulah-woman.glb",
+      "bytes": 1902532,
+      "sha256": "5a160d85a4e93666eeb827676e4bf5b8712f1f86511120354f9a7e78fcfdcff6",
+      "triangles": 18086,
+      "joints": 65,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "tracks": 66
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333,
+          "tracks": 66
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Idle_Talking_Loop",
+          "duration": 2.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Interact",
+          "duration": 2.0,
+          "tracks": 66
+        }
+      ]
+    },
+    {
+      "file": "adigun-man-mobile.glb",
+      "bytes": 874112,
+      "sha256": "97024a94a9a6a3c7d73d65d463d4924561a812ab86cae9b09ee8892b87b8e641",
+      "triangles": 4876,
+      "joints": 65,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "tracks": 66
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333,
+          "tracks": 66
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Idle_Talking_Loop",
+          "duration": 2.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Interact",
+          "duration": 2.0,
+          "tracks": 66
+        }
+      ]
+    },
+    {
+      "file": "behulah-woman-mobile.glb",
+      "bytes": 954236,
+      "sha256": "07aa20765a558eaea081c759b1501bbd5161587f9f0964be9e9fb19fdd55389a",
+      "triangles": 5782,
+      "joints": 65,
+      "clips": [
+        {
+          "name": "Idle_Loop",
+          "duration": 2.5,
+          "tracks": 66
+        },
+        {
+          "name": "Walk_Loop",
+          "duration": 1.3333,
+          "tracks": 66
+        },
+        {
+          "name": "Jog_Fwd_Loop",
+          "duration": 0.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Idle_Talking_Loop",
+          "duration": 2.9333,
+          "tracks": 66
+        },
+        {
+          "name": "Interact",
+          "duration": 2.0,
+          "tracks": 66
+        }
+      ]
+    }
+  ],
+  "source": {
+    "creator": "Quaternius",
+    "characterPack": "Universal Base Characters Standard FREE",
+    "characterArchiveSHA256": "fdbf1804c90dfc1ea03e992bff7da2dfd1a79318e13270a660180f9308455f40",
+    "animationPack": "Universal Animation Library Standard FREE",
+    "animationArchiveSHA256": "cc73fc4e495b82958207316596317a3f40b9fa38065bde1027937452da537724",
+    "license": "CC0-1.0"
+  },
+  "changes": [
+    "Original Adigun shirt, Behulah trousers and Oluwole shoes derived from skinned surfaces",
+    "Hidden skin removed, texture sizes reduced, source image URI errors corrected",
+    "Five licensed animation clips retargeted to each rig; world translation remains game-controlled"
+  ],
+  "likeness": "Licensed stock bases, not a reconstruction of the owner",
+  "voice": "No new voice recordings in this model release"
+}
