@@ -12,7 +12,16 @@ Play Lübeck: https://adigungta2027.hephzibahbehulah.com/lubeck.html
 
 **Try the new conversation:** Enter Hamburg → Escape → Harbor crew mission → Play conversation. Select English or Deutsch. Choose the careful or express job to start. Follow the gold route, park, exit with F and hand over with E. Tab opens the existing five-objective chapter. Escape also opens the landmark journal.
 
-## Latest increment: Lübeck Altstadt / Schleswig-Holstein
+## Current increment: standalone Scenario Library
+
+The new library at `scenarios.html` contains one original independent game: **The Behulah cargo job**, a parked-depot armored-truck theft/escape variant of source Lua 07. Cargo opening/collection, physical getaway, pursuing guards, stash eligibility, actual capture, timeout/wreck/cancel, replay/records and validated separate local saves are implemented. Written controls and briefing support all four languages. The city journey is not a prerequisite and its save bytes are untouched. This does not claim the source's moving truck, thermal particles, police wanted-system or cash loot, nor a finished 40/50+ collection. See `docs/ARMORED_HEIST.md`; publication evidence will be appended after live verification.
+
+## Published since the Lübeck receipt
+
+- Approved stock-character Pidgin introduction: PR #18, merge `b1ac3b7`, CI `49909967189` and Pages `49911552369` successful. 67 pure tests and ten browser suites passed. Five actual public character checks and 93 files plus the release marker verified; receipts `docs/previews/isaac-pidgin-live-*`. Gameplay audio now totals 59 clips, including one Pidgin introduction, while full conversations remain EN/DE.
+- Official owner-supplied banner: PR #19, merge `69f36ea`, CI `49915154880` and Pages `49915190992` successful. The unchanged 1280×460 artwork is identified by its hash in `public/brand/source.json`. Four live desktop/mobile/landscape/studio logo checks passed; receipts `docs/previews/brand-live-*`. Reference repositories remained unchanged.
+
+## Previous increment: Lübeck Altstadt / Schleswig-Holstein
 
 The fourth bounded pilot is live at `lubeck.html`, linked from the branded landing and connected-region menus. The source extract contains 2,553 road segments, 2,379 graph nodes, 5,765 building footprints, 17 water polygons, 27 parks, 1,989 street features, 3,657 walkway segments and 89 traffic controls. These are source counts, not a claim that every feature is rendered/interactive. Holstentor/Wahmstraße/Untertrave hubs are connected road-access points about 38.0m/14.2m/105.2m from requested landmark references. Buildings are approximate; this is not all Lübeck or Schleswig-Holstein.
 
@@ -108,7 +117,7 @@ The existing bounded Hamburg extract now maintains its population around the pla
 
 | [Lübeck + four-language journey, PR #17](https://github.com/HephzibahBehulahHQ/AdigunGTA2027/pull/17) | `743ed14` | [65 tests + ten browser suites](https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49898618904) | [Success](https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49901187955) |
 
-Final tested candidate: `9a27ddb9c570ebddd058a1f5465e97ba0076e39b`. Compiled runtime source: `d036118a03146ea460bff62467e934351cd9b42d`. Public data revision: `1818ad91e5addd0d1ea3`. Each latest merged tree was checked against its exact tested candidate and has no runtime differences. Existing free main/root Pages hosting and custom domain were retained. No paid service, billing setting or reference-repository change was introduced.
+Historical Lübeck tested candidate: `9a27ddb9c570ebddd058a1f5465e97ba0076e39b`. Compiled runtime source: `d036118a03146ea460bff62467e934351cd9b42d`. Public data revision: `1818ad91e5addd0d1ea3`. Each latest merged tree was checked against its exact tested candidate and has no runtime differences. Existing free main/root Pages hosting and custom domain were retained. No paid service, billing setting or reference-repository change was introduced.
 
 ## Measured acceptance
 

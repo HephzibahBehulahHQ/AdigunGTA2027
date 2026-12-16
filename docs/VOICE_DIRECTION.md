@@ -23,3 +23,8 @@ Use the conversational structure for original dialogue:
 - Clear audio with stable listening level, no clipping, excessive noise, harshness, missing words or extreme pace. Signal metrics help locate defects; they do not prove intelligibility, accent or native fluency.
 
 For each candidate, retain the exact original script, model/voice origin and licence, generation settings, hashes and separate word/quality review results. English-trained synthesis reading newly authored Pidgin text must be described truthfully; it is not proof of a native Nigerian accent. Never relabel an existing English/German recording as a Pidgin/Yorùbá performance. Keep rejected clips out of gameplay and require a new listening check for an improved candidate.
+
+
+## Integrated approved introduction
+
+PR #18 merged as `b1ac3b73c95c2705ebe33186b56ecfa6d28316b7`; CI `49909967189` and Pages `49911552369` succeeded. The approved stock-character introduction is playable from Hamburg/training's pause menu, with actual Pidgin audio and four-language subtitle controls. Its SHA-256 remains `f11a0287e619ff9be41a41c39afdbdab015a43083869392b910e3b0763ad4e64`. There are now 59 gameplay clips: 58 existing EN/DE clips plus this introduction. The Hamburg comparison sample remains unapproved; this does not approve or deliver a full Pidgin/Yorùbá voice pack. Five public character/browser checks and byte equality of 93 game files plus the release marker are recorded in `docs/previews/isaac-pidgin-live-*`. No owner recording was cloned or published.

@@ -129,7 +129,7 @@
       "sourceNumber": 7,
       "title": "Armored Bank Truck Heist with Thermal Drill",
       "description": "Allows players to thermal-weld the rear doors of a `STOCKADE` armored truck, triggering a particle effect, wanted level, and lootable cash props.",
-      "implementationStatus": "requires-browser-implementation",
+      "implementationStatus": "parked-depot-variant-source-requirements-partial",
       "playableInCurrentRelease": false,
       "sourceLine": 336,
       "requiredSystems": [
@@ -139,7 +139,18 @@
         "wanted response",
         "one-time reward"
       ],
-      "plannedBatch": "after-required-systems"
+      "plannedBatch": "after-required-systems",
+      "browserAdaptation": {
+        "entry": "scenarios.html",
+        "variant": "original parked-depot theft/escape",
+        "documentation": "docs/ARMORED_HEIST.md",
+        "remainingSourceRequirements": [
+          "moving armored truck",
+          "thermal particles",
+          "police wanted level",
+          "cash loot reward"
+        ]
+      }
     },
     {
       "id": "lua-08",

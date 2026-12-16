@@ -1,9 +1,19 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "a77b4e5109d5ee32a5bf",
-  "sourceCommit": "ac0e5821f25e24981d1d4cdc2eb9a2c3b6e4f06d",
+  "sourceCommit": "2b1ad8498bf1639e6b057c089def03441bf07d42",
   "entry": "index.html",
   "studio": "Enter Hamburg",
+  "standaloneScenarios": [
+    {
+      "id": "armored-heist",
+      "source": "lua-07",
+      "entry": "scenarios.html",
+      "setting": "original fictional port depot",
+      "save": "isolated local namespace",
+      "voice": "written briefing"
+    }
+  ],
   "chapter": "Earn Your Place",
   "storyObjectives": 5,
   "sideMissions": [
