@@ -5,7 +5,9 @@
     "buildings": 3458,
     "water": 43,
     "parks": 60,
-    "features": 11592
+    "features": 11592,
+    "walkways": 13504,
+    "trafficControls": 439
   },
   "hubs": {
     "hafencity": {
