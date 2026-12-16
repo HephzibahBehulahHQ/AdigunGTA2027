@@ -182,8 +182,8 @@
       "sourceNumber": 10,
       "title": "Dynamic Vehicle Fuel & Electric Charging Station",
       "description": "Depletes vehicle fuel/battery proportional to RPM and speed, shuts off the engine at zero, and allows refueling/recharging at designated pumps.",
-      "implementationStatus": "requires-browser-implementation",
-      "playableInCurrentRelease": false,
+      "implementationStatus": "browser-adaptation-published",
+      "playableInCurrentRelease": true,
       "sourceLine": 516,
       "requiredSystems": [
         "per-owned-vehicle energy state",
@@ -192,7 +192,14 @@
         "priced fuel/charging",
         "stranded recovery"
       ],
-      "plannedBatch": "first-dependency-batch"
+      "plannedBatch": "delivered-browser-adaptation",
+      "implementationDocument": "../VEHICLE_ENERGY.md",
+      "firstPublishedPR": 15,
+      "adaptationLimits": [
+        "Original percentage/distance game balance rather than engine RPM natives",
+        "Instant priced game top-ups rather than a held pump animation or real charge-time simulation",
+        "Local single-player economy; not a server wallet"
+      ]
     },
     {
       "id": "lua-11",

@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-16T18:25:38.557Z",
+  "records": [
+    {
+      "width": 844,
+      "height": 390,
+      "hudCoverage": 0.13908352890691458,
+      "energyVisible": true
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "hudCoverage": 0.1318719482421875,
+      "energyVisible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "hudCoverage": 0.12883053644124437,
+      "energyVisible": true
+    }
+  ]
+}

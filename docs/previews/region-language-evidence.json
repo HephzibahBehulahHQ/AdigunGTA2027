@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-16T18:42:10.016Z",
+  "records": [
+    {
+      "region": "berlin",
+      "language": "yo",
+      "hudCoverage": 0.1342644914327379,
+      "overflow": false
+    },
+    {
+      "region": "berlin",
+      "language": "pcm",
+      "hudCoverage": 0.13378751974723538,
+      "overflow": false
+    },
+    {
+      "region": "frankfurt",
+      "language": "yo",
+      "hudCoverage": 0.1342644914327379,
+      "overflow": false
+    },
+    {
+      "region": "frankfurt",
+      "language": "pcm",
+      "hudCoverage": 0.14276035970348766,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "Yorùbá/Pidgin regional briefings retain independent English spoken selection",
+    "All four regional phone layouts remain below 15 percent HUD coverage with no overflow",
+    "Saved Pidgin text and English spoken selection survive both city reloads"
+  ]
+}

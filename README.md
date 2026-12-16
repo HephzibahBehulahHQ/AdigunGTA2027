@@ -128,3 +128,9 @@ Pause → **Connected regions** transfers between Hamburg, Berlin and Frankfurt 
 ## New supplied scenario references
 
 The 40 numbered entries in the latest two uploaded texts are inventoried in [docs/scenarios/SUPPLIED_SCENARIOS.json](docs/scenarios/SUPPLIED_SCENARIOS.json). See [docs/scenarios/REFERENCE_REVIEW.md](docs/scenarios/REFERENCE_REVIEW.md) for code defects, timestamped visual observations from all ten clips, implementation dependencies and release gates. This is a requirements inventory, not 40 newly playable missions.
+
+## Adigun Energy and four-language text
+
+Escape → **Adigun Energy**: physical paid fuel/EV top-ups at the original city-entrance marker, independent per-car levels, empty-engine behavior, reserve recovery and persistent connected saves. The service panel and Berlin/Frankfurt briefings/actions support English, German, Yorùbá and Nigerian Pidgin; available recordings remain accurately labelled EN/DE. [Energy rules and checks](docs/VEHICLE_ENERGY.md).
+
+[Isaac’s owner-provided story foundation](docs/story/ISAAC_JOURNEY.md) and its four-language outline/narration are saved for the personal-story increment. They do not claim new playable geography. One of the 40 supplied scenario systems now has a published browser adaptation; the other 39 remain pending.

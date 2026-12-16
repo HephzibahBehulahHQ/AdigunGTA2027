@@ -1,0 +1,14 @@
+{
+  "checks": [
+    "Actual keyboard driving depletes fuel; recovery gives a 20% reserve; physical service buys 25 points for $75; cash and tank survive reload",
+    "Driving away disables remote refills without charging money or changing energy",
+    "Yorùbá and Nigerian Pidgin service text, prices and actions render on touch layout; text changes preserve the independently selected spoken language",
+    "Berlin offers all four text languages with authored Yorùbá/Pidgin briefings and separate English/German spoken selection",
+    "German touch EV charging costs $50; the other car stays at 11%; both levels and payment survive Berlin/Frankfurt travel and reload without refilling"
+  ],
+  "errors": [],
+  "scenario": "Controlled valid existing local saves exercise depletion, physical service eligibility, fuel/EV payment and connected persistence; no game code/state is replaced after initialization.",
+  "checkedAt": "2026-12-16T18:54:57.714Z",
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "transport": "Actual public HTTPS responses via curl with normal CA validation; no fixture game responses."
+}
