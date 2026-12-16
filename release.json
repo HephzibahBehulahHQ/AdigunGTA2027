@@ -1,6 +1,6 @@
 {
   "product": "AdigunGTA2027",
-  "sourceCommit": "f0f106b11c2c5d1e65d2398a0d10aa08df505a1f",
+  "sourceCommit": "8e58d770e249a9fdc3bf7eb54ae29f3f5941da8a",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -11,6 +11,12 @@
   "voiceClips": 54,
   "walkingPeople": 48,
   "civilianTraffic": 36,
+  "hamburgDistrictTravel": [
+    "hafencity",
+    "jungfernstieg",
+    "berliner-tor"
+  ],
+  "populationFollowsPlayer": true,
   "regions": [
     "hamburg",
     "legacy"
