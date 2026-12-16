@@ -100,3 +100,7 @@ This original game uses its own training city, characters, car names, modeled su
 Official unmodified HB SVG from the supplied corporate repository; corporate navy `#0B1220`, royal blue `#2563EB`, gold `#D4AF37`, ivory `#F8FAFC`, with division cyan/violet accents. [Reference revisions and rights](docs/REFERENCES.md). All code and game work stay in this repository; reference repositories are unchanged.
 
 Current acceptance and verification are recorded in [PROJECT_STATUS.md](PROJECT_STATUS.md). Preview captures show the actual browser build; they are not generated concept art. Full AAA realism, combat, expanded scenarios, multiplayer, Unity native builds and console certification are not delivered by this milestone.
+
+## Public-data updates
+
+Map, voice and reference-photo requests use a build-time content revision so a newly loaded app requests its current data rather than an earlier cached file under the same name. Already-running sessions are not hot-replaced. [Revision policy](docs/ASSET_REVISIONS.md) · [Actual public request audit](docs/previews/public-asset-live-evidence.json).

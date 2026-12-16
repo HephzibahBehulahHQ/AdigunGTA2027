@@ -1,0 +1,31 @@
+{
+  "requests": [
+    {
+      "path": "/maps/hamburg.json",
+      "revision": "95fe4b5c9e71e139d4fc"
+    },
+    {
+      "path": "/voices/harbor-express-player-en.mp3",
+      "revision": "95fe4b5c9e71e139d4fc"
+    },
+    {
+      "path": "/voices/harbor-express-player-de.mp3",
+      "revision": "95fe4b5c9e71e139d4fc"
+    },
+    {
+      "path": "/photos/museum.jpg",
+      "revision": "95fe4b5c9e71e139d4fc"
+    },
+    {
+      "path": "/photos/spiegel.jpg",
+      "revision": "95fe4b5c9e71e139d4fc"
+    },
+    {
+      "path": "/photos/lohsepark.jpg",
+      "revision": "95fe4b5c9e71e139d4fc"
+    }
+  ],
+  "errors": [],
+  "revision": "95fe4b5c9e71e139d4fc",
+  "checkedAt": "2026-12-16T07:13:19.598Z"
+}
