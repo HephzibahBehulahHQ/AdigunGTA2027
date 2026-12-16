@@ -155,3 +155,7 @@ The sourced extract contains 2,553 road segments and 5,765 building footprints. 
 The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is one independent game, not a finished 40/50+ collection or the source's moving-truck implementation.
 
 The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 59 gameplay voice clips including this introduction.
+
+## Floating console landing
+
+The main landing uses an original floating, animated menu over the live city: **Play / select city**, Scenario Library, Training, World saves and Settings, plus Continue when a valid save exists. Keyboard/touch navigation and browser-standard gamepad controls select options. Original synthesized menu sounds unlock after interaction and can be muted; reduced-motion mode disables menu animation. [Behavior and validation](docs/CONSOLE_LANDING.md). This changes navigation, not geographical coverage or the scenario count.

@@ -2,6 +2,8 @@ import {ISAAC_INTRO_TEXT} from './isaac-intro.js';
 import {WORLD_TEXT_ROWS} from './world-text.js';
 export const LANGUAGES={en:'English',de:'Deutsch',yo:'Yorùbá',pcm:'Nigerian Pidgin'};
 const rows=[
+ ['YOUR NEXT MOVE','DEIN NÄCHSTER SCHRITT','ÌGBÉSẸ̀ RẸ TÓ KÀN','YOUR NEXT MOVE'],['Play / select city','Spielen / Stadt wählen','Ṣeré / yan ìlú','Play / choose city'],['Settings','Einstellungen','Ètò','Settings'],['Back','Zurück','Padà','Go back'],['↑ ↓ Select · Enter Confirm · Esc Back','↑ ↓ Wählen · Enter Bestätigen · Esc Zurück','↑ ↓ Yàn · Enter Jẹ́rìí · Esc Padà','↑ ↓ Choose · Enter Confirm · Esc Go back'],
+
  ['Scenario Library','Szenarienbibliothek','Àkójọpọ̀ eré','Scenario Library'],
  ...WORLD_TEXT_ROWS,...ISAAC_INTRO_TEXT,
  ['Pause conversation','Gespräch pausieren','Dá ìjíròrò dúró díẹ̀','Pause conversation'],['Resume conversation','Gespräch fortsetzen','Tẹ̀síwájú ìjíròrò','Continue conversation'],['Replay line','Zeile wiederholen','Gbọ́ gbólóhùn lẹ́ẹ̀kan sí i','Play line again'],
