@@ -1,0 +1,77 @@
+{
+  "engine": "eSpeak NG 1.51",
+  "performances": "Offline synthesized voices, not human actors",
+  "scriptOwner": "Original AdigunGTA2027 dialogue",
+  "clips": [
+    {
+      "id": "chapter-0-en",
+      "lang": "en",
+      "text": "Welcome to HafenCity. I am Nia, your dispatcher. Deliver this consignment to Jungfernstieg. Follow the actual street route and bring the car back in one piece.",
+      "speaker": "Nia",
+      "file": "chapter-0-en.mp3"
+    },
+    {
+      "id": "chapter-0-de",
+      "lang": "de",
+      "text": "Willkommen in der HafenCity. Ich bin Nia, deine Disponentin. Bring diese Lieferung zum Jungfernstieg. Folge der Stra\u00dfenroute und halte den Wagen heil.",
+      "speaker": "Nia",
+      "file": "chapter-0-de.mp3"
+    },
+    {
+      "id": "chapter-1-en",
+      "lang": "en",
+      "text": "Emil here. Bring your car to the HafenCity workshop. Pay for a repair and fit your first engine upgrade. A quick car is no use if it cannot finish the job.",
+      "speaker": "Emil",
+      "file": "chapter-1-en.mp3"
+    },
+    {
+      "id": "chapter-1-de",
+      "lang": "de",
+      "text": "Hier ist Emil. Komm mit deinem Wagen zur Werkstatt in der HafenCity. Bezahle die Reparatur und baue das erste Motor-Upgrade ein. Schnell allein reicht nicht.",
+      "speaker": "Emil",
+      "file": "chapter-1-de.mp3"
+    },
+    {
+      "id": "chapter-2-en",
+      "lang": "en",
+      "text": "I am Kade. You have a tuned car; now prove you can drive it. Race from Jungfernstieg to Berliner Tor. Three rivals. One finish. First place earns the next contract.",
+      "speaker": "Kade",
+      "file": "chapter-2-en.mp3"
+    },
+    {
+      "id": "chapter-2-de",
+      "lang": "de",
+      "text": "Ich bin Kade. Dein Wagen ist getunt. Jetzt zeig, dass du fahren kannst. Vom Jungfernstieg zum Berliner Tor. Drei Gegner, ein Ziel. Nur der Sieg z\u00e4hlt.",
+      "speaker": "Kade",
+      "file": "chapter-2-de.mp3"
+    },
+    {
+      "id": "chapter-3-en",
+      "lang": "en",
+      "text": "Your last delivery starts at Berliner Tor. Get the consignment back to HafenCity. A patrol is looking for this vehicle. Finish the route, lose the pursuit, and I will pay enough for your first safehouse.",
+      "speaker": "Nia",
+      "file": "chapter-3-en.mp3"
+    },
+    {
+      "id": "chapter-3-de",
+      "lang": "de",
+      "text": "Die letzte Lieferung beginnt am Berliner Tor. Bring die Fracht zur\u00fcck in die HafenCity. Eine Streife sucht den Wagen. Schaffe die Route und sch\u00fcttle die Verfolger ab. Danach reicht dein Geld f\u00fcrs erste Zuhause.",
+      "speaker": "Nia",
+      "file": "chapter-3-de.mp3"
+    },
+    {
+      "id": "chapter-4-en",
+      "lang": "en",
+      "text": "I am Mara. You have earned your place in HafenCity. Reach the property office and buy your first safehouse for ten thousand. Your chapter will be complete, and City Operator contracts will open.",
+      "speaker": "Mara",
+      "file": "chapter-4-en.mp3"
+    },
+    {
+      "id": "chapter-4-de",
+      "lang": "de",
+      "text": "Ich bin Mara. Du hast dir deinen Platz in der HafenCity verdient. Komm zum Immobilienb\u00fcro und kaufe dein erstes Zuhause f\u00fcr zehntausend. Dann ist das Kapitel geschafft und die City-Operator-Auftr\u00e4ge werden freigeschaltet.",
+      "speaker": "Mara",
+      "file": "chapter-4-de.mp3"
+    }
+  ]
+}
