@@ -17,3 +17,9 @@
 .crew-replay{float:right;padding:5px 8px;font-size:10px;margin-left:12px}.crew-transcript article::after{content:"";display:block;clear:both}
 
 .speed small em{font-style:normal;letter-spacing:1px;margin-left:6px;color:#d4af37}@media(pointer:coarse){.speed small{letter-spacing:1px}.speed #condition{display:none}}
+
+/* Official owner-supplied banner: show the complete unchanged artwork. */
+header img.brand-mark{height:auto;aspect-ratio:1280/460;object-fit:contain;object-position:center}
+#welcome header img.brand-mark{width:clamp(180px,24vw,280px);max-width:50vw;height:auto}
+.region-head img.brand-mark{height:auto}
+@media(max-height:550px){#welcome header img.brand-mark{width:110px;height:auto}}
