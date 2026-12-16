@@ -159,3 +159,8 @@ The approved stock-character Pidgin introduction is also integrated in Hamburg/t
 ## Floating console landing
 
 The main landing uses an original floating, animated menu over the live city: **Play / select city**, Scenario Library, Training, World saves and Settings, plus Continue when a valid save exists. Keyboard/touch navigation and browser-standard gamepad controls select options. Original synthesized menu sounds unlock after interaction and can be muted; reduced-motion mode disables menu animation. [Behavior and validation](docs/CONSOLE_LANDING.md). This changes navigation, not geographical coverage or the scenario count.
+
+
+## Adigun neon circuit
+
+The Scenario Library also provides an independent five-lap night race at `race.html`, with seven moving rivals, ordered gates, placement, three nitro charges, simplified drift steering, a lap-three physical roadblock, win/loss/replay and separate local race records. Four text languages and keyboard/touch controls are included. Its fictional course does not claim real city geography or completion of all supplied JS 03/Lua 08 features. [Rules and limits](docs/NEON_CIRCUIT.md).

@@ -1,10 +1,20 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "a77b4e5109d5ee32a5bf",
-  "sourceCommit": "154539a506a3e3c1898bf37c18e069ab84c9ac43",
+  "sourceCommit": "cf4291908b741c7b223c3d7e290491e51f03b5b8",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "neon-circuit",
+      "source": "js-03",
+      "entry": "race.html",
+      "laps": 5,
+      "rivals": 7,
+      "setting": "original fictional closed circuit",
+      "save": "isolated local namespace",
+      "voice": "written briefing"
+    },
     {
       "id": "armored-heist",
       "source": "lua-07",
