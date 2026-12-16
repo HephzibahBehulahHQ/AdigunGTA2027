@@ -11,7 +11,7 @@ export function newRace(language='en',record={wins:0,best:0}){return {version:1,
 export function startRace(s){if(s.phase==='ready')s.phase='countdown';}
 export function racePlace(s){const a=TRACK[(s.checkpoint+3)%4],b=TRACK[s.checkpoint],along=((s.x-a.x)*(b.x-a.x)+(s.z-a.z)*(b.z-a.z))/60,progress=s.passed*60+clamp(along,0,59.99);return 1+s.rivals.filter(r=>r.progress>progress).length;}
 function end(s,won,reason){s.phase=won?'won':'lost';s.reason=reason;s.speed=0;if(won){s.record.wins++;if(!s.record.best||s.elapsed<s.record.best)s.record.best=s.elapsed;}}
-export function tickRace(s,keys,delta){const dt=clamp(delta,0,.025);if(s.phase==='countdown'){s.countdown=Math.max(0,s.countdown-dt);if(s.countdown===0)s.phase='racing';return;}if(s.phase!=='racing')return;
+export function tickRace(s,keys,delta){const dt=clamp(delta,0,.025);if(dt<=0)return;if(s.phase==='countdown'){s.countdown=Math.max(0,s.countdown-dt);if(s.countdown===0)s.phase='racing';return;}if(s.phase!=='racing')return;
  s.elapsed+=dt;s.time=Math.max(0,s.time-dt);if(s.time===0){end(s,false,'timeout');return;}
  if(keys.boost&&!s.boostLatch&&s.nitro>0&&s.speed>2){s.nitro--;s.boost=1.5;}s.boostLatch=!!keys.boost;s.boost=Math.max(0,s.boost-dt);
  const throttle=(keys.up?1:0)-(keys.down?1:0),steer=(keys.left?1:0)-(keys.right?1:0),sliding=keys.drift&&Math.abs(s.speed)>5;
@@ -19,7 +19,7 @@ export function tickRace(s,keys,delta){const dt=clamp(delta,0,.025);if(s.phase==
  const nx=s.x-Math.sin(s.angle)*s.speed*dt,nz=s.z-Math.cos(s.angle)*s.speed*dt;
  const wall=!onRoad(nx,nz),block=s.lap>=2&&Math.abs(nx-ROADBLOCK.x)<ROADBLOCK.w/2+1&&Math.abs(nz-ROADBLOCK.z)<ROADBLOCK.d/2+1;
  if(wall||block){s.damage+=Math.abs(s.speed)*dt*(block?18:8);s.speed*=.3;if(block)s.roadblockHits++;}else{s.x=nx;s.z=nz;}
- for(const r of s.rivals){if(r.finished!==null)continue;const before=r.progress;r.progress+=r.speed*dt;const rp=trackPoint(r.progress,r.lane);if(Math.hypot(s.x-rp.x,s.z-rp.z)<2.5&&Math.abs(s.speed)>4){s.speed*=.97;s.damage+=dt*3;}if(r.progress>=LAPS*length){r.finished=s.elapsed-(r.progress-LAPS*length)/r.speed;r.progress=LAPS*length;}if(before>r.progress)throw Error('Rival progress moved backwards');}
+ for(const r of s.rivals){if(r.finished!==null)continue;const before=r.progress;r.progress+=r.speed*dt;const rp=trackPoint(r.progress,r.lane);if(Math.hypot(s.x-rp.x,s.z-rp.z)<2.5&&Math.abs(s.speed)>4){s.speed*=Math.pow(.97,dt/.025);s.damage+=dt*3;}if(r.progress>=LAPS*length){r.finished=s.elapsed-(r.progress-LAPS*length)/r.speed;r.progress=LAPS*length;}if(before>r.progress)throw Error('Rival progress moved backwards');}
  if(s.damage>=100){end(s,false,'wreck');return;}
  const target=TRACK[s.checkpoint];if(Math.hypot(s.x-target.x,s.z-target.z)<6){const prev=TRACK[(s.checkpoint+3)%4],dx=target.x-prev.x,dz=target.z-prev.z,forward=(-Math.sin(s.angle)*dx-Math.cos(s.angle)*dz)*s.speed;if(forward>0){s.passed++;s.checkpoint=(s.checkpoint+1)%4;if(s.checkpoint===1)s.lap++;if(s.lap===LAPS){s.finishPlace=1+s.rivals.filter(r=>r.finished!==null&&r.finished<=s.elapsed).length;end(s,s.finishPlace===1,s.finishPlace===1?'first':'outpaced');}}}
 }
