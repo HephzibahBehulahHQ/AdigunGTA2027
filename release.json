@@ -1,7 +1,23 @@
 {
   "product": "AdigunGTA2027",
-  "sourceCommit": "e1a18c6f552ec915ddf909d0c47f6f7d9bc7ba6e",
+  "sourceCommit": "f77f49f807e3e35b240728750cb0e812ed192a2d",
   "entry": "index.html",
-  "studio": "Enter the city",
+  "studio": "Enter Hamburg",
+  "chapter": "Earn Your Place",
+  "storyObjectives": 5,
+  "regions": [
+    "hamburg",
+    "legacy"
+  ],
+  "spokenLanguages": [
+    "en",
+    "de"
+  ],
+  "textLanguages": [
+    "en",
+    "de",
+    "yo",
+    "pcm"
+  ],
   "build": "production"
 }
