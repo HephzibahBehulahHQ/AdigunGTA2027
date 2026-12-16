@@ -1,0 +1,60 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "transport": "Public HTTPS assets retrieved through curl with normal CA verification; Chromium proxy CA is unavailable.",
+  "checks": [
+    "Public branded landing page opens with no guest save or automatic studio",
+    "Enter City opens the studio and real keyboard driving moves the car",
+    "Live contract board accepts an ordered delivery",
+    "Live studio stays in one viewport and pause freezes the mission timer",
+    "No uncaught errors in the deployed browser flow"
+  ],
+  "requests": [
+    {
+      "path": "index.html",
+      "bytes": 4355,
+      "sha256": "9b3f1c03056ccaa6eb80ae9c69e9228ac1ac7d9cba5c2e288ee571b3dd202872"
+    },
+    {
+      "path": "assets/index-CgAdW8B-.css",
+      "bytes": 11809,
+      "sha256": "150a4ec22754209645a67b03d618d5acad9adfb48a54a67de083d56e09868b8d"
+    },
+    {
+      "path": "assets/index-D4DGtyXq.js",
+      "bytes": 40510,
+      "sha256": "00e21536fe357883b594e4a0390bdf1065bd2aaa81b760416ceec65d351f7e2c"
+    },
+    {
+      "path": "assets/three-Ddew_nzV.js",
+      "bytes": 503593,
+      "sha256": "8cf3443b0f5512883dfbca0981d38983443fc3edf127cc3378c7965a32550756"
+    },
+    {
+      "path": "brand/hb-logo.svg",
+      "bytes": 1464,
+      "sha256": "edaff63c4e4f6b1a0401d5cb10bab1354291d363354c02a4c6553557d010272a"
+    },
+    {
+      "path": "licenses/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  ],
+  "release": {
+    "product": "AdigunGTA2027",
+    "sourceCommit": "52c0e63b8d2b84ea23b3fe8ca7c31d0a94b17910",
+    "entry": "index.html",
+    "studio": "Enter the city",
+    "build": "production"
+  },
+  "render": {
+    "renderer": "Three.js WebGLRenderer",
+    "width": 1440,
+    "height": 900,
+    "buildings": 136,
+    "traffic": 32,
+    "drawCalls": 138,
+    "triangles": 199656
+  },
+  "checkedAt": "2026-12-16T00:07:15.026Z"
+}

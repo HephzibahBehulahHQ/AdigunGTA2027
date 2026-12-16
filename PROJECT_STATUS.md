@@ -1,6 +1,13 @@
 # AdigunGTA2027 current status
 
-**Playable browser milestone, under review.** Full Unity/open-world specification remains In progress. Review: https://github.com/HephzibahBehulahHQ/AdigunGTA2027/pull/1. Branch: `codex/playable-city-preview`. Existing main and public website are unchanged.
+**Playable browser milestone — merged and live.** Play: https://adigungta2027.hephzibahbehulah.com/. Full Unity/open-world specification remains In progress. PR #1 merged as `69137204dcc82fdc8eb3bf1f95d5637dedd8245d`; production source marker: `52c0e63b8d2b84ea23b3fe8ca7c31d0a94b17910`.
+
+## Production publication
+
+- Publication package `f82b1dcb01dade3ecc6298139fc32e27db4907c3`: all CI checks pass in https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49679588849, including unit tests, production build, exact staged-file comparison and all 17 browser checks.
+- Pages deployment succeeded: https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49680191299. The existing main/root site and CNAME are retained; editable source is in `web/`, compiled publication files are in the repository root.
+- Public HTML, CSS, JavaScript chunks, brand SVG and license matched local production bytes. The public release marker matched the tested source.
+- Live browser checks passed: fresh landing page, separate studio, actual keyboard movement, accepting a delivery, one viewport, working pause, and no uncaught errors. Evidence: `docs/previews/live-evidence.json`; live screenshot: `docs/previews/live-studio.png`. Chromium needed public assets forwarded through curl with normal CA validation because its environment proxy CA is unavailable; no fixture assets or insecure TLS flags were used.
 
 ## Delivered
 
@@ -25,4 +32,4 @@ Tests use headless Chromium and SwiftShader, not representative gaming hardware.
 
 ## Next bounded work
 
-Review the playable milestone and requirements ledger, then qualify real-device driving and add spatial mission/traffic interactions. No change to external branding/rules repositories, billing, repository visibility or production deployment is part of this preview.
+Review the playable milestone and requirements ledger, then qualify real-device driving and add spatial mission/traffic interactions. External branding/rules repositories, billing and repository visibility are unchanged. The owner explicitly authorized merging and publication after reviewing the playable preview.
