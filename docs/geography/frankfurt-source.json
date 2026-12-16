@@ -1,0 +1,74 @@
+{
+  "importedAt": "2026-12-16T16:33:08.608329+00:00",
+  "region": "frankfurt",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 4063,
+    "nodes": 3807,
+    "buildings": 4053,
+    "water": 11,
+    "parks": 27,
+    "features": 4164,
+    "walkways": 9282,
+    "trafficControls": 281
+  },
+  "hubs": {
+    "opera": {
+      "name": "Alte Oper / Neue Mainzer Straße",
+      "lon": 8.6727627,
+      "lat": 50.1149677,
+      "node": "162648",
+      "point": [
+        -588.05,
+        -218.36
+      ],
+      "sourceStreet": "Neue Mainzer Straße",
+      "distanceToRequestedReference": 124.4
+    },
+    "hauptwache": {
+      "name": "Hauptwache / Große Eschenheimer Straße",
+      "lon": 8.6794342,
+      "lat": 50.1146073,
+      "node": "12621165759",
+      "point": [
+        -111.78,
+        -178.24
+      ],
+      "sourceStreet": "Große Eschenheimer Straße",
+      "distanceToRequestedReference": 11.9
+    },
+    "river": {
+      "name": "Mainkai / Römerberg approach",
+      "lon": 8.6822307,
+      "lat": 50.10909,
+      "node": "34216116",
+      "point": [
+        87.86,
+        435.94
+      ],
+      "sourceStreet": "Mainkai",
+      "distanceToRequestedReference": 9.4
+    }
+  },
+  "tileHashes": {
+    "2.osm": "e9a25f5bd0ea78f397c5913f0b48e455011ca0f579518e2d22de9ab3812a1aa4",
+    "0.osm": "e69f68134703d060359b14c5f9175b5cc3bb4dab940db85fb383cd1f1a662b28",
+    "3.osm": "aefb70fe54c4eab1194c60b84866f122b52b46a4b2c036e71a4e7eea4dbd679f",
+    "1.osm": "e37d2a59455607aec90330218bf83b6c85cd5ce0d3331f8f15301e1006b173ed"
+  },
+  "bounds": [
+    8.666,
+    50.104,
+    8.696,
+    50.12
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.",
+  "tileRequests": {
+    "0.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=8.666,50.104,8.681,50.112",
+    "1.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=8.681,50.104,8.696,50.112",
+    "2.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=8.666,50.112,8.681,50.12",
+    "3.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=8.681,50.112,8.696,50.12"
+  }
+}

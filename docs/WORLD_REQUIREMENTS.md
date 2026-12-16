@@ -41,3 +41,7 @@ The full-world objective is complete only when these sourced regions and their p
 ## Berlin milestone scope
 
 The next sourced region is a bounded Berlin Mitte studio with its own courier mission and independent local save. See docs/BERLIN_PILOT.md and its verification records. This does not complete Berlin state/city coverage or shared regional streaming/travel. Hamburg progress remains separate. Only tested published entries may be offered as available destinations.
+
+## Frankfurt milestone scope
+
+Frankfurt Innenstadt is a bounded sourced studio with its own courier mission, EN/DE recordings and independent local save. Read docs/FRANKFURT_PILOT.md and the verification records. This does not complete Frankfurt/Hesse or shared regional streaming/travel. Hamburg and Berlin progress remain separate. Only tested, published entries may be offered as available destinations.
