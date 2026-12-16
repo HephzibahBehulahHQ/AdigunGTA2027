@@ -36,3 +36,7 @@ GamesBank's Universal Game Studio rules and corporate palette are adopted as pro
 ## Acceptance
 
 **Playable browser milestone; full specification remains In progress.** Current test commands, source revisions, evidence and publication state belong to `PROJECT_STATUS.md`. A successful image capture is not proof of all gameplay, balance, performance, accessibility or console requirements. Code on the preview branch is not a live deployment.
+
+## Hamburg chapter extension
+
+The next release adds a bounded real-map Hamburg district and five linked story objectives. See `HAMBURG_CHAPTER.md` for current gameplay, actual geography, speech assets, localization and accuracy limits. The original Behulah City implementation is retained as the Training city. Persistent global world requirements are in `WORLD_REQUIREMENTS.md`; wider geography is not implemented by relabeling this district.
