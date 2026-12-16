@@ -19,3 +19,8 @@ A per-play serial and conversation token prevent delayed playback/rejection call
 ## Acceptance
 
 Two pure tests verify the exact approved file hash, script/credits/stock source/language, finite short duration and authored four-language text. The character browser suite exercises actual decoding, versioned asset requests, speaking gesture, pause/resume and natural completion, stop/replay/close, and an intentionally held audio request followed by Stop. The latter is local fault injection, not a claim that the public network failed. A phone case verifies the Yorùbá translated subtitle with actual Pidgin playback and reachable touch controls without document overflow. Existing character, conversation and save checks remain required. Release/live receipts are added after publication.
+
+
+## Published receipt
+
+Merged PR #18 as `b1ac3b73c95c2705ebe33186b56ecfa6d28316b7`. CI `49909967189` and Pages `49911552369` succeeded. Exact tested head `d06758d038f37f57086ef201c22568b6f544bab1`; compiled runtime source `d5ac0b4b9ec80ca1635e84931e911820b8077079`. The public audit verified 93 game files plus `release.json` byte-for-byte, and five actual browser checks including decoded Pidgin playback, gestures and phone controls. See `docs/previews/isaac-pidgin-live-files.json` and `isaac-pidgin-live-browser-evidence.json`.

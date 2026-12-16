@@ -1,0 +1,31 @@
+# Standalone scenario games — owner's clarified delivery structure
+
+The owner clarified that the supplied scenario collection means **separate playable experiences** (for example crime/theft/heist games), not every scenario added to Hamburg's main story. Preserve the existing city pilots, but deliver the collection through a distinct Scenario Library on the branded landing. A location can be reused by an independent scenario; it does not make that scenario a campaign chapter or force every game into Hamburg.
+
+## Counts and current state
+
+The two inventoried scenario documents contain 40 numbered source entries: 20 Lua/FiveM systems and 20 JavaScript mission descriptions, with some overlapping mechanics. This is not proof of 40 complete independent games. The owner's 50+ target remains broader than that verified inventory. The energy system has a published browser adaptation as a shared mechanic; it is not a finished standalone heist game. The first standalone Library entry is the parked-depot variant documented in `ARMORED_HEIST.md`; its release receipt records publication status. The remaining collection is unfinished. Do not equate the generated 10,000 contract configurations, city pilots or new voice recordings with this scenario collection.
+
+## Required experience
+
+Each published entry needs its own identity, setup and rules, setting/map, characters, objectives and working interaction mechanics, success/failure, retry/replay and teardown. It should open from the Library into its own branded setup and full-viewport 3D studio. Make the game type obvious: heist, theft/escape, race, stealth or another genuinely implemented mode. Reusing the engine/art is appropriate; replacing a title on the same generic checkpoint route is not a complete adaptation.
+
+Use a separate save namespace and run state for each standalone game. Starting/replaying must not reset or modify the Hamburg/Berlin/Frankfurt/Lübeck connected journey. Campaign completion must not be required to launch an independent game. A game may offer its own Continue and records. Rewards remain in that game's economy/score unless a shared progression design is explicitly requested. Test that existing world saves remain byte-for-byte unchanged.
+
+List actual playable entries in the public Library. Keep the full source inventory/implementation work list in developer documentation. Do not fill the Library with dead Play buttons, scenario-description modals masquerading as games, unimplemented places or a false 50+ completed count.
+
+Keep English, German, Yorùbá and Nigerian Pidgin text throughout new setup screens, instructions, objectives, results and recovery messages. Voice capabilities must match actual generated/licensed recordings. The owner recording is pronunciation/quality reference only; use a different character voice. Preserve the approved stock-voice introduction's exact bytes/settings and the voice direction in `VOICE_DIRECTION.md`. Never copy reference-video voices or GTA assets into a release.
+
+## First implementation order
+
+1. **Armored-truck theft/heist** — original single-player adaptation of Lua system 07. Real truck/cargo interaction, abstract game-tool progress with interruption, opened cargo/loot state, alarm/pursuit, a driveable escape and stash/drop-off, loss/retry and a complete replay lifecycle. Use an original fictional setting/contacts; don't invent a real venue's involvement. No multiplayer or authoritative-server economy claim.
+2. **Neon circuit** — adapt JS mission 03 and the related Lua race/roadblock concept. Actual racing rivals, ordered lap/checkpoint verification, places/loss and physical roadblock/route choices. The source opponent count is a requirement to evaluate, not a feature delivered by a config key.
+3. **Gallery stealth/heist** — adapt JS mission 10's concept after repairing its source quoting. Original interior, actual patrol/vision/occlusion/suspicion, loot ownership and escape. No claims of completed mechanics before a full successful/failed run is tested.
+
+Then deliver the remaining distinct scenarios incrementally. Some source systems belong as shared mechanics or require a real objective wrapper before they become standalone games. Retain source IDs and explain adaptations/rebalanced numbers; never manufacture missing source entries to reach the 50+ target.
+
+## Per-game acceptance
+
+Use actual keyboard/touch controls through the whole run against collision geometry. Verify success, at least one real failure, cancellation, retry and replay, timer/pause rules, NPC/vehicle behavior, save/reload/malformed data and score/reward consistency. Check all four text languages and reachable phone dialogs, no document scrolling in the studio, and compact HUD. Teardown must remove that scenario's actors, police, props, timers and media before another game starts. Record actual captures and provenance; publish/verify each working increment rather than waiting for the entire collection.
+
+This changes delivery structure, not the completed-state claims of existing city pilots. Geographical expansion remains a longer-term target; standalone games must have truthful explicit settings rather than presenting all Germany/world locations as complete.

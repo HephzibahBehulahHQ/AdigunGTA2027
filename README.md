@@ -97,7 +97,7 @@ This original game uses its own training city, characters, car names, modeled su
 
 ## Branding and assets
 
-Official unmodified Hephzibah Behulah SVG from the supplied corporate repository; corporate navy `#0B1220`, royal blue `#2563EB`, gold `#D4AF37`, ivory `#F8FAFC`, with division cyan/violet accents. [Reference revisions and rights](docs/REFERENCES.md). All code and game work stay in this repository; reference repositories are unchanged.
+Official unchanged Hephzibah Behulah banner from the owner-supplied Brand-Rules repository (`public/brand/source.json` records its exact hash); corporate navy `#0B1220`, royal blue `#2563EB`, gold `#D4AF37`, ivory `#F8FAFC`, with division cyan/violet accents. [Reference revisions and rights](docs/REFERENCES.md). All code and game work stay in this repository; reference repositories are unchanged.
 
 Current acceptance and verification are recorded in [PROJECT_STATUS.md](PROJECT_STATUS.md). Preview captures show the actual browser build; they are not generated concept art. Full AAA realism, combat, expanded scenarios, multiplayer, Unity native builds and console certification are not delivered by this milestone.
 
@@ -133,13 +133,13 @@ The 40 numbered entries in the latest two uploaded texts are inventoried in [doc
 
 Escape → **Adigun Energy**: physical paid fuel/EV top-ups at the original city-entrance marker, independent per-car levels, empty-engine behavior, reserve recovery and persistent connected saves. The service panel and Berlin/Frankfurt briefings/actions support English, German, Yorùbá and Nigerian Pidgin; available recordings remain accurately labelled EN/DE. [Energy rules and checks](docs/VEHICLE_ENERGY.md).
 
-[Isaac’s owner-provided story foundation](docs/story/ISAAC_JOURNEY.md) and its four-language outline/narration are saved for the personal-story increment. They do not claim new playable geography. One of the 40 supplied scenario systems now has a published browser adaptation; the other 39 remain pending.
+[Isaac’s owner-provided story foundation](docs/story/ISAAC_JOURNEY.md) and its four-language outline/narration are saved for the personal-story increment. They do not claim new playable geography. The energy system has a browser adaptation. The Scenario Library adds an original parked-depot variant of the armored-truck concept, with remaining source requirements documented. The other 38 source entries remain pending; these counts do not imply 40 independent games.
 
 ## Animated nearby characters
 
 The mapped-city player **Isaac**, nearby Hamburg crew and nearest pedestrians now use clothed, skinned CC0 human models with idle, walking, jogging, talking and interaction animations. Phones load compact variants; distant figures retain the existing simpler models. Conversation gestures follow actual audio playback and Pause/Resume/Stop. Escape → the vehicle action lets touch users exit even when the nearby context button offers Talk. These are two licensed stock bases, not the owner's likeness; facial lip synchronization and vehicle boarding animations remain unfinished. [Implementation, licences and measured limits](docs/RIGGED_CHARACTERS.md).
 
-English, German, Yorùbá and Nigerian Pidgin remain required text languages for new work. Available recorded speech is English/German; native Yorùbá/Pidgin speech remains unfinished.
+English, German, Yorùbá and Nigerian Pidgin remain required text languages for new work. Full recorded conversations are English/German, with one approved stock-character Pidgin introduction. Full Yorùbá/Pidgin voice packs remain unfinished.
 
 [Native voice candidate review](docs/voice-review/README.md): actual token/audio measurements and two Pidgin listening samples. These are developer review artifacts, not additional gameplay voices.
 
@@ -148,3 +148,10 @@ English, German, Yorùbá and Nigerian Pidgin remain required text languages for
 The new bounded pilot is available from the landing or [lubeck.html](https://adigungta2027.hephzibahbehulah.com/lubeck.html). **Trave courier** has three parked/on-foot handoffs, a fifteen-minute deadline, save/reload, failure/recovery and a first-only $1,400 reward. Behulah's written briefing and controls support English, German, Yorùbá and Nigerian Pidgin. No approved voice recording exists for this briefing. The fourth connected destination preserves older city slots and shared progress; shared travel explanations now support all four languages.
 
 The sourced extract contains 2,553 road segments and 5,765 building footprints. Buildings remain approximate and the Holstentor/Wahmstraße/Untertrave hubs are connected road-access points offset from landmark references. This adds a finite Schleswig-Holstein pilot, not the complete city or state. [Scope and checks](docs/LUBECK_PILOT.md).
+
+
+## Standalone Scenario Library
+
+The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is one independent game, not a finished 40/50+ collection or the source's moving-truck implementation.
+
+The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 59 gameplay voice clips including this introduction.
