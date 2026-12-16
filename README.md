@@ -32,7 +32,7 @@ Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed.
 
 ## Hamburg chapter
 
-Five linked objectives: first delivery, workshop repair/upgrade, rival race, pursued delivery, and the first safehouse. English/German voiced NPC conversations, authored subtitles in all four HB languages, real OSM street/footprint geometry around Shanghaiallee/HafenCity, Jungfernstieg and Berliner Tor, and a licensed real Shanghaiallee photograph in the map guide. Chapter progress and active route saves persist; completing the chapter unlocks Hamburg City Operator jobs. [Chapter rules and acceptance](docs/HAMBURG_CHAPTER.md).
+Five linked objectives: first delivery, workshop repair/upgrade, rival race, pursued delivery, and the first safehouse. English/German voiced NPC conversations, authored subtitles in all four Hephzibah Behulah languages, real OSM street/footprint geometry around Shanghaiallee/HafenCity, Jungfernstieg and Berliner Tor, and a licensed real Shanghaiallee photograph in the map guide. Chapter progress and active route saves persist; completing the chapter unlocks Hamburg City Operator jobs. [Chapter rules and acceptance](docs/HAMBURG_CHAPTER.md).
 
 The full geographical target—Germany, Europe, the Americas, Africa and Asia—is recorded in [the owner requirements](docs/WORLD_REQUIREMENTS.md). It is not delivered by this bounded Hamburg district. Current building facades are procedural and heights can be estimated; this is not yet a photoreal city replica.
 
@@ -97,7 +97,7 @@ This original game uses its own training city, characters, car names, modeled su
 
 ## Branding and assets
 
-Official unmodified HB SVG from the supplied corporate repository; corporate navy `#0B1220`, royal blue `#2563EB`, gold `#D4AF37`, ivory `#F8FAFC`, with division cyan/violet accents. [Reference revisions and rights](docs/REFERENCES.md). All code and game work stay in this repository; reference repositories are unchanged.
+Official unmodified Hephzibah Behulah SVG from the supplied corporate repository; corporate navy `#0B1220`, royal blue `#2563EB`, gold `#D4AF37`, ivory `#F8FAFC`, with division cyan/violet accents. [Reference revisions and rights](docs/REFERENCES.md). All code and game work stay in this repository; reference repositories are unchanged.
 
 Current acceptance and verification are recorded in [PROJECT_STATUS.md](PROJECT_STATUS.md). Preview captures show the actual browser build; they are not generated concept art. Full AAA realism, combat, expanded scenarios, multiplayer, Unity native builds and console certification are not delivered by this milestone.
 

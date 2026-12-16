@@ -12,11 +12,15 @@
       "playable": false,
       "title": {
         "en": "Primary school",
-        "de": "Grundschule"
+        "de": "Grundschule",
+        "yo": "Ilé ẹ̀kọ́ alákọ̀ọ́bẹ̀rẹ̀",
+        "pcm": "Primary school"
       },
       "account": {
         "en": "St Thomas Primary School in Ikare Akoko.",
-        "de": "St Thomas Primary School in Ikare Akoko."
+        "de": "St Thomas Primary School in Ikare Akoko.",
+        "yo": "St Thomas Primary School ní Ikare Akoko.",
+        "pcm": "St Thomas Primary School for Ikare Akoko."
       }
     },
     {
@@ -25,11 +29,15 @@
       "playable": false,
       "title": {
         "en": "Victory College",
-        "de": "Victory College"
+        "de": "Victory College",
+        "yo": "Victory College",
+        "pcm": "Victory College"
       },
       "account": {
         "en": "Secondary school at Victory College in Ikare Akoko.",
-        "de": "Weiterführende Schule am Victory College in Ikare Akoko."
+        "de": "Weiterführende Schule am Victory College in Ikare Akoko.",
+        "yo": "Ẹ̀kọ́ girama ní Victory College ní Ikare Akoko.",
+        "pcm": "Secondary school for Victory College, Ikare Akoko."
       }
     },
     {
@@ -38,11 +46,15 @@
       "playable": false,
       "title": {
         "en": "A short time in Lagos",
-        "de": "Eine kurze Zeit in Lagos"
+        "de": "Eine kurze Zeit in Lagos",
+        "yo": "Àkókò díẹ̀ ní Lagos",
+        "pcm": "Small time for Lagos"
       },
       "account": {
         "en": "A short stay in Lagos followed school.",
-        "de": "Nach der Schulzeit folgte ein kurzer Aufenthalt in Lagos."
+        "de": "Nach der Schulzeit folgte ein kurzer Aufenthalt in Lagos.",
+        "yo": "Àkókò díẹ̀ ní Lagos lẹ́yìn ilé ẹ̀kọ́.",
+        "pcm": "After school, na small time for Lagos."
       }
     },
     {
@@ -51,11 +63,15 @@
       "playable": false,
       "title": {
         "en": "ND and HND studies",
-        "de": "ND- und HND-Studium"
+        "de": "ND- und HND-Studium",
+        "yo": "Ẹ̀kọ́ ND àti HND",
+        "pcm": "ND and HND studies"
       },
       "account": {
         "en": "ND and HND diploma studies in Kwara State.",
-        "de": "ND- und HND-Diplomstudium im Bundesstaat Kwara."
+        "de": "ND- und HND-Diplomstudium im Bundesstaat Kwara.",
+        "yo": "Ẹ̀kọ́ dípólómà ND àti HND ní Ìpínlẹ̀ Kwara.",
+        "pcm": "ND and HND diploma studies for Kwara State."
       }
     },
     {
@@ -64,11 +80,15 @@
       "playable": false,
       "title": {
         "en": "Moving to Ukraine",
-        "de": "Umzug in die Ukraine"
+        "de": "Umzug in die Ukraine",
+        "yo": "Gbigbe lọ sí Ukraine",
+        "pcm": "Move go Ukraine"
       },
       "account": {
         "en": "A move to Ukraine, where war later disrupted life.",
-        "de": "Ein Umzug in die Ukraine, wo der Krieg das Leben später unterbrach."
+        "de": "Ein Umzug in die Ukraine, wo der Krieg das Leben später unterbrach.",
+        "yo": "Gbigbe lọ sí Ukraine, níbi tí ogun ti wà lẹ́yìn náà.",
+        "pcm": "Move go Ukraine; later, war happen for there."
       }
     },
     {
@@ -77,11 +97,15 @@
       "playable": false,
       "title": {
         "en": "Starting again in Germany",
-        "de": "Neuanfang in Deutschland"
+        "de": "Neuanfang in Deutschland",
+        "yo": "Ìbẹ̀rẹ̀ tuntun ní Germany",
+        "pcm": "Start again for Germany"
       },
       "account": {
         "en": "The next move was to Germany. Residence-permit difficulties and the language barrier made finding work difficult.",
-        "de": "Der nächste Umzug führte nach Deutschland. Schwierigkeiten mit der Aufenthaltserlaubnis und die Sprachbarriere erschwerten die Arbeitssuche."
+        "de": "Der nächste Umzug führte nach Deutschland. Schwierigkeiten mit der Aufenthaltserlaubnis und die Sprachbarriere erschwerten die Arbeitssuche.",
+        "yo": "Ìrìnàjò tó kàn lọ sí Germany. Ìṣòro ìwé àṣẹ láti gbé ní Germany àti èdè mú kí rírí iṣẹ́ ṣòro.",
+        "pcm": "The next move na Germany. Residence-permit difficulty and language barrier make work hard to find."
       }
     },
     {
@@ -90,12 +114,22 @@
       "playable": false,
       "title": {
         "en": "German, work, and the next chapter",
-        "de": "Deutsch, Arbeit und das nächste Kapitel"
+        "de": "Deutsch, Arbeit und das nächste Kapitel",
+        "yo": "Èdè Jámánì, iṣẹ́ àti orí tó kàn",
+        "pcm": "German, work and the next chapter"
       },
       "account": {
         "en": "Learning German, getting a job, and now working. Life continues.",
-        "de": "Deutsch lernen, eine Stelle finden und heute arbeiten. Das Leben geht weiter."
+        "de": "Deutsch lernen, eine Stelle finden und heute arbeiten. Das Leben geht weiter.",
+        "yo": "Kíkọ́ èdè Jámánì, rírí iṣẹ́, àti ṣíṣe iṣẹ́ báyìí. Ìgbésí ayé ń tẹ̀síwájú.",
+        "pcm": "Learn German, get job, and now dey work. Life still dey go on."
       }
     }
+  ],
+  "languages": [
+    "en",
+    "de",
+    "yo",
+    "pcm"
   ]
 }
