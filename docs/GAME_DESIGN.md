@@ -12,11 +12,11 @@
 
 ## Studio and rendering
 
-Landing view and studio are distinct layers. Actual Three.js WebGLRenderer, perspective camera, meshes/instanced geometry and lighting. 136 buildings, 32 traffic cars, 32 pedestrians, seven roads per axis, two parks and a waterfront. A high city camera and chase camera are selectable. Full-viewport canvas and hidden document overflow; compact HUD; dialogs pause the simulation.
+Landing view and studio are distinct layers. Actual Three.js WebGLRenderer, perspective camera, meshes/instanced geometry and lighting. The original training city has 136 buildings, 32 traffic cars, 32 pedestrians, seven roads per axis, two parks and a waterfront. The Hamburg chapter uses 3,458 sourced building footprints, 8,782 mapped road segments, four named contacts and 24 traffic vehicles. A high city camera and chase camera are selectable. Full-viewport canvas and hidden document overflow; compact HUD; dialogs pause the simulation.
 
 Actual 3840 × 2160 buffer asserted through `getDrawingBufferSize` and captured directly from the rendered canvas in `studio-4k.png`. Desktop/phone captures and browser receipts are in `docs/previews`. The headless browser uses SwiftShader software rendering; this proves dimensions and functionality, not gaming-GPU performance. Frame-time diagnostics are rolling samples, not a standardized benchmark.
 
-First-playable target: under five seconds on a modern hardware-accelerated browser with a warm local HTTP connection. This target is not hardware/network qualified. Approximate built JavaScript: 545 kB raw / 144 kB gzip; exact values are available from `npm run build`. The landing scene itself uses 3D, so the renderer loads at entry. Offline installation/build still needs npm dependencies initially; compiled gameplay uses local assets and has no script CDN or paid provider.
+First-playable target: under five seconds on a modern hardware-accelerated browser with a warm local HTTP connection. This target is not hardware/network qualified. Approximate built JavaScript: 630 kB raw / 172 kB gzip; exact values are available from `npm run build`. The landing scene itself uses 3D, so the renderer loads at entry. Offline installation/build still needs npm dependencies initially; compiled gameplay uses local assets and has no script CDN or paid provider.
 
 ## Input, accessibility and privacy
 

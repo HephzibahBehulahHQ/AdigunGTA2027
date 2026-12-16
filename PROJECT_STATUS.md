@@ -1,41 +1,33 @@
 # AdigunGTA2027 current status
 
-**Playable browser milestone — merged and live.** Play: https://adigungta2027.hephzibahbehulah.com/. Full Unity/open-world specification remains In progress. PR #1 merged as `69137204dcc82fdc8eb3bf1f95d5637dedd8245d`; production source marker: `52c0e63b8d2b84ea23b3fe8ca7c31d0a94b17910`.
+**Chapter One: Earn Your Place — merged, live and verified.**
 
-## Production publication
+Play: https://adigungta2027.hephzibahbehulah.com/?chapter=hamburg
 
-- Publication package `f82b1dcb01dade3ecc6298139fc32e27db4907c3`: all CI checks pass in https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49679588849, including unit tests, production build, exact staged-file comparison and all 17 browser checks.
-- Pages deployment succeeded: https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49680191299. The existing main/root site and CNAME are retained; editable source is in `web/`, compiled publication files are in the repository root.
-- Public HTML, CSS, JavaScript chunks, brand SVG and license matched local production bytes. The public release marker matched the tested source.
-- Live browser checks passed: fresh landing page, separate studio, actual keyboard movement, accepting a delivery, one viewport, working pause, and no uncaught errors. Evidence: `docs/previews/live-evidence.json`; live screenshot: `docs/previews/live-studio.png`. Chromium needed public assets forwarded through curl with normal CA validation because its environment proxy CA is unavailable; no fixture assets or insecure TLS flags were used.
+Start: **Enter Hamburg → Tab → Story briefing**. Use **E** near the current character/workshop/property contact. Training city and migrated older saves remain available.
 
-## Delivered
+## Delivered chapter
 
-Branded landing page and separate full-viewport studio; real 3D city, six cars, driving/on-foot controls, building collisions, police pursuit/heat, ordered delivery/race/getaway/reserve contracts, rival racers, rewards/failure/retry, garage/upgrades/repair, safehouse recovery, minimap/city map, time/weather/camera settings, synth audio and validated local save/import/export.
+Five sequential objectives: delivery to Jungfernstieg; HafenCity workshop repair/engine upgrade; rival race to Berliner Tor; pursued delivery/evasion; first safehouse purchase. A fresh run can finish with $1,400, the safehouse, 65 reputation and playable Hamburg City Operator contracts unlocked. Failure does not advance the story or award its reward. Active chapter saves preserve route/objective, pursuit heat, agents, rivals and language choices.
 
-All six owner-supplied documents are retained under `docs/source-specifications`. `docs/REQUIREMENTS.md` records unfinished Unity, combat, traffic, scenario and native-platform scope. The two reference repositories were read only.
+The bounded real-map district contains 3,458 sourced building footprints and 8,782 road segments around Shanghaiallee/HafenCity, Jungfernstieg and Berliner Tor. Surface routing avoids private/covered passages not modeled for driving; roof clearance is handled. Named contacts are Nia, Emil, Kade and Mara. Eighteen actual English/German synthesized speech files support their conversations/briefings. Authored chapter text and core controls support English, German, Yorùbá and Nigerian Pidgin. The map guide includes a real credited Shanghaiallee photograph; map credit is visible on landing and studio views.
 
-## Verification
+## Verified publication
 
-- `npm test`: 11 simulation tests pass. Includes 10,000 distinct deterministic objective/road-route configurations with bounded, axis-aligned grid gates. Structural validation is not a full balance or completion proof.
-- `npm run build`: passes.
-- Local desktop browser flows: landing/studio separation, real throttle/steering, on-foot exit, paused timer, a complete keyboard delivery with payout/progression, save/reload/Continue, garage rejection/repair, weather/camera settings, actual 3840 × 2160 buffer and rendered PNG, race loss and retry all observed.
-- `BROWSER_PHASE=responsive npm run test:browser`: passes at 390×844, 844×390 and 320×640, with actual held touch input, dialogs, no scrolling and HUD coverage 12.9%, 14.4% and 13.1%. Fresh-browser and malformed-save checks pass. No uncaught browser errors in that run.
-- A prior landscape coverage check failed at 15.6%; corrected in `5dbbc344141017ffa73901c76f3215d816eb5d03` and the responsive rerun passes. An earlier fixed-duration/synthetic input check was replaced with held real input and state-based waits for the software renderer. No assertions were weakened or test controls added to gameplay.
-- Full combined GitHub verification: **PASS — 11 unit tests, production build and all 17 browser checks**. Verified runtime source: `5dbbc344141017ffa73901c76f3215d816eb5d03`. CI: https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49678330796.
+- Chapter PR #2 merged as `38a2d42a265ebd591833d9a5c3cdac8a8e83b5a7`.
+- Attribution/mute polish PR #3 merged as `767aa749feae190be341dbebe40df13f7adfdd09`.
+- Final tested candidate: `97dcd560fae7c33defc03d413856c134507a883f`; compiled runtime source: `cd6290ee1b240320f9d88170c828ec660051a1d8`.
+- CI https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49689154084: **19 unit/simulation tests, production build, staged-file comparison and 24 browser checks pass**.
+- Pages publication: https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49689970466 — success. Existing main/root Pages setup and custom domain retained.
+- Every deployed compiled/map/photo/credit/voice file matches the production build. Actual public-origin checks passed landing/studio separation, Hamburg driving, English/German audio, active save/reload/Continue, credited photo loading and zero-volume speech behavior. No uncaught browser errors.
+- Evidence: `docs/previews/hamburg-acceptance.json`, `hamburg-live-evidence.json`, actual live captures and actual `hamburg-4k.png` in the same folder. Public assets were forwarded to Chromium through curl with normal CA validation because this environment's Chromium proxy CA is unavailable; no fixture assets or insecure TLS flags were used.
 
-## Preview evidence
+The complete five-step physics playthrough uses actual steering/throttle/braking and the real building/water collision map, rivals and pursuit. Browser checks cover actual movement, dialogue, persistence, attributed photography, four subtitle languages, a rendered 3840×2160 Hamburg frame and three phone layouts under the 15% HUD cap. These are not claims of manual playtesting on every device or production gaming-GPU performance.
 
-`docs/previews/landing.png`, `studio.png`, `garage.png`, `mobile.png`: actual browser captures. `studio-4k.png`: direct 3840×2160 WebGL canvas export. `responsive-evidence.json`: measured viewport checks. These are executable game captures, not generated concept images.
+## Persistent target and honest limits
 
-Tests use headless Chromium and SwiftShader, not representative gaming hardware. Native device performance, full accessibility/localization, all 10,000 contracts' completion/balance and full Unity/console scope remain unqualified. Source verification and current build size are reproducible through the commands above.
+The owner's real-world expansion instructions are in **docs/WORLD_REQUIREMENTS.md**, required by AGENTS.md: Hamburg/Germany, Europe, the Americas, Africa and Asia. Personal residential addresses/home markers are not published. The original six specifications remain in docs/source-specifications.
 
-## Next bounded work
+Current coverage is the documented Hamburg district plus the original fictional training city, **not all Hamburg, Germany or the world**. Footprints and streets are sourced geography; facades are procedural and some heights are estimates, not photogrammetry or exact replicas. Voices are synthetic, not actors/live AI. Full translation of older training prose, native linguistic review, detailed facade/landmark assets, native/Unity builds, combat and the remaining advanced scenarios still require work. See docs/HAMBURG_CHAPTER.md, docs/REQUIREMENTS.md and docs/geography for scope and asset rights.
 
-Review the playable milestone and requirements ledger, then qualify real-device driving and add spatial mission/traffic interactions. External branding/rules repositories, billing and repository visibility are unchanged. The owner explicitly authorized merging and publication after reviewing the playable preview.
-
-## Hamburg chapter candidate
-
-The next release adds five linked story objectives, real OSM-derived Hamburg district geometry, four named story characters, 18 English/German voiced clips, four-language authored chapter text and active chapter save/resume. Source accuracy, assets/rights and limits: `docs/HAMBURG_CHAPTER.md`. Long-term world scope: `docs/WORLD_REQUIREMENTS.md`.
-
-19 unit/simulation checks pass, including an input-only complete driving playthrough with real building/water collisions and the chapter economy. A local 22-check browser run passes both voice languages, four text languages, real-map movement and save/resume, attributed location photography, the original training regressions and phone layouts. Final combined CI adds actual 4K rendering of the Hamburg scene and remains the release gate. This paragraph records the pre-publication checkpoint; the release PR owns the final merge and live receipt.
+Next bounded work: owner playthrough feedback, then detailed recognizable Hamburg street/landmark assets and broader region data/streaming. Do not substitute renamed grids for the global-world target. Documentation/capture receipts added after publication do not alter the verified runtime.

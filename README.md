@@ -2,9 +2,13 @@
 
 An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
-![Actual game landing screen](docs/previews/landing.png)
+![Actual game landing screen](docs/previews/hamburg-live-landing.png)
 
-![Actual game studio](docs/previews/studio.png)
+![Actual game studio](docs/previews/hamburg-live-studio.png)
+
+**Play live:** https://adigungta2027.hephzibahbehulah.com/?chapter=hamburg
+
+**Start the story:** Enter Hamburg → Tab → Story briefing. E interacts with a nearby story contact or the current workshop/property service.
 
 ## Run the game
 

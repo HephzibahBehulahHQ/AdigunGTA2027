@@ -1,0 +1,191 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "transport": "Public HTTPS through curl with normal CA verification; Chromium lacks the environment proxy CA.",
+  "checks": [
+    "Every compiled game, map, photo, credit and voice file matches the production build",
+    "Public landing and full-screen studio remain separate; actual Hamburg geography is loaded",
+    "Actual English and German character recordings decode and play on the deployed origin",
+    "Real Hamburg driving and active chapter save/reload/Continue work on the public site",
+    "Public zero-volume setting fully mutes character speech; landing map attribution is visible",
+    "Real Shanghaiallee photograph loads with visible attribution"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 4888,
+      "sha256": "7851eb39bafa279b986f46f4b2b9ef56af23f87efde292d3152ddea98e5643dc"
+    },
+    {
+      "path": "assets/index-BjjBhzp4.js",
+      "bytes": 86034,
+      "sha256": "07dd4cbc50b09093929a72fd39b148d23f1a0b4c1e0d6a83a5c17282aef9040e"
+    },
+    {
+      "path": "assets/index-yqdP6f_q.css",
+      "bytes": 13783,
+      "sha256": "29e9429949edd7e8ba9502a12fbf05ba16c83793e9204bf39e57dea6c823e769"
+    },
+    {
+      "path": "assets/three-D9fmhrZc.js",
+      "bytes": 543180,
+      "sha256": "b8c10d791d5bb72ad14bee2186abc54426f5b3ad2d37cbe9a2485b5fb77ba76a"
+    },
+    {
+      "path": "brand/hb-logo.svg",
+      "bytes": 1464,
+      "sha256": "edaff63c4e4f6b1a0401d5cb10bab1354291d363354c02a4c6553557d010272a"
+    },
+    {
+      "path": "licenses/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "maps/hamburg.json",
+      "bytes": 2131179,
+      "sha256": "08b32177f0cb88714eee08c723e71e4aeafdad1a79643104ccd4f2a15af7ad8d"
+    },
+    {
+      "path": "photos/credits.json",
+      "bytes": 664,
+      "sha256": "9ed202f490dbd15aa1c74d6f1a49ea07c966c7722a430eeda5ee31a878a1faac"
+    },
+    {
+      "path": "photos/shanghaiallee.jpg",
+      "bytes": 275537,
+      "sha256": "0c2ae5abe7ae247332d0a19decda2b8619cd3b3954a0fe2120acc276c24c747b"
+    },
+    {
+      "path": "voices/chapter-0-de.mp3",
+      "bytes": 84679,
+      "sha256": "d84f71c9e36f5a13ed0b65919911fe45f34bf3c757e2bbc1a837ca2acdbb7932"
+    },
+    {
+      "path": "voices/chapter-0-en.mp3",
+      "bytes": 87605,
+      "sha256": "38ec07b11a15aa26de4672027cf025c96c2849e55094854b4521a4d8ad162934"
+    },
+    {
+      "path": "voices/chapter-1-de.mp3",
+      "bytes": 89277,
+      "sha256": "545c761382d8bf583c9d823428a4cbb612623652ca22711ecaeffb665389a3e9"
+    },
+    {
+      "path": "voices/chapter-1-en.mp3",
+      "bytes": 86560,
+      "sha256": "4acfa77c757f03603cdfe3d454378a1a776d199eb8b8bff7e4ef0e02503ca27e"
+    },
+    {
+      "path": "voices/chapter-2-de.mp3",
+      "bytes": 93247,
+      "sha256": "b193c3da63394461e704820dc7a669665531a56887103d70541be96e753218cb"
+    },
+    {
+      "path": "voices/chapter-2-en.mp3",
+      "bytes": 96173,
+      "sha256": "a30849902278fa0f02b482f36ae8e7dc1378a9be3ff96778e2b9b648706017c0"
+    },
+    {
+      "path": "voices/chapter-3-de.mp3",
+      "bytes": 111220,
+      "sha256": "10dc0388ca699feb5a3d87695c9829dea913b7cbda2ffcea3c826236fcf5eec3"
+    },
+    {
+      "path": "voices/chapter-3-en.mp3",
+      "bytes": 107458,
+      "sha256": "2b9cac98adff069d7804b8b52af2d4a6f3c768696060daed8163def473acebae"
+    },
+    {
+      "path": "voices/chapter-4-de.mp3",
+      "bytes": 119579,
+      "sha256": "fa474a24a415c3ff1f48d995d4b25e83236607edf9273783c89a647e195db27b"
+    },
+    {
+      "path": "voices/chapter-4-en.mp3",
+      "bytes": 104323,
+      "sha256": "fce7ea360da94d3fbb912322706a2009a7254a7afbee34ae99d402b036822c9a"
+    },
+    {
+      "path": "voices/identity-emil-de.mp3",
+      "bytes": 75275,
+      "sha256": "4a4d84d1ce631542a2da98786a30571fc3f6fd4aae3f7bb73c6f083e14b71c26"
+    },
+    {
+      "path": "voices/identity-emil-en.mp3",
+      "bytes": 66498,
+      "sha256": "37909538c2bbe9e3d0dd182fb10ca6a517fbe1c785e570e3d59f27f61409fabe"
+    },
+    {
+      "path": "voices/identity-kade-de.mp3",
+      "bytes": 73812,
+      "sha256": "47eac59075fdb06d1ff5430aa01bb1ab2ba34f71ac2f72dbe684003123318325"
+    },
+    {
+      "path": "voices/identity-kade-en.mp3",
+      "bytes": 67961,
+      "sha256": "0bad45b72a43394a516cc33918690f5ce086deeb4c5795cddca182bbe4d4b4aa"
+    },
+    {
+      "path": "voices/identity-mara-de.mp3",
+      "bytes": 94083,
+      "sha256": "e0c6cff2da4598b101f63ca48a648a040d9e61857096f658ef245f3faaaaecc5"
+    },
+    {
+      "path": "voices/identity-mara-en.mp3",
+      "bytes": 88232,
+      "sha256": "7539355b501538b88d8401025d8ca5c0c708a083d61034b1840905f9142c6654"
+    },
+    {
+      "path": "voices/identity-nia-de.mp3",
+      "bytes": 94083,
+      "sha256": "6434de840e7abf30926ce9aa7ad44bc8e0dae179111ca4c18810f0961988ab32"
+    },
+    {
+      "path": "voices/identity-nia-en.mp3",
+      "bytes": 86978,
+      "sha256": "c020fdf12a8714c7d11d385ae378243684e79bd33520eddd8c8c0cded99798b5"
+    },
+    {
+      "path": "voices/manifest.json",
+      "bytes": 5673,
+      "sha256": "83b59bc6108d0b493676e03557b33f059f99811de280084cef915997de4ffc74"
+    }
+  ],
+  "release": {
+    "product": "AdigunGTA2027",
+    "sourceCommit": "cd6290ee1b240320f9d88170c828ec660051a1d8",
+    "entry": "index.html",
+    "studio": "Enter Hamburg",
+    "chapter": "Earn Your Place",
+    "storyObjectives": 5,
+    "regions": [
+      "hamburg",
+      "legacy"
+    ],
+    "spokenLanguages": [
+      "en",
+      "de"
+    ],
+    "textLanguages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "build": "production"
+  },
+  "errors": [],
+  "render": {
+    "renderer": "Three.js WebGLRenderer",
+    "region": "Hamburg OSM district",
+    "width": 1440,
+    "height": 900,
+    "buildings": 3458,
+    "roadSegments": 8782,
+    "storyCharacters": 4,
+    "traffic": 24,
+    "drawCalls": 106,
+    "triangles": 25385
+  },
+  "checkedAt": "2026-12-16T01:10:28.604Z"
+}
