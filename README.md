@@ -36,6 +36,12 @@ Five linked objectives: first delivery, workshop repair/upgrade, rival race, pur
 
 The full geographical target—Germany, Europe, the Americas, Africa and Asia—is recorded in [the owner requirements](docs/WORLD_REQUIREMENTS.md). It is not delivered by this bounded Hamburg district. Current building facades are procedural and heights can be estimated; this is not yet a photoreal city replica.
 
+## HafenCity landmarks and exploration
+
+Pause with **Escape → Landmark journal** to see three public destinations: Internationales Maritimes Museum/Kaispeicher B, SPIEGEL-Verlag at Ericusspitze, and Lohsepark. Each has a real, visibly credited reference photograph. Set an optional GPS route, follow its gold checkpoints, and earn **$250 once per destination**. Discoveries and optional GPS destinations survive save/load; active story/contract routes take priority.
+
+The dataset includes **60 park polygons and 11,592 mapped street-feature records** (8,734 trees, 1,213 lamps, 882 benches and 763 crossings). Trees, lamps and benches outside building/water colliders are rendered as instanced original props. Crossing records are retained as source data without inventing markings or working traffic signals. Window spacing uses meter-based UVs, roofs have separate materials, the museum has an approximate brick/gabled treatment, and SPIEGEL a glass/mullion treatment. The museum's 32m wall/8m roof rise are explicit modeling estimates; SPIEGEL's 41.6m height derives from mapped floors. These are source-position models, **not exact architectural scans**. [Scope and sources](docs/LANDMARK_DETAIL.md).
+
 ## Original training city
 
 - Actual Three.js/WebGL 3D city: 136 buildings, waterfront, parks, street markings, pedestrians and 32 moving traffic vehicles.
