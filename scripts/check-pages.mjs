@@ -9,6 +9,7 @@ for(const path of ['index.html','assets','brand','licenses','maps','photos','voi
 assert.equal((await readFile('.nojekyll','utf8')).length,0);
 const release=JSON.parse(await readFile('release.json','utf8'));
 assert.equal(release.product,'AdigunGTA2027');
+assert.equal(release.publicAssetRevision,JSON.parse(await readFile('dist/release.json','utf8')).publicAssetRevision,'Public data revision differs from the production build');
 assert.match(release.sourceCommit,/^[0-9a-f]{40}$/);
 assert.equal((await readFile('CNAME','utf8')).trim(),'adigungta2027.hephzibahbehulah.com');
 console.log('Main/root Pages files match the production game build; domain and release marker are present.');
