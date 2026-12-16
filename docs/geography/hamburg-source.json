@@ -1,0 +1,61 @@
+{
+  "counts": {
+    "roads": 11447,
+    "nodes": 10600,
+    "buildings": 3458,
+    "water": 43
+  },
+  "hubs": {
+    "hafencity": {
+      "name": "HafenCity",
+      "lon": 9.9959094,
+      "lat": 53.5415326,
+      "node": "746302101",
+      "point": [
+        -5.99,
+        141.77
+      ],
+      "sourceStreet": "Am Dalmannkai",
+      "distanceToRequestedReference": 30.4
+    },
+    "jungfernstieg": {
+      "name": "Jungfernstieg",
+      "lon": 9.9923306,
+      "lat": 53.5561804,
+      "node": "13017513850",
+      "point": [
+        -242.73,
+        -1488.83
+      ],
+      "sourceStreet": "Neuer Jungfernstieg",
+      "distanceToRequestedReference": 95.8
+    },
+    "berliner-tor": {
+      "name": "Berliner Tor",
+      "lon": 10.0246577,
+      "lat": 53.5535089,
+      "node": "14469670",
+      "point": [
+        1895.72,
+        -1191.43
+      ],
+      "sourceStreet": "Berlinertordamm",
+      "distanceToRequestedReference": 56.7
+    }
+  },
+  "tileHashes": {
+    "2.osm": "b8eb1fa3452f22bc8fa68193821ab3a45ca104a4f26ba413b369993d9c614e3b",
+    "3.osm": "77cae5408177176857f7341261075bb9f60d8294b151bf6773062da3615a2d15",
+    "1.osm": "7b10c4d20a0f5c848498920ce1293a82ae5a00b08ef12d64519220d35fa3801a",
+    "0.osm": "924449c5abd387f3103eff4faa1dd22ad914d4b941c2a5ad7c9a389c165fcaf3"
+  },
+  "bounds": [
+    9.985,
+    53.536,
+    10.033,
+    53.561
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not all Hamburg. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice."
+}
