@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "1818ad91e5addd0d1ea3",
-  "sourceCommit": "d036118a03146ea460bff62467e934351cd9b42d",
+  "publicAssetRevision": "fc6e5c7add2e93898016",
+  "sourceCommit": "d5ac0b4b9ec80ca1635e84931e911820b8077079",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -9,7 +9,12 @@
   "sideMissions": [
     "Harbor lights"
   ],
-  "voiceClips": 58,
+  "voiceClips": 59,
+  "spokenExtras": {
+    "pcm": [
+      "isaac-intro"
+    ]
+  },
   "walkingPeople": 48,
   "civilianTraffic": 36,
   "hamburgDistrictTravel": [
