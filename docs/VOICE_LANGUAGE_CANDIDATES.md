@@ -1,5 +1,9 @@
 # Yorùbá and Nigerian Pidgin speech candidates — not shipped
 
+## Executed candidate evaluation
+
+The pinned candidates have now been tested locally, not merely inspected. The Yorùbá tokenizer rejects correctly accented test lines with 5/11 unknown tokens; no audio was generated for them. Pidgin produced two review MP3s but quiet output and one very fast apparent pace require listening checks. Neither is approved for the game. [Samples, measured evidence, reproducible scripts and next alternatives](voice-review/README.md). Production speech remains EN/DE. The original metadata investigation below is preserved as context.
+
 Four-language text is required throughout new work. Actual published speech remains English/German until additional recordings are generated, licensed, checked and integrated. The following public model metadata was inspected while correcting the missing Yorùbá/Pidgin text. A model card is not evidence of intelligibility or a finished voice pack.
 
 | Candidate | Inspected revision | Model card | Training source |

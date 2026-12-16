@@ -1,0 +1,39 @@
+# Yorùbá and Nigerian Pidgin voice evaluation
+
+These are developer/owner review artifacts, **not an integrated game voice pack**. The production game's 58 English/German recordings and four text languages are unchanged. No model weights or Python inference dependencies are included in the website.
+
+## Actual result
+
+| Candidate | Measured result | Decision |
+| --- | --- | --- |
+| oyemade Yorùbá SpeechT5, revision `4f0c3af57650659e59f65f498b38d5fcf3f127ad` | Two correctly accented NFC test lines contain 5 and 11 unknown tokens. | Rejected before synthesis. No Yorùbá clip was generated. Do not strip tone marks/underdots to conceal this defect. |
+| olawale-ahmed Nigerian Pidgin SpeechT5, revision `02abe32b9efb189f29aa3a852ed3efe39590414a` | Two lines encode without unknown tokens and produce finite non-silent 16kHz mono audio, 3.264s and 2.816s long. Both are quiet; the second has an apparent 277 words/minute. | Samples only. Missing words, pronunciation, audibility and naturalness need listening review. Not approved for gameplay. |
+
+Listen while reading the exact script:
+
+- [Pidgin introduction](pcm-introduction.mp3): “My name na Isaac. I come from Ikare Akoko for Nigeria.”
+- [Pidgin Hamburg line](pcm-hamburg.mp3): “I dey live for Hamburg. I learn German, and now I dey work.”
+
+The scripts are authored adaptations of the owner's supplied account, not verbatim quotations. Both use a seeded synthetic unit-vector speaker reference, **not the owner's voice or a recording of any named person**. That constructed reference is itself a possible quality limitation. The samples have not received fluent-speaker approval; waveform metrics and a model name cannot establish pronunciation. [Evidence](evidence.json) contains original text, exact component URLs/revisions/file hashes, token counts, durations, raw peaks/RMS, clipping fractions and sample hashes. [Validation](validation.json) verifies the two MP3s decode and match their hashes, and that rejected Yorùbá lines have no generated audio.
+
+## Reproduce outside the game
+
+Use a temporary Python 3.12 environment. The two fine-tune weights are approximately 578MB each; download only if that local space is available. The fetcher pins model revisions, allows only inference/tokenizer/config/model-card files and verifies the publishers' LFS SHA-256 values. It never fetches training arguments, optimizer state or training event logs.
+
+```sh
+python -m venv /tmp/adigun-native-voice-env
+/tmp/adigun-native-voice-env/bin/pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+/tmp/adigun-native-voice-env/bin/pip install transformers==4.49.0 sentencepiece==0.2.0 soundfile==0.13.1 protobuf==5.29.3
+python scripts/fetch-native-voice-candidates.py
+/tmp/adigun-native-voice-env/bin/python scripts/review-native-voices.py --models /tmp/adigun-native-voice-models --out /tmp/adigun-native-voice-review
+```
+
+The evaluator verifies downloaded component hashes before loading, uses safetensors for both fine-tunes and tensor-only `torch.load(weights_only=True)` for the pinned official Microsoft vocoder, which has no safetensors file. It executes no downloaded model code. FFmpeg is required. Review results must never automatically enable a spoken-language choice.
+
+## Sources and next decision
+
+The two publishers declare MIT for the fine-tunes; their original model cards are preserved in [sources](sources). The shared Microsoft SpeechT5 base/vocoder declare MIT; vocoder revision is `bb6f429406e86a9992357a972c0698b22043307d`. The Pidgin training dataset by the Nigerian Pidgin Project declares CC BY 4.0; its [original card and citation](sources/pidgin-dataset-card.md) are retained from revision `87c615091844ac1b44b91d8831683641b02df447`. Its recorded people are not used as speaker references here. Exact Common Voice 16.1 Yorùbá release rights/attribution still need verification before integrating that candidate; the earlier metadata request was gated and no access was bypassed.
+
+Alternative Yorùbá model cards were inspected, not executed or endorsed: `FloatinggOnion/yoruba-cfm-dit` revision `f1200eeb717b54bacc0795ae87f41831927bdf68` declares Apache 2.0 but requires custom code/EnCodec and data-rights review; `multilingual-tts/VITS-OpenBible-Yoruba` revision `411ab9ad66b91ca353744dc730ee6a3830423c96` declares CC BY-SA 4.0 and requires Coqui plus training-speaker/licence review. `Sam4rano/omnivoice-yoruba-tts` revision `921de7d7364c308c83eb3a857370d288deb68427` declares Apache 2.0 and requires an authorized voice reference, source/data checks and a different inference stack. No automatic remote-code install or voice cloning was run. Model-card quality claims are unverified.
+
+Next: evaluate an accent-preserving Yorùbá candidate, resolve its components/data licences and voice reference, and obtain fluent Yorùbá/Pidgin listening review before producing a game pack. Keep all four text languages, native voice work and its unfinished status visible in developer planning. No purchase, hosted inference subscription or billing change was made.

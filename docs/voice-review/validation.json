@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-16T19:57:52.385389+00:00",
+  "checks": [
+    "introduction: rejected unknown Yor\u00f9b\u00e1 tokens",
+    "hamburg: rejected unknown Yor\u00f9b\u00e1 tokens",
+    "pcm-introduction.mp3: hash, decodable mono 16kHz MP3",
+    "pcm-hamburg.mp3: hash, decodable mono 16kHz MP3"
+  ],
+  "fluentSpeakerReview": "pending",
+  "gameIntegration": false
+}

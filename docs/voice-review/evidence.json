@@ -1,0 +1,194 @@
+{
+  "status": "candidate samples only; no fluent-speaker approval or game integration",
+  "speaker": {
+    "kind": "seeded synthetic unit vector, not a recorded person",
+    "seed": 2027,
+    "sha256": "55b47b3ff9a1da1d5c5bf65438d733b78e6869b52970c78c1d59bbfa9c616819"
+  },
+  "components": [
+    {
+      "language": "yo",
+      "model": "oyemade/speecht5_tts_cv_16_1_yoruba",
+      "revision": "4f0c3af57650659e59f65f498b38d5fcf3f127ad",
+      "files": [
+        {
+          "file": "README.md",
+          "sha256": "12bc244730f5be841501117e51af805ca5f290eb79a2a97c6a8fbe91d1609ce9",
+          "bytes": 1880,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/README.md"
+        },
+        {
+          "file": "added_tokens.json",
+          "sha256": "74be21ecff0a1fb1f304fe7c72ab21e4f0c046f8359fdf2852eb1b80967069ad",
+          "bytes": 40,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/added_tokens.json"
+        },
+        {
+          "file": "config.json",
+          "sha256": "2d48e4826115f3c1eb0927807dbf644d43e96b6a354681bb241d156e9792ed9e",
+          "bytes": 2108,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/config.json"
+        },
+        {
+          "file": "model.safetensors",
+          "sha256": "f7c04f44d0ca202bec0d0c0b00fb2b949d55428d95bf48d5e7ef8cb83be16ee8",
+          "bytes": 577789320,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/model.safetensors"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "sha256": "2a098b61fe8ec4cfd7674832ca00b4268c07569743a4ad15c8164e8f60ebf981",
+          "bytes": 234,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/special_tokens_map.json"
+        },
+        {
+          "file": "spm_char.model",
+          "sha256": "7fcc48f3e225f627b1641db410ceb0c8649bd2b0c982e150b03f8be3728ab560",
+          "bytes": 238473,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/spm_char.model"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "sha256": "5e2baa8eec3e48db106624f59cb63be493f400a2a1fa01897303980d13277af7",
+          "bytes": 1358,
+          "url": "https://huggingface.co/oyemade/speecht5_tts_cv_16_1_yoruba/resolve/4f0c3af57650659e59f65f498b38d5fcf3f127ad/tokenizer_config.json"
+        }
+      ]
+    },
+    {
+      "language": "pcm",
+      "model": "olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0",
+      "revision": "02abe32b9efb189f29aa3a852ed3efe39590414a",
+      "files": [
+        {
+          "file": "README.md",
+          "sha256": "ddc2447599f79e581880539237ba66300906109c8fe001ab3d9d35169f2c70af",
+          "bytes": 1887,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/README.md"
+        },
+        {
+          "file": "added_tokens.json",
+          "sha256": "74be21ecff0a1fb1f304fe7c72ab21e4f0c046f8359fdf2852eb1b80967069ad",
+          "bytes": 40,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/added_tokens.json"
+        },
+        {
+          "file": "config.json",
+          "sha256": "3ecd2b28f109959fff5efbd95642f5cacc750b737d92d961b8d217038adf373d",
+          "bytes": 2060,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/config.json"
+        },
+        {
+          "file": "model.safetensors",
+          "sha256": "9e87cadfaa1e950bec7eb4497d908a8f0a0a41aef1cd9d5943277db646cd5ce2",
+          "bytes": 577789320,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/model.safetensors"
+        },
+        {
+          "file": "processor_config.json",
+          "sha256": "ee8ebb48f9e907ed0a304f3f58e863f1c5cd23668c01bb4954749fff6eaeaddb",
+          "bytes": 492,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/processor_config.json"
+        },
+        {
+          "file": "spm_char.model",
+          "sha256": "7fcc48f3e225f627b1641db410ceb0c8649bd2b0c982e150b03f8be3728ab560",
+          "bytes": 238473,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/spm_char.model"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "sha256": "2f3b53ce170261e7cc8dce167dcec6606e5d218896ce5e05baea00cf0a3fb1d8",
+          "bytes": 1408,
+          "url": "https://huggingface.co/olawale-ahmed/pidgin_speecht5_tts_nigerian-pidgin-1.0/resolve/02abe32b9efb189f29aa3a852ed3efe39590414a/tokenizer_config.json"
+        }
+      ]
+    },
+    {
+      "language": "vocoder",
+      "model": "microsoft/speecht5_hifigan",
+      "revision": "bb6f429406e86a9992357a972c0698b22043307d",
+      "files": [
+        {
+          "file": "README.md",
+          "sha256": "584efba0761096170573cdcb1454be9dd31a5e6ea981275a38a53b0b9dac05ff",
+          "bytes": 1143,
+          "url": "https://huggingface.co/microsoft/speecht5_hifigan/resolve/bb6f429406e86a9992357a972c0698b22043307d/README.md"
+        },
+        {
+          "file": "config.json",
+          "sha256": "ac281bbb65c617a3fe7c5c082c8106f5a35b14d236b6a12f99cbbb12e576ab96",
+          "bytes": 636,
+          "url": "https://huggingface.co/microsoft/speecht5_hifigan/resolve/bb6f429406e86a9992357a972c0698b22043307d/config.json"
+        },
+        {
+          "file": "pytorch_model.bin",
+          "sha256": "b171e9bcd8a2b50dc9780040478dfa26783a9ee4be012cf5776914f091d6887b",
+          "bytes": 50672453,
+          "url": "https://huggingface.co/microsoft/speecht5_hifigan/resolve/bb6f429406e86a9992357a972c0698b22043307d/pytorch_model.bin"
+        }
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "language": "yo",
+      "id": "introduction",
+      "text": "Orúkọ mi ni Isaac. Mo wá láti Ikare Akoko ní Nigeria.",
+      "unknownTokens": 5,
+      "inputTokens": 55,
+      "status": "rejected: tokenizer loses characters; no audio generated"
+    },
+    {
+      "language": "yo",
+      "id": "hamburg",
+      "text": "Mo ń gbé ní Hamburg. Mo kọ́ èdè Jámánì, mo sì rí iṣẹ́.",
+      "unknownTokens": 11,
+      "inputTokens": 53,
+      "status": "rejected: tokenizer loses characters; no audio generated"
+    },
+    {
+      "language": "pcm",
+      "id": "introduction",
+      "text": "My name na Isaac. I come from Ikare Akoko for Nigeria.",
+      "unknownTokens": 0,
+      "inputTokens": 56,
+      "status": "generated; pronunciation and intelligibility unreviewed",
+      "file": "pcm-introduction.mp3",
+      "sampleRate": 16000,
+      "durationSeconds": 3.264,
+      "apparentWordsPerMinute": 202.2,
+      "reviewFlags": [
+        "Quiet signal: check audibility before any integration"
+      ],
+      "rawPeak": 0.09483397006988525,
+      "rawRMS": 0.008630733005702496,
+      "rawClippedFraction": 0.0,
+      "generationSeconds": 3.738,
+      "sha256": "9b341e2e5bf21b02c5322edcc9698d1bea2db90ae4bab00a85a521765650fe48",
+      "bytes": 27116
+    },
+    {
+      "language": "pcm",
+      "id": "hamburg",
+      "text": "I dey live for Hamburg. I learn German, and now I dey work.",
+      "unknownTokens": 0,
+      "inputTokens": 61,
+      "status": "generated; pronunciation and intelligibility unreviewed",
+      "file": "pcm-hamburg.mp3",
+      "sampleRate": 16000,
+      "durationSeconds": 2.816,
+      "apparentWordsPerMinute": 277.0,
+      "reviewFlags": [
+        "Fast apparent pace: check for skipped words/truncation",
+        "Quiet signal: check audibility before any integration"
+      ],
+      "rawPeak": 0.05032942071557045,
+      "rawRMS": 0.0034907315857708454,
+      "rawClippedFraction": 0.0,
+      "generationSeconds": 2.992,
+      "sha256": "14da840b35a6fd526cd5763cb167268fbef51117df634967b27b4e092127ced0",
+      "bytes": 23660
+    }
+  ]
+}

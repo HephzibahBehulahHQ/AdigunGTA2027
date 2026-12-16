@@ -140,3 +140,5 @@ Escape → **Adigun Energy**: physical paid fuel/EV top-ups at the original city
 The mapped-city player **Isaac**, nearby Hamburg crew and nearest pedestrians now use clothed, skinned CC0 human models with idle, walking, jogging, talking and interaction animations. Phones load compact variants; distant figures retain the existing simpler models. Conversation gestures follow actual audio playback and Pause/Resume/Stop. Escape → the vehicle action lets touch users exit even when the nearby context button offers Talk. These are two licensed stock bases, not the owner's likeness; facial lip synchronization and vehicle boarding animations remain unfinished. [Implementation, licences and measured limits](docs/RIGGED_CHARACTERS.md).
 
 English, German, Yorùbá and Nigerian Pidgin remain required text languages for new work. Available recorded speech is English/German; native Yorùbá/Pidgin speech remains unfinished.
+
+[Native voice candidate review](docs/voice-review/README.md): actual token/audio measurements and two Pidgin listening samples. These are developer review artifacts, not additional gameplay voices.
