@@ -1,0 +1,179 @@
+{
+  "checks": [
+    {
+      "name": "branded landing page is distinct from game studio",
+      "passed": true
+    },
+    {
+      "name": "Enter City opens a real 3D play surface",
+      "passed": true
+    },
+    {
+      "name": "keyboard throttle and steering alter real vehicle position",
+      "passed": true
+    },
+    {
+      "name": "exit vehicle creates controllable on-foot character",
+      "passed": true
+    },
+    {
+      "name": "pause freezes the live contract timer",
+      "passed": true
+    },
+    {
+      "name": "contract completed through real keyboard controls with payout and progression",
+      "passed": true
+    },
+    {
+      "name": "saved cash and progression survive reload through Continue",
+      "passed": true
+    },
+    {
+      "name": "garage rejects unaffordable purchases and repairs through the real menu",
+      "passed": true
+    },
+    {
+      "name": "weather and camera controls apply to the scene",
+      "passed": true
+    },
+    {
+      "name": "actual 3840 × 2160 WebGL drawing buffer rendered and captured",
+      "passed": true,
+      "renderer": "Three.js WebGLRenderer",
+      "width": 3840,
+      "height": 2160,
+      "buildings": 136,
+      "traffic": 32,
+      "drawCalls": 125,
+      "triangles": 197346
+    },
+    {
+      "name": "rival race has an observed loss state",
+      "passed": true
+    },
+    {
+      "name": "failed contract restarts through Retry",
+      "passed": true
+    },
+    {
+      "name": "three real landmark reference photos load with visible author and license credits",
+      "passed": true
+    },
+    {
+      "name": "landmark GPS saves, resumes and cancels while geographic props and distinct profiles render",
+      "passed": true,
+      "renderer": "Three.js WebGLRenderer",
+      "region": "Hamburg OSM district",
+      "width": 1440,
+      "height": 900,
+      "buildings": 3458,
+      "roadSegments": 8782,
+      "parks": 60,
+      "streetFeatures": {
+        "tree": 8731,
+        "lamp": 1198,
+        "bench": 849
+      },
+      "landmarkProfiles": [
+        "museum",
+        "spiegel"
+      ],
+      "storyCharacters": 4,
+      "traffic": 24,
+      "drawCalls": 307,
+      "triangles": 96483
+    },
+    {
+      "name": "Hamburg NPC conversation plays a real English recording",
+      "passed": true
+    },
+    {
+      "name": "German character audio decodes and plays",
+      "passed": true
+    },
+    {
+      "name": "actual Hamburg driving and active chapter save/resume work through the browser",
+      "passed": true
+    },
+    {
+      "name": "zero audio volume fully mutes character speech",
+      "passed": true
+    },
+    {
+      "name": "all four HB text/subtitle languages are selectable with authored chapter dialogue",
+      "passed": true
+    },
+    {
+      "name": "real Shanghaiallee photography loads with visible attribution",
+      "passed": true
+    },
+    {
+      "name": "Hamburg geographic scene renders an actual 3840 × 2160 frame",
+      "passed": true,
+      "renderer": "Three.js WebGLRenderer",
+      "region": "Hamburg OSM district",
+      "width": 3840,
+      "height": 2160,
+      "buildings": 3458,
+      "roadSegments": 8782,
+      "parks": 60,
+      "streetFeatures": {
+        "tree": 8731,
+        "lamp": 1198,
+        "bench": 849
+      },
+      "landmarkProfiles": [
+        "museum",
+        "spiegel"
+      ],
+      "storyCharacters": 4,
+      "traffic": 24,
+      "drawCalls": 168,
+      "triangles": 43308
+    },
+    {
+      "name": "touch input, dialog reachability and no scrolling",
+      "passed": true,
+      "width": 390,
+      "height": 844,
+      "hudCoverage": 0.1309769090260056
+    },
+    {
+      "name": "touch input, dialog reachability and no scrolling",
+      "passed": true,
+      "width": 844,
+      "height": 390,
+      "hudCoverage": 0.14668151506865962
+    },
+    {
+      "name": "touch input, dialog reachability and no scrolling",
+      "passed": true,
+      "width": 320,
+      "height": 640,
+      "hudCoverage": 0.13078765869140624
+    },
+    {
+      "name": "fresh browser has no save; malformed progress is rejected",
+      "passed": true
+    },
+    {
+      "name": "no uncaught browser errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "render": {
+    "renderer": "Three.js WebGLRenderer",
+    "width": 3840,
+    "height": 2160,
+    "buildings": 136,
+    "traffic": 32,
+    "drawCalls": 125,
+    "triangles": 197346
+  },
+  "performance": {
+    "meanFrameMs": 698.6222222221601,
+    "environment": "headless Chromium / SwiftShader software renderer",
+    "qualification": "not representative of gaming hardware"
+  }
+}

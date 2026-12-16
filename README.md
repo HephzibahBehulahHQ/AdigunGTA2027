@@ -1,10 +1,10 @@
-# AdigunGTA2027 · Hamburg: Earn Your Place
+# AdigunGTA2027 · Hamburg and HafenCity exploration
 
 An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
-![Actual game landing screen](docs/previews/hamburg-live-landing.png)
+![Actual game landing screen](docs/previews/landmark-live-landing.png)
 
-![Actual game studio](docs/previews/hamburg-live-studio.png)
+![Actual game studio](docs/previews/landmark-live-studio.png)
 
 **Play live:** https://adigungta2027.hephzibahbehulah.com/?chapter=hamburg
 
@@ -42,6 +42,8 @@ Pause with **Escape → Landmark journal** to see three public destinations: Int
 
 The dataset includes **60 park polygons and 11,592 mapped street-feature records** (8,734 trees, 1,213 lamps, 882 benches and 763 crossings). Trees, lamps and benches outside building/water colliders are rendered as instanced original props. Crossing records are retained as source data without inventing markings or working traffic signals. Window spacing uses meter-based UVs, roofs have separate materials, the museum has an approximate brick/gabled treatment, and SPIEGEL a glass/mullion treatment. The museum's 32m wall/8m roof rise are explicit modeling estimates; SPIEGEL's 41.6m height derives from mapped floors. These are source-position models, **not exact architectural scans**. [Scope and sources](docs/LANDMARK_DETAIL.md).
 
+[Actual journal capture](docs/previews/landmark-journal.png) · [Actual 3840 × 2160 frame](docs/previews/hafencity-landmarks-4k.png) · [Browser evidence](docs/previews/landmark-browser-evidence.json)
+
 ## Original training city
 
 - Actual Three.js/WebGL 3D city: 136 buildings, waterfront, parks, street markings, pedestrians and 32 moving traffic vehicles.
@@ -77,7 +79,7 @@ Enable audio with the music button. Touch controls appear on touch devices. Miss
 
 All six uploaded specifications are preserved in [docs/source-specifications](docs/source-specifications). Five describe a Unity 6 C# game; the pasted text describes a separate 2D racer. [The approach](docs/APPROACH.md) explains why this preview follows the GamesBank 3D requirement. [The requirements matrix](docs/REQUIREMENTS.md) distinguishes working browser mechanics from unfinished Unity, combat, scenario and native-platform work. Modules 4–8 were not supplied.
 
-This original game uses its own city, characters, car names, geometry and audio. No Rockstar/Take-Two maps, logos, characters, vehicle models or commercial-game assets are included; this is not an official Grand Theft Auto release.
+This original game uses its own training city, characters, car names, modeled surfaces and audio. Hamburg street/building/park geometry and street-feature positions come from credited OpenStreetMap data under ODbL 1.0; reference photographs retain their separate CC BY-SA 4.0 attribution. No Rockstar/Take-Two maps, logos, characters, vehicle models or commercial-game assets are included; this is not an official Grand Theft Auto release.
 
 ## Branding and assets
 
