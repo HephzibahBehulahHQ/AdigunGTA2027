@@ -104,3 +104,7 @@ Current acceptance and verification are recorded in [PROJECT_STATUS.md](PROJECT_
 ## Public-data updates
 
 Map, voice and reference-photo requests use a build-time content revision so a newly loaded app requests its current data rather than an earlier cached file under the same name. Already-running sessions are not hot-replaced. [Revision policy](docs/ASSET_REVISIONS.md) · [Actual public request audit](docs/previews/public-asset-live-evidence.json).
+
+## Harbor conversation playback
+
+Enter Hamburg → Escape → Harbor crew mission. Play conversation runs the existing cast scene. Pause/Resume keeps your place in the recording; each Replay line button plays just that numbered speaker turn. Stop or changing spoken language cancels playback. Text language remains a separate setting. See [conversation controls](docs/CONVERSATION_CONTROLS.md).

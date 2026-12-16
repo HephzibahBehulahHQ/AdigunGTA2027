@@ -12,3 +12,5 @@ The existing original Harbor lights scenes retain their 18 authored turns, Engli
 The controls use actual recorded MP3 playback in the browser. Voices are synthetic, not human actors or an AI conversation service. No paid dependency or remote chat connection is added. Dialogue choices still lead to the existing Careful/Express mission variants.
 
 Verification: `tests/harbor-browser.mjs` measures audio time during pause/resume, waits for actual single-line completion, checks speaker cleanup, then tests English/German sequence playback and the playable delivery/save loop. The other browser suites guard the chapter, district travel and versioned public assets.
+
+The Harbor crew menu invokes the briefing without forwarding its click event as a mode. Begin mission therefore starts the default Careful run immediately; selecting Express remains optional. The focused browser suite starts this default route before checking the explicit variant. This existing issue was exposed by the post-deploy audit and corrected in the next increment.
