@@ -1,0 +1,12 @@
+{
+  "id": "frankfurt",
+  "name": "Frankfurt Innenstadt",
+  "status": "source configuration only; not a playable or published destination",
+  "origin": [8.681, 50.112],
+  "bounds": [8.666, 50.104, 8.696, 50.120],
+  "hubs": [
+    {"id":"opera","name":"Alte Oper / Neue Mainzer Straße","lon":8.6716,"lat":50.1158,"streets":["Neue Mainzer Straße"]},
+    {"id":"hauptwache","name":"Hauptwache / Große Eschenheimer Straße","lon":8.6796,"lat":50.1146,"streets":["Große Eschenheimer Straße"]},
+    {"id":"river","name":"Mainkai / Römerberg approach","lon":8.6821,"lat":50.1091,"streets":["Mainkai"]}
+  ]
+}

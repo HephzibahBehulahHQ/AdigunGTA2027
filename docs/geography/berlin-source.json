@@ -64,5 +64,11 @@
   ],
   "license": "https://opendatacommons.org/licenses/odbl/1-0/",
   "attribution": "https://www.openstreetmap.org/copyright",
-  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice."
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.",
+  "tileRequests": {
+    "0.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=13.369,52.508,13.387,52.5155",
+    "1.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=13.387,52.508,13.405,52.5155",
+    "2.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=13.369,52.5155,13.387,52.523",
+    "3.osm": "https://api.openstreetmap.org/api/0.6/map?bbox=13.387,52.5155,13.405,52.523"
+  }
 }

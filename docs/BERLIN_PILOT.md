@@ -7,7 +7,8 @@ The second sourced region is a bounded Mitte extract, not the whole Berlin city/
 Source bounds: 13.369–13.405° E, 52.508–52.523° N. Four OSM API extracts, with raw-response SHA256 receipts, are recorded in `docs/geography/berlin-source.json`. Reproduce the import with:
 
 ```
-python3 scripts/import-region.py --config docs/geography/regions/berlin.json --tiles /path/to/four/osm/extracts
+python3 scripts/fetch-region.py --config docs/geography/regions/berlin.json --output /tmp/berlin-osm-tiles
+python3 scripts/import-region.py --config docs/geography/regions/berlin.json --tiles /tmp/berlin-osm-tiles
 ```
 
 The extract contains 4,626 road segments, 4,443 graph nodes, 3,826 building footprints, 15 water polygons, 21 parks, 7,464 source street features, 9,442 source walking segments and 276 traffic-control nodes. Hubs snap to the largest drivable connected source graph near Ebertstraße, Friedrichstraße/Unter den Linden, and Französische Straße beside Gendarmenmarkt. The receipt gives exact snapped coordinates and offsets. Street names and footprints are actual data; facade textures, absent heights, actors, pavements and signal timings remain approximations. This is not a photoreal recreation, exact facade survey or real navigation service. ODbL attribution is visible in the studio.
@@ -26,4 +27,4 @@ English/German briefing recordings use the existing cleared LibriTTS-R/MLS mediu
 
 `tests/region-mission.test.js` completes every stop using real steering/acceleration/braking against the actual collision map, and tests handoff restrictions, reward, failure/recovery and save rejection/restoration. `tests/berlin-browser.mjs` tests actual rendering/audio, keyboard driving, separate active save/reload, navigation and narrow-screen overflow. Existing Hamburg browser suites remain required. Captures/receipts are stored under `docs/previews/berlin-*` only after successful checks.
 
-Remaining: all citywide coverage, precise landmark facades, physical Berlin cast scenes, richer dialogue branches, shared region economy/travel, region streaming and the rest of Germany/world. Berlin's bounded pilot does not complete the entire Berlin state or Germany target.
+Remaining: full Yorùbá/Pidgin Berlin UI and native language review, all citywide coverage, precise landmark facades, physical Berlin cast scenes, richer dialogue branches, shared region economy/travel, region streaming and the rest of Germany/world. Berlin's bounded pilot does not complete the entire Berlin state or Germany target.

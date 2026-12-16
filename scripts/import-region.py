@@ -2,7 +2,7 @@
 import xml.etree.ElementTree as ET,json,math,glob,hashlib
 from pathlib import Path
 import argparse,datetime
-parser=argparse.ArgumentParser();parser.add_argument('--config',required=True);parser.add_argument('--tiles',required=True);args=parser.parse_args();config=json.loads(Path(args.config).read_text());bounds=config['bounds'];region=config['id']
+parser=argparse.ArgumentParser();parser.add_argument('--config',required=True);parser.add_argument('--tiles',required=True);parser.add_argument('--output',type=Path,default=Path('public/maps'));parser.add_argument('--provenance',type=Path,default=Path('docs/geography'));args=parser.parse_args();args.output.mkdir(parents=True,exist_ok=True);args.provenance.mkdir(parents=True,exist_ok=True);config=json.loads(Path(args.config).read_text());bounds=config['bounds'];region=config['id']
 nodes={};ways={};relations={};node_tags={}
 for path in sorted(glob.glob(str(Path(args.tiles)/'*.osm'))):
  for event,e in ET.iterparse(path,events=('end',)):
@@ -101,6 +101,6 @@ for id,tags in node_tags.items():
 trafficControls=[{'id':id,'p':project(nodes[id]),'kind':tags['highway']} for id,tags in node_tags.items() if tags.get('highway') in ['traffic_signals','stop','give_way'] and id in graphnodes]
 spawn=hubs[config['hubs'][0]['id']]['point'];projected_bounds=[project((bounds[0],bounds[3])),project((bounds[2],bounds[1]))]
 data={'id':region,'name':config['name'],'origin':origin,'scale':'local meters, east x / south z','bounds':projected_bounds,'spawn':spawn,'roads':roads,'nodes':graphnodes,'buildings':buildings,'water':water,'parks':parks,'features':features,'walkways':walkways,'trafficControls':trafficControls,'hubs':hubs,'attribution':'© OpenStreetMap contributors','license':'ODbL 1.0','source':'https://api.openstreetmap.org/api/0.6/map','sourceBounds':bounds}
-(Path('public/maps')/(region+'.json')).write_text(json.dumps(data,separators=(',',':'))+'\n')
+(args.output/(region+'.json')).write_text(json.dumps(data,separators=(',',':'))+'\n')
 provenance={'importedAt':datetime.datetime.now(datetime.timezone.utc).isoformat(),'region':region,'tileSource':'https://api.openstreetmap.org/api/0.6/map','counts':{k:len(data[k]) for k in ['roads','nodes','buildings','water','parks','features','walkways','trafficControls']},'hubs':hubs,'tileHashes':{Path(p).name:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in glob.glob(str(Path(args.tiles)/'*.osm'))},'bounds':data['sourceBounds'],'license':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'https://www.openstreetmap.org/copyright','limits':'Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.'}
-(Path('docs/geography')/(region+'-source.json')).write_text(json.dumps(provenance,indent=2)+'\n');print(json.dumps(provenance['counts']));print(json.dumps(hubs))
+(args.provenance/(region+'-source.json')).write_text(json.dumps(provenance,indent=2)+'\n');print(json.dumps(provenance['counts']));print(json.dumps(hubs))
