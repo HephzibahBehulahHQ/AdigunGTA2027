@@ -36,6 +36,12 @@ Five linked objectives: first delivery, workshop repair/upgrade, rival race, pur
 
 The full geographical target—Germany, Europe, the Americas, Africa and Asia—is recorded in [the owner requirements](docs/WORLD_REQUIREMENTS.md). It is not delivered by this bounded Hamburg district. Current building facades are procedural and heights can be estimated; this is not yet a photoreal city replica.
 
+## Living streets and Harbor lights
+
+Hamburg now includes 48 animated walkers, 36 civilian vehicles on directed source roads, original street-name plates and simulated traffic controls at source positions. Drivers queue, yield and brake; walkers follow checked footways/modeled pavements and react to nearby players. Signal timings and pavement boundaries are game approximations. [Street-life scope](docs/STREET_LIFE.md).
+
+**Escape → Harbor crew mission** opens an original multi-speaker conversation with Nia, Emil, Leonie and your player character. Choose a careful or express job: four handoffs, real deadlines, cargo damage, success/failure/retry and one-time payment. Drive to each gold marker, park, exit with F and deliver with E. English/German neural recordings advance between speakers; dialogue choices change the mission terms. These are licensed synthetic performances, not human actors or live AI. [Mission rules and voice provenance](docs/HARBOR_LIGHTS.md).
+
 ## HafenCity landmarks and exploration
 
 Pause with **Escape → Landmark journal** to see three public destinations: Internationales Maritimes Museum/Kaispeicher B, SPIEGEL-Verlag at Ericusspitze, and Lohsepark. Each has a real, visibly credited reference photograph. Set an optional GPS route, follow its gold checkpoints, and earn **$250 once per destination**. Discoveries and optional GPS destinations survive save/load; active story/contract routes take priority.
