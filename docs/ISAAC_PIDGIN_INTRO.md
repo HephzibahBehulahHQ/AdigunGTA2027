@@ -1,6 +1,6 @@
 # Isaac introduction — approved Nigerian Pidgin recording
 
-This increment adds the exact owner-approved introduction as a real optional recording: **Pause → Isaac’s introduction (Pidgin)**. The player can play, pause/resume, stop and replay it; closing or changing dialogs cancels playback. The underlying player/mission simulation stays paused. On foot in a mapped city, Isaac's existing rig can use its speaking gesture while audio plays. It does not claim lip synchronization or facial capture.
+This increment adds the exact owner-approved introduction as a real optional recording: **Enter Hamburg → Pause → Isaac’s introduction (Pidgin)** (also available in training). The player can play, pause/resume, stop and replay it; closing or changing dialogs cancels playback. The underlying player/mission simulation stays paused. On foot in Hamburg, Isaac's existing rig can use its speaking gesture while audio plays. It does not claim lip synchronization or facial capture.
 
 The Pidgin script is “My name na Isaac. I come from Ikare Akoko for Nigeria.” English, German and Yorùbá subtitles are authored separately; the Pidgin wording remains visible and explicitly labelled. This is one Pidgin recording, not an entire conversation pack. Existing conversation language selections and save formats remain EN/DE and are not changed by playing it. The release separately reports the Pidgin introduction as a spoken extra and counts 59 actual game recordings.
 
