@@ -1,10 +1,16 @@
 {
   "product": "AdigunGTA2027",
-  "sourceCommit": "68a2a08a23ac5bb39a1d1d52b70f5d2e706bbcec",
+  "sourceCommit": "0b1d77729925aa105bd4afc5e5ed3e01efcd4f72",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
   "storyObjectives": 5,
+  "sideMissions": [
+    "Harbor lights"
+  ],
+  "voiceClips": 54,
+  "walkingPeople": 48,
+  "civilianTraffic": 36,
   "regions": [
     "hamburg",
     "legacy"
