@@ -1,10 +1,10 @@
 # AdigunGTA2027 · Hamburg and HafenCity exploration
 
-An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter. **Playable first milestone; the full Unity/open-world specification is not complete.**
+An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living HafenCity streets and the Harbor lights crew mission. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
-![Actual game landing screen](docs/previews/landmark-live-landing.png)
+![Actual game landing screen](docs/previews/harbor-final-live-landing.png)
 
-![Actual game studio](docs/previews/landmark-live-studio.png)
+![Actual game studio](docs/previews/harbor-final-live-studio.png)
 
 **Play live:** https://adigungta2027.hephzibahbehulah.com/?chapter=hamburg
 
@@ -28,7 +28,7 @@ npm run test:browser
 npm run preview
 ```
 
-Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. The editable game lives in `web/`. `npm run stage:pages` copies a verified production build to the existing main/root Pages site. Root `index.html`, `assets/`, `brand/`, `licenses/`, and `release.json` are generated deployment files; edit `web/` and rebuild rather than editing those outputs.
+Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. The editable game lives in `web/`. `npm run stage:pages` copies a verified production build to the existing main/root Pages site. Root `index.html`, `assets/`, `brand/`, `licenses/`, `maps/`, `photos/`, `voices/`, and `release.json` are generated deployment files; edit `web/` and rebuild rather than editing those outputs.
 
 ## Hamburg chapter
 
@@ -41,6 +41,8 @@ The full geographical target—Germany, Europe, the Americas, Africa and Asia—
 Hamburg now includes 48 animated walkers, 36 civilian vehicles on directed source roads, original street-name plates and simulated traffic controls at source positions. Drivers queue, yield and brake; walkers follow checked footways/modeled pavements and react to nearby players. Signal timings and pavement boundaries are game approximations. [Street-life scope](docs/STREET_LIFE.md).
 
 **Escape → Harbor crew mission** opens an original multi-speaker conversation with Nia, Emil, Leonie and your player character. Choose a careful or express job: four handoffs, real deadlines, cargo damage, success/failure/retry and one-time payment. Drive to each gold marker, park, exit with F and deliver with E. English/German neural recordings advance between speakers; dialogue choices change the mission terms. These are licensed synthetic performances, not human actors or live AI. [Mission rules and voice provenance](docs/HARBOR_LIGHTS.md).
+
+[Actual crew conversation](docs/previews/harbor-final-live-crew.png) · [German conversation](docs/previews/harbor-conversation-de.png) · [Latest actual 3840×2160 frame](docs/previews/harbor-final-live-4k.png). Speech pace guards and recording provenance are documented in [VOICE_PACING.md](docs/VOICE_PACING.md).
 
 ## HafenCity landmarks and exploration
 

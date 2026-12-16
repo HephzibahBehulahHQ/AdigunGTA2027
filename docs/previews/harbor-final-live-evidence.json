@@ -1,0 +1,787 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "transport": "Public HTTPS through curl with normal CA verification; Chromium lacks the environment proxy CA.",
+  "checks": [
+    "Every compiled game, map, photo, credit and voice file matches the production build",
+    "Public 3D walkers and directed traffic move; mapped street signs and simulated signals render",
+    "Public landing and full-screen studio remain separate; actual Hamburg geography is loaded",
+    "Public English/German Player/Emil conversation alternates actual neural clips; selected express mission and active save/Continue work",
+    "Public journal loads three licensed real reference photographs; GPS persists, resumes and cancels; 60 parks and source-position props render",
+    "Actual English and German character recordings decode and play on the deployed origin",
+    "Real Hamburg driving and active chapter save/reload/Continue work on the public site",
+    "Public zero-volume setting fully mutes character speech; landing map attribution is visible",
+    "Real Shanghaiallee photograph loads with visible attribution",
+    "Actual public 3840×2160 WebGL frame rendered and captured"
+  ],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 4888,
+      "sha256": "9fd52811b0e7ecc1f4127bd00e6bb4ded2c1901f7d4e9966185cdaad0ef25b0f"
+    },
+    {
+      "path": "assets/index-CqAZB509.css",
+      "bytes": 14272,
+      "sha256": "7171b3fed5c64d9dea69aea3a0a224572ec918577b385e42821a2fda8800ddc6"
+    },
+    {
+      "path": "assets/index-DYFlgEGo.js",
+      "bytes": 122892,
+      "sha256": "d03af06f34adbc6b62fbe42f12259c79f46c78b3915b936b3492e7e629e34bbf"
+    },
+    {
+      "path": "assets/three-BgrDPJf8.js",
+      "bytes": 536880,
+      "sha256": "11144ef911096311bc02f09fd07f06f0cfa24665aaa626f0963650b6a0118002"
+    },
+    {
+      "path": "brand/hb-logo.svg",
+      "bytes": 1464,
+      "sha256": "edaff63c4e4f6b1a0401d5cb10bab1354291d363354c02a4c6553557d010272a"
+    },
+    {
+      "path": "licenses/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "licenses/voices.md",
+      "bytes": 1643,
+      "sha256": "98eb709c54839ea1237b4917efc8c1447c1ef5615011462b432b0441e293906f"
+    },
+    {
+      "path": "maps/hamburg.json",
+      "bytes": 4740567,
+      "sha256": "382ca51be9f0f5aa350965796a77d45918e919679b5496897dc4ff16b7a8fa1d"
+    },
+    {
+      "path": "photos/credits.json",
+      "bytes": 2623,
+      "sha256": "bcbd312b26dab4de7bde3e837c5855c99f3b700eb1c0be2985ce67b8adb7b618"
+    },
+    {
+      "path": "photos/lohsepark.jpg",
+      "bytes": 467342,
+      "sha256": "af42bf76c16ba6b65aaaa831a2bd682f7dfe31c1fba96a672ba86eb29c8c52ff"
+    },
+    {
+      "path": "photos/museum.jpg",
+      "bytes": 335958,
+      "sha256": "25a0ec642982402e0c3e0ed5d2e228f81889a5bd7b2d7e1f1f0640c8cd9a15ef"
+    },
+    {
+      "path": "photos/shanghaiallee.jpg",
+      "bytes": 275537,
+      "sha256": "0c2ae5abe7ae247332d0a19decda2b8619cd3b3954a0fe2120acc276c24c747b"
+    },
+    {
+      "path": "photos/spiegel.jpg",
+      "bytes": 225437,
+      "sha256": "1b4b6fed21974dca74069edfa8315c3ae1499431c9c92bf4d823c5a93840460f"
+    },
+    {
+      "path": "voices/chapter-0-de.mp3",
+      "bytes": 76111,
+      "sha256": "962114716702c219afded945645b86e293c9c7ba20e88bbf1fdb6c24c747e708"
+    },
+    {
+      "path": "voices/chapter-0-en.mp3",
+      "bytes": 60647,
+      "sha256": "4ed2c372aef7e7be47c9c7a4b468322d52f60a03d05b691492861af388a2188b"
+    },
+    {
+      "path": "voices/chapter-1-de.mp3",
+      "bytes": 127729,
+      "sha256": "9635898c9a849f298b585c0e1029eb588d838c41b1a190e5de6004043800ba6e"
+    },
+    {
+      "path": "voices/chapter-1-en.mp3",
+      "bytes": 92620,
+      "sha256": "6d684f18cdbf2fe1ab06a724215b25625a5492df8ff9d14d6d06602c1f818602"
+    },
+    {
+      "path": "voices/chapter-2-de.mp3",
+      "bytes": 81127,
+      "sha256": "218986d09851a4f4d40d4c3c7726d58840119b6afcefc832aef00e0ac63ad24f"
+    },
+    {
+      "path": "voices/chapter-2-en.mp3",
+      "bytes": 71723,
+      "sha256": "67eb23d6d0b6551b0948aa507375da5d963c192258a094be88bfc9f75530e25d"
+    },
+    {
+      "path": "voices/chapter-3-de.mp3",
+      "bytes": 117280,
+      "sha256": "afb66761bee05c5056a05e1209bcb9145c4f8ca0b41b44d3d4b88e281075a4b2"
+    },
+    {
+      "path": "voices/chapter-3-en.mp3",
+      "bytes": 101607,
+      "sha256": "209ed9025e54704f019ccb8ee8fa8bfdc7999384770b1653dac02a3cfc5a3218"
+    },
+    {
+      "path": "voices/chapter-4-de.mp3",
+      "bytes": 114354,
+      "sha256": "10215a044c080cb35addbe3690fdb3da448848ee444d477f2f2685f02e1c75df"
+    },
+    {
+      "path": "voices/chapter-4-en.mp3",
+      "bytes": 102025,
+      "sha256": "4a03a772bfeeaacaaa930d56ba5e6b60728b46ef44242fa38252af567c894638"
+    },
+    {
+      "path": "voices/harbor-careful-nia-de.mp3",
+      "bytes": 52078,
+      "sha256": "0cf758217ee6a68a2e937df9e891a2989d6492d94f6ea9048ddab93160bd45c7"
+    },
+    {
+      "path": "voices/harbor-careful-nia-en.mp3",
+      "bytes": 40376,
+      "sha256": "4465948c2a36c8d50e49ab3fdb69f67fd2333aa161a2e72d24f5ddc231124335"
+    },
+    {
+      "path": "voices/harbor-careful-player-de.mp3",
+      "bytes": 55840,
+      "sha256": "49c7563d8d7a91a87f68eb9809f2ad29f89463798522e623f8f9e817dbf6293a"
+    },
+    {
+      "path": "voices/harbor-careful-player-en.mp3",
+      "bytes": 36614,
+      "sha256": "d1df150b3af0aa27b9b156aca5cf73be6388d6c54a5f89bdb64784b553cf7cde"
+    },
+    {
+      "path": "voices/harbor-express-emil-de.mp3",
+      "bytes": 48526,
+      "sha256": "cce69585038ed58d5a01daa9fdc8f164ced836bcd5c9cbd92bdb54fa8772f847"
+    },
+    {
+      "path": "voices/harbor-express-emil-en.mp3",
+      "bytes": 31807,
+      "sha256": "de14a692215b0411f40044b2caa0500242672559b057164b2e41249dfc342c07"
+    },
+    {
+      "path": "voices/harbor-express-player-de.mp3",
+      "bytes": 36823,
+      "sha256": "4bd1502d70b01f93bb819198fac95039e5ff8dbe33d16d5bd0b4f5bddec4a9eb"
+    },
+    {
+      "path": "voices/harbor-express-player-en.mp3",
+      "bytes": 28046,
+      "sha256": "d22c0a12d2d17acd4f40d9d86afcdb723224a4537176c3a255e2086d9b3d3893"
+    },
+    {
+      "path": "voices/harbor-intro-emil-de.mp3",
+      "bytes": 87396,
+      "sha256": "9d89773db57810b9f9798342cadad975d89d4e9ccbefa3b6f332c952700ebb6e"
+    },
+    {
+      "path": "voices/harbor-intro-emil-en.mp3",
+      "bytes": 38704,
+      "sha256": "2f6c26f55c444586ff560fb780acacf4c1698fb070e8116af2996173348f5c6c"
+    },
+    {
+      "path": "voices/harbor-intro-leonie-de.mp3",
+      "bytes": 60020,
+      "sha256": "bc297e5171d68f9997279f15533fa47a7b87cb1dc7cf625d67673b7c89976f3c"
+    },
+    {
+      "path": "voices/harbor-intro-leonie-en.mp3",
+      "bytes": 50616,
+      "sha256": "6b98bf413bbae0d79902b63842d4416739aa854bdceff66fcd1a44fdc50f76e9"
+    },
+    {
+      "path": "voices/harbor-intro-nia-de.mp3",
+      "bytes": 86142,
+      "sha256": "34a74d658e2608ffd261baf31e64b8ae1e1ee2337ff1551910239d30067e0360"
+    },
+    {
+      "path": "voices/harbor-intro-nia-en.mp3",
+      "bytes": 86978,
+      "sha256": "6e593e094966d5513b04c469b224dfa390be7941ec43acb72c92c6ba71787f34"
+    },
+    {
+      "path": "voices/harbor-intro-nia-end-de.mp3",
+      "bytes": 93247,
+      "sha256": "7b72aa76d6f5c5bafaabf7af44385d5a8391cb1e6212b8e03bbc7706fcd964e9"
+    },
+    {
+      "path": "voices/harbor-intro-nia-end-en.mp3",
+      "bytes": 95964,
+      "sha256": "b2a79c7fcbdbb45ce4e99c35c29490ac6a1c359d19626ecb355eaa70d9aaab5c"
+    },
+    {
+      "path": "voices/harbor-intro-player-de.mp3",
+      "bytes": 46645,
+      "sha256": "a1ce76a5e44f8205ef99c89e266827415dc00100e6326d97a810809a11d77ba1"
+    },
+    {
+      "path": "voices/harbor-intro-player-en.mp3",
+      "bytes": 30972,
+      "sha256": "bfc97ac9a9f05d3f578789c227f5465bdd86a643c1d84f4b0bc53612d314aa9d"
+    },
+    {
+      "path": "voices/harbor-museum-emil-de.mp3",
+      "bytes": 109757,
+      "sha256": "a689b5edefb7e832020df7866d47c9c3c90b47f6b4773d6a4d887fdfa227f2fe"
+    },
+    {
+      "path": "voices/harbor-museum-emil-en.mp3",
+      "bytes": 52705,
+      "sha256": "fc352a720b950f0a46dc705d5d4251c62f5243307aab63c7269d738f4868d63e"
+    },
+    {
+      "path": "voices/harbor-museum-player-de.mp3",
+      "bytes": 37032,
+      "sha256": "c6073844422d5f2e6d4c762a7b97772840896004b5fab6963a4e2a98b6d51813"
+    },
+    {
+      "path": "voices/harbor-museum-player-en.mp3",
+      "bytes": 25120,
+      "sha256": "07c0424c1ba0067a6fe32bcaa26bda693842c72c87152cde7289fc8264b28b61"
+    },
+    {
+      "path": "voices/harbor-park-leonie-de.mp3",
+      "bytes": 82172,
+      "sha256": "4ed247292ef7bc150d3ba8545f4c565f33db28d8da661748a48eb8328f9f431b"
+    },
+    {
+      "path": "voices/harbor-park-leonie-en.mp3",
+      "bytes": 45182,
+      "sha256": "29c84fb7dcd0f7989f6c0b86228305337b50e61f668f96672a3866b33eba21d6"
+    },
+    {
+      "path": "voices/harbor-park-leonie-next-de.mp3",
+      "bytes": 46645,
+      "sha256": "bdd0c6b1ebb39ff8a1765e579c9dd002228066b076bc7a610e913e58d77b97c2"
+    },
+    {
+      "path": "voices/harbor-park-leonie-next-en.mp3",
+      "bytes": 36196,
+      "sha256": "affa6658871116109233387d3a8828ed753fbad0c97d0a6df13cef11893e22eb"
+    },
+    {
+      "path": "voices/harbor-park-player-de.mp3",
+      "bytes": 30345,
+      "sha256": "5ae2211d8ca1e8790262194de1e578eac5c12d00aabd524096c5612310a19540"
+    },
+    {
+      "path": "voices/harbor-park-player-en.mp3",
+      "bytes": 36196,
+      "sha256": "cb5e744fef1a7da771cd05eda2da8bc45b5ea197ddf043b3e9b38f1080e22bbb"
+    },
+    {
+      "path": "voices/harbor-press-nia-de.mp3",
+      "bytes": 62318,
+      "sha256": "aa54f33505c2cd161b285fea42765336b6f171585f22995ab63a63fbd134b80e"
+    },
+    {
+      "path": "voices/harbor-press-nia-en.mp3",
+      "bytes": 57930,
+      "sha256": "28b8a61c2cdf472ed58b0d801c3843380ec1bb3fee0b06216ea6c50658751046"
+    },
+    {
+      "path": "voices/harbor-press-player-de.mp3",
+      "bytes": 36823,
+      "sha256": "dc18a8303009fefec95b9e05f6eec6e32d131ca2c220e824e2b1eb146b09b2be"
+    },
+    {
+      "path": "voices/harbor-press-player-en.mp3",
+      "bytes": 33688,
+      "sha256": "148f84c7e1fbfdf164578b89ca83b22acf352b41f851c5c7de1f940fbf38f3e4"
+    },
+    {
+      "path": "voices/harbor-return-nia-de.mp3",
+      "bytes": 62318,
+      "sha256": "468214282d544b361730dc3c7cef87fa0bcef1a580dc6ea0db80721b47c52fa1"
+    },
+    {
+      "path": "voices/harbor-return-nia-en.mp3",
+      "bytes": 40167,
+      "sha256": "c58decc07004cebd0631125d3df931f57d6c97a910dcd211c49722f03d6f6a03"
+    },
+    {
+      "path": "voices/harbor-return-player-de.mp3",
+      "bytes": 32643,
+      "sha256": "37475b48c70b8999b3d76a5bdb7acedd2b84f015564ffe6c693c6eba6ebf8973"
+    },
+    {
+      "path": "voices/harbor-return-player-en.mp3",
+      "bytes": 22403,
+      "sha256": "d3615a39e337fca6bfbf87157717b149cd5e6e11995ddc28eca79a5f00225580"
+    },
+    {
+      "path": "voices/identity-emil-de.mp3",
+      "bytes": 81754,
+      "sha256": "5896dc0c07e9bf5828013090de38e4fa2178da012b6cb35d8853d3bafc185c15"
+    },
+    {
+      "path": "voices/identity-emil-en.mp3",
+      "bytes": 68797,
+      "sha256": "2710d8f8b54adf3324665a650216189d9a84174efd957c36241a3a163d73eab3"
+    },
+    {
+      "path": "voices/identity-kade-de.mp3",
+      "bytes": 86351,
+      "sha256": "0bd866030ab6f922d897e501d15ab4580f5430205aca90b20718e7f36814701b"
+    },
+    {
+      "path": "voices/identity-kade-en.mp3",
+      "bytes": 58557,
+      "sha256": "82f8adfcba7c5ecbd64585fedd6f3d5ab1cdbbf368bf16c04a3462c3e364433d"
+    },
+    {
+      "path": "voices/identity-mara-de.mp3",
+      "bytes": 110384,
+      "sha256": "01545e669bc34afee2911fc0c778bb28802e9a6829fc9c0962d4bb2f25ab91d9"
+    },
+    {
+      "path": "voices/identity-mara-en.mp3",
+      "bytes": 98681,
+      "sha256": "c27686deea5c1b5dd54550cde4a4d037a7ab381a9c08e57ed9cb486e786c44b8"
+    },
+    {
+      "path": "voices/identity-nia-de.mp3",
+      "bytes": 93038,
+      "sha256": "90e043677e2b861e2a3a097f7d5c096fd83a928af6208021c5894d847471a0cd"
+    },
+    {
+      "path": "voices/identity-nia-en.mp3",
+      "bytes": 78619,
+      "sha256": "eaa7e8d57483f5aec88c8bf6138614148b4ffc7fe10d028a154b7dd2aaea8a4d"
+    },
+    {
+      "path": "voices/manifest.json",
+      "bytes": 35312,
+      "sha256": "e45e263804c5dd1b0678eb71c428f3353cc5907a248a9ab957e41ef14877187c"
+    }
+  ],
+  "release": {
+    "product": "AdigunGTA2027",
+    "sourceCommit": "f0f106b11c2c5d1e65d2398a0d10aa08df505a1f",
+    "entry": "index.html",
+    "studio": "Enter Hamburg",
+    "chapter": "Earn Your Place",
+    "storyObjectives": 5,
+    "sideMissions": [
+      "Harbor lights"
+    ],
+    "voiceClips": 54,
+    "walkingPeople": 48,
+    "civilianTraffic": 36,
+    "regions": [
+      "hamburg",
+      "legacy"
+    ],
+    "spokenLanguages": [
+      "en",
+      "de"
+    ],
+    "textLanguages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "build": "production"
+  },
+  "errors": [],
+  "render": {
+    "renderer": "Three.js WebGLRenderer",
+    "region": "Hamburg OSM district",
+    "width": 3840,
+    "height": 2160,
+    "buildings": 3458,
+    "roadSegments": 8782,
+    "parks": 60,
+    "streetFeatures": {
+      "tree": 8731,
+      "lamp": 1198,
+      "bench": 849
+    },
+    "landmarkProfiles": [
+      "museum",
+      "spiegel"
+    ],
+    "storyCharacters": 5,
+    "traffic": 36,
+    "pedestrians": 48,
+    "streetSigns": 44,
+    "signalHeads": 411,
+    "ambient": {
+      "cars": 36,
+      "walkers": 48,
+      "walkableSegments": 1361,
+      "sourceControls": 439,
+      "seconds": 2.2999999999999985,
+      "carMeters": 208.5659523108514,
+      "walkMeters": 86.30045928617504,
+      "stoppedSeconds": 0,
+      "carsSample": [
+        {
+          "id": 0,
+          "x": 365.5510397255194,
+          "z": -171.13619121702416,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "2472541070",
+          "to": "2472541068"
+        },
+        {
+          "id": 1,
+          "x": 457.81208865567015,
+          "z": -259.0961969439606,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "3827677957",
+          "to": "5353171683"
+        },
+        {
+          "id": 2,
+          "x": 468.294602929604,
+          "z": 67.72775362101041,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "14274659858",
+          "to": "14274659859"
+        },
+        {
+          "id": 3,
+          "x": 382.51043223506645,
+          "z": -112.64289890432583,
+          "speed": 0.9347856527266998,
+          "reason": "",
+          "from": "295299538",
+          "to": "2761334289"
+        },
+        {
+          "id": 4,
+          "x": 323.1959229694563,
+          "z": -253.90389712942425,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "2761334952",
+          "to": "35131333"
+        },
+        {
+          "id": 5,
+          "x": 223.78904746868807,
+          "z": -188.7829168682005,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "7286512408",
+          "to": "7286512399"
+        },
+        {
+          "id": 6,
+          "x": 338.55156754579235,
+          "z": -10.987216482270465,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "14012630056",
+          "to": "4818852711"
+        },
+        {
+          "id": 7,
+          "x": 532.9108475885884,
+          "z": -22.33015860135181,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "4614829520",
+          "to": "3993933561"
+        },
+        {
+          "id": 8,
+          "x": 358.7411704477705,
+          "z": -270.86413370777746,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "1554344698",
+          "to": "2761334952"
+        },
+        {
+          "id": 9,
+          "x": 520.2622055017637,
+          "z": -145.81084579666083,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "4523458655",
+          "to": "3409137063"
+        },
+        {
+          "id": 10,
+          "x": 260.4642573041458,
+          "z": -244.52379590320402,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "86801563",
+          "to": "248753448"
+        },
+        {
+          "id": 11,
+          "x": 467.25410408402996,
+          "z": 94.35122651111577,
+          "speed": 4.770000000000002,
+          "reason": "",
+          "from": "76463179",
+          "to": "2467961358"
+        },
+        {
+          "id": 12,
+          "x": 142.74672072178885,
+          "z": -168.34169649292548,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "248753450",
+          "to": "2761334924"
+        },
+        {
+          "id": 13,
+          "x": 707.43,
+          "z": -572.73,
+          "speed": 0,
+          "reason": "end",
+          "from": "2527818292",
+          "to": "26729277"
+        },
+        {
+          "id": 14,
+          "x": 190.1199409988322,
+          "z": -172.3572086629117,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "757036863",
+          "to": "757036722"
+        },
+        {
+          "id": 15,
+          "x": 916.2740818729652,
+          "z": -569.876880929632,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "1988514069",
+          "to": "4924237280"
+        },
+        {
+          "id": 16,
+          "x": 247.01089180266968,
+          "z": -794.7220746106434,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "9213686380",
+          "to": "9213686350"
+        },
+        {
+          "id": 17,
+          "x": 1085.1872891415464,
+          "z": -344.61549903529806,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "3424702964",
+          "to": "3424702975"
+        },
+        {
+          "id": 18,
+          "x": 1036.5821587814921,
+          "z": -567.4993384440891,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "250284176",
+          "to": "250284177"
+        },
+        {
+          "id": 19,
+          "x": 633.6773300028902,
+          "z": -393.5239082918123,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "966551396",
+          "to": "583482119"
+        },
+        {
+          "id": 20,
+          "x": 46.18339388517627,
+          "z": -11.408738382082896,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "3847369281",
+          "to": "966551546"
+        },
+        {
+          "id": 21,
+          "x": 704.9342514159443,
+          "z": 176.28710784519984,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "4510479608",
+          "to": "9775391236"
+        },
+        {
+          "id": 22,
+          "x": -268.25389385297416,
+          "z": -346.6728790422336,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "25075681",
+          "to": "243506455"
+        },
+        {
+          "id": 23,
+          "x": 533.7875167119848,
+          "z": -815.8529383429002,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "9213686372",
+          "to": "7069674700"
+        },
+        {
+          "id": 24,
+          "x": 571.1909109731581,
+          "z": -735.943944531434,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "4095125556",
+          "to": "737982570"
+        },
+        {
+          "id": 25,
+          "x": 941.8953506725796,
+          "z": -583.8082881629314,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "418692933",
+          "to": "26729251"
+        },
+        {
+          "id": 26,
+          "x": 848.6584280420279,
+          "z": 531.9057959136975,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "5526346752",
+          "to": "5526346630"
+        },
+        {
+          "id": 27,
+          "x": 439.2838135875405,
+          "z": -112.25620224728378,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "4523458657",
+          "to": "4523458658"
+        },
+        {
+          "id": 28,
+          "x": 606.769568950435,
+          "z": -466.65784897389557,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "8476049102",
+          "to": "7246021568"
+        },
+        {
+          "id": 29,
+          "x": 606.0903581166191,
+          "z": -569.7928978623935,
+          "speed": 4.550000000000002,
+          "reason": "",
+          "from": "249811229",
+          "to": "249812742"
+        },
+        {
+          "id": 30,
+          "x": 237.86651266337392,
+          "z": 167.97593300861618,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "1738598258",
+          "to": "1748899195"
+        },
+        {
+          "id": 31,
+          "x": 702.8308320032071,
+          "z": 179.03804961012082,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "9775391236",
+          "to": "4510479608"
+        },
+        {
+          "id": 32,
+          "x": -164.84209838466057,
+          "z": -169.9191138079721,
+          "speed": 4,
+          "reason": "",
+          "from": "77777605",
+          "to": "77777607"
+        },
+        {
+          "id": 33,
+          "x": -153.21975452440097,
+          "z": 243.94883344393324,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "60269997",
+          "to": "5738588408"
+        },
+        {
+          "id": 34,
+          "x": 2.1250720965914294,
+          "z": 62.49967342732422,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "3847369274",
+          "to": "5350726169"
+        },
+        {
+          "id": 35,
+          "x": -136.81097181997586,
+          "z": 304.22622092260576,
+          "speed": 5.059999999999998,
+          "reason": "",
+          "from": "3723612925",
+          "to": "7070516698"
+        }
+      ],
+      "peopleSample": [
+        {
+          "id": 0,
+          "x": 348.9950349784475,
+          "z": -193.47058672255358,
+          "gait": 19.199001053373806,
+          "speed": 1.2995027151657268
+        },
+        {
+          "id": 1,
+          "x": 340.87363032070743,
+          "z": -12.175693775824502,
+          "gait": 12.496795614938257,
+          "speed": 1.5374056300730445
+        },
+        {
+          "id": 2,
+          "x": 351.3199518019227,
+          "z": -169.76840298718508,
+          "gait": 14.691801147614582,
+          "speed": 1.1660334614105523
+        },
+        {
+          "id": 3,
+          "x": 358.7706679412374,
+          "z": -154.6770987540852,
+          "gait": 12.227314500013803,
+          "speed": 1.3364189786720089
+        },
+        {
+          "id": 4,
+          "x": 387.17021330600153,
+          "z": -114.73401838889049,
+          "gait": 10.90209181232281,
+          "speed": 1.3425646855728701
+        }
+      ]
+    },
+    "drawCalls": 335,
+    "triangles": 120894
+  },
+  "checkedAt": "2026-12-16T06:28:47.832Z"
+}
