@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "desktop: floating menu fits; keyboard navigation/submenu/back; user-gesture audio and mute; working settings/save dialogs; four languages; city entry",
+    "phone: floating menu fits; keyboard navigation/submenu/back; user-gesture audio and mute; working settings/save dialogs; four languages; city entry",
+    "landscape: floating menu fits; keyboard navigation/submenu/back; user-gesture audio and mute; working settings/save dialogs; four languages; city entry",
+    "Reduced-motion preference disables menu entrance animations"
+  ],
+  "errors": [],
+  "origin": "http://127.0.0.1:4197",
+  "checkedAt": "2026-12-16T22:38:45.521Z"
+}
