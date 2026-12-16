@@ -28,7 +28,7 @@ npm run test:browser
 npm run preview
 ```
 
-Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. The editable game lives in `web/`. `npm run stage:pages` copies a verified production build to the existing main/root Pages site. Root `index.html`, `assets/`, `brand/`, `licenses/`, `maps/`, `photos/`, `voices/`, and `release.json` are generated deployment files; edit `web/` and rebuild rather than editing those outputs.
+Browser checks use `/usr/bin/chromium`; set `BROWSER_EXECUTABLE_PATH` if needed. The test runner starts its own preview server and captures the running game. The production static site is built into `dist/`; it can be served by any static host. Preserve the existing custom-domain CNAME when configuring deployment. The editable game lives in `web/`. `npm run stage:pages` copies a verified production build to the existing main/root Pages site. Root `index.html`, `assets/`, `brand/`, `licenses/`, `maps/`, `photos/`, `voices/`, `characters/`, and `release.json` are generated deployment files; edit `web/` and rebuild rather than editing those outputs.
 
 ## Hamburg chapter
 
@@ -134,3 +134,9 @@ The 40 numbered entries in the latest two uploaded texts are inventoried in [doc
 Escape → **Adigun Energy**: physical paid fuel/EV top-ups at the original city-entrance marker, independent per-car levels, empty-engine behavior, reserve recovery and persistent connected saves. The service panel and Berlin/Frankfurt briefings/actions support English, German, Yorùbá and Nigerian Pidgin; available recordings remain accurately labelled EN/DE. [Energy rules and checks](docs/VEHICLE_ENERGY.md).
 
 [Isaac’s owner-provided story foundation](docs/story/ISAAC_JOURNEY.md) and its four-language outline/narration are saved for the personal-story increment. They do not claim new playable geography. One of the 40 supplied scenario systems now has a published browser adaptation; the other 39 remain pending.
+
+## Animated nearby characters
+
+The mapped-city player **Isaac**, nearby Hamburg crew and nearest pedestrians now use clothed, skinned CC0 human models with idle, walking, jogging, talking and interaction animations. Phones load compact variants; distant figures retain the existing simpler models. Conversation gestures follow actual audio playback and Pause/Resume/Stop. Escape → the vehicle action lets touch users exit even when the nearby context button offers Talk. These are two licensed stock bases, not the owner's likeness; facial lip synchronization and vehicle boarding animations remain unfinished. [Implementation, licences and measured limits](docs/RIGGED_CHARACTERS.md).
+
+English, German, Yorùbá and Nigerian Pidgin remain required text languages for new work. Available recorded speech is English/German; native Yorùbá/Pidgin speech remains unfinished.
