@@ -1,6 +1,6 @@
 # Vehicle fuel and charging
 
-This is the original browser adaptation of supplied Lua scenario 10. It does not execute FiveM code or use GTA assets. All six cars retain independent percentage levels; Volt R uses electricity, the other five use fuel. Actual movement consumes energy, with a small additional fuel cost under throttle. Full-tank game ranges are approximately 20km for fuel and 30km for the EV before throttle overhead. These are balancing values, not real vehicle specifications. A parked EV does not discharge. At zero, acceleration and powered reverse stop; momentum coasts down and walking still works. Fuel does not replace existing vehicle-body damage or health.
+This is the original browser adaptation of supplied Lua scenario 10. It does not execute FiveM code or use GTA assets. All six cars retain independent percentage levels; Isaac Volt R uses electricity, the other five use fuel. Actual movement consumes energy, with a small additional fuel cost under throttle. Full-tank game ranges are approximately 20km for fuel and 30km for the EV before throttle overhead. These are balancing values, not real vehicle specifications. A parked EV does not discharge. At zero, acceleration and powered reverse stop; momentum coasts down and walking still works. Fuel does not replace existing vehicle-body damage or health.
 
 ## Play
 
