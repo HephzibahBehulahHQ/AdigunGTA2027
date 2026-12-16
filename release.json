@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "fbab8b3e7ec4650d26f2",
-  "sourceCommit": "1282271826afce16a84bd216c34c77606140dcca",
+  "publicAssetRevision": "55b226e50d8a3ef17d84",
+  "sourceCommit": "3407137425864209d1926510edd5e535209bdedf",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -9,7 +9,7 @@
   "sideMissions": [
     "Harbor lights"
   ],
-  "voiceClips": 56,
+  "voiceClips": 58,
   "walkingPeople": 48,
   "civilianTraffic": 36,
   "hamburgDistrictTravel": [
@@ -21,8 +21,15 @@
   "regions": [
     "hamburg",
     "berlin",
+    "frankfurt",
     "legacy"
   ],
+  "frankfurt": {
+    "entry": "frankfurt.html",
+    "mission": "Main river dispatch",
+    "stops": 3,
+    "progress": "separate local save"
+  },
   "berlin": {
     "entry": "berlin.html",
     "mission": "Mitte exhibition courier",

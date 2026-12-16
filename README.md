@@ -1,4 +1,4 @@
-# AdigunGTA2027 · Hamburg and Berlin pilots
+# AdigunGTA2027 · Hamburg, Berlin and Frankfurt pilots
 
 An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and a separate bounded Berlin Mitte courier studio. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
@@ -114,3 +114,7 @@ Enter Hamburg → Escape → Harbor crew mission. Play conversation runs the exi
 Choose **Berlin Mitte** on the landing page for the second sourced studio. Complete three parked, on-foot exhibition handoffs within fifteen minutes. First completion pays $1,200 once. English/German briefings, source geometry, traffic, walkers, collisions, failure/retry and separate local save/export/import are included. Hamburg progress is preserved. This is bounded Mitte with approximate models; it does not complete Berlin or provide seamless intercity travel. [Scope, sources and controls](docs/BERLIN_PILOT.md).
 
 [Actual live Berlin frame](docs/previews/berlin-live-studio.png) · [Actual touch-screen capture](docs/previews/berlin-mobile.png) · [Live publication audit](docs/previews/berlin-live-evidence.json).
+
+## Frankfurt Innenstadt
+
+Choose **Frankfurt** on the main landing or open `frankfurt.html`. Main river dispatch is a three-handoff permit courier mission between the opera road approach, Hauptwache and Mainkai, with EN/DE neural audio, a fifteen-minute deadline, failure/recovery, first-completion $1,600 and a separate local save/export/import slot. Actual source geometry; approximate models; bounded pilot rather than the whole city/state. [Source, scope and controls](docs/FRANKFURT_PILOT.md).
