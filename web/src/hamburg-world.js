@@ -2,8 +2,8 @@ import {createHamburgColliders} from './hamburg-collision.js';
 import * as THREE from 'three';
 import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 import {carMesh} from './world.js';
-import {hamburg,hub,inPolygon,roadDistance} from './geography.js';
-import {storyTarget,workshop,safehouse} from './chapter.js';
+import {hamburg,hub} from './geography.js';
+import {storyTarget} from './chapter.js';
 import {CARS,random} from './simulation.js';
 const unit=new THREE.BoxGeometry(1,1,1);
 function texture(kind){const c=document.createElement('canvas');c.width=128;c.height=128;const x=c.getContext('2d');x.fillStyle=kind===0?'#874f3c':kind===1?'#bdbaa9':'#5b7580';x.fillRect(0,0,128,128);for(let y=0;y<128;y+=16){x.strokeStyle='#00000025';x.beginPath();x.moveTo(0,y);x.lineTo(128,y);x.stroke();for(let z=(y/16%2)*16;z<128;z+=32){x.beginPath();x.moveTo(z,y);x.lineTo(z,y+16);x.stroke();}}for(let yy=15;yy<128;yy+=43)for(let xx=12;xx<128;xx+=32){x.fillStyle='#192e39';x.fillRect(xx,yy,17,26);x.fillStyle='#819aa1';x.fillRect(xx+2,yy+2,12,10);x.fillStyle='#e3d1a0';if((xx+yy)%3===0)x.fillRect(xx+2,yy+15,12,8);}const t=new THREE.CanvasTexture(c);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(.07,.07);t.colorSpace=THREE.SRGBColorSpace;return t;}
@@ -11,14 +11,14 @@ export function createHamburgWorld(canvas){
  const map=hamburg(),rand=random(2027),renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;
  const scene=new THREE.Scene();scene.background=new THREE.Color(0x99acb5);scene.fog=new THREE.Fog(0x99acb5,180,750);const camera=new THREE.PerspectiveCamera(58,innerWidth/innerHeight,.1,3000);scene.add(new THREE.HemisphereLight(0xc9e3f2,0x645344,2.4));const sun=new THREE.DirectionalLight(0xffdfb8,2.6);sun.position.set(-450,800,400);scene.add(sun);
  const roadMat=new THREE.MeshStandardMaterial({color:0x363f45,roughness:.93}),sideMat=new THREE.MeshStandardMaterial({color:0xa1a095}),white=new THREE.MeshStandardMaterial({color:0xe1e0cf}),waterMat=new THREE.MeshStandardMaterial({color:0x376976,roughness:.26,metalness:.4});
- const buildingMats=[0,1,2].map(n=>new THREE.MeshStandardMaterial({color:0xffffff,map:texture(n),roughness:.85})),roofMat=new THREE.MeshStandardMaterial({color:0x596366});
+ const buildingMats=[0,1,2].map(n=>new THREE.MeshStandardMaterial({color:0xffffff,map:texture(n),roughness:.85}));
  const cells=new Map();function cell(x,z){const key=Math.floor(x/180)+','+Math.floor(z/180);if(!cells.has(key))cells.set(key,{x:Math.floor(x/180)*180+90,z:Math.floor(z/180)*180+90,meshes:[],parts:new Map()});return cells.get(key);}
  function addGeometry(geo,material,x,z){const c=cell(x,z);if(!c.parts.has(material))c.parts.set(material,[]);c.parts.get(material).push(geo);}
  function quad(a,b,width,y,material){const dx=b[0]-a[0],dz=b[1]-a[1],length=Math.hypot(dx,dz);if(length<.01)return;const mesh=new THREE.Mesh(unit);mesh.position.set((a[0]+b[0])/2,y,(a[1]+b[1])/2);mesh.scale.set(width,.12,length+.2);mesh.rotation.y=Math.atan2(dx,dz);mesh.updateMatrix();addGeometry(unit.clone().applyMatrix4(mesh.matrix),material,mesh.position.x,mesh.position.z);}
  for(const r of map.roads){const a=map.nodes[r.a],b=map.nodes[r.b];quad(a,b,r.width+3,.02,sideMat);quad(a,b,r.width,.15,roadMat);if(r.kind!=='pedestrian'&&r.width>6){const len=Math.hypot(b[0]-a[0],b[1]-a[1]);for(let d=1;d<len;d+=8){const t=d/len,u=Math.min(1,(d+3)/len);quad([a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],[a[0]+(b[0]-a[0])*u,a[1]+(b[1]-a[1])*u],.13,.23,white);}}}
  const [min,max]=map.bounds;const land=new THREE.Mesh(new THREE.PlaneGeometry(max[0]-min[0]+300,max[1]-min[1]+300),new THREE.MeshStandardMaterial({color:0x9b9d8b}));land.rotation.x=-Math.PI/2;land.position.set((min[0]+max[0])/2,-.3,(min[1]+max[1])/2);scene.add(land);
- const colliders=[],polygons=[];
- for(const b of map.buildings){if(b.p.length<3)continue;const shape=new THREE.Shape(b.p.map(p=>new THREE.Vector2(p[0],-p[1])));let geo;try{geo=new THREE.ExtrudeGeometry(shape,{depth:Math.max(.25,b.h-(b.base||0)),bevelEnabled:false,steps:1});geo.rotateX(-Math.PI/2);geo.translate(0,b.base||0,0);}catch{continue;}const cx=b.p.reduce((s,p)=>s+p[0],0)/b.p.length,cz=b.p.reduce((s,p)=>s+p[1],0)/b.p.length;addGeometry(geo,buildingMats[b.h>28?2:Math.floor(rand()*2)],cx,cz);const xs=b.p.map(p=>p[0]),zs=b.p.map(p=>p[1]);const bounds={minX:Math.min(...xs),maxX:Math.max(...xs),minZ:Math.min(...zs),maxZ:Math.max(...zs)};polygons.push({...b,...bounds});}
+ const colliders=[];
+ for(const b of map.buildings){if(b.p.length<3)continue;const shape=new THREE.Shape(b.p.map(p=>new THREE.Vector2(p[0],-p[1])));let geo;try{geo=new THREE.ExtrudeGeometry(shape,{depth:Math.max(.25,b.h-(b.base||0)),bevelEnabled:false,steps:1});geo.rotateX(-Math.PI/2);geo.translate(0,b.base||0,0);}catch{continue;}const cx=b.p.reduce((s,p)=>s+p[0],0)/b.p.length,cz=b.p.reduce((s,p)=>s+p[1],0)/b.p.length;addGeometry(geo,buildingMats[b.h>28?2:Math.floor(rand()*2)],cx,cz);}
  for(const poly of map.water){if(poly.length<3)continue;try{const shape=new THREE.Shape(poly.map(p=>new THREE.Vector2(p[0],-p[1]))),g=new THREE.ShapeGeometry(shape);g.rotateX(-Math.PI/2);const mesh=new THREE.Mesh(g,waterMat);mesh.position.y=-.12;scene.add(mesh);}catch{}}
  colliders.push(...createHamburgColliders(map));
  for(const c of cells.values())for(const [material,parts] of c.parts){const geo=mergeGeometries(parts,false);if(geo){const mesh=new THREE.Mesh(geo,material);scene.add(mesh);c.meshes.push(mesh);}parts.forEach(p=>p.dispose());}for(const c of cells.values())c.parts.clear();
