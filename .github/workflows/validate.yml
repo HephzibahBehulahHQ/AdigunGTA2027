@@ -8,9 +8,9 @@ concurrency:
 permissions:
   contents: read
 jobs:
-  verify:
+  build_check:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,6 +21,42 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: npm run check:pages
-      - run: npm run test:browser
+  browser:
+    name: browser (${{ matrix.group }})
+    needs: build_check
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - group: core
+            command: node tests/browser.mjs
+          - group: harbor_and_maps
+            command: node tests/harbor-browser.mjs && node tests/district-browser.mjs && node tests/public-assets-browser.mjs
+          - group: regions
+            command: node tests/berlin-browser.mjs && node tests/frankfurt-browser.mjs && node tests/lubeck-browser.mjs
+          - group: systems
+            command: node tests/world-browser.mjs && node tests/energy-browser.mjs && node tests/characters-browser.mjs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: ${{ matrix.command }}
         env:
           BROWSER_EXECUTABLE_PATH: /usr/bin/google-chrome
+  verify:
+    if: always()
+    needs: [build_check, browser]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require build and every browser group
+        env:
+          ADIGUN_BUILD_RESULT: ${{ needs.build_check.result }}
+          ADIGUN_BROWSER_RESULT: ${{ needs.browser.result }}
+        run: test "$ADIGUN_BUILD_RESULT" = success && test "$ADIGUN_BROWSER_RESULT" = success
