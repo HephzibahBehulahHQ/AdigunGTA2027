@@ -1,0 +1,45 @@
+{
+  "id": "lubeck",
+  "name": "Lübeck Altstadt",
+  "status": "bounded playable candidate; publication requires recorded passing release checks",
+  "state": "Schleswig-Holstein",
+  "origin": [
+    10.685,
+    53.869
+  ],
+  "bounds": [
+    10.674,
+    53.859,
+    10.696,
+    53.879
+  ],
+  "hubs": [
+    {
+      "id": "holsten",
+      "name": "Holstentor / An der Obertrave access",
+      "lon": 10.6804,
+      "lat": 53.8664,
+      "streets": [
+        "An der Obertrave"
+      ]
+    },
+    {
+      "id": "wahm",
+      "name": "Wahmstraße",
+      "lon": 10.6896,
+      "lat": 53.8649,
+      "streets": [
+        "Wahmstraße"
+      ]
+    },
+    {
+      "id": "untertrave",
+      "name": "An der Untertrave",
+      "lon": 10.682,
+      "lat": 53.8728,
+      "streets": [
+        "An der Untertrave"
+      ]
+    }
+  ]
+}

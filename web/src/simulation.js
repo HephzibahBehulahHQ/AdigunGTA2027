@@ -110,7 +110,7 @@ export function tick(s,input,dt,colliders=[]) {
   else if(m.type==='race'&&s.rivals.some(r=>r.finished))finish(s,false,'A rival reached the finish first.');
   else if(m.harborMission){m.cargo=Math.max(0,m.cargo-Math.max(0,m.lastVehicle-s.vehicle)*1.5);m.lastVehicle=s.vehicle;if(m.cargo<=0)finish(s,false,'Cargo damaged.');else if(m.phase==='route'){while(m.points[m.index]&&distance(s,m.points[m.index])<11)m.index++;if(m.index===m.points.length)m.phase='handoff';}}
   else if(m.phase==='hold'){m.holdRemaining-=dt;if(m.holdRemaining<=0)m.phase='route';}
-  else {const target=m.points[m.index];if(target&&distance(s,target)<11){m.index++;if(m.index===m.points.length){if(m.type==='getaway'||m.type==='heist')m.phase='evade';else finish(s,true,'Contract complete.');}}else if(m.phase==='evade'&&s.wanted===0)finish(s,true,'Pursuit escaped.');}
+  else {const target=m.points[m.index];if(target&&distance(s,target)<(m.checkpointRadius??11)){m.index++;if(m.index===m.points.length){if(m.type==='getaway'||m.type==='heist')m.phase='evade';else finish(s,true,'Contract complete.');}}else if(m.phase==='evade'&&s.wanted===0)finish(s,true,'Pursuit escaped.');}
  }
  if(s.city==='hamburg'&&s.story.active&&[1,4].includes(s.story.step)){if(!s.navigation){s.navigation=routeBetween(s,s.story.step===1?workshop():safehouse());s.navIndex=0;}while(s.navigation[s.navIndex]&&distance(s,s.navigation[s.navIndex])<11)s.navIndex++;}
  if(s.city==='hamburg'&&s.story.active&&s.story.step===1&&!s.mission&&atService(s,workshop())){if(s.tuning>0)s.story.upgraded=true;if(s.story.repaired&&s.story.upgraded){s.result={won:true,storyStep:1,reward:0,reason:'Your car is ready for the rival race.'};advanceStory(s);}}

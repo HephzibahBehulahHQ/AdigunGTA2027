@@ -1,0 +1,68 @@
+{
+  "importedAt": "2026-12-16T20:04:18.590189+00:00",
+  "region": "lubeck",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 2553,
+    "nodes": 2379,
+    "buildings": 5765,
+    "water": 17,
+    "parks": 27,
+    "features": 1989,
+    "walkways": 3657,
+    "trafficControls": 89
+  },
+  "hubs": {
+    "holsten": {
+      "name": "Holstentor / An der Obertrave access",
+      "lon": 10.680928,
+      "lat": 53.8662589,
+      "node": "21775717",
+      "point": [
+        -267.28,
+        417.14
+      ],
+      "sourceStreet": "Holstenbr\u00fccke",
+      "distanceToRequestedReference": 38.0
+    },
+    "wahm": {
+      "name": "Wahmstra\u00dfe",
+      "lon": 10.6897532,
+      "lat": 53.8648101,
+      "node": "1674584596",
+      "point": [
+        311.99,
+        578.42
+      ],
+      "sourceStreet": "Wahmstra\u00dfe",
+      "distanceToRequestedReference": 14.2
+    },
+    "untertrave": {
+      "name": "An der Untertrave",
+      "lon": 10.6830502,
+      "lat": 53.8720865,
+      "node": "21775934",
+      "point": [
+        -127.98,
+        -231.59
+      ],
+      "sourceStreet": "An der Untertrave",
+      "distanceToRequestedReference": 105.2
+    }
+  },
+  "tileHashes": {
+    "2.osm": "c9452121db5c0534b9f931ae4138ba766a787b0112d820117e07e9e99f1a5619",
+    "0.osm": "99661afa21b2cfd6ab7d694c971d4728eda46a32e26adce3a3c44e5db6da631a",
+    "3.osm": "a08519c758972132c00b719e37f3bcb3c789525c59e0e5b1c7f2a5615c19ce08",
+    "1.osm": "1d06e60dbe915275d5c372f27a30af98eed7264397091620e12ea10cd8ce8eca"
+  },
+  "bounds": [
+    10.674,
+    53.859,
+    10.696,
+    53.879
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice."
+}

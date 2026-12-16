@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "fd3e77e3f63b9809aebf",
-  "sourceCommit": "6bed63d3324b5a1fb027ec0696d7e9385a8046ee",
+  "publicAssetRevision": "1818ad91e5addd0d1ea3",
+  "sourceCommit": "d036118a03146ea460bff62467e934351cd9b42d",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -22,6 +22,7 @@
     "hamburg",
     "berlin",
     "frankfurt",
+    "lubeck",
     "legacy"
   ],
   "frankfurt": {
@@ -49,8 +50,15 @@
   "connectedRegions": [
     "hamburg",
     "berlin",
-    "frankfurt"
+    "frankfurt",
+    "lubeck"
   ],
+  "lubeck": {
+    "entry": "lubeck.html",
+    "mission": "Trave courier",
+    "stops": 3,
+    "briefing": "written in en/de/yo/pcm"
+  },
   "characterModels": {
     "baseModels": 2,
     "files": 4,
