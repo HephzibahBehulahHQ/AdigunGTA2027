@@ -11,7 +11,7 @@ The owner requests an original Adigun GTA-style game with a real, recognizable w
 5. Africa and its cities.
 6. Asia and its cities.
 
-This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic import covers only the documented Hamburg extract. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
+This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic imports cover the documented Hamburg, Berlin Mitte and Frankfurt Innenstadt pilots. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
 
 Personal residential addresses and home markers must not be published. Shanghaiallee/HafenCity is the public neighborhood reference.
 
@@ -53,3 +53,9 @@ The three published region pilots can be connected through guarded fast transfer
 ## New scenario/video references
 
 The owner supplies further scenarios and ten gameplay-style video references as targets for inhabited environments, responsive characters, interactive interiors and multi-stage missions. Follow [scenarios/REFERENCE_REVIEW.md](scenarios/REFERENCE_REVIEW.md) and its 40-entry inventory. Retain the more-than-50 target without inventing absent source entries or advertising unfinished missions. Adapt external-engine snippets into the current runtime with original branding/assets and EN/DE interactions; require actual gameplay evidence and incremental publication. Visual sampling does not authenticate footage or establish supported features.
+
+## Owner-provided names and personal story
+
+Use the owner-provided names **Adigun, Isaac, Oluwole, Hephzibah and Behulah** in game naming, rather than the shorthand HB in text labels. Use **Ikare Akoko, Nigeria and Hamburg** as requested geographic/story references. Do not equate mentioning a place with implemented geography. The owner identifies these as their own names and offers a photo if needed; a likeness asset has not been supplied for this request. A fact-based personal story must follow events the owner provides; do not invent biographical facts or present fictional criminal actions as their actual history. Keep English/German dialogue and the existing brand-language requirements.
+
+The owner has now supplied the primary-school → Victory College → Lagos → Kwara ND/HND → Ukraine/war → Germany → German learning/employment sequence. Use `story/ISAAC_JOURNEY.md` and `story/ISAAC_JOURNEY.json` as the factual story foundation. Those records do not assert playable chapters or unspecified dates/institutions/employers.

@@ -1,3 +1,4 @@
+import {freshEnergy,restoreEnergy,energyLevel,consumeEnergy,reserveEnergy} from './vehicle-energy.js';
 import {harborSpec,harborDestination,HARBOR_MODES} from './harbor-mission.js';
 import {landmark,landmarkRoute} from './landmarks.js';
 import {chapterState,chapterSpec,workshop,safehouse,cityOperatorSpec} from './chapter.js';
@@ -7,11 +8,11 @@ export const GRID = [-216,-144,-72,0,72,144,216];
 export const LIMIT = 250;
 export const CARS = [
  {name:'Adigun S1',class:'SPORT',color:0xd4af37,price:0,max:45,accel:23,grip:2.6},
- {name:'Royal GT',class:'GRAND TOURER',color:0x2563eb,price:3500,max:51,accel:25,grip:2.4},
- {name:'Volt R',class:'ELECTRIC',color:0x22d3ee,price:5500,max:48,accel:31,grip:2.8},
+ {name:'Oluwole GT',class:'GRAND TOURER',color:0x2563eb,price:3500,max:51,accel:25,grip:2.4},
+ {name:'Isaac Volt R',class:'ELECTRIC',color:0x22d3ee,price:5500,max:48,accel:31,grip:2.8},
  {name:'Behulah V8',class:'MUSCLE',color:0xc9513d,price:6500,max:57,accel:28,grip:2.1},
- {name:'Night Runner',class:'SUPERCAR',color:0xa78bfa,price:10000,max:64,accel:33,grip:2.7},
- {name:'HB Sentinel',class:'UTILITY',color:0xf8fafc,price:4200,max:39,accel:19,grip:2.9}
+ {name:'Hephzibah Runner',class:'SUPERCAR',color:0xa78bfa,price:10000,max:64,accel:33,grip:2.7},
+ {name:'Behulah Sentinel',class:'UTILITY',color:0xf8fafc,price:4200,max:39,accel:19,grip:2.9}
 ];
 export const ROUTES = [
  [[0,72],[72,72],[72,0],[0,0],[0,72]],
@@ -41,7 +42,7 @@ export function contract(level=1) {
  const length=points.reduce((d,p,i)=>d+(i?distance(p,points[i-1]):100),0);
  return {id:level,type,routeIndex,title:{delivery:'Harbor express',race:'Midnight circuit',getaway:'Lose the tail',heist:'The gold reserve'}[type],points,seconds:Math.ceil(length/(7+tier*.35))+65+(type==='heist'?25:0),reward:Math.round(750+level*3+length*2),hold:type==='heist'?25:0,stars:type==='delivery'?0:type==='race'?1:type==='getaway'?2:4};
 }
-export function createState() {return {x:0,z:112,heading:0,speed:0,inCar:true,car:0,carX:0,carZ:112,carHeading:0,health:100,vehicle:100,cash:1500,armor:0,wanted:0,heat:0,level:1,completed:0,bestTime:null,owned:[0],tuning:0,property:false,elapsed:0,clock:17.65,weather:'clear',city:'legacy',language:'en',voiceLanguage:'en',story:chapterState(),harbor:{completed:false,bestTime:null},discoveries:[],exploration:null,discoveryNotice:null,mission:null,result:null,police:[],rivals:[],collisionCooldown:0,cheated:false};}
+export function createState() {return {x:0,z:112,heading:0,speed:0,inCar:true,car:0,carX:0,carZ:112,carHeading:0,health:100,vehicle:100,cash:1500,armor:0,wanted:0,heat:0,level:1,completed:0,bestTime:null,owned:[0],energy:freshEnergy(),tuning:0,property:false,elapsed:0,clock:17.65,weather:'clear',city:'legacy',language:'en',voiceLanguage:'en',story:chapterState(),harbor:{completed:false,bestTime:null},discoveries:[],exploration:null,discoveryNotice:null,mission:null,result:null,police:[],rivals:[],collisionCooldown:0,cheated:false};}
 export function startMission(s,level=s.level) {
  s.exploration=null;const spec=s.city==='hamburg'?cityOperatorSpec(level,s):contract(level);s.story.active=false;
  s.mission={...spec,index:0,remaining:spec.seconds,elapsed:0,holdRemaining:spec.hold,phase:spec.hold?'hold':'route'};
@@ -81,8 +82,8 @@ export function tick(s,input,dt,colliders=[]) {
  const car=CARS[s.car],old={x:s.x,z:s.z},throttle=(input.up?1:0)-(input.down?1:0),steer=(input.right?1:0)-(input.left?1:0);
  if(s.inCar){
   const max=car.max*(1+s.tuning*.08)*(input.boost?1.2:1);
-  s.speed+=throttle*car.accel*dt;
-  if(!throttle)s.speed*=Math.exp(-.6*dt);
+  s.speed+=(energyLevel(s)>0?throttle:0)*car.accel*dt;
+  if(!throttle||energyLevel(s)<=0)s.speed*=Math.exp(-.6*dt);
   if(input.brake)s.speed*=Math.exp(-2.2*dt);
   s.speed=clamp(s.speed,-max*.35,max);
   s.heading-=steer*car.grip*dt*clamp(Math.abs(s.speed)/12,0,1)*Math.sign(s.speed)*(input.brake?1.5:1);
@@ -93,6 +94,7 @@ export function tick(s,input,dt,colliders=[]) {
  let hit=s.x<bounds[0][0]||s.x>bounds[1][0]||s.z<bounds[0][1]||s.z>bounds[1][1];
  for(const c of colliders)if(c.hit?c.hit(s,radius):(s.x>c.x-c.w/2-radius&&s.x<c.x+c.w/2+radius&&s.z>c.z-c.d/2-radius&&s.z<c.z+c.d/2+radius))hit=true;
  if(hit){s.x=old.x;s.z=old.z;if(s.collisionCooldown===0&&Math.abs(s.speed)>9){s.vehicle=Math.max(0,s.vehicle-Math.abs(s.speed)*.48);s.collisionCooldown=.8;}s.speed*=-.25;}
+ consumeEnergy(s,Math.hypot(s.x-old.x,s.z-old.z),dt,throttle!==0&&energyLevel(s)>0);
  if(s.inCar){s.carX=s.x;s.carZ=s.z;s.carHeading=s.heading;}
  const desired=s.wanted?Math.min(5,s.wanted+1):0;
  while(s.police.length<desired){const n=s.police.length;const spawn=s.city==='hamburg'?hamburg().nodes[nearestNode({x:s.x+(n%2?100:-100),z:s.z+110})]:[nearestGrid(s.x+(n%2?72:-72)),nearestGrid(s.z+72)];s.police.push({x:spawn[0],z:spawn[1],heading:0,target:null});}
@@ -115,11 +117,11 @@ export function tick(s,input,dt,colliders=[]) {
  if(s.exploration&&!s.mission&&!s.story.active){const e=s.exploration;while(e.points[e.index]&&distance(s,e.points[e.index])<11)e.index++;if(e.index===e.points.length){if(!s.discoveries.includes(e.id)){s.discoveries.push(e.id);s.cash+=250;s.discoveryNotice=e.id;}s.exploration=null;}}
  if(!s.mission&&(s.health<=0||s.vehicle<=0)&&!s.result)s.result={won:false,reason:'Busted. Recover at the safehouse.',reward:0};
 }
-export function recover(s) {s.exploration=null;s.story.active=false;s.x=0;s.z=112;s.heading=0;s.speed=0;s.health=100;s.vehicle=100;s.wanted=0;s.police=[];s.mission=null;s.result=null;s.inCar=true;s.carX=0;s.carZ=112;s.carHeading=0;if(s.city==='hamburg'){const p=hub('hafencity');s.x=s.carX=p.x;s.z=s.carZ=p.z;s.heading=s.carHeading=roadHeading(s);}}
-export function snapshot(s) {const keys=['x','z','heading','inCar','car','carX','carZ','carHeading','health','vehicle','cash','armor','level','completed','bestTime','owned','tuning','property','clock','weather','cheated','wanted','heat','city','language','voiceLanguage','story','discoveries','harbor'];return {version:2,harborMission:s.mission?.harborMission?{mode:s.mission.mode,stage:s.mission.stage,remaining:s.mission.remaining,elapsed:s.mission.elapsed,cargo:s.mission.cargo,phase:s.mission.phase}:null,exploration:s.exploration?{id:s.exploration.id}:null,...Object.fromEntries(keys.map(k=>[k,structuredClone(s[k])])),storyMission:s.mission?.storyStep!==undefined?{step:s.mission.storyStep,index:s.mission.index,remaining:s.mission.remaining,elapsed:s.mission.elapsed,phase:s.mission.phase,police:s.police.map(p=>({x:p.x,z:p.z,heading:p.heading||0})),rivals:s.rivals.map(r=>({x:r.x,z:r.z,index:r.index,heading:r.heading||0}))}:null};}
+export function recover(s) {reserveEnergy(s);s.exploration=null;s.story.active=false;s.x=0;s.z=112;s.heading=0;s.speed=0;s.health=100;s.vehicle=100;s.wanted=0;s.police=[];s.mission=null;s.result=null;s.inCar=true;s.carX=0;s.carZ=112;s.carHeading=0;if(s.city==='hamburg'){const p=hub('hafencity');s.x=s.carX=p.x;s.z=s.carZ=p.z;s.heading=s.carHeading=roadHeading(s);}}
+export function snapshot(s) {const keys=['x','z','heading','inCar','car','carX','carZ','carHeading','health','vehicle','cash','armor','level','completed','bestTime','owned','energy','tuning','property','clock','weather','cheated','wanted','heat','city','language','voiceLanguage','story','discoveries','harbor'];return {version:2,harborMission:s.mission?.harborMission?{mode:s.mission.mode,stage:s.mission.stage,remaining:s.mission.remaining,elapsed:s.mission.elapsed,cargo:s.mission.cargo,phase:s.mission.phase}:null,exploration:s.exploration?{id:s.exploration.id}:null,...Object.fromEntries(keys.map(k=>[k,structuredClone(s[k])])),storyMission:s.mission?.storyStep!==undefined?{step:s.mission.storyStep,index:s.mission.index,remaining:s.mission.remaining,elapsed:s.mission.elapsed,phase:s.mission.phase,police:s.police.map(p=>({x:p.x,z:p.z,heading:p.heading||0})),rivals:s.rivals.map(r=>({x:r.x,z:r.z,index:r.index,heading:r.heading||0}))}:null};}
 export function validateSave(value) {
  if(!value||![1,2].includes(value.version)||!Number.isInteger(value.level)||value.level<1||value.level>10000)return null;
- const fresh=createState();fresh.city=value.city==='hamburg'?'hamburg':'legacy';let bounds=[[-LIMIT,-LIMIT],[LIMIT,LIMIT]];if(fresh.city==='hamburg'){try{bounds=hamburg().bounds;}catch{return null;}}
+ const fresh=createState();fresh.energy=restoreEnergy(value.energy);if(!fresh.energy)return null;fresh.city=value.city==='hamburg'?'hamburg':'legacy';let bounds=[[-LIMIT,-LIMIT],[LIMIT,LIMIT]];if(fresh.city==='hamburg'){try{bounds=hamburg().bounds;}catch{return null;}}
  const ranges={x:[bounds[0][0],bounds[1][0]],z:[bounds[0][1],bounds[1][1]],heading:[-1e9,1e9],carX:[bounds[0][0],bounds[1][0]],carZ:[bounds[0][1],bounds[1][1]],carHeading:[-1e9,1e9],health:[0,100],vehicle:[0,100],cash:[0,1e9],armor:[0,100],completed:[0,1e7],tuning:[0,3],clock:[0,24]};
  for(const [k,[min,max]] of Object.entries(ranges)){if(typeof value[k]!=='number'||!Number.isFinite(value[k])||value[k]<min||value[k]>max)return null;fresh[k]=value[k];}
  if(!Number.isInteger(value.car)||!CARS[value.car]||!Array.isArray(value.owned)||value.owned.some(i=>!Number.isInteger(i)||!CARS[i])||!value.owned.includes(value.car)||![true,false].includes(value.inCar))return null;

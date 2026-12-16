@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "authored narration draft based on the owner's account; not a verbatim quotation, generated audio, or playable scene",
+  "speaker": "Isaac",
+  "segments": [
+    {
+      "id": "school",
+      "en": "I started at St Thomas Primary School in Ikare Akoko. From there, I went to Victory College in Ikare.",
+      "de": "Ich begann an der St Thomas Primary School in Ikare Akoko. Danach ging ich auf das Victory College in Ikare.",
+      "yo": "Mo bẹ̀rẹ̀ ẹ̀kọ́ ní St Thomas Primary School ní Ikare Akoko. Láti ibẹ̀, mo lọ sí Victory College ní Ikare.",
+      "pcm": "I start school for St Thomas Primary School for Ikare Akoko. From there, I go Victory College for Ikare."
+    },
+    {
+      "id": "study",
+      "en": "I spent a short time in Lagos. Then I moved to Kwara State for my ND and HND diploma studies.",
+      "de": "Ich verbrachte eine kurze Zeit in Lagos. Dann zog ich für mein ND- und HND-Diplomstudium in den Bundesstaat Kwara.",
+      "yo": "Mo lo àkókò díẹ̀ ní Lagos. Lẹ́yìn náà, mo lọ sí Ìpínlẹ̀ Kwara fún ẹ̀kọ́ dípólómà ND àti HND mi.",
+      "pcm": "I spend small time for Lagos. After that, I move go Kwara State for my ND and HND diploma studies."
+    },
+    {
+      "id": "ukraine",
+      "en": "Later, I moved to Ukraine. There was war, and the next part of my journey took me to Germany.",
+      "de": "Später zog ich in die Ukraine. Es gab Krieg, und der nächste Teil meines Weges führte mich nach Deutschland.",
+      "yo": "Lẹ́yìn náà, mo kó lọ sí Ukraine. Ogun wà níbẹ̀, apá tó kàn nínú ìrìnàjò mi sì mú mi dé Germany.",
+      "pcm": "Later, I move go Ukraine. War happen for there, and the next part of my journey carry me go Germany."
+    },
+    {
+      "id": "germany",
+      "en": "Finding work was difficult. I had difficulties with my residence permit, and I could not speak German.",
+      "de": "Arbeit zu finden war schwierig. Ich hatte Schwierigkeiten mit meiner Aufenthaltserlaubnis und konnte kein Deutsch sprechen.",
+      "yo": "Ó ṣòro láti rí iṣẹ́. Mo ní ìṣòro pẹ̀lú ìwé àṣẹ mi láti gbé ní Germany, mi ò sì lè sọ èdè Jámánì.",
+      "pcm": "To find work no easy. I get difficulty with my residence permit, and I no fit speak German."
+    },
+    {
+      "id": "continues",
+      "en": "I learned German. I got a job, and now I am working. My life continues. This is not the end of my story.",
+      "de": "Ich lernte Deutsch. Ich fand eine Stelle, und heute arbeite ich. Mein Leben geht weiter. Meine Geschichte ist noch nicht zu Ende.",
+      "yo": "Mo kọ́ èdè Jámánì. Mo rí iṣẹ́, mo sì ń ṣiṣẹ́ báyìí. Ìgbésí ayé mi ń tẹ̀síwájú. Ìtàn mi kò tíì parí.",
+      "pcm": "I learn German. I get job, and now I dey work. My life still dey go on. My story never finish."
+    }
+  ],
+  "languages": [
+    "en",
+    "de",
+    "yo",
+    "pcm"
+  ]
+}

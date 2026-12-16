@@ -1,3 +1,4 @@
+import {addEnergyMarker} from './energy-marker.js';
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 function batch(parent){
@@ -57,10 +58,10 @@ export function createWorld(canvas){
  const containers=[mat(0x9e593c),mat(0x346378),mat(0x688266)];for(let i=0;i<12;i++)box(scene,239,2.5,-198+i*13,12,5,7,containers[i%3]);
  for(let i=0;i<15;i++){const m=new THREE.Mesh(new THREE.ConeGeometry(50+rand()*50,70+rand()*100,5),mat(0x586776));m.position.set(-520+i*75,15,-460-rand()*80);scene.add(m);}
  // Garage and headquarters signs face the approach roads.
- sign(scene,'HB MOTOR WORKS',34,11,101,'#22d3ee',31);sign(scene,'BEHULAH / 2027',-36,48,-98,'#d4af37',26);sign(scene,'THE GOLD RESERVE',104,15,29,'#d4af37',30);
+ sign(scene,'ADIGUN MOTOR WORKS',34,11,101,'#22d3ee',31);sign(scene,'BEHULAH / 2027',-36,48,-98,'#d4af37',26);sign(scene,'THE GOLD RESERVE',104,15,29,'#d4af37',30);
  for(const x of [-216,-72,72,216])for(const z of [-216,-72,72,216]){box(scene,x+12,5,z+12,.35,10,.35,dark);box(scene,x+10,10,z+12,4,.3,.5,gold);box(scene,x+8.5,9.7,z+12,1.5,.25,1,mat(0xffe3ab,{emissive:0xffd09a,emissiveIntensity:2}));}
  batch(scene);
- const player=carMesh(CARS[0].color);scene.add(player);
+ addEnergyMarker(scene,[0,112]);const player=carMesh(CARS[0].color);scene.add(player);
  const person=new THREE.Group();box(person,0,1.1,0,.9,1.4,.6,mat(0xd4af37));const head=new THREE.Mesh(new THREE.SphereGeometry(.35,10,8),mat(0x825a42));head.position.y=2.15;person.add(head);for(const x of [-.24,.24])box(person,x,.35,0,.25,.7,.3,dark);scene.add(person);
  const traffic=[];for(let i=0;i<32;i++){const g=carMesh([0xbdc7cb,0x864d46,0x2d6878,0x49637a,0xc0ad85][i%5]);scene.add(g);traffic.push({mesh:g,lane:GRID[i%7],offset:rand()*460-230,vertical:i%2===0,dir:i%4<2?1:-1,speed:9+rand()*7});}
  const pedestrians=[];for(let i=0;i<32;i++){const g=person.clone();const x=GRID[i%7]+13,z=rand()*460-230;g.position.set(x,0,z);scene.add(g);pedestrians.push({mesh:g,x,z,dir:i%2?1:-1});}

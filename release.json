@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "55b226e50d8a3ef17d84",
-  "sourceCommit": "7c7216fcf178bdd698802df6c257d42f5e444365",
+  "sourceCommit": "2beb00ac626b83effe21d0b031f3592aff1138cd",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "chapter": "Earn Your Place",
@@ -52,5 +52,12 @@
     "frankfurt"
   ],
   "worldSaveVersion": 1,
+  "vehicleEnergy": {
+    "perVehicle": true,
+    "electricCar": 2,
+    "service": "city entrance",
+    "topUpPoints": 25,
+    "reservePoints": 20
+  },
   "build": "production"
 }
