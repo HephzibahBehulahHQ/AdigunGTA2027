@@ -31,7 +31,14 @@
       "text": "Welcome to HafenCity. I am Nia, your dispatcher. Deliver this consignment to Jungfernstieg. Follow the actual street route and bring the car back in one piece.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "chapter-0-en.mp3"
+      "file": "chapter-0-en.mp3",
+      "pacing": {
+        "durationSeconds": 7.5494,
+        "wordsPerMinute": 206.64,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "4ed2c372aef7e7be47c9c7a4b468322d52f60a03d05b691492861af388a2188b"
+      }
     },
     {
       "id": "chapter-0-de",
@@ -39,7 +46,14 @@
       "text": "Willkommen in der HafenCity. Ich bin Nia, deine Disponentin. Bring diese Lieferung zum Jungfernstieg. Folge der Straßenroute und halte den Wagen heil.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "chapter-0-de.mp3"
+      "file": "chapter-0-de.mp3",
+      "pacing": {
+        "durationSeconds": 9.4824,
+        "wordsPerMinute": 139.2,
+        "adjustmentFactor": 2.51567,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "962114716702c219afded945645b86e293c9c7ba20e88bbf1fdb6c24c747e708"
+      }
     },
     {
       "id": "chapter-1-en",
@@ -47,7 +61,14 @@
       "text": "Emil here. Bring your car to the HafenCity workshop. Pay for a repair and fit your first engine upgrade. A quick car is no use if it cannot finish the job.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "chapter-1-en.mp3"
+      "file": "chapter-1-en.mp3",
+      "pacing": {
+        "durationSeconds": 11.5461,
+        "wordsPerMinute": 161.09,
+        "adjustmentFactor": 0.62469,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "6d684f18cdbf2fe1ab06a724215b25625a5492df8ff9d14d6d06602c1f818602"
+      }
     },
     {
       "id": "chapter-1-de",
@@ -55,7 +76,14 @@
       "text": "Hier ist Emil. Komm mit deinem Wagen zur Werkstatt in der HafenCity. Bezahle die Reparatur und baue das erste Motor-Upgrade ein. Schnell allein reicht nicht.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "chapter-1-de.mp3"
+      "file": "chapter-1-de.mp3",
+      "pacing": {
+        "durationSeconds": 15.9347,
+        "wordsPerMinute": 94.13,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "9635898c9a849f298b585c0e1029eb588d838c41b1a190e5de6004043800ba6e"
+      }
     },
     {
       "id": "chapter-2-en",
@@ -63,7 +91,14 @@
       "text": "I am Kade. You have a tuned car; now prove you can drive it. Race from Jungfernstieg to Berliner Tor. Three rivals. One finish. First place earns the next contract.",
       "speaker": "Kade",
       "voiceId": 4,
-      "file": "chapter-2-en.mp3"
+      "file": "chapter-2-en.mp3",
+      "pacing": {
+        "durationSeconds": 8.9339,
+        "wordsPerMinute": 201.48,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "67eb23d6d0b6551b0948aa507375da5d963c192258a094be88bfc9f75530e25d"
+      }
     },
     {
       "id": "chapter-2-de",
@@ -71,7 +106,14 @@
       "text": "Ich bin Kade. Dein Wagen ist getunt. Jetzt zeig, dass du fahren kannst. Vom Jungfernstieg zum Berliner Tor. Drei Gegner, ein Ziel. Nur der Sieg zählt.",
       "speaker": "Kade",
       "voiceId": 4,
-      "file": "chapter-2-de.mp3"
+      "file": "chapter-2-de.mp3",
+      "pacing": {
+        "durationSeconds": 10.1094,
+        "wordsPerMinute": 154.31,
+        "adjustmentFactor": 2.55916,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "218986d09851a4f4d40d4c3c7726d58840119b6afcefc832aef00e0ac63ad24f"
+      }
     },
     {
       "id": "chapter-3-en",
@@ -79,7 +121,14 @@
       "text": "Your last delivery starts at Berliner Tor. Get the consignment back to HafenCity. A patrol is looking for this vehicle. Finish the route, lose the pursuit, and I will pay enough for your first safehouse.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "chapter-3-en.mp3"
+      "file": "chapter-3-en.mp3",
+      "pacing": {
+        "durationSeconds": 12.6694,
+        "wordsPerMinute": 165.75,
+        "adjustmentFactor": 0.71016,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "209ed9025e54704f019ccb8ee8fa8bfdc7999384770b1653dac02a3cfc5a3218"
+      }
     },
     {
       "id": "chapter-3-de",
@@ -87,7 +136,14 @@
       "text": "Die letzte Lieferung beginnt am Berliner Tor. Bring die Fracht zurück in die HafenCity. Eine Streife sucht den Wagen. Schaffe die Route und schüttle die Verfolger ab. Danach reicht dein Geld fürs erste Zuhause.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "chapter-3-de.mp3"
+      "file": "chapter-3-de.mp3",
+      "pacing": {
+        "durationSeconds": 14.6286,
+        "wordsPerMinute": 139.45,
+        "adjustmentFactor": 1.92359,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "afb66761bee05c5056a05e1209bcb9145c4f8ca0b41b44d3d4b88e281075a4b2"
+      }
     },
     {
       "id": "chapter-4-en",
@@ -95,7 +151,14 @@
       "text": "I am Mara. You have earned your place in HafenCity. Reach the property office and buy your first safehouse for ten thousand. Your chapter will be complete, and City Operator contracts will open.",
       "speaker": "Mara",
       "voiceId": 5,
-      "file": "chapter-4-en.mp3"
+      "file": "chapter-4-en.mp3",
+      "pacing": {
+        "durationSeconds": 12.7216,
+        "wordsPerMinute": 155.64,
+        "adjustmentFactor": 0.6687,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "4a03a772bfeeaacaaa930d56ba5e6b60728b46ef44242fa38252af567c894638"
+      }
     },
     {
       "id": "chapter-4-de",
@@ -103,7 +166,14 @@
       "text": "Ich bin Mara. Du hast dir deinen Platz in der HafenCity verdient. Komm zum Immobilienbüro und kaufe dein erstes Zuhause für zehntausend. Dann ist das Kapitel geschafft und die City-Operator-Aufträge werden freigeschaltet.",
       "speaker": "Mara",
       "voiceId": 5,
-      "file": "chapter-4-de.mp3"
+      "file": "chapter-4-de.mp3",
+      "pacing": {
+        "durationSeconds": 14.2629,
+        "wordsPerMinute": 134.62,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "10215a044c080cb35addbe3690fdb3da448848ee444d477f2f2685f02e1c75df"
+      }
     },
     {
       "id": "identity-nia-en",
@@ -111,7 +181,14 @@
       "text": "I am Nia, your HafenCity dispatcher. Finish the first delivery on time and you will earn your workshop money. Around here, a reliable driver gets called again.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "identity-nia-en.mp3"
+      "file": "identity-nia-en.mp3",
+      "pacing": {
+        "durationSeconds": 9.7959,
+        "wordsPerMinute": 165.38,
+        "adjustmentFactor": 0.73965,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "eaa7e8d57483f5aec88c8bf6138614148b4ffc7fe10d028a154b7dd2aaea8a4d"
+      }
     },
     {
       "id": "identity-nia-de",
@@ -119,7 +196,14 @@
       "text": "Ich bin Nia, deine Disponentin in der HafenCity. Schaff die erste Lieferung pünktlich und verdiene das Geld für die Werkstatt. Zuverlässige Fahrer bekommen hier den nächsten Auftrag.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "identity-nia-de.mp3"
+      "file": "identity-nia-de.mp3",
+      "pacing": {
+        "durationSeconds": 11.5984,
+        "wordsPerMinute": 139.67,
+        "adjustmentFactor": 1.71118,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "90e043677e2b861e2a3a097f7d5c096fd83a928af6208021c5894d847471a0cd"
+      }
     },
     {
       "id": "identity-emil-en",
@@ -127,7 +211,14 @@
       "text": "I am Emil. I keep this workshop running. Repair first, then upgrade. Come here with your car so I can check the work.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "identity-emil-en.mp3"
+      "file": "identity-emil-en.mp3",
+      "pacing": {
+        "durationSeconds": 8.5682,
+        "wordsPerMinute": 161.06,
+        "adjustmentFactor": 0.64814,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "2710d8f8b54adf3324665a650216189d9a84174efd957c36241a3a163d73eab3"
+      }
     },
     {
       "id": "identity-emil-de",
@@ -135,7 +226,14 @@
       "text": "Ich bin Emil. Ich leite diese Werkstatt. Erst reparieren, dann verbessern. Komm mit deinem Wagen hierher, damit ich die Arbeit prüfen kann.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "identity-emil-de.mp3"
+      "file": "identity-emil-de.mp3",
+      "pacing": {
+        "durationSeconds": 10.1878,
+        "wordsPerMinute": 129.57,
+        "adjustmentFactor": 1.81373,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "5896dc0c07e9bf5828013090de38e4fa2178da012b6cb35d8853d3bafc185c15"
+      }
     },
     {
       "id": "identity-kade-en",
@@ -143,7 +241,14 @@
       "text": "I am Kade. My rivals know the streets between Jungfernstieg and Berliner Tor. If you want the next delivery, beat us fairly.",
       "speaker": "Kade",
       "voiceId": 4,
-      "file": "identity-kade-en.mp3"
+      "file": "identity-kade-en.mp3",
+      "pacing": {
+        "durationSeconds": 7.2882,
+        "wordsPerMinute": 181.12,
+        "adjustmentFactor": 0.78724,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "82f8adfcba7c5ecbd64585fedd6f3d5ab1cdbbf368bf16c04a3462c3e364433d"
+      }
     },
     {
       "id": "identity-kade-de",
@@ -151,7 +256,14 @@
       "text": "Ich bin Kade. Meine Gegner kennen die Straßen zwischen Jungfernstieg und Berliner Tor. Willst du den nächsten Auftrag, musst du uns schlagen.",
       "speaker": "Kade",
       "voiceId": 4,
-      "file": "identity-kade-de.mp3"
+      "file": "identity-kade-de.mp3",
+      "pacing": {
+        "durationSeconds": 10.7624,
+        "wordsPerMinute": 122.65,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "0bd866030ab6f922d897e501d15ab4580f5430205aca90b20718e7f36814701b"
+      }
     },
     {
       "id": "identity-mara-en",
@@ -159,7 +271,14 @@
       "text": "I am Mara. I handle the safehouse contract in HafenCity. You have earned a quiet place to recover after a long run. Buy it and start the next part of your career.",
       "speaker": "Mara",
       "voiceId": 5,
-      "file": "identity-mara-en.mp3"
+      "file": "identity-mara-en.mp3",
+      "pacing": {
+        "durationSeconds": 12.3037,
+        "wordsPerMinute": 156.05,
+        "adjustmentFactor": 0.62844,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "c27686deea5c1b5dd54550cde4a4d037a7ab381a9c08e57ed9cb486e786c44b8"
+      }
     },
     {
       "id": "identity-mara-de",
@@ -167,7 +286,14 @@
       "text": "Ich bin Mara. Ich betreue den Kauf deines Zuhauses in der HafenCity. Du hast dir einen ruhigen Ort zum Erholen verdient. Kaufe ihn und beginne den nächsten Abschnitt deiner Laufbahn.",
       "speaker": "Mara",
       "voiceId": 5,
-      "file": "identity-mara-de.mp3"
+      "file": "identity-mara-de.mp3",
+      "pacing": {
+        "durationSeconds": 13.7665,
+        "wordsPerMinute": 130.75,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "01545e669bc34afee2911fc0c778bb28802e9a6829fc9c0962d4bb2f25ab91d9"
+      }
     },
     {
       "id": "harbor-intro-nia-en",
@@ -175,7 +301,14 @@
       "text": "You picked an interesting evening. The park event starts soon, and our lighting cases are still at the museum. I need a driver who can bring them in one piece.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-intro-nia-en.mp3"
+      "file": "harbor-intro-nia-en.mp3",
+      "pacing": {
+        "durationSeconds": 10.8408,
+        "wordsPerMinute": 166.04,
+        "adjustmentFactor": 0.64174,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "6e593e094966d5513b04c469b224dfa390be7941ec43acb72c92c6ba71787f34"
+      }
     },
     {
       "id": "harbor-intro-nia-de",
@@ -183,7 +316,14 @@
       "text": "Du hast dir einen interessanten Abend ausgesucht. Das Parkfest beginnt bald, und unsere Lichtkoffer stehen noch am Museum. Ich brauche jemanden, der sie heil abliefert.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-intro-nia-de.mp3"
+      "file": "harbor-intro-nia-de.mp3",
+      "pacing": {
+        "durationSeconds": 10.7363,
+        "wordsPerMinute": 139.71,
+        "adjustmentFactor": 1.61402,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "34a74d658e2608ffd261baf31e64b8ae1e1ee2337ff1551910239d30067e0360"
+      }
     },
     {
       "id": "harbor-intro-player-en",
@@ -191,7 +331,14 @@
       "text": "Lighting cases? I thought you said this was a simple pickup.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-intro-player-en.mp3"
+      "file": "harbor-intro-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 3.84,
+        "wordsPerMinute": 171.88,
+        "adjustmentFactor": 0.72668,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "bfc97ac9a9f05d3f578789c227f5465bdd86a643c1d84f4b0bc53612d314aa9d"
+      }
     },
     {
       "id": "harbor-intro-player-de",
@@ -199,7 +346,14 @@
       "text": "Lichtkoffer? Du hast doch gesagt, das wird eine einfache Abholung.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-intro-player-de.mp3"
+      "file": "harbor-intro-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 5.7992,
+        "wordsPerMinute": 103.46,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "a1ce76a5e44f8205ef99c89e266827415dc00100e6326d97a810809a11d77ba1"
+      }
     },
     {
       "id": "harbor-intro-emil-en",
@@ -207,7 +361,14 @@
       "text": "It is simple. Unless you take every corner like Kade. Those batteries are packed, not indestructible.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "harbor-intro-emil-en.mp3"
+      "file": "harbor-intro-emil-en.mp3",
+      "pacing": {
+        "durationSeconds": 4.8065,
+        "wordsPerMinute": 199.73,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "2f6c26f55c444586ff560fb780acacf4c1698fb070e8116af2996173348f5c6c"
+      }
     },
     {
       "id": "harbor-intro-emil-de",
@@ -215,7 +376,14 @@
       "text": "Ist es auch. Solange du nicht jede Kurve wie Kade nimmst. Die Akkus sind verpackt, nicht unzerstörbar.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "harbor-intro-emil-de.mp3"
+      "file": "harbor-intro-emil-de.mp3",
+      "pacing": {
+        "durationSeconds": 10.8931,
+        "wordsPerMinute": 93.64,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "9d89773db57810b9f9798342cadad975d89d4e9ccbefa3b6f332c952700ebb6e"
+      }
     },
     {
       "id": "harbor-intro-leonie-en",
@@ -223,7 +391,14 @@
       "text": "And please remember the press kit at Ericusspitze. I can improvise a speech. I cannot improvise a working battery.",
       "speaker": "Leonie",
       "voiceId": 2,
-      "file": "harbor-intro-leonie-en.mp3"
+      "file": "harbor-intro-leonie-en.mp3",
+      "pacing": {
+        "durationSeconds": 6.2955,
+        "wordsPerMinute": 181.08,
+        "adjustmentFactor": 0.77542,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "6b98bf413bbae0d79902b63842d4416739aa854bdceff66fcd1a44fdc50f76e9"
+      }
     },
     {
       "id": "harbor-intro-leonie-de",
@@ -231,7 +406,14 @@
       "text": "Und denk bitte an das Pressepaket an der Ericusspitze. Eine Rede kann ich improvisieren. Einen funktionierenden Akku nicht.",
       "speaker": "Leonie",
       "voiceId": 2,
-      "file": "harbor-intro-leonie-de.mp3"
+      "file": "harbor-intro-leonie-de.mp3",
+      "pacing": {
+        "durationSeconds": 7.471,
+        "wordsPerMinute": 144.56,
+        "adjustmentFactor": 1.67293,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "bc297e5171d68f9997279f15533fa47a7b87cb1dc7cf625d67673b7c89976f3c"
+      }
     },
     {
       "id": "harbor-intro-nia-end-en",
@@ -239,7 +421,14 @@
       "text": "Your call. Take the careful run for fourteen hundred, or the express job for twenty-two hundred. Park near each gold marker, step out, and hand the case over. Then come back to me.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-intro-nia-end-en.mp3"
+      "file": "harbor-intro-nia-end-en.mp3",
+      "pacing": {
+        "durationSeconds": 11.9641,
+        "wordsPerMinute": 165.5,
+        "adjustmentFactor": 0.70095,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "b2a79c7fcbdbb45ce4e99c35c29490ac6a1c359d19626ecb355eaa70d9aaab5c"
+      }
     },
     {
       "id": "harbor-intro-nia-end-de",
@@ -247,7 +436,14 @@
       "text": "Du entscheidest. Die ruhige Tour bringt vierzehnhundert, der Expressauftrag zweiundzwanzighundert. Park an jeder goldenen Markierung, steig aus und übergib den Koffer. Danach kommst du zu mir zurück.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-intro-nia-end-de.mp3"
+      "file": "harbor-intro-nia-end-de.mp3",
+      "pacing": {
+        "durationSeconds": 11.6245,
+        "wordsPerMinute": 139.36,
+        "adjustmentFactor": 2.27556,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "7b72aa76d6f5c5bafaabf7af44385d5a8391cb1e6212b8e03bbc7706fcd964e9"
+      }
     },
     {
       "id": "harbor-careful-player-en",
@@ -255,7 +451,14 @@
       "text": "I would rather bring the equipment back working. Give me the careful run.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-careful-player-en.mp3"
+      "file": "harbor-careful-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 4.5453,
+        "wordsPerMinute": 171.61,
+        "adjustmentFactor": 0.69459,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "d1df150b3af0aa27b9b156aca5cf73be6388d6c54a5f89bdb64784b553cf7cde"
+      }
     },
     {
       "id": "harbor-careful-player-de",
@@ -263,7 +466,14 @@
       "text": "Lieber liefere ich das Zeug funktionierend ab. Ich nehme die ruhige Tour.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-careful-player-de.mp3"
+      "file": "harbor-careful-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 6.9486,
+        "wordsPerMinute": 103.62,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "49c7563d8d7a91a87f68eb9809f2ad29f89463798522e623f8f9e817dbf6293a"
+      }
     },
     {
       "id": "harbor-careful-nia-en",
@@ -271,7 +481,14 @@
       "text": "Twelve minutes. Fourteen hundred when every handoff is done. No prize for arriving with a broken case.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-careful-nia-en.mp3"
+      "file": "harbor-careful-nia-en.mp3",
+      "pacing": {
+        "durationSeconds": 5.0155,
+        "wordsPerMinute": 203.37,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "4465948c2a36c8d50e49ab3fdb69f67fd2333aa161a2e72d24f5ddc231124335"
+      }
     },
     {
       "id": "harbor-careful-nia-de",
@@ -279,7 +496,14 @@
       "text": "Zwölf Minuten. Vierzehnhundert, wenn alles übergeben ist. Für einen kaputten Koffer gibt es keinen Preis.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-careful-nia-de.mp3"
+      "file": "harbor-careful-nia-de.mp3",
+      "pacing": {
+        "durationSeconds": 6.4784,
+        "wordsPerMinute": 138.92,
+        "adjustmentFactor": 2.23898,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "0cf758217ee6a68a2e937df9e891a2989d6492d94f6ea9048ddab93160bd45c7"
+      }
     },
     {
       "id": "harbor-express-player-en",
@@ -287,7 +511,14 @@
       "text": "I can make the express run. Keep the crew ready.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-express-player-en.mp3"
+      "file": "harbor-express-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 3.4743,
+        "wordsPerMinute": 172.7,
+        "adjustmentFactor": 0.65132,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "d22c0a12d2d17acd4f40d9d86afcdb723224a4537176c3a255e2086d9b3d3893"
+      }
     },
     {
       "id": "harbor-express-player-de",
@@ -295,7 +526,14 @@
       "text": "Ich schaffe die Expressrunde. Sag der Crew, sie soll bereit sein.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-express-player-de.mp3"
+      "file": "harbor-express-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 4.5714,
+        "wordsPerMinute": 144.37,
+        "adjustmentFactor": 1.83649,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "4bd1502d70b01f93bb819198fac95039e5ff8dbe33d16d5bd0b4f5bddec4a9eb"
+      }
     },
     {
       "id": "harbor-express-emil-en",
@@ -303,7 +541,14 @@
       "text": "Seven minutes, then. Fast is fine. Crashing into the first lamppost is not.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "harbor-express-emil-en.mp3"
+      "file": "harbor-express-emil-en.mp3",
+      "pacing": {
+        "durationSeconds": 3.9445,
+        "wordsPerMinute": 197.74,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "de14a692215b0411f40044b2caa0500242672559b057164b2e41249dfc342c07"
+      }
     },
     {
       "id": "harbor-express-emil-de",
@@ -311,7 +556,14 @@
       "text": "Dann sieben Minuten. Schnell ist gut. Den ersten Laternenpfahl mitzunehmen ist weniger gut.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "harbor-express-emil-de.mp3"
+      "file": "harbor-express-emil-de.mp3",
+      "pacing": {
+        "durationSeconds": 6.0343,
+        "wordsPerMinute": 129.26,
+        "adjustmentFactor": 1.99401,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "cce69585038ed58d5a01daa9fdc8f164ced836bcd5c9cbd92bdb54fa8772f847"
+      }
     },
     {
       "id": "harbor-museum-player-en",
@@ -319,7 +571,14 @@
       "text": "Emil? These the lighting cases? They are heavier than they look.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-museum-player-en.mp3"
+      "file": "harbor-museum-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 3.1086,
+        "wordsPerMinute": 212.32,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "07c0424c1ba0067a6fe32bcaa26bda693842c72c87152cde7289fc8264b28b61"
+      }
     },
     {
       "id": "harbor-museum-player-de",
@@ -327,7 +586,14 @@
       "text": "Emil? Sind das die Lichtkoffer? Die sind schwerer, als sie aussehen.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-museum-player-de.mp3"
+      "file": "harbor-museum-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 4.5976,
+        "wordsPerMinute": 143.55,
+        "adjustmentFactor": 2.59978,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "c6073844422d5f2e6d4c762a7b97772840896004b5fab6963a4e2a98b6d51813"
+      }
     },
     {
       "id": "harbor-museum-emil-en",
@@ -335,7 +601,14 @@
       "text": "That is the batteries. Cases are ready. Take them to Leonie at Lohsepark. And use the brakes before the corner, not during the conversation.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "harbor-museum-emil-en.mp3"
+      "file": "harbor-museum-emil-en.mp3",
+      "pacing": {
+        "durationSeconds": 6.5567,
+        "wordsPerMinute": 219.62,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "fc352a720b950f0a46dc705d5d4251c62f5243307aab63c7269d738f4868d63e"
+      }
     },
     {
       "id": "harbor-museum-emil-de",
@@ -343,7 +616,14 @@
       "text": "Das sind die Akkus. Alles ist bereit. Bring die Koffer zu Leonie am Lohsepark. Und brems vor der Kurve, nicht mitten im Gespräch.",
       "speaker": "Emil",
       "voiceId": 1,
-      "file": "harbor-museum-emil-de.mp3"
+      "file": "harbor-museum-emil-de.mp3",
+      "pacing": {
+        "durationSeconds": 13.6882,
+        "wordsPerMinute": 100.82,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "a689b5edefb7e832020df7866d47c9c3c90b47f6b4773d6a4d887fdfa227f2fe"
+      }
     },
     {
       "id": "harbor-park-leonie-en",
@@ -351,7 +631,14 @@
       "text": "There you are! Put the case here. The sound crew were about to start singing without microphones.",
       "speaker": "Leonie",
       "voiceId": 2,
-      "file": "harbor-park-leonie-en.mp3"
+      "file": "harbor-park-leonie-en.mp3",
+      "pacing": {
+        "durationSeconds": 5.6163,
+        "wordsPerMinute": 181.61,
+        "adjustmentFactor": 0.72375,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "29c84fb7dcd0f7989f6c0b86228305337b50e61f668f96672a3866b33eba21d6"
+      }
     },
     {
       "id": "harbor-park-leonie-de",
@@ -359,7 +646,14 @@
       "text": "Da bist du ja! Stell den Koffer hier ab. Die Toncrew wollte schon ohne Mikrofone anfangen zu singen.",
       "speaker": "Leonie",
       "voiceId": 2,
-      "file": "harbor-park-leonie-de.mp3"
+      "file": "harbor-park-leonie-de.mp3",
+      "pacing": {
+        "durationSeconds": 10.24,
+        "wordsPerMinute": 105.47,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "4ed247292ef7bc150d3ba8545f4c565f33db28d8da661748a48eb8328f9f431b"
+      }
     },
     {
       "id": "harbor-park-player-en",
@@ -367,7 +661,14 @@
       "text": "I would have paid to hear that. Where does the press kit go?",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-park-player-en.mp3"
+      "file": "harbor-park-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 4.4931,
+        "wordsPerMinute": 173.6,
+        "adjustmentFactor": 0.54087,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "cb5e744fef1a7da771cd05eda2da8bc45b5ea197ddf043b3e9b38f1080e22bbb"
+      }
     },
     {
       "id": "harbor-park-player-de",
@@ -375,7 +676,14 @@
       "text": "Dafür hätte ich Eintritt bezahlt. Wohin mit dem Pressepaket?",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-park-player-de.mp3"
+      "file": "harbor-park-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 3.7616,
+        "wordsPerMinute": 143.55,
+        "adjustmentFactor": 2.38488,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "5ae2211d8ca1e8790262194de1e578eac5c12d00aabd524096c5612310a19540"
+      }
     },
     {
       "id": "harbor-park-leonie-next-en",
@@ -383,7 +691,14 @@
       "text": "Ericusspitze. Follow the next marker. After that, Nia wants you back at the dispatch point.",
       "speaker": "Leonie",
       "voiceId": 2,
-      "file": "harbor-park-leonie-next-en.mp3"
+      "file": "harbor-park-leonie-next-en.mp3",
+      "pacing": {
+        "durationSeconds": 4.4931,
+        "wordsPerMinute": 200.31,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "affa6658871116109233387d3a8828ed753fbad0c97d0a6df13cef11893e22eb"
+      }
     },
     {
       "id": "harbor-park-leonie-next-de",
@@ -391,7 +706,14 @@
       "text": "Zur Ericusspitze. Folge der nächsten Markierung. Danach will Nia dich wieder am Treffpunkt sehen.",
       "speaker": "Leonie",
       "voiceId": 2,
-      "file": "harbor-park-leonie-next-de.mp3"
+      "file": "harbor-park-leonie-next-de.mp3",
+      "pacing": {
+        "durationSeconds": 5.7992,
+        "wordsPerMinute": 144.85,
+        "adjustmentFactor": 1.81271,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "bdd0c6b1ebb39ff8a1765e579c9dd002228066b076bc7a610e913e58d77b97c2"
+      }
     },
     {
       "id": "harbor-press-player-en",
@@ -399,7 +721,14 @@
       "text": "Press kit delivered. Please tell me that was the last heavy box.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-press-player-en.mp3"
+      "file": "harbor-press-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 4.1796,
+        "wordsPerMinute": 172.27,
+        "adjustmentFactor": 0.68463,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "148f84c7e1fbfdf164578b89ca83b22acf352b41f851c5c7de1f940fbf38f3e4"
+      }
     },
     {
       "id": "harbor-press-player-de",
@@ -407,7 +736,14 @@
       "text": "Pressepaket ist abgegeben. Sag bitte, das war die letzte schwere Kiste.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-press-player-de.mp3"
+      "file": "harbor-press-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 4.5714,
+        "wordsPerMinute": 144.37,
+        "adjustmentFactor": 1.65284,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "dc18a8303009fefec95b9e05f6eec6e32d131ca2c220e824e2b1eb146b09b2be"
+      }
     },
     {
       "id": "harbor-press-nia-en",
@@ -415,7 +751,14 @@
       "text": "That was the last one. Bring the car back to dispatch. I will check the manifest and settle your payment.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-press-nia-en.mp3"
+      "file": "harbor-press-nia-en.mp3",
+      "pacing": {
+        "durationSeconds": 7.2098,
+        "wordsPerMinute": 166.44,
+        "adjustmentFactor": 0.65371,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "28b8a61c2cdf472ed58b0d801c3843380ec1bb3fee0b06216ea6c50658751046"
+      }
     },
     {
       "id": "harbor-press-nia-de",
@@ -423,7 +766,14 @@
       "text": "Das war die letzte. Bring den Wagen zurück zum Treffpunkt. Ich prüfe den Lieferschein und mache die Abrechnung.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-press-nia-de.mp3"
+      "file": "harbor-press-nia-de.mp3",
+      "pacing": {
+        "durationSeconds": 7.7584,
+        "wordsPerMinute": 139.2,
+        "adjustmentFactor": 2.20783,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "aa54f33505c2cd161b285fea42765336b6f171585f22995ab63a63fbd134b80e"
+      }
     },
     {
       "id": "harbor-return-nia-en",
@@ -431,7 +781,14 @@
       "text": "Every case signed for. Equipment still working. That is how you get called again. Your payment is ready.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-return-nia-en.mp3"
+      "file": "harbor-return-nia-en.mp3",
+      "pacing": {
+        "durationSeconds": 4.9894,
+        "wordsPerMinute": 216.46,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "c58decc07004cebd0631125d3df931f57d6c97a910dcd211c49722f03d6f6a03"
+      }
     },
     {
       "id": "harbor-return-nia-de",
@@ -439,7 +796,14 @@
       "text": "Alle Koffer quittiert. Die Ausrüstung funktioniert noch. Genau so bekommt man den nächsten Auftrag. Dein Geld ist bereit.",
       "speaker": "Nia",
       "voiceId": 0,
-      "file": "harbor-return-nia-de.mp3"
+      "file": "harbor-return-nia-de.mp3",
+      "pacing": {
+        "durationSeconds": 7.7584,
+        "wordsPerMinute": 139.2,
+        "adjustmentFactor": 2.94265,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "468214282d544b361730dc3c7cef87fa0bcef1a580dc6ea0db80721b47c52fa1"
+      }
     },
     {
       "id": "harbor-return-player-en",
@@ -447,7 +811,14 @@
       "text": "Next time, tell Emil he can carry his own batteries.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-return-player-en.mp3"
+      "file": "harbor-return-player-en.mp3",
+      "pacing": {
+        "durationSeconds": 2.769,
+        "wordsPerMinute": 216.69,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "d3615a39e337fca6bfbf87157717b149cd5e6e11995ddc28eca79a5f00225580"
+      }
     },
     {
       "id": "harbor-return-player-de",
@@ -455,7 +826,25 @@
       "text": "Sag Emil, beim nächsten Mal kann er seine Akkus selbst tragen.",
       "speaker": "Player",
       "voiceId": 3,
-      "file": "harbor-return-player-de.mp3"
+      "file": "harbor-return-player-de.mp3",
+      "pacing": {
+        "durationSeconds": 4.049,
+        "wordsPerMinute": 163.0,
+        "adjustmentFactor": 1,
+        "method": "Pitch-preserving FFmpeg atempo for outliers; role-specific target; no change within range",
+        "sha256": "37475b48c70b8999b3d76a5bdb7acedd2b84f015564ffe6c693c6eba6ebf8973"
+      }
     }
-  ]
+  ],
+  "pacingPolicy": {
+    "enWordsPerMinute": [
+      110,
+      220
+    ],
+    "deWordsPerMinute": [
+      90,
+      190
+    ],
+    "note": "Measured script-word pace guard, not a guarantee of human acting or subjective naturalness."
+  }
 }
