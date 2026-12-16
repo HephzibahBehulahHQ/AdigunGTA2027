@@ -11,3 +11,7 @@ Pacing modification: conversational-pace outliers are adjusted using pitch-prese
 ## Berlin dispatcher Ada
 
 Two additional original EN/DE briefings use the same CC BY 4.0 LibriTTS-R and MLS medium models above, generated offline with Piper 1.3.0, speaker ID 0. See [Berlin script, model/output hashes and source URLs](../voices/berlin-credits.json). These are synthetic recordings, not a human actor or live AI service. Reproduce with scripts/generate-berlin-voices.py and the documented model files; no service key is needed.
+
+## Frankfurt coordinator Jonas
+
+Two additional original EN/DE briefings use the same CC BY 4.0 LibriTTS-R and MLS medium models above, generated offline with Piper 1.3.0, speaker ID 1. See [Frankfurt scripts, model/output hashes and sources](../voices/frankfurt-credits.json). Synthetic recordings, not a human actor or live AI service. Reproduce with scripts/generate-frankfurt-voices.py.
