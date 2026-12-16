@@ -10,7 +10,7 @@ Explicit fast-travel/load arrivals may populate closer paths immediately, with a
 
 ## Actual map controls
 
-Press **M**, or Escape → City map. The map offers exactly the three imported Hamburg hubs: HafenCity, Jungfernstieg and Berliner Tor. Fast travel costs $100 and moves the player and selected vehicle to the source hub. It preserves health, vehicle damage, inventory, property, mission progression, discoveries and dialogue settings. Position and payment save immediately and survive Continue. No train ride or simulated physical road journey is claimed.
+Press **M**, or Escape → City map. The map offers exactly the three imported Hamburg hubs: HafenCity, Jungfernstieg and Berliner Tor. Fast travel costs $100 and moves the player and selected vehicle to the source hub facing a legal outgoing source-road direction. It preserves health, vehicle damage, inventory, property, mission progression, discoveries and dialogue settings. Position and payment save immediately and survive Continue. No train ride or simulated physical road journey is claimed.
 
 Travel is blocked during an active chapter/contract/Harbor lights job or landmark GPS route, pursuit, movement, a disabled player/vehicle, insufficient cash, or an unknown destination. The current district cannot charge the player again. The controls explain their state in the four core UI languages; English/German functionality is verified. No unavailable German/world destinations are listed.
 

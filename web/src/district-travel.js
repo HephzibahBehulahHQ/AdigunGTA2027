@@ -13,7 +13,9 @@ export function districtTravelStatus(s,key){
 }
 export function travelDistrict(s,key){
  const status=districtTravelStatus(s,key);if(status!=='ok')return status;
- const map=hamburg(),p=hub(key),node=map.hubs[key].node,edge=map.roads.find(r=>r.drive!==false&&(r.a===node||r.b===node)),other=edge?map.nodes[edge.a===node?edge.b:edge.a]:[p.x,p.z-10];
+ const map=hamburg(),p=hub(key),node=map.hubs[key].node,edge=map.roads.find(r=>r.drive!==false&&(r.a===node||r.b===node)&&(r.oneway===1?r.a===node:r.oneway===-1?r.b===node:true));
+ if(!edge)return 'unknown';
+ const other=map.nodes[edge.a===node?edge.b:edge.a];
  s.cash-=DISTRICT_FARE;s.x=s.carX=p.x;s.z=s.carZ=p.z;s.heading=s.carHeading=Math.atan2(-(other[0]-p.x),-(other[1]-p.z));s.speed=0;s.inCar=true;s.result=null;s.navigation=null;s.navIndex=0;
  return 'ok';
 }
