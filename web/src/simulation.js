@@ -1,3 +1,4 @@
+import {findVehicleExit} from './vehicle-access.js';
 import {freshEnergy,restoreEnergy,energyLevel,consumeEnergy,reserveEnergy} from './vehicle-energy.js';
 import {harborSpec,harborDestination,HARBOR_MODES} from './harbor-mission.js';
 import {landmark,landmarkRoute} from './landmarks.js';
@@ -59,8 +60,8 @@ export function finish(s,won,reason) {
  if(won){s.cash+=m.reward;s.completed++;s.level=Math.min(10000,Math.max(s.level,m.id+1));s.bestTime=s.bestTime===null?m.elapsed:Math.min(s.bestTime,m.elapsed);}
  s.mission=null;s.rivals=[];
 }
-export function toggleVehicle(s) {
- if(s.inCar){if(Math.abs(s.speed)>4)return 'Stop the vehicle before getting out.';s.carX=s.x;s.carZ=s.z;s.carHeading=s.heading;s.x+=Math.cos(s.heading)*5;s.z+=Math.sin(s.heading)*5;s.inCar=false;s.speed=0;return 'On foot · F to enter your car.';}
+export function toggleVehicle(s,colliders=[]) {
+ if(s.inCar){if(Math.abs(s.speed)>4)return 'Stop the vehicle before getting out.';const point=colliders.length?findVehicleExit(s,colliders,s.city==='hamburg'?hamburg().bounds:[[-LIMIT,-LIMIT],[LIMIT,LIMIT]]):{x:s.x+Math.cos(s.heading)*5,z:s.z+Math.sin(s.heading)*5};if(!point)return 'No clear exit. Move the car to an open space.';s.carX=s.x;s.carZ=s.z;s.carHeading=s.heading;s.x=point.x;s.z=point.z;s.inCar=false;s.speed=0;return 'On foot · F to enter your car.';}
  if(distance(s,{x:s.carX,z:s.carZ})>11)return 'Move closer to your parked car.';
  s.x=s.carX;s.z=s.carZ;s.heading=s.carHeading;s.inCar=true;return 'Engine on · W to accelerate.';
 }

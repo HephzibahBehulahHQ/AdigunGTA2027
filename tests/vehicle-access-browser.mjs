@@ -1,0 +1,25 @@
+// Actual file import + native controls at declared source-geometry regression poses.
+// These fixtures do not certify a driven route or inject a positive mission result.
+import {chromium} from '@playwright/test';
+import {spawn} from 'node:child_process';
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {setHamburg} from '../web/src/geography.js';
+import {createHamburgColliders} from '../web/src/hamburg-collision.js';
+const origin=process.env.VEHICLE_ACCESS_ORIGIN||'http://127.0.0.1:4214',server=process.env.VEHICLE_ACCESS_ORIGIN?null:spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','4214','--strictPort'],{stdio:'ignore'}),transport=process.env.VEHICLE_ACCESS_TRANSPORT?await import(process.env.VEHICLE_ACCESS_TRANSPORT):null;
+let browser;const receipt={origin,scope:'Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence',cases:[],errors:[]};
+try{if(server){let ready=false;for(let i=0;i<100;i++){try{if((await fetch(origin)).ok){ready=true;break;}}catch{}await new Promise(r=>setTimeout(r,100));}assert.ok(ready);}
+ browser=await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE_PATH||'/usr/bin/chromium',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+ const cases=JSON.parse(await fs.readFile('tests/data/regional-unsafe-exits.json','utf8')).cases;
+ for(const [index,{city,found}]of cases.entries()){
+  const map=JSON.parse(await fs.readFile(`public/maps/${city}.json`,'utf8'));setHamburg(map);const colliders=createHamburgColliders(map),lang=['en','de','yo','pcm','en'][index],context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,acceptDownloads:true});if(transport)await transport.configure(context,origin);const page=await context.newPage();page.on('pageerror',e=>receipt.errors.push(e.message));const diag=()=>page.evaluate(()=>window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__());
+  await page.goto(origin+(city==='hamburg'?'/':`/${city}.html`));
+  if(city==='hamburg'){await page.locator('#console-play').click();await page.locator('#start').click();await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__?.().render.region==='Hamburg OSM district'&&document.getElementById('welcome').hidden,{},{timeout:90000});await page.locator('#pause').tap();}
+  else{await page.locator('#enter').click({timeout:90000});await page.locator('#language').selectOption(lang);await page.locator('#close').click();await page.locator('#menu').tap();}
+  const download=page.waitForEvent('download');await page.locator('#export').click();const path=`/tmp/vehicle-access-${city}-own-export.json`;await (await download).saveAs(path);const snapshot=JSON.parse(await fs.readFile(path,'utf8')),p=snapshot.player||snapshot;Object.assign(p,found.car,{carX:found.car.x,carZ:found.car.z,carHeading:found.car.heading,inCar:true});
+  const choose=page.waitForEvent('filechooser');await page.locator('#import').click();await(await choose).setFiles({name:'declared-source-geometry-regression.json',mimeType:'application/json',buffer:Buffer.from(JSON.stringify(snapshot))});await page.waitForFunction(({x,z})=>{const s=(window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__()).state;return s.inCar&&Math.hypot(s.x-x,s.z-z)<.05;},found.car);const before=(await diag()).state;
+  await page.keyboard.press('f');await page.waitForFunction(()=>(window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__()).state.inCar===false);let after=(await diag()).state;assert.equal(colliders.some(c=>c.hit(after,.5)),false);assert.equal(after.cash,before.cash);assert.equal(after.carX,before.x);assert.equal(after.carZ,before.z);await page.keyboard.press('f');await page.waitForFunction(()=>(window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__()).state.inCar===true);
+  if(city==='hamburg'){await page.locator('#pause').tap();await page.locator('#menu-vehicle').tap();}else await page.locator('#interact').tap();await page.waitForFunction(()=>(window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__()).state.inCar===false);after=(await diag()).state;assert.equal(colliders.some(c=>c.hit(after,.5)),false);assert.equal(after.cash,before.cash);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&document.documentElement.scrollHeight<=innerHeight+1),true);await page.screenshot({path:`/tmp/vehicle-access-${city}.png`});receipt.cases.push({city,language:lang,sourceRoad:found.road,fixture:'Own native export modified only for declared geometry pose',keyboardExit:true,keyboardReturn:true,touchExit:true,clearFootPose:true,cashUnchanged:true,noOverflow:true});await context.close();console.log('Native vehicle exit regression passed',city,lang);
+ }
+ assert.deepEqual(receipt.errors,[]);receipt.checkedAt=new Date().toISOString();await fs.writeFile('/tmp/vehicle-access-ui.json',JSON.stringify(receipt,null,2)+'\n');
+}finally{await browser?.close();server?.kill();}

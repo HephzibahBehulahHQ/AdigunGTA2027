@@ -2,6 +2,7 @@ import {ISAAC_INTRO_TEXT} from './isaac-intro.js';
 import {WORLD_TEXT_ROWS} from './world-text.js';
 export const LANGUAGES={en:'English',de:'Deutsch',yo:'Yorùbá',pcm:'Nigerian Pidgin'};
 const rows=[
+ ['No clear exit. Move the car to an open space.','Kein freier Ausstieg. Fahre das Auto auf eine offene Fläche.','Kò sí ààyè láti jáde. Gbé ọkọ̀ sí ibi tó ṣí sílẹ̀.','No clear way to comot. Move motor go open space.'],
  ['YOUR NEXT MOVE','DEIN NÄCHSTER SCHRITT','ÌGBÉSẸ̀ RẸ TÓ KÀN','YOUR NEXT MOVE'],['Play / select city','Spielen / Stadt wählen','Ṣeré / yan ìlú','Play / choose city'],['Settings','Einstellungen','Ètò','Settings'],['Back','Zurück','Padà','Go back'],['↑ ↓ Select · Enter Confirm · Esc Back','↑ ↓ Wählen · Enter Bestätigen · Esc Zurück','↑ ↓ Yàn · Enter Jẹ́rìí · Esc Padà','↑ ↓ Choose · Enter Confirm · Esc Go back'],
 
  ['Scenario Library','Szenarienbibliothek','Àkójọpọ̀ eré','Scenario Library'],
