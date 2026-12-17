@@ -38,7 +38,7 @@ function wildlife(s,dt){
   if(blocked)a.clearance=true;
   if(a.clearance)t=a.y< -22.5?{x:a.x,y:-22,z:a.z}:{x:t.x,y:-22,z:t.z};
   const delta={x:t.x-a.x,y:t.y-a.y,z:t.z-a.z},length=Math.hypot(delta.x,delta.y,delta.z),move=Math.min(length,(chase?3.5:2.5)*dt);
-  if(length>.001){const next={x:a.x+delta.x/length*move,y:a.y+delta.y/length*move,z:a.z+delta.z/length*move};if(!wreckContact(next,1.1)){Object.assign(a,next);a.heading=Math.atan2(delta.x,delta.z);a.pitch=Math.atan2(delta.y,Math.hypot(delta.x,delta.z));}else{a.clearance=true;a.y=Math.min(-22,a.y+2.5*dt);}}
+  if(length>.001){const next={x:a.x+delta.x/length*move,y:a.y+delta.y/length*move,z:a.z+delta.z/length*move};if(!wreckContact(next,1.1)){Object.assign(a,next);a.heading=Math.atan2(delta.x,delta.z);a.pitch=Math.atan2(delta.y,Math.hypot(delta.x,delta.z));}else{a.clearance=true;const up={x:a.x,y:Math.min(-22,a.y+2.5*dt),z:a.z};if(!wreckContact(up,1.1)){Object.assign(a,up);a.pitch=Math.PI/2;}else{const direction=Math.sign(a.x)||1,out={x:a.x+direction*2.5*dt,y:a.y,z:a.z};if(!wreckContact(out,1.1)){Object.assign(a,out);a.heading=direction*Math.PI/2;a.pitch=0;}}}}
   if(chase&&diveDistance(s,a)<2.3&&s.time>=(a.nextBite||0)){s.health=Math.max(0,s.health-20);a.nextBite=s.time+10;a.retreatUntil=s.time+6;a.mode='retreat';}
  }
 }

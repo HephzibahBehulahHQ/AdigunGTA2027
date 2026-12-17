@@ -63,3 +63,7 @@ test('salvage wildlife climbs around solid wreck geometry while pursuing the div
  for(let i=0;i<400&&s.phase==='running';i++){tickSalvage(s,{},.05);const a=s.sharks[0];assert.equal(wreckContact(a,.5),false);avoidance ||= a.clearance===true;}
  assert.equal(avoidance,true);assert.ok(diveDistance(s.sharks[0],s)<15);
 });
+
+test('salvage wildlife clearance does not force actors through a widening hull side',()=>{
+ for(const x of [-4.9,4.9]){const s=createSalvageState();startSalvage(s);s.time=20;s.x=x>0?-12:12;s.y=-30;s.z=61;s.sharks=[{id:0,x,y:-32,z:61,mode:'chase',heading:0}];assert.equal(wreckContact(s.sharks[0],.5),false);for(let i=0;i<300&&s.phase==='running';i++){tickSalvage(s,{},.025);assert.equal(wreckContact(s.sharks[0],.5),false,'Clearance must preserve solid contact');}}
+});
