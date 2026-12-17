@@ -1,0 +1,29 @@
+{
+  "checkedAt": "2026-12-17T04:15:37.156Z",
+  "mapSha256": "637ce09fc14107a1afaa209d799e91df734bcd15ee0365036d8b7ab7ab74ac35",
+  "scope": "Bounded Hannover source preparation, not a released destination. Static source colliders only: no browser renderer, NPC traffic, mission, voice or travel acceptance.",
+  "status": "Input-driven source driving feasibility only; not a playable mission or published destination",
+  "legs": [
+    {
+      "to": "schiffgraben",
+      "frames": 2999,
+      "footDistance": 9.88046128312021,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "friederiken",
+      "frames": 3397,
+      "footDistance": 6.120823530541857,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "ufer",
+      "frames": 1958,
+      "footDistance": 5.380997198206789,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    }
+  ]
+}

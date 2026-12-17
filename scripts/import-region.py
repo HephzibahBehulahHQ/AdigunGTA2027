@@ -14,7 +14,7 @@ for path in sorted(glob.glob(str(Path(args.tiles)/'*.osm'))):
    ways[e.attrib['id']]={'refs':[n.attrib['ref'] for n in e.findall('nd')],'tags':{t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}};e.clear()
   elif e.tag=='relation':
    relations[e.attrib['id']]={'members':[(m.attrib.get('type'),m.attrib.get('ref'),m.attrib.get('role')) for m in e.findall('member')],'tags':{t.attrib['k']:t.attrib['v'] for t in e.findall('tag')}};e.clear()
-# Local east/north meter projection centered on the delivery's HafenCity starting street.
+# Local east/south meter projection centered on the configured regional origin.
 origin=config['origin'];sx=111320*math.cos(math.radians(origin[1]));sz=111320
 project=lambda p:[round((p[0]-origin[0])*sx,2),round(-(p[1]-origin[1])*sz+112,2)]
 inside=lambda p:bounds[0]<=p[0]<=bounds[2] and bounds[1]<=p[1]<=bounds[3]
@@ -92,7 +92,7 @@ hubs={}
 for spec in config['hubs']:
  key,label,lon,lat=spec['id'],spec['name'],spec['lon'],spec['lat'];p=project((lon,lat));terms=spec['streets']
  candidates={n for r in roads if r['drive'] and any(t==r['name'] for t in terms) for n in [r['a'],r['b']]}
- id=min(candidates or graphnodes,key=lambda n:math.dist(graphnodes[n],p));hubs[key]={'name':label,'lon':round(origin[0]+graphnodes[id][0]/sx,7),'lat':round(origin[1]-(graphnodes[id][1]-112)/sz,7),'node':id,'point':graphnodes[id],'sourceStreet':next((r['name'] for r in roads if id in [r['a'],r['b']]),''),'distanceToRequestedReference':round(math.dist(graphnodes[id],p),1)}
+ id=min(candidates or graphnodes,key=lambda n:math.dist(graphnodes[n],p));hubs[key]={'name':label,'lon':round(origin[0]+graphnodes[id][0]/sx,7),'lat':round(origin[1]-(graphnodes[id][1]-112)/sz,7),'node':id,'point':graphnodes[id],'sourceStreet':next((r['name'] for r in roads if r['drive'] and id in [r['a'],r['b']] and r['name'] in terms),next((r['name'] for r in roads if r['drive'] and id in [r['a'],r['b']]),'')),'distanceToRequestedReference':round(math.dist(graphnodes[id],p),1)}
 features=[]
 for id,tags in node_tags.items():
  if inside(nodes[id]) and tags.get('indoor')!='yes' and tags.get('highway') not in ['traffic_signals','stop','give_way']:

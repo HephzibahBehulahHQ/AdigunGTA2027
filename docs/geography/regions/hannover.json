@@ -1,0 +1,45 @@
+{
+  "id": "hannover",
+  "name": "Hannover Mitte",
+  "status": "source preparation only; not a playable or published destination",
+  "state": "Lower Saxony",
+  "origin": [
+    9.736,
+    52.372
+  ],
+  "bounds": [
+    9.716,
+    52.359,
+    9.755,
+    52.384
+  ],
+  "hubs": [
+    {
+      "id": "ufer",
+      "name": "Am Hohen Ufer road access",
+      "lon": 9.729,
+      "lat": 52.373,
+      "streets": [
+        "Am Hohen Ufer"
+      ]
+    },
+    {
+      "id": "schiffgraben",
+      "name": "Schiffgraben road access",
+      "lon": 9.746,
+      "lat": 52.374,
+      "streets": [
+        "Schiffgraben"
+      ]
+    },
+    {
+      "id": "friederiken",
+      "name": "Friederikenplatz road access",
+      "lon": 9.733,
+      "lat": 52.3692,
+      "streets": [
+        "Friederikenplatz"
+      ]
+    }
+  ]
+}

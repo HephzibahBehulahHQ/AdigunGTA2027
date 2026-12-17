@@ -14,6 +14,10 @@ Play Bremen: https://adigungta2027.hephzibahbehulah.com/bremen.html
 
 **Try the new conversation:** Enter Hamburg → Escape → Harbor crew mission → Play conversation. Select English or Deutsch. Choose the careful or express job to start. Follow the gold route, park, exit with F and hand over with E. Tab opens the existing five-objective chapter. Escape also opens the landmark journal.
 
+## Next geography foundation: Hannover Mitte
+
+A bounded ODbL street/building extract and input-driven source-collider feasibility checks are prepared for Hannover, Lower Saxony. No public destination or runtime feature is added. [Counts, provenance and remaining gates](docs/geography/HANNOVER_PREPARATION.md).
+
 ## Latest standalone increment: Behulah drawbridge
 
 The fourth independent game is live at https://adigungta2027.hephzibahbehulah.com/bridge.html. Public verification matched 116 game files and passed keyboard success, physical water failure, phone controls, four text languages and isolated records. This is a short original arcade stunt, not real geography or full vehicle physics. [Release evidence and limits](docs/DRAWBRIDGE_STUNT.md). Current scope is five bounded city pilots and four standalone games; the remaining source collection/world expansion is unfinished.
