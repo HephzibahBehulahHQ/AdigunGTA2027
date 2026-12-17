@@ -1,0 +1,56 @@
+{
+  "origin": "http://127.0.0.1:4212",
+  "languages": [
+    {
+      "language": "en",
+      "mapOpened": true,
+      "actualSourceStreet": true,
+      "pausePreserved": true,
+      "resume": true,
+      "noOverflow": true,
+      "zoomFit": true,
+      "touchPan": true,
+      "activeDestinationLocked": true,
+      "errors": []
+    },
+    {
+      "language": "de",
+      "mapOpened": true,
+      "actualSourceStreet": true,
+      "pausePreserved": true,
+      "resume": true,
+      "noOverflow": true,
+      "zoomFit": true,
+      "touchPan": true,
+      "activeDestinationLocked": true,
+      "errors": []
+    },
+    {
+      "language": "yo",
+      "mapOpened": true,
+      "actualSourceStreet": true,
+      "pausePreserved": true,
+      "resume": true,
+      "noOverflow": true,
+      "zoomFit": true,
+      "touchPan": true,
+      "activeDestinationLocked": true,
+      "errors": []
+    },
+    {
+      "language": "pcm",
+      "mapOpened": true,
+      "actualSourceStreet": true,
+      "pausePreserved": true,
+      "resume": true,
+      "noOverflow": true,
+      "zoomFit": true,
+      "touchPan": true,
+      "activeDestinationLocked": true,
+      "errors": []
+    }
+  ],
+  "freeDestination": true,
+  "freeMissionInactive": true,
+  "freeCashUnchanged": true
+}
