@@ -1,10 +1,20 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "a77b4e5109d5ee32a5bf",
-  "sourceCommit": "6a8314872b69a32dca3e5e2246845b9870effd4f",
+  "sourceCommit": "fcac2610c1c6ea547a275c2898d61c9205460b91",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "gallery-stealth",
+      "source": "js-10",
+      "entry": "gallery.html",
+      "setting": "original fictional gallery",
+      "guards": 2,
+      "save": "isolated local namespace",
+      "voice": "written briefing",
+      "extraction": "parked van; no driving"
+    },
     {
       "id": "neon-circuit",
       "source": "js-03",
