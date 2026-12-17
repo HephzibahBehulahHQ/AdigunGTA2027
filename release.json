@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "ea80e66d570bf4f21f43",
-  "sourceCommit": "2df6dbac7e17ac1eade6f3ac1b901517dcc25ea5",
+  "publicAssetRevision": "df03e59cdaf965a7fbd8",
+  "sourceCommit": "539e72936d991ca416965448b699c9356c2ce823",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
@@ -39,7 +39,7 @@
   "sideMissions": [
     "Harbor lights"
   ],
-  "voiceClips": 59,
+  "voiceClips": 61,
   "spokenExtras": {
     "pcm": [
       "isaac-intro"
@@ -58,6 +58,7 @@
     "berlin",
     "frankfurt",
     "lubeck",
+    "bremen",
     "legacy"
   ],
   "frankfurt": {
@@ -86,8 +87,21 @@
     "hamburg",
     "berlin",
     "frankfurt",
-    "lubeck"
+    "lubeck",
+    "bremen"
   ],
+  "bremen": {
+    "entry": "bremen.html",
+    "scope": "bounded Altstadt pilot; approximate building models",
+    "mission": "Weser lighting inspection",
+    "stops": 3,
+    "interaction": "park, exit and hold inspection for three seconds",
+    "progress": "separate validated local save",
+    "spokenBriefings": [
+      "en",
+      "de"
+    ]
+  },
   "lubeck": {
     "entry": "lubeck.html",
     "mission": "Trave courier",
