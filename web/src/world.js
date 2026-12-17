@@ -11,13 +11,19 @@ const mat=(color,extra={})=>new THREE.MeshStandardMaterial({color,roughness:.72,
 const unit=new THREE.BoxGeometry(1,1,1);
 function box(parent,x,y,z,w,h,d,material){const m=new THREE.Mesh(unit,material);m.position.set(x,y,z);m.scale.set(w,h,d);parent.add(m);return m;}
 export function carMesh(color=0xd4af37,police=false){
- const g=new THREE.Group(),paint=mat(color,{metalness:.62,roughness:.27}),glass=mat(0x102734,{metalness:.65,roughness:.1}),rubber=mat(0x11151c),chrome=mat(0x88969d,{metalness:.9,roughness:.25});
- box(g,0,1.05,0,3.8,1,7.8,paint);box(g,0,1.92,.1,3.35,.95,3.8,glass);box(g,0,2.4,.35,3.25,.18,2.9,paint);box(g,0,1.62,-2.8,3.7,.15,2,paint);
+ const g=new THREE.Group(),paint=mat(color,{metalness:.62,roughness:.27}),glass=mat(0x718b98,{metalness:.1,roughness:.1,transparent:true,opacity:.22,depthWrite:false}),rubber=mat(0x11151c),chrome=mat(0x88969d,{metalness:.9,roughness:.25});
+ box(g,0,1.05,0,3.8,1,7.8,paint);const cabin=box(g,0,1.92,.1,3.35,.95,3.8,glass);cabin.name='cabin-glass';box(g,0,2.4,.35,3.25,.18,2.9,paint);box(g,0,1.62,-2.8,3.7,.15,2,paint);
  box(g,0,1.42,3.4,3.5,.15,.65,rubber);box(g,0,.7,-3.9,3.5,.36,.15,rubber);
  for(const x of [-1.9,1.9])for(const z of [-2.5,2.5]){const tire=new THREE.Mesh(new THREE.CylinderGeometry(.8,.8,.44,12),rubber);tire.rotation.z=Math.PI/2;tire.position.set(x,.8,z);g.add(tire);const rim=new THREE.Mesh(new THREE.CylinderGeometry(.46,.46,.46,10),chrome);rim.rotation.z=Math.PI/2;rim.position.copy(tire.position);g.add(rim);}
  const front=mat(0xffe6ba,{emissive:0xffe6ba,emissiveIntensity:2}),rear=mat(0xff3048,{emissive:0xff1232,emissiveIntensity:1.8});
  for(const x of [-1.25,1.25]){box(g,x,1.2,-3.96,.85,.25,.07,front);box(g,x,1.25,3.94,.85,.2,.08,rear);}
- box(g,0,1.57,-1.7,.2,.04,4.2,mat(0x0b1220));
+ // Original left-hand-drive interior, contained inside the existing collision envelope.
+ const interior=new THREE.Group();interior.name='vehicle-interior';g.add(interior);
+ for(const x of [-.8,.8]){box(interior,x,1.53,.2,.85,.18,1.1,rubber);box(interior,x,1.88,.65,.85,.78,.18,rubber);}
+ box(interior,0,1.75,-1.35,3.05,.32,.45,rubber);
+ const steering=new THREE.Mesh(new THREE.TorusGeometry(.3,.045,6,16),rubber);steering.name='steering-wheel';steering.position.set(-.8,1.95,-.85);steering.rotation.x=-.45;interior.add(steering);
+ for(const x of [-1.6,1.6])for(const z of [-1.6,1.7])box(interior,x,1.99,z,.09,.86,.12,paint);
+
  if(police){box(g,0,2.65,.3,2.5,.25,.6,mat(0x172236));g.userData.red=box(g,-.7,2.85,.3,1,.2,.6,mat(0xf53f52,{emissive:0xf53f52,emissiveIntensity:2}));g.userData.blue=box(g,.7,2.85,.3,1,.2,.6,mat(0x3e81ff,{emissive:0x3e81ff,emissiveIntensity:2}));}
  if(!police)batch(g);return g;
 }

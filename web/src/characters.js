@@ -20,7 +20,27 @@ export function createCharacterSystem(lowHuman,onError=()=>{}){
   if(!a.rig){a.rig=rig(a.sex);a.group.add(a.rig.root);a.rig.shirt?.color.set(a.color);active++;}a.low.visible=false;
   const r=a.rig,name=speed>.1?(speed>3?'Jog_Fwd_Loop':'Walk_Loop'):mode==='talk'?'Idle_Talking_Loop':mode==='interact'?'Interact':'Idle_Loop',action=r.actions[name];
   if(r.current!==action){const previous=r.current;if(previous)previous.fadeOut(.18);action.reset().setEffectiveTimeScale(1).setEffectiveWeight(1);if(previous)action.fadeIn(.18);action.play();action.setLoop(name==='Interact'?THREE.LoopOnce:THREE.LoopRepeat,Infinity);action.clampWhenFinished=name==='Interact';r.current=action;r.mode=name;if(dt===0)r.mixer.update(0);}
-  action.timeScale=speed>.1?Math.max(.6,Math.min(1.7,speed/(speed>3?4:1.3))):1;r.mixer.update(Math.max(0,Math.min(.2,dt)));
+  r.mode=name;action.timeScale=speed>.1?Math.max(.6,Math.min(1.7,speed/(speed>3?4:1.3))):1;r.mixer.update(Math.max(0,Math.min(.2,dt)));
+  if(mode==='drive'){
+   // Start from the authored idle clip each frame: offsets must never accumulate.
+   function aim(name,childName,target){
+    const bone=r.root.getObjectByName(name),child=r.root.getObjectByName(childName);if(!bone||!child)return;
+    group.updateMatrixWorld(true);
+    const position=bone.getWorldPosition(new THREE.Vector3()),point=group.localToWorld(new THREE.Vector3(...target));
+    const parentRotation=bone.parent.getWorldQuaternion(new THREE.Quaternion()).invert();
+    const direction=point.sub(position).normalize().applyQuaternion(parentRotation);
+    bone.quaternion.setFromUnitVectors(child.position.clone().normalize(),direction);
+    bone.updateMatrixWorld(true);
+   }
+   for(const side of ['l','r']){
+    const sign=side==='l'?-1:1;
+    aim('thigh_'+side,'calf_'+side,[sign*.13,.86,-.4]);
+    aim('calf_'+side,'foot_'+side,[sign*.13,.43,-.44]);
+    aim('upperarm_'+side,'lowerarm_'+side,[sign*.28,1.08,-.24]);
+    aim('lowerarm_'+side,'hand_'+side,[sign*.17,1.3,-.56]);
+   }
+   r.mode='seated-driver';
+  }
  }
- return {create,animate,stats(){return {state:status,active,allocated,playerName:'Isaac',detailedPedestrianLimit:compact?2:8,models:files.map(name=>name+(compact?'-mobile':'')),materialMode:compact?'compact diffuse':'standard PBR',actors:actors.filter(a=>a.rig).map(a=>({role:a.role||'pedestrian',sex:a.sex,clip:a.rig.mode,time:a.rig.mixer.time,visible:a.group.visible,head:a.rig.root.getObjectByName('Head')?.quaternion.toArray()}))};}};
+ return {create,animate,stats(){return {state:status,active,allocated,playerName:'Isaac',detailedPedestrianLimit:compact?2:8,models:files.map(name=>name+(compact?'-mobile':'')),materialMode:compact?'compact diffuse':'standard PBR',actors:actors.filter(a=>a.rig).map(a=>({role:a.role||'pedestrian',sex:a.sex,clip:a.rig.mode,time:a.rig.mixer.time,visible:a.group.visible,position:a.group.position.toArray(),scale:a.group.scale.x,head:a.rig.root.getObjectByName('Head')?.quaternion.toArray()}))};}};
 }
