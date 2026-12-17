@@ -1,4 +1,4 @@
-// Data preparation only: no player-facing Hannover destination exists yet.
+// Source-only feasibility gate; does not certify local studio or public release.
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';

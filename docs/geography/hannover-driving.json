@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-17T04:15:37.156Z",
+  "checkedAt": "2026-12-17T06:34:37.008Z",
   "mapSha256": "637ce09fc14107a1afaa209d799e91df734bcd15ee0365036d8b7ab7ab74ac35",
-  "scope": "Bounded Hannover source preparation, not a released destination. Static source colliders only: no browser renderer, NPC traffic, mission, voice or travel acceptance.",
+  "scope": "Bounded Hannover source/collision feasibility only. This harness does not certify browser rendering, NPC traffic, mission, voice or travel acceptance.",
   "status": "Input-driven source driving feasibility only; not a playable mission or published destination",
   "legs": [
     {
