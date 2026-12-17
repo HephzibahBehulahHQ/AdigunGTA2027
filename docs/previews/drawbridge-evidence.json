@@ -1,0 +1,66 @@
+{
+  "origin": "http://127.0.0.1:4207",
+  "errors": [],
+  "checks": [
+    "Actual four-language setup, keyboard flight/parking win, physical water failure, records reload, retry/cancel, pause, engine sound/camera controls and unrelated save sentinels",
+    "Actual malformed local record and denied-storage recovery through the real setup UI"
+  ],
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.10018693416575526,
+      "textReload": true,
+      "fullTouchWin": true
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.10721253531717098,
+      "textReload": true,
+      "fullTouchWin": false
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.1036963881546968,
+      "textReload": true,
+      "fullTouchWin": false
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.10270579847186778,
+      "textReload": true,
+      "fullTouchWin": false
+    }
+  ],
+  "trafficClosure": true,
+  "keyboardWin": {
+    "time": 7.0799999999998935,
+    "z": 108.82219635057723,
+    "health": 93.8854009761319,
+    "record": {
+      "attempts": 1,
+      "wins": 1,
+      "bestTime": 7.0799999999998935
+    }
+  },
+  "keyboardFailure": {
+    "reason": "water",
+    "time": 12.609999999999776
+  },
+  "saveIsolationKeys": [
+    "hb-adigungta2027-world-v1",
+    "hb-adigungta2027-save-v1",
+    "hb-adigungta2027-berlin-v1",
+    "hb-adigungta2027-lubeck-v1",
+    "hb-adigungta2027-frankfurt-v1",
+    "hb-adigungta2027-bremen-v1",
+    "hephzibah-behulah-adigun-neon-circuit-v1",
+    "hephzibah-behulah-adigun-gallery-v1",
+    "hephzibah-behulah-adigun-armored-heist-v1"
+  ],
+  "teardown": true,
+  "checkedAt": "2026-12-17T03:34:35.858Z"
+}

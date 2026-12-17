@@ -13,9 +13,10 @@ function step(s,input,dt){
  const pose=bridgePose(s.time);
  if(s.mode==='air'){
   const oldY=s.y;s.x+=s.vx*dt;s.z+=s.vz*dt;s.y+=s.vy*dt-.5*18*dt*dt;s.vy-=18*dt;s.pitch=Math.atan2(s.vy,Math.max(1,Math.hypot(s.vx,s.vz)));
-  if(s.z>=52&&Math.abs(s.x)<=8){
+  const bank=s.z>=52?'far':s.z<=0?'near':null;
+  if(bank){
    if(oldY<2){lose(s,'quay');return;}
-   if(s.y<=2&&s.vy<0){if(Math.abs(s.vy)>33){lose(s,'impact');return;}s.health=Math.max(0,s.health-Math.max(0,Math.abs(s.vy)-18)*2);s.y=2;s.mode='far';s.landed=true;s.speed=Math.hypot(s.vx,s.vz);s.heading=Math.atan2(s.vx,s.vz);s.vx=s.vy=s.vz=0;s.pitch=0;}
+   if(s.y<=2&&s.vy<0){s.y=2;if(Math.abs(s.x)>8||s.z< -110||s.z>158){lose(s,'barrier');return;}if(Math.abs(s.vy)>33){lose(s,'impact');return;}s.health=Math.max(0,s.health-Math.max(0,Math.abs(s.vy)-18)*2);s.mode=bank;s.landed=bank==='far';const direction=Math.sign(s.speed)||1;s.speed=direction*Math.hypot(s.vx,s.vz);s.heading=Math.atan2(s.vx*direction,s.vz*direction);s.vx=s.vy=s.vz=0;s.pitch=0;}
   }else if(s.y<=0){s.y=0;lose(s,'water');return;}
  }else{
   const acceleration=(input.up?14:0)-(input.down?16:0);s.speed+=acceleration*dt;if(input.brake)s.speed=Math.sign(s.speed)*Math.max(0,Math.abs(s.speed)-32*dt);s.speed*=Math.exp(-.13*dt);s.speed=Math.max(-16,Math.min(34,s.speed));
@@ -23,7 +24,7 @@ function step(s,input,dt){
   const deck=s.mode==='deck';s.x+=Math.sin(s.heading)*s.speed*dt;s.z+=Math.cos(s.heading)*s.speed*(deck?Math.cos(pose.angle):1)*dt;
   if(s.mode==='near'&&s.z>=0)s.mode='deck';
   if(s.mode==='deck'){
-   if(Math.abs(s.x)>4.15){s.x=Math.sign(s.x)*4.15;s.health=Math.max(0,s.health-Math.max(0,Math.abs(s.speed)-3)*.4);s.speed*=.4;}
+   if(Math.abs(s.x)>3.3){s.x=Math.sign(s.x)*3.3;s.health=Math.max(0,s.health-Math.max(0,Math.abs(s.speed)-3)*.4);s.speed*=.4;}
    s.y=2+Math.min(s.z,pose.tipZ)*Math.tan(pose.angle);s.pitch=pose.angle;
    if(s.z>pose.tipZ){s.y=pose.tipY;launch(s,pose);}else if(s.z<0){s.mode='near';s.y=2;s.pitch=0;}
   }else{
@@ -33,7 +34,7 @@ function step(s,input,dt){
   }
  }
  if(s.health<=0){lose(s,'impact');return;}
- if(s.mode==='far'&&s.landed&&s.z>=85&&s.z<=132&&Math.abs(s.x)<=4.2&&Math.abs(s.speed)<1)win(s);
+ if(s.mode==='far'&&s.landed&&s.z>=TRACK.finishMin+2.05&&s.z<=TRACK.finishMax-2.05&&Math.abs(s.x)<=3.15&&Math.abs(s.speed)<1)win(s);
 }
 export function tickBridge(s,input={},dt=0){if(s.phase!=='running'||!Number.isFinite(dt)||dt<=0)return;let left=Math.min(dt,.25);while(left>1e-8&&s.phase==='running'){const d=Math.min(.01,left);step(s,input,d);left-=d;}}
 export function bridgeRecord(s){return {version:1,game:'drawbridge',language:s.language,record:{...s.record}};}

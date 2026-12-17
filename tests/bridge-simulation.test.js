@@ -17,3 +17,12 @@ test('Physics tolerates frame batches and rejects nonfinite time without changin
 test('Only canonical isolated records and four supported text languages restore',()=>{
  const s=createBridgeState();const v=bridgeRecord(s);assert.ok(restoreBridgeRecord(v));for(const bad of [{...v,game:'neon-race'},{...v,version:2},{...v,language:'xx'},{...v,record:{attempts:0,wins:1,bestTime:4}},{...v,record:{attempts:1,wins:0,bestTime:4}},{...v,record:{attempts:1,wins:1,bestTime:null}},{...v,record:{attempts:1,wins:1,bestTime:Infinity}}])assert.equal(restoreBridgeRecord(bad),null);for(const lang of ['en','de','yo','pcm'])assert.equal(restoreBridgeRecord(bridgeRecord(createBridgeState(lang))).language,lang);
 });
+
+test('All drawbridge instructions, outcomes and control/error labels have four complete authored dictionaries',async()=>{
+ const {BRIDGE_TEXT}=await import('../web/src/bridge-text.js');const keys=Object.keys(BRIDGE_TEXT.en).sort(),reasons=Object.keys(BRIDGE_TEXT.en.reasons).sort();for(const lang of ['en','de','yo','pcm']){const rows=BRIDGE_TEXT[lang];assert.deepEqual(Object.keys(rows).sort(),keys);assert.deepEqual(Object.keys(rows.reasons).sort(),reasons);for(const key of keys.filter(k=>k!=='reasons'))assert.ok(typeof rows[key]==='string'&&rows[key].length>0,`${lang}/${key}`);for(const key of reasons)assert.ok(rows.reasons[key].length>0);}
+});
+
+test('Both visible quays catch a descending vehicle, preserve reverse heading and reject off-track landings',()=>{
+ for(const [z,bank]of [[-2,'near'],[60,'far']]){const s=createBridgeState();startBridge(s);Object.assign(s,{mode:'air',x:0,z,y:2.05,vy:-3,vx:0,vz:-5,speed:-5,heading:0});tickBridge(s,{},.1);assert.equal(s.mode,bank);assert.equal(s.y,2);assert.ok(s.speed<0);assert.ok(Math.abs(s.heading)<1e-8);assert.equal(s.phase,'running');}
+ const off=createBridgeState();startBridge(off);Object.assign(off,{mode:'air',x:10,z:60,y:2.05,vy:-3,vx:0,vz:0,speed:0});tickBridge(off,{},.1);assert.equal(off.reason,'barrier');assert.equal(off.y,2);
+});

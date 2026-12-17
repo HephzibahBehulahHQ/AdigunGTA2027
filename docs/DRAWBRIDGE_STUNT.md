@@ -1,20 +1,27 @@
-# Drawbridge stunt — unreleased physics foundation
+# Behulah drawbridge — browser release candidate
 
-This work adapts the owner's inventoried Lua 12 concept: moving bridge geometry, deck collision, traffic closure/warnings and vehicle flight. It is an original fictional Hephzibah Behulah harbour stunt trial, not Leonida Keys geography or copied FiveM/GTA assets. It is not published or a fourth playable Scenario Library entry yet. The inventory's `playableInCurrentRelease` remains false.
+This standalone trial adapts the owner's inventoried Lua 12 concept with original harbour geometry, not FiveM/GTA assets or Leonida Keys geography. It is an arcade stunt course, not another real city import or completion of the full scenario collection. The current public scope remains five bounded city pilots and three standalone games until this candidate is deployed and publicly verified.
 
-## Implemented on the development branch
+## Play and rules
 
-`web/src/bridge-simulation.js` provides a rising/holding/lowering bridge cycle, aligned deck surface contact, longitudinal/lateral driving, a single launch boost, ballistic vehicle flight, quay/water/impact failure, landing, a marked-zone braking goal, deadline, cancellation and retry. Record snapshots are isolated under `hb-adigungta2027-bridge-v1`, validate all fields and retain attempts/wins/best time plus one of the four text-language choices. Records restore to setup; unfinished runs will not pretend to resume.
+Isaac drives while fictional coordinator Oluwole introduces the course. The bridge cycles through lowered, rising, held and lowering positions. Drive up the raised deck, clear the channel and brake with the whole vehicle inside the green zone. You have 45 seconds. Steering acts on the ground; the vehicle follows its ballistic trajectory in the air. Keyboard W/A/S/D or arrows drive and Space brakes; phone buttons operate the same simulation.
 
-All 101 repository pure tests pass, including five focused bridge tests: actual drive/flight/landing/braking success and replay records; physical water loss from wrong timing; deadline/cancel; deck kinematics/contact consistency; frame batching/nonfinite-time safety; and canonical record/language validation. A simple first-attempt input policy completes the current physics trial in about seven seconds. This is a prototype measurement, not a finished level-duration or difficulty claim.
+The moving mesh and deck contact use the same bridge pose. The launch applies one six-percent speed boost, followed by gravity, quay contact and impact checks. Bad timing causes a real water/quay loss. Both visible quays catch descending cars, including reverse travel; off-track landings fail instead of falling through visible terrain. General traffic stops behind the closed barrier; amber lights alternate when the deck moves. Ending/cancelling opens the closure, and teardown disposes actors and rendering resources.
 
-## Required before publication
+A straightforward successful attempt currently takes about seven simulation seconds; this is a short replayable trial, not a long campaign. Timing, landing and stopping determine success. Camera and original synthesized engine sound are working controls. This does not claim a native rigid-body suspension model, real geography, multiplayer or source-engine prop/native-call compatibility.
 
-- Build and visually review the actual full-viewport Three.js harbour, moving deck and original vehicle. The mesh top surface must use the same `bridgePose` as collision; do not draw an uncollidable extra bridge span.
-- Implement observable general-traffic closure, warning lights and cleanup, then verify actual actors stop at the closure.
-- Author English, German, Yorùbá and Nigerian Pidgin setup, instructions, result/recovery, record and accessible-control text. No unimplemented voice/audio controls.
-- Add real keyboard/touch controls, pause/visibility handling, responsive compact HUD, menus on demand and deterministic retry/teardown.
-- Check the level's actual feel and timing; adjust the course after physical play rather than adding description-only stages.
-- Complete actual keyboard success and physical failure, phone controls/languages, record reload/invalid data, old-world/other-game save isolation and public acceptance. Only then add the real Library entry, source adaptation status and release metadata.
+## Languages and records
 
-The existing five city pilots and three standalone games remain the authoritative public scope. This foundation does not complete the source collection, citywide geography, Germany or the world target.
+Setup, instructions, controls, outcomes, recovery and accessible labels have authored English, German, Yorùbá and Nigerian Pidgin dictionaries. The briefing is written; there is no new speech pack or owner-voice clone.
+
+Only records and text language are stored under `hb-adigungta2027-bridge-v1`. Wins, attempts and best time are validated and isolated from the connected world and the other standalone games. Refresh returns to setup rather than pretending to resume an unfinished flight. Malformed records are rejected with an accurate message; blocked storage permits play with in-tab records. No cloud account is required.
+
+## Local acceptance
+
+All **103 pure tests** pass, including seven focused bridge tests. The production-build browser test enters through the actual Scenario Library, follows its selected language and completes real keyboard acceleration/flight/landing/braking. The first run finished in 7.08 simulation seconds at 93.89% vehicle condition. Waiting for the wrong bridge phase before accelerating produced a physical water loss at 12.61 seconds. Reload, retry/cancel, pause, camera/engine controls and teardown passed. All nine unrelated save-key sentinels remained byte-for-byte unchanged.
+
+A complete touch-driven win passed on the English phone layout. German, Yorùbá and Pidgin phone checks cover real touch acceleration, language reload and menu layout. All four have no document overflow and approximately 10.0–10.7% measured HUD coverage. A regression test retains the victory dialog when the final braking touch is released. Actual invalid-record and denied-storage recovery passed. No page errors were recorded.
+
+The renderer component harness separately checks an actual 1280×720 WebGL buffer, raised deck, stopped traffic and resource disposal. It is explicitly a component test, not a substitute for the keyboard/touch acceptance above. Geometry, vehicles and engine tone are original procedural work; Three.js keeps its existing MIT attribution.
+
+Receipts: `previews/drawbridge-evidence.json`, `drawbridge-renderer-evidence.json` and actual `drawbridge-*.png` captures. `tests/bridge-browser.mjs` runs the built app; `scripts/verify-drawbridge-release.mjs` verifies actual public release bytes and repeats the UI checks. CI, final deployment and public receipts are still required before publication is reported complete.
