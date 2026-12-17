@@ -1,5 +1,9 @@
 # AdigunGTA2027 — current production state
 
+## Latest shared maintenance release: traffic contact
+
+PR #30 prevents NPC junction transitions into the player or parked vehicle and allows separating movement from an existing traffic overlap. All 116 source tests and required browser groups pass; actual public release-marker/120-file equality and keyboard/phone movement, braking, pause and viewport checks pass. No region, scenario or voice count is added. [Release evidence and limits](docs/TRAFFIC_COLLISIONS.md).
+
 ## Latest standalone increment: Behulah salvage
 
 The fifth independent game is published at https://adigungta2027.hephzibahbehulah.com/salvage.html. Actual public HTTPS verification matched the release files and passed native keyboard/touch recovery, physical wildlife failure, four-language phone controls, isolated saves and storage recovery. Three-crate salvage, depth/oxygen, solid wreck contact and wildlife avoidance are implemented in a bounded original fictional arcade field. [Verified release and limits](docs/SALVAGE_TRIAL.md). Current scope is five bounded city pilots and five standalone games; the remaining supplied collection and wider world remain unfinished.
