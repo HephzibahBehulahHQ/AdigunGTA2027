@@ -49,7 +49,7 @@ jobs:
           - group: harbor_and_maps
             command: node tests/harbor-browser.mjs && node tests/district-browser.mjs && node tests/public-assets-browser.mjs
           - group: regions
-            command: node tests/berlin-browser.mjs && node tests/frankfurt-browser.mjs && node tests/lubeck-browser.mjs
+            command: node tests/berlin-browser.mjs && node tests/berlin-navigation-browser.mjs && node tests/frankfurt-browser.mjs && node tests/lubeck-browser.mjs
           - group: systems
             command: node tests/world-browser.mjs && node tests/energy-browser.mjs && node tests/characters-browser.mjs
     steps:
