@@ -1,0 +1,52 @@
+{
+  "origin": "http://127.0.0.1:4210",
+  "scope": "Native touch pickup from genuine keyboard handoff export; not full phone mission",
+  "handoffSha256": "11f8e973528a1deb69b04d5ebaa46e1a17a7caae4fd06f940d0c179b0062e0f2",
+  "languages": [
+    {
+      "lang": "en",
+      "driveForward": true,
+      "driveReverse": true,
+      "brake": true,
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    },
+    {
+      "lang": "de",
+      "driveForward": true,
+      "driveReverse": true,
+      "brake": true,
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    },
+    {
+      "lang": "yo",
+      "driveForward": true,
+      "driveReverse": true,
+      "brake": true,
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    },
+    {
+      "lang": "pcm",
+      "driveForward": true,
+      "driveReverse": true,
+      "brake": true,
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}
