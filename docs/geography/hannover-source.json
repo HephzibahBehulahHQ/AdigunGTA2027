@@ -1,0 +1,87 @@
+{
+  "importedAt": "2026-12-17T04:15:00.729444+00:00",
+  "region": "hannover",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 6236,
+    "nodes": 5811,
+    "buildings": 7016,
+    "water": 21,
+    "parks": 25,
+    "features": 6800,
+    "walkways": 8537,
+    "trafficControls": 291
+  },
+  "hubs": {
+    "ufer": {
+      "name": "Am Hohen Ufer road access",
+      "lon": 9.7298172,
+      "lat": 52.3737169,
+      "node": "5804982663",
+      "point": [
+        -420.21,
+        -79.13
+      ],
+      "sourceStreet": "Am Hohen Ufer",
+      "distanceToRequestedReference": 97.2
+    },
+    "schiffgraben": {
+      "name": "Schiffgraben road access",
+      "lon": 9.7466289,
+      "lat": 52.3733929,
+      "node": "29862177",
+      "point": [
+        722.39,
+        -43.06
+      ],
+      "sourceStreet": "Schiffgraben",
+      "distanceToRequestedReference": 80.0
+    },
+    "friederiken": {
+      "name": "Friederikenplatz road access",
+      "lon": 9.7328024,
+      "lat": 52.3691041,
+      "node": "25761290",
+      "point": [
+        -217.32,
+        434.37
+      ],
+      "sourceStreet": "Friederikenplatz",
+      "distanceToRequestedReference": 17.2
+    }
+  },
+  "tileHashes": {
+    "hannover-1-1.osm": "aeb0533b8c8188f32e27632bb3d4c2e27659a75918e06f12677b2e3fa4f9c165",
+    "hannover-0-1.osm": "b93dcd746d5e14c81062d7d3cd9cdf4e5fd3df356abe0c10c8a91a0442def488",
+    "hannover-1-0.osm": "e9bed98e5519a0f12f3066ac35a36bc814a5fbba1abb7885ca104d0ea5ab36de",
+    "hannover-0-0.osm": "e6c6757303c679fc99de0931d55eab04f7d41eea27a72c9a3ed890460d86f18a"
+  },
+  "bounds": [
+    9.716,
+    52.359,
+    9.755,
+    52.384
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.",
+  "requests": [
+    {
+      "tile": "hannover-0-0.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=9.716,52.359,9.7355,52.3715"
+    },
+    {
+      "tile": "hannover-0-1.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=9.716,52.3715,9.7355,52.384"
+    },
+    {
+      "tile": "hannover-1-0.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=9.7355,52.359,9.755,52.3715"
+    },
+    {
+      "tile": "hannover-1-1.osm",
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=9.7355,52.3715,9.755,52.384"
+    }
+  ],
+  "publicationStatus": "Developer source preparation only; not shipped in public/maps or available in game."
+}
