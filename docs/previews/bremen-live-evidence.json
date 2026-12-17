@@ -1,0 +1,66 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "checks": [
+    "Actual landing/map/audio, four written languages, complete keyboard-driven inspection round, one-time payment, reload/replay, invalid import protection, active-job transfer guard and connected Hamburg round trip",
+    "All four phone languages, real touch acceleration, pause freeze and no document overflow"
+  ],
+  "errors": [],
+  "drivingViewport": {
+    "width": 720,
+    "height": 450
+  },
+  "legs": [
+    {
+      "stage": 1,
+      "remaining": 804.2000000000871,
+      "vehicle": 92.44
+    },
+    {
+      "stage": 2,
+      "remaining": 748.300000000138,
+      "vehicle": 92.44
+    },
+    {
+      "stage": 3,
+      "remaining": 679.8750000002002,
+      "vehicle": 92.44
+    }
+  ],
+  "resultCaptureViewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "pause": true,
+      "hudRatio": 0.12186257787341262
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "pause": true,
+      "hudRatio": 0.12377039934511332
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "pause": true,
+      "hudRatio": 0.12276307672845273
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "pause": true,
+      "hudRatio": 0.12348808745651811
+    }
+  ],
+  "deadlineFailure": {
+    "setup": "Import a valid, exported active mission with 0.15 seconds remaining through the normal file chooser",
+    "nativeClock": true,
+    "reward": 0,
+    "cash": 1500
+  },
+  "checkedAt": "2026-12-17T02:38:29.382Z"
+}

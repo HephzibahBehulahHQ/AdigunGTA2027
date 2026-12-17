@@ -1,0 +1,46 @@
+{
+  "scope": "Focused native-clock lifecycle/phone checks. Travel starts from a completed simulation-generated snapshot imported through the UI; full keyboard success was checked separately.",
+  "errors": [],
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.12186257787341262,
+      "touch": true,
+      "pause": true
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.12377039934511332,
+      "touch": true,
+      "pause": true
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.12276307672845273,
+      "touch": true,
+      "pause": true
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.12348808745651811,
+      "touch": true,
+      "pause": true
+    }
+  ],
+  "travel": {
+    "cash": 3100,
+    "completionRetained": true,
+    "actualHamburgStudioEntry": true
+  },
+  "failure": {
+    "setup": "Valid exported active save imported with 0.15 seconds remaining",
+    "nativeClock": true,
+    "reward": 0,
+    "cash": 1500
+  },
+  "checkedAt": "2026-12-17T02:14:25.399Z"
+}

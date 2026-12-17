@@ -1,0 +1,31 @@
+{
+  "scope": "Actual language/voice selections and Save/Reload through the native-clock phone UI",
+  "languages": [
+    {
+      "text": "en",
+      "spoken": "de",
+      "savedAndReloaded": true,
+      "activeMissionRetained": true
+    },
+    {
+      "text": "de",
+      "spoken": "de",
+      "savedAndReloaded": true,
+      "activeMissionRetained": true
+    },
+    {
+      "text": "yo",
+      "spoken": "de",
+      "savedAndReloaded": true,
+      "activeMissionRetained": true
+    },
+    {
+      "text": "pcm",
+      "spoken": "de",
+      "savedAndReloaded": true,
+      "activeMissionRetained": true
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-17T02:21:40.505Z"
+}

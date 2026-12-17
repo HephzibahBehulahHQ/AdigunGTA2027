@@ -11,7 +11,7 @@ The owner requests an original Adigun GTA-style game with a real, recognizable w
 5. Africa and its cities.
 6. Asia and its cities.
 
-This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic imports cover the documented Hamburg, Berlin Mitte, Frankfurt Innenstadt and Lübeck Altstadt pilots. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
+This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic imports cover the documented Hamburg, Berlin Mitte, Frankfurt Innenstadt, Lübeck Altstadt and Bremen Altstadt pilots. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
 
 Personal residential addresses and home markers must not be published. Shanghaiallee/HafenCity is the public neighborhood reference.
 
@@ -48,7 +48,7 @@ Frankfurt Innenstadt is a bounded sourced studio with its own courier mission, E
 
 ## Connected progression milestone
 
-The four published region pilots can be connected through guarded fast transfers with one shared player profile and an atomic local world save containing per-city progress. Legacy standalone balances are not summed. Read docs/WORLD_TRAVEL.md. This connects the existing extracts; it adds no geographic coverage and does not complete citywide/state/global streaming, shared multiplayer or the remaining world scope.
+The five published bounded region pilots can be connected through guarded fast transfers with one shared player profile and an atomic local world save containing per-city progress. Legacy standalone balances are not summed. Read docs/WORLD_TRAVEL.md. This connects the existing extracts; it adds no geographic coverage and does not complete citywide/state/global streaming, shared multiplayer or the remaining world scope.
 
 ## New scenario/video references
 
@@ -60,6 +60,6 @@ Use the owner-provided names **Adigun, Isaac, Oluwole, Hephzibah and Behulah** i
 
 The owner has now supplied the primary-school → Victory College → Lagos → Kwara ND/HND → Ukraine/war → Germany → German learning/employment sequence. Use `story/ISAAC_JOURNEY.md` and `story/ISAAC_JOURNEY.json` as the factual story foundation. Those records do not assert playable chapters or unspecified dates/institutions/employers.
 
-## Bremen source preparation
+## Bremen Altstadt pilot
 
-`BREMEN_PREPARATION.md` records the next bounded dataset and input-driven route feasibility. Bremen is not yet a playable destination and must not be added to public navigation until its remaining mission, recordings, save/travel and browser/public acceptance work passes. Four existing pilots remain available; their bounded extracts do not establish whole-state coverage. Lübeck currently has a four-language written briefing; its new EN/DE recording work remains a gap against the broader voice target.
+`BREMEN_PREPARATION.md` records the bounded source dataset and static route feasibility. `BREMEN_PILOT.md` records the published three-stop lighting-inspection loop, English/German synthetic briefings, four-language written/touch controls, validated saves, connected travel and actual public acceptance. Five bounded pilots are available; none establishes whole-city or whole-state completion. Bremen uses approximate building models and simulated traffic. Lübeck currently has a four-language written briefing; its new EN/DE recording work remains a gap against the broader voice target.

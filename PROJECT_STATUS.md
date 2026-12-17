@@ -1,6 +1,6 @@
 # AdigunGTA2027 — current production state
 
-**Lübeck Altstadt / Trave courier, animated nearby human characters, Adigun Energy, four-language regional controls, connected Hamburg/Berlin/Frankfurt progression, Frankfurt Innenstadt, Berlin Mitte, Harbor conversation controls, Hamburg district population/travel, Harbor lights and Chapter One are merged, published and verified.**
+**Bremen Altstadt / Weser lighting inspection, Lübeck Altstadt / Trave courier, animated nearby human characters, Adigun Energy, four-language regional controls, connected Hamburg/Berlin/Frankfurt progression, Frankfurt Innenstadt, Berlin Mitte, Harbor conversation controls, Hamburg district population/travel, Harbor lights and Chapter One are merged, published and verified.**
 
 Play Hamburg: https://adigungta2027.hephzibahbehulah.com/
 
@@ -10,9 +10,17 @@ Play Frankfurt: https://adigungta2027.hephzibahbehulah.com/frankfurt.html
 
 Play Lübeck: https://adigungta2027.hephzibahbehulah.com/lubeck.html
 
+Play Bremen: https://adigungta2027.hephzibahbehulah.com/bremen.html
+
 **Try the new conversation:** Enter Hamburg → Escape → Harbor crew mission → Play conversation. Select English or Deutsch. Choose the careful or express job to start. Follow the gold route, park, exit with F and hand over with E. Tab opens the existing five-objective chapter. Escape also opens the landmark journal.
 
-## Latest source preparation: Bremen Altstadt
+## Latest regional increment: Bremen Altstadt
+
+The bounded Bremen pilot has three ordered drive/park/on-foot lighting inspections, sustained three-second actions, a fifteen-minute deadline, failure/recovery, first-only $1,600 payment and validated separate/connected progress. Written controls and briefings support all four languages; new stock synthetic speech is EN/DE only. This is a fictional game inspection on approximate sourced geometry, not an electrical procedure or completed city/state. Public scope is now five bounded city pilots and three standalone games. The owner assigns AdigunGTA2027 to the Trading brand.
+
+PR #26 merged as `6954036931bf8b2987029713c062e36542a287eb` from exact tested head `5d436defa5076bf30c6a7bfacc330116a40d7b92`; compiled source `539e72936d991ca416965448b699c9356c2ce823`. CI `49957173856` passed 96 pure tests and all fifteen browser suites; Pages `49958780771` succeeded. At `2026-12-17T02:38:29Z`, actual public verification matched 112 game files plus release marker and passed complete keyboard success, recordings, reload/replay, protected imports, connected travel, near-deadline imported-save loss/retry and four-language phone controls. Vehicle condition was 92.44%; phone HUD measured 12.2–12.4%, with no page errors. See `docs/BREMEN_PILOT.md` and `docs/previews/bremen-live-*.json` for exact scopes and the software-rendering viewport limits. The full scenario collection and broader world coverage remain unfinished.
+
+## Previous source-only milestone: Bremen Altstadt
 
 The bounded Bremen dataset is published as preparatory data, with four source-tile hashes, ODbL attribution and three collision-safe input-driven road legs. It does not expose a playable destination or add a completed German state. Bremen's mission, spoken briefings, save/travel and browser acceptance remain separate work. See `docs/BREMEN_PREPARATION.md`.
 

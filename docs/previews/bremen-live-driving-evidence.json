@@ -1,0 +1,38 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "checks": [],
+  "errors": [],
+  "drivingViewport": {
+    "width": 720,
+    "height": 450
+  },
+  "legs": [
+    {
+      "stage": 1,
+      "remaining": 804.2000000000871,
+      "vehicle": 92.44
+    },
+    {
+      "stage": 2,
+      "remaining": 748.300000000138,
+      "vehicle": 92.44
+    },
+    {
+      "stage": 3,
+      "remaining": 679.8750000002002,
+      "vehicle": 92.44
+    }
+  ],
+  "resultCaptureViewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "scope": "Keyboard-driven three-stop success; subsequent lifecycle checks are recorded separately",
+  "cash": 3100,
+  "result": {
+    "won": true,
+    "reason": "Every lighting point inspected. Weser round complete.",
+    "reward": 1600
+  },
+  "checkedAt": "2026-12-17T02:36:54.436Z"
+}
