@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-17T21:32:56.136Z",
+  "baseline": "6a74b09ba058974d1e1cdbcc5941452420fa703c",
+  "cases": [
+    {
+      "police": false,
+      "before": {
+        "meshes": 16,
+        "triangles": 772,
+        "bounds": [
+          -2.130000114440918,
+          -1.1920929132713809e-8,
+          -3.994999885559082,
+          2.130000114440918,
+          2.490000009536743,
+          3.9800000190734863
+        ],
+        "interiorMeshes": 10
+      },
+      "after": {
+        "meshes": 8,
+        "triangles": 772,
+        "bounds": [
+          -2.130000114440918,
+          -1.1920929132713809e-8,
+          -3.994999885559082,
+          2.130000114440918,
+          2.490000009536743,
+          3.9800000190734863
+        ],
+        "interiorMeshes": 2
+      }
+    },
+    {
+      "police": true,
+      "before": {
+        "meshes": 31,
+        "triangles": 808,
+        "bounds": [
+          -2.130000004172325,
+          -1.1920928910669204e-8,
+          -3.995,
+          2.130000004172325,
+          2.95,
+          3.98
+        ],
+        "interiorMeshes": 10
+      },
+      "after": {
+        "meshes": 23,
+        "triangles": 808,
+        "bounds": [
+          -2.130000004172325,
+          -1.1920928910669204e-8,
+          -3.995,
+          2.130000004172325,
+          2.95,
+          3.98
+        ],
+        "interiorMeshes": 2
+      }
+    }
+  ],
+  "scope": "Actual construction comparison: same triangle count and exterior bounds; fewer static interior meshes. This is not a measured frame-rate claim."
+}

@@ -25,7 +25,7 @@ export function carMesh(color=0xd4af37,police=false){
  for(const x of [-1.6,1.6])for(const z of [-1.6,1.7])box(interior,x,1.99,z,.09,.86,.12,paint);
 
  if(police){box(g,0,2.65,.3,2.5,.25,.6,mat(0x172236));g.userData.red=box(g,-.7,2.85,.3,1,.2,.6,mat(0xf53f52,{emissive:0xf53f52,emissiveIntensity:2}));g.userData.blue=box(g,.7,2.85,.3,1,.2,.6,mat(0x3e81ff,{emissive:0x3e81ff,emissiveIntensity:2}));}
- if(!police)batch(g);return g;
+ batch(interior);if(!police)batch(g);return g;
 }
 function sign(parent,text,x,y,z,color='#d4af37',width=22){const canvas=document.createElement('canvas');canvas.width=512;canvas.height=128;const c=canvas.getContext('2d');c.fillStyle='#0b1220';c.fillRect(0,0,512,128);c.fillStyle=color;c.font='bold 54px Arial';c.textAlign='center';c.fillText(text,256,84);const tx=new THREE.CanvasTexture(canvas);tx.colorSpace=THREE.SRGBColorSpace;const p=new THREE.Mesh(new THREE.PlaneGeometry(width,width/4),new THREE.MeshBasicMaterial({map:tx}));p.position.set(x,y,z);parent.add(p);return p;}
 export function createWorld(canvas){
