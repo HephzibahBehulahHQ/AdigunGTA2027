@@ -1,0 +1,26 @@
+{
+  "status": "published and publicly verified",
+  "sourceCommit": "9231ac8affe01a7839b1430e0d51dbb4d383152c",
+  "testedCommit": "805434598c99b3239e96b7406c6e9b9127d81d57",
+  "pullRequest": 30,
+  "mergeCommit": "bfc854af7d5bd3b0ff66f987dfb9b751d7e332ed",
+  "ciRun": 50121749473,
+  "ciConclusion": "success",
+  "pagesRun": 50123488907,
+  "pagesConclusion": "success",
+  "sourceTests": 116,
+  "publicCheckedAt": "2026-12-17T18:24:21.142Z",
+  "publicGameFiles": 120,
+  "releaseMarkerMatched": true,
+  "publicAssetRevision": "df03e59cdaf965a7fbd8",
+  "publishedCityPilots": 5,
+  "standaloneGames": 5,
+  "voiceClips": 61,
+  "publicScope": "Ordinary-clock Hamburg keyboard and Bremen touch input; not full mission acceptance or a staged public NPC overlap",
+  "evidence": [
+    "docs/previews/traffic-live-files.json",
+    "docs/previews/traffic-live-browser.json",
+    "docs/previews/traffic-live-keyboard.png",
+    "docs/previews/traffic-live-phone.png"
+  ]
+}
