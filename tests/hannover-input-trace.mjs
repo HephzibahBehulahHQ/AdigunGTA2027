@@ -1,0 +1,6 @@
+// Read-only trace collection with real keys; diagnostic only, never acceptance.
+import {chromium} from '@playwright/test';
+import fs from 'node:fs/promises';
+import {routeKeys} from './hannover-driver.mjs';
+const browser=await chromium.launch({executablePath:'/usr/bin/chromium',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+try{const page=await browser.newPage({viewport:{width:720,height:450}});await page.goto('http://127.0.0.1:5183/hannover.html?trace=1');await page.waitForFunction(()=>window.__ADIGUN_REGION__?.().region==='hannover',{},{timeout:90000});await page.locator('#enter').click();await page.locator('#begin').click();let held=new Set(),memory={};for(let i=0;i<1500;i++){const d=await page.evaluate(()=>window.__ADIGUN_REGION__());if(d.state.expedition.remaining<880||!d.state.expedition.active)break;const next=new Set(routeKeys(d.state,d.render.ambient.carsSample,memory));for(const k of held)if(!next.has(k))await page.keyboard.up(k);for(const k of next)if(!held.has(k))await page.keyboard.down(k);held=next;await page.waitForTimeout(100);}await fs.writeFile('/tmp/hannover-input-trace.json',JSON.stringify(await page.evaluate(()=>window.__ADIGUN_REGION_TRACE__())));console.log('Read-only native input trace collected');}finally{await browser.close();}

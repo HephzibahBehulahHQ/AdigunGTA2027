@@ -1,6 +1,6 @@
 import {reserveEnergy,restoreEnergy} from './vehicle-energy.js';
 import {playerProfile,validProfile} from './world-travel.js';
-import {createState,tick,toggleVehicle,distance} from './simulation.js';
+import {createState,tick,toggleVehicle as baseToggleVehicle,distance} from './simulation.js';
 import {hamburg,hub,routeBetween} from './geography.js';
 import {actionPoint} from './hannover-points.js';
 export const REGION_SAVE='hephzibah-behulah-adigun-hannover-v1';
@@ -36,4 +36,11 @@ export function restoreRegion(value){try{
  if(e.phase!=='handoff'&&e.progress!==0||e.progress>0&&(p.inCar||distance(p,actionPoint(STOPS[e.stage]))>=3||distance({x:p.carX,z:p.carZ},hub(STOPS[e.stage]))>=25))return null;
  const profile={...playerProfile(s),...Object.fromEntries(['cash','health','vehicle','armor','car','owned','energy','tuning','language','voiceLanguage'].filter(k=>p[k]!==undefined).map(k=>[k,p[k]]))};if(!validProfile(profile))return null;profile.energy=restoreEnergy(profile.energy);Object.assign(s,Object.fromEntries(['x','z','carX','carZ','heading','carHeading','inCar'].map(k=>[k,p[k]])),profile);s.expedition={active:e.active,completed:e.completed,stage:e.stage,phase:e.phase,remaining:e.remaining,progress:e.progress,visited:[...e.visited],hasToolkit:e.hasToolkit};if(e.active&&e.phase==='route')route(s);if(e.phase==='failed')s.result={won:false,reason:e.remaining===0?'Deadline expired.':'Vehicle or player disabled.',reward:0};return s;
  }catch{return null;}}
-export {toggleVehicle};
+// A fixed sideways exit can place a player inside a nearby source building.
+export function toggleVehicle(s,colliders=[]){
+ if(!s.inCar||Math.abs(s.speed)>4||!colliders.length)return baseToggleVehicle(s);
+ const [min,max]=hamburg().bounds,clear=p=>p.x>=min[0]&&p.x<=max[0]&&p.z>=min[1]&&p.z<=max[1]&&!colliders.some(c=>c.hit?c.hit(p,.5):p.x>c.x-c.w/2-.5&&p.x<c.x+c.w/2+.5&&p.z>c.z-c.d/2-.5&&p.z<c.z+c.d/2+.5);
+ const safe=p=>{const steps=Math.ceil(Math.hypot(p.x-s.x,p.z-s.z)*2);for(let i=1;i<=steps;i++){const u=i/steps;if(!clear({x:s.x+(p.x-s.x)*u,z:s.z+(p.z-s.z)*u}))return false;}return true;};
+ for(const [angle,distance] of [[0,5],[Math.PI,5],[0,3],[Math.PI,3],[Math.PI/2,4],[-Math.PI/2,4]]){const p={x:s.x+Math.cos(s.heading+angle)*distance,z:s.z+Math.sin(s.heading+angle)*distance};if(safe(p)){const message=baseToggleVehicle(s);s.x=p.x;s.z=p.z;return message;}}
+ return 'blocked';
+}

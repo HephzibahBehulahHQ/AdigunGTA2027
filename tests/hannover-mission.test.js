@@ -14,8 +14,8 @@ function drive(s){const memory={};
 }
 function walk(s,p,radius=1.5){assert.equal(s.inCar,false);for(let i=0;i<2000&&distance(s,p)>radius;i++)tickRegion(s,{right:p.x-s.x>.2,left:p.x-s.x<-.2,down:p.z-s.z>.2,up:p.z-s.z<-.2},.025,colliders);tickRegion(s,{},.025,colliders);assert.ok(distance(s,p)<radius+.2,'On-foot target not reached');}
 function hold(s,seconds){for(let i=0;i<Math.ceil(seconds/.025);i++)tickRegion(s,{inspect:true},.025,colliders);}
-function parked(s,stage){drive(s);assert.equal(regionHandoff(s),'exit');hold(s,.25);assert.equal(s.expedition.progress,0);toggleVehicle(s);assert.equal(s.inCar,false);walk(s,hub(STOPS[stage]));walk(s,actionPoint(STOPS[stage]));assert.equal(regionHandoff(s),'hold');}
-function returnToCar(s,stage){walk(s,hub(STOPS[stage]));walk(s,{x:s.carX,z:s.carZ},7.5);toggleVehicle(s);assert.equal(s.inCar,true);}
+function parked(s,stage){drive(s);assert.equal(regionHandoff(s),'exit');hold(s,.25);assert.equal(s.expedition.progress,0);toggleVehicle(s,colliders);assert.equal(s.inCar,false);walk(s,hub(STOPS[stage]));walk(s,actionPoint(STOPS[stage]));assert.equal(regionHandoff(s),'hold');}
+function returnToCar(s,stage){walk(s,hub(STOPS[stage]));walk(s,{x:s.carX,z:s.carZ},7.5);toggleVehicle(s,colliders);assert.equal(s.inCar,true);}
 test('Hannover full input-driven pickup, delivery, report and replay retain cargo rules and pay once',()=>{
  const s=createRegionState();for(let lap=0;lap<2;lap++){assert.equal(startRegionMission(s),true);assert.equal(startRegionMission(s),false);for(let stage=0;stage<3;stage++){parked(s,stage);assert.equal(s.expedition.hasToolkit,stage===1);hold(s,1);assert.ok(s.expedition.progress>.9);assert.ok(restoreRegion(regionSnapshot(s)));tickRegion(s,{},.025,colliders);assert.equal(s.expedition.progress,0);hold(s,2.1);assert.equal(s.expedition.visited.length,stage+1);assert.equal(s.expedition.hasToolkit,stage===0);if(stage<2||lap===0)returnToCar(s,stage);}assert.equal(s.result.won,true);assert.equal(s.result.reward,lap===0?1800:0);assert.equal(s.cash,3300);assert.equal(s.expedition.phase,'complete');assert.ok(restoreRegion(regionSnapshot(s)));}
 });
@@ -30,4 +30,12 @@ test('Hannover deadline failure loses no money and recovery cancels cargo while 
 });
 test('Hannover ignores invalid time and has four authored briefings',()=>{
  const s=createRegionState();startRegionMission(s);const before=JSON.stringify(s);for(const dt of [-1,0,Infinity,NaN])tickRegion(s,{up:true},dt,colliders);assert.equal(JSON.stringify(s),before);assert.deepEqual(Object.keys(BRIEF).sort(),['de','en','pcm','yo']);assert.equal(new Set(Object.values(BRIEF)).size,4);
+});
+
+test('Hannover exit checks an actual Behnsenstraße building obstruction and finds a clear path',()=>{
+ const s=createRegionState();s.x=s.carX=-1117.27;s.z=s.carZ=1467.705;s.heading=s.carHeading=1.8141863237531544;s.speed=0;
+ const oldExit={x:s.x+Math.cos(s.heading)*5,z:s.z+Math.sin(s.heading)*5};assert.equal(colliders.some(c=>c.hit(s,1.25)),false);assert.equal(colliders.some(c=>c.hit(oldExit,.5)),true);const start={x:s.x,z:s.z};toggleVehicle(s,colliders);assert.equal(s.inCar,false);assert.equal(colliders.some(c=>c.hit(s,.5)),false);for(let i=1;i<=20;i++){const u=i/20;assert.equal(colliders.some(c=>c.hit({x:start.x+(s.x-start.x)*u,z:start.z+(s.z-start.z)*u},.5)),false);}
+});
+test('Hannover refuses a wholly blocked exit without moving the player or car',()=>{
+ const s=createRegionState(),before=structuredClone(s);assert.equal(toggleVehicle(s,[{hit:()=>true}]),'blocked');assert.deepEqual(s,before);
 });
