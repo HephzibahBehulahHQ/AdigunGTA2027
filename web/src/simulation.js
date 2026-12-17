@@ -92,7 +92,7 @@ export function tick(s,input,dt,colliders=[]) {
  const radius=s.inCar?(s.city==='hamburg'?1.25:2):.5;
  const bounds=s.city==='hamburg'?hamburg().bounds:[[-LIMIT,-LIMIT],[LIMIT,LIMIT]];
  let hit=s.x<bounds[0][0]||s.x>bounds[1][0]||s.z<bounds[0][1]||s.z>bounds[1][1];
- for(const c of colliders)if(c.hit?c.hit(s,radius):(s.x>c.x-c.w/2-radius&&s.x<c.x+c.w/2+radius&&s.z>c.z-c.d/2-radius&&s.z<c.z+c.d/2+radius))hit=true;
+ for(const c of colliders)if(c.hit?c.hit(s,radius,old):(s.x>c.x-c.w/2-radius&&s.x<c.x+c.w/2+radius&&s.z>c.z-c.d/2-radius&&s.z<c.z+c.d/2+radius))hit=true;
  if(hit){s.x=old.x;s.z=old.z;if(s.collisionCooldown===0&&Math.abs(s.speed)>9){s.vehicle=Math.max(0,s.vehicle-Math.abs(s.speed)*.48);s.collisionCooldown=.8;}s.speed*=-.25;}
  consumeEnergy(s,Math.hypot(s.x-old.x,s.z-old.z),dt,throttle!==0&&energyLevel(s)>0);
  if(s.inCar){s.carX=s.x;s.carZ=s.z;s.carHeading=s.heading;}
