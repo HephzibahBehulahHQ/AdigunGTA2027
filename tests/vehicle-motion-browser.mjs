@@ -10,7 +10,7 @@ try{
  browser=await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE_PATH||'/usr/bin/chromium',args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
  for(const mobile of [false,true]){
   const context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1280,height:800},isMobile:mobile,hasTouch:mobile});if(transport)await transport.configure(context,origin);const page=await context.newPage(),cdp=mobile?await context.newCDPSession(page):null;page.on('pageerror',e=>receipt.errors.push(e.message));const diag=()=>page.evaluate(()=>window.__ADIGUN_DIAGNOSTICS__());
-  await page.goto(origin+'/');await page.locator('#console-play').click();await page.locator('#start').click();await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__?.().render.characters?.state==='ready',null,{timeout:90000});
+  await page.goto(origin+'/');await page.waitForFunction(()=>typeof window.__ADIGUN_LANDING__==='function',null,{timeout:90000});await page.locator('#console-play').click({timeout:90000});await page.locator('#start').click();await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__?.().render.characters?.state==='ready',null,{timeout:90000});
   const start=(await diag()).state;assert.equal((await diag()).render.vehicleWheels.length,4);
   async function point(key,id){const box=await page.locator('#touch [data-key="'+key+'"]').boundingBox();assert.ok(box);return {x:box.x+box.width/2,y:box.y+box.height/2,id};}
   const up=mobile?await point('up',1):null,left=mobile?await point('left',2):null;

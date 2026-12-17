@@ -1,0 +1,980 @@
+{
+  "checkedAt": "2026-12-17T23:25:20.859Z",
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "release": {
+    "product": "AdigunGTA2027",
+    "publicAssetRevision": "e88b7c239b08aac46ef2",
+    "sourceCommit": "597cfc55ef9fd9fc9c5dbfa5e1e8b7edd9822fe5",
+    "entry": "index.html",
+    "studio": "Enter Hamburg",
+    "standaloneScenarios": [
+      {
+        "id": "wreck-salvage",
+        "source": "lua-18",
+        "entry": "salvage.html",
+        "setting": "original fictional underwater wreck field",
+        "physics": "arcade three-dimensional swimming, depth/oxygen, solid wreck contact",
+        "objective": "recover three tethered crates and extract at surface boat",
+        "wildlife": "two scheduled patrol/chase/attack/retreat sharks; original approximate models",
+        "save": "isolated local records; runs restart on refresh",
+        "voice": "written four-language briefing; original synthesized ambience"
+      },
+      {
+        "id": "drawbridge-stunt",
+        "source": "lua-12",
+        "entry": "bridge.html",
+        "setting": "original fictional harbour stunt track",
+        "physics": "arcade bridge contact, ballistic flight, quay landing and parking",
+        "save": "isolated local records; runs restart on refresh",
+        "voice": "written briefing; original synthesized engine sound"
+      },
+      {
+        "id": "gallery-stealth",
+        "source": "js-10",
+        "entry": "gallery.html",
+        "setting": "original fictional gallery",
+        "guards": 2,
+        "save": "isolated local namespace",
+        "voice": "written briefing",
+        "extraction": "parked van; no driving"
+      },
+      {
+        "id": "neon-circuit",
+        "source": "js-03",
+        "entry": "race.html",
+        "laps": 5,
+        "rivals": 7,
+        "setting": "original fictional closed circuit",
+        "save": "isolated local namespace",
+        "voice": "written briefing"
+      },
+      {
+        "id": "armored-heist",
+        "source": "lua-07",
+        "entry": "scenarios.html",
+        "setting": "original fictional port depot",
+        "save": "isolated local namespace",
+        "voice": "written briefing"
+      }
+    ],
+    "chapter": "Earn Your Place",
+    "storyObjectives": 5,
+    "sideMissions": [
+      "Harbor lights"
+    ],
+    "voiceClips": 63,
+    "spokenExtras": {
+      "pcm": [
+        "isaac-intro"
+      ]
+    },
+    "walkingPeople": 48,
+    "civilianTraffic": 36,
+    "hamburgDistrictTravel": [
+      "hafencity",
+      "jungfernstieg",
+      "berliner-tor"
+    ],
+    "populationFollowsPlayer": true,
+    "regions": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover",
+      "legacy"
+    ],
+    "frankfurt": {
+      "entry": "frankfurt.html",
+      "mission": "Main river dispatch",
+      "stops": 3,
+      "progress": "separate local save"
+    },
+    "berlin": {
+      "entry": "berlin.html",
+      "mission": "Mitte exhibition courier",
+      "stops": 3,
+      "progress": "separate local save"
+    },
+    "spokenLanguages": [
+      "en",
+      "de"
+    ],
+    "textLanguages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "connectedRegions": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover"
+    ],
+    "hannover": {
+      "entry": "hannover.html",
+      "scope": "bounded Mitte pilot; approximate building models",
+      "mission": "Leine toolkit return",
+      "stops": 3,
+      "interaction": "park, exit, walk to public walkway contact and hold for two stationary seconds",
+      "cargo": "toolbox pickup, carriage, delivery and report",
+      "progress": "separate validated local save and guarded connected slot",
+      "spokenBriefings": [
+        "en",
+        "de"
+      ]
+    },
+    "bremen": {
+      "entry": "bremen.html",
+      "scope": "bounded Altstadt pilot; approximate building models",
+      "mission": "Weser lighting inspection",
+      "stops": 3,
+      "interaction": "park, exit and hold inspection for three seconds",
+      "progress": "separate validated local save",
+      "spokenBriefings": [
+        "en",
+        "de"
+      ]
+    },
+    "lubeck": {
+      "entry": "lubeck.html",
+      "mission": "Trave courier",
+      "stops": 3,
+      "briefing": "written in en/de/yo/pcm"
+    },
+    "characterModels": {
+      "baseModels": 2,
+      "files": 4,
+      "uniqueMotionClips": 5,
+      "detailedPedestrianLimit": 8,
+      "playerName": "Isaac",
+      "source": "CC0 Quaternius standard bases with original street clothing"
+    },
+    "worldSaveVersion": 1,
+    "vehicleEnergy": {
+      "perVehicle": true,
+      "electricCar": 2,
+      "service": "city entrance",
+      "topUpPoints": 25,
+      "reservePoints": 20
+    },
+    "build": "production"
+  },
+  "files": [
+    {
+      "path": "berlin.html",
+      "bytes": 4148,
+      "sha256": "28523a35ae171b38076c6fc87772ccf58542cbbc56186f92d73164c1108d4095"
+    },
+    {
+      "path": "bremen.html",
+      "bytes": 3822,
+      "sha256": "17121ffb5ad3acae969689ab00fff31b1451fb5b2c15a5861d8e9e4403ae0c2f"
+    },
+    {
+      "path": "bridge.html",
+      "bytes": 1614,
+      "sha256": "472f092b760ecca63c8856da8636d2044c5bdde3f2fe578849f3533e320cf484"
+    },
+    {
+      "path": "frankfurt.html",
+      "bytes": 3761,
+      "sha256": "0b0bdc2736b38c46f665c1cb73b399bf3dbf97bfd54d9b31b6d5e2ffc2624593"
+    },
+    {
+      "path": "gallery.html",
+      "bytes": 3247,
+      "sha256": "de8cc6809a5350e7ebc38ce49dffd2e1dd56cef67709271c89d13681e21ec247"
+    },
+    {
+      "path": "hannover.html",
+      "bytes": 2421,
+      "sha256": "f75ba04e81c4533fdc6559bb7d10759512cc71f350b501688e45eff56269d852"
+    },
+    {
+      "path": "index.html",
+      "bytes": 6556,
+      "sha256": "9e71e2fe2706bbdc5619caf80ac940d83e8f4a3e29a69de84c28b22a329db076"
+    },
+    {
+      "path": "lubeck.html",
+      "bytes": 3740,
+      "sha256": "5b82d554bfbc060a0ce768322ab32d5527a1fb2c7f36379b75878a2ab5ff992d"
+    },
+    {
+      "path": "race.html",
+      "bytes": 3151,
+      "sha256": "b5875a02649d4c831efcf0cd67994fb7823de716df96f331a1f3167e1e22afc6"
+    },
+    {
+      "path": "salvage.html",
+      "bytes": 1891,
+      "sha256": "c0cbb6edabbd01e97cc0db4639d8b0119c8c09d688bcefd6c31f53f2b2005df8"
+    },
+    {
+      "path": "scenarios.html",
+      "bytes": 5147,
+      "sha256": "795131ca4123f96065b72d69a330979a6141a9bd3f3cfc2b8bb2af97747fb289"
+    },
+    {
+      "path": "assets/berlin-lKFIYkgi.js",
+      "bytes": 14917,
+      "sha256": "7252a811e4b03fa26e55bb3cd363e2bb48c881134dfce1803661fc7a937ec8a8"
+    },
+    {
+      "path": "assets/bremen-9XJYs9fo.js",
+      "bytes": 20946,
+      "sha256": "72a4f961226351dd671f1b8918c7bc133edd35b1c948700f27fcfd64014daf70"
+    },
+    {
+      "path": "assets/bridge-CQ6-qyz5.css",
+      "bytes": 3324,
+      "sha256": "99c565d46f9941003a464abcae9c2cbfee447dd0276df0a9981d9eda467af3df"
+    },
+    {
+      "path": "assets/bridge-DBs7rpj2.js",
+      "bytes": 15990,
+      "sha256": "c4dfe698e770beee45d1f5c49cdeb39866c1abafd922704b46876dfa9bf67b79"
+    },
+    {
+      "path": "assets/bridge-text-DA4MpQ8O.js",
+      "bytes": 8923,
+      "sha256": "570f85d22418491247bad339ce0c8b0900eb2855ece48ca3436badc2003ee765"
+    },
+    {
+      "path": "assets/characters-9-SRgXQY.js",
+      "bytes": 53900,
+      "sha256": "75e456d9fb8969235b242da6958fbe69db3a6768712a9e751b424638bf0af517"
+    },
+    {
+      "path": "assets/frankfurt-Bj5ScP4o.js",
+      "bytes": 15017,
+      "sha256": "56cdebfe17fdf374e169bf8946c1aa31eaca0f181af981ed948a9f742f2976d8"
+    },
+    {
+      "path": "assets/gallery-text-BE2Hb79y.js",
+      "bytes": 4886,
+      "sha256": "3c8e3360c1bba3bf7793417bd975f08379643c7b25ffeab52c9f04b75b5d6216"
+    },
+    {
+      "path": "assets/gallery-xKGVK8dH.js",
+      "bytes": 12233,
+      "sha256": "1f4d1dd07a28b55f7ad20b64b87ee4b3ce0103b53d469146eee9277a38dce0af"
+    },
+    {
+      "path": "assets/hamburg-world-BgeoM9o1.css",
+      "bytes": 19088,
+      "sha256": "70abea3ed697c68b9d8028067c8c862125a2b04793951a883661e05c1158b04d"
+    },
+    {
+      "path": "assets/hamburg-world-LG3vv4Vk.js",
+      "bytes": 121428,
+      "sha256": "3a0a890d160551708c53477269b036414e914f20d82617752873fdc7fafbadbc"
+    },
+    {
+      "path": "assets/hannover-DQOyPlp7.css",
+      "bytes": 1571,
+      "sha256": "869fd63381001b8919d2539188fd6a7e6a0e5355856c2de135f95bc298e14bbd"
+    },
+    {
+      "path": "assets/hannover-Dq1Po4j0.js",
+      "bytes": 30895,
+      "sha256": "8428f5b832e833b07a889863aa25a65a14a74aaddf01050f18d6fb45a0ea287d"
+    },
+    {
+      "path": "assets/heist-text-BWxDvanX.js",
+      "bytes": 7487,
+      "sha256": "de8884994bde10d3d6756c64205cfe4744664e2c3d30aa04bc7ab10ae03f0fb8"
+    },
+    {
+      "path": "assets/heist-text-mU71xhGe.css",
+      "bytes": 4240,
+      "sha256": "871a0af1664c7b3cc3b0d5d0a040c8f3fb8885df79d359472e4c336db9b0821f"
+    },
+    {
+      "path": "assets/lubeck-CFyXHhCq.js",
+      "bytes": 17667,
+      "sha256": "90bf5f4e48e2f1548d274fa027a703cec704fed0b408561cefeaf894d9541ed6"
+    },
+    {
+      "path": "assets/main-CnUvtEkV.js",
+      "bytes": 48093,
+      "sha256": "c3698fa449d6a987f17b51fb96ab285dc4457e0922f6e861135b015e1aee1eaa"
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "bytes": 711,
+      "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0"
+    },
+    {
+      "path": "assets/race-D7Iuw6EC.js",
+      "bytes": 13130,
+      "sha256": "2e170112291cf3adf60f6463c983c3247790418325c5e4d105904175e6993d4e"
+    },
+    {
+      "path": "assets/race-text-Opb-azAr.js",
+      "bytes": 5149,
+      "sha256": "2674f1f2bedac5bce7265aa3fe05d1aff8d282900e1cb7bf92b0172914332ecb"
+    },
+    {
+      "path": "assets/region-navigation-C7JaW2_Z.js",
+      "bytes": 7045,
+      "sha256": "df81ddef0a07964a9e54d29a5813764865656dd25b2cd10131809cea2ac9209b"
+    },
+    {
+      "path": "assets/region-text-nOjxiAoD.js",
+      "bytes": 7320,
+      "sha256": "32fbacfefe74c7613f017abdc7b7e234e3b40f5f544717545e5f90c7d5abe341"
+    },
+    {
+      "path": "assets/salvage-CDooCxDN.js",
+      "bytes": 19502,
+      "sha256": "a405d1eec2aca419d2fc8e469bc934c0b8eeea86dfb73aebc2efe163d40ef66e"
+    },
+    {
+      "path": "assets/salvage-D4ZCz8Ad.css",
+      "bytes": 3801,
+      "sha256": "d2c5d0e8c7f3e33f3e2b2ff00c1b85067760e5f8d02a8d5f264fb0e56b62f309"
+    },
+    {
+      "path": "assets/salvage-text-Ci-z6DjH.js",
+      "bytes": 8523,
+      "sha256": "958a31d9c029b27e9c46ed225c6af6ce45db790a0bd9a432a4bfe9d1f6a4e5f9"
+    },
+    {
+      "path": "assets/scenarios-CP_o1jWT.js",
+      "bytes": 15072,
+      "sha256": "eb0a2fe701d1ae0601136e27b780ad29cfea8e9ddfc099240d6ceba81139c5f3"
+    },
+    {
+      "path": "assets/three-CQO9X7rI.js",
+      "bytes": 603473,
+      "sha256": "c1f81ee1ebc70ad446bbd21a27837940e9d18e67e59b41ce6ee06c5f0434ba3a"
+    },
+    {
+      "path": "maps/berlin.json",
+      "bytes": 3169254,
+      "sha256": "70e64bd54f646ac732e77d5deeadc81d2a0ecd7af4c83ceaefbe475850fc6a68"
+    },
+    {
+      "path": "maps/bremen.json",
+      "bytes": 3703811,
+      "sha256": "74126ff416c239d7dab320941d2306a61effcc082fcfc28a24d954c3d76715fa"
+    },
+    {
+      "path": "maps/frankfurt.json",
+      "bytes": 3090756,
+      "sha256": "a17c0a0e452403ab0cb53d351a9c9662d5974510a6519c49fe027b7b8e102949"
+    },
+    {
+      "path": "maps/hamburg.json",
+      "bytes": 4740567,
+      "sha256": "382ca51be9f0f5aa350965796a77d45918e919679b5496897dc4ff16b7a8fa1d"
+    },
+    {
+      "path": "maps/hannover.json",
+      "bytes": 4380725,
+      "sha256": "637ce09fc14107a1afaa209d799e91df734bcd15ee0365036d8b7ab7ab74ac35"
+    },
+    {
+      "path": "maps/lubeck.json",
+      "bytes": 2230090,
+      "sha256": "de61137b7fbdf92660bbc2f2f9d798338d2548bb1ba8989f3a2b69f386da9189"
+    },
+    {
+      "path": "voices/berlin-credits.json",
+      "bytes": 1987,
+      "sha256": "f5613cd257e437b16526b9e956cd3f4ef0b69832e4bc0b7efee41e36daa31992"
+    },
+    {
+      "path": "voices/berlin-de.mp3",
+      "bytes": 142985,
+      "sha256": "eeba5911943cd650b44c6efedb67e843c7efe4a350e07faeb023c70fbf9eb2e0"
+    },
+    {
+      "path": "voices/berlin-en.mp3",
+      "bytes": 102860,
+      "sha256": "e9e007e1c1eab44e19612e71bbf37916b4ca0e5b49a04bff740a11c14bc36eff"
+    },
+    {
+      "path": "voices/bremen-credits.json",
+      "bytes": 2388,
+      "sha256": "c3d944fc33770e2f44d093b5a3d7817653c9fc2b527df0dd4bdb32f312d1b183"
+    },
+    {
+      "path": "voices/bremen-de.mp3",
+      "bytes": 232637,
+      "sha256": "5923fac1d45cca1b36f88ac1b9f0f605525c59ef112504bc651f4f829c365df6"
+    },
+    {
+      "path": "voices/bremen-en.mp3",
+      "bytes": 235145,
+      "sha256": "a1a024b5d52a385fc997d4bfaea05a8ba69e6272fe410b23b661e41831f0f2e6"
+    },
+    {
+      "path": "voices/chapter-0-de.mp3",
+      "bytes": 76111,
+      "sha256": "962114716702c219afded945645b86e293c9c7ba20e88bbf1fdb6c24c747e708"
+    },
+    {
+      "path": "voices/chapter-0-en.mp3",
+      "bytes": 60647,
+      "sha256": "4ed2c372aef7e7be47c9c7a4b468322d52f60a03d05b691492861af388a2188b"
+    },
+    {
+      "path": "voices/chapter-1-de.mp3",
+      "bytes": 127729,
+      "sha256": "9635898c9a849f298b585c0e1029eb588d838c41b1a190e5de6004043800ba6e"
+    },
+    {
+      "path": "voices/chapter-1-en.mp3",
+      "bytes": 92620,
+      "sha256": "6d684f18cdbf2fe1ab06a724215b25625a5492df8ff9d14d6d06602c1f818602"
+    },
+    {
+      "path": "voices/chapter-2-de.mp3",
+      "bytes": 81127,
+      "sha256": "218986d09851a4f4d40d4c3c7726d58840119b6afcefc832aef00e0ac63ad24f"
+    },
+    {
+      "path": "voices/chapter-2-en.mp3",
+      "bytes": 71723,
+      "sha256": "67eb23d6d0b6551b0948aa507375da5d963c192258a094be88bfc9f75530e25d"
+    },
+    {
+      "path": "voices/chapter-3-de.mp3",
+      "bytes": 117280,
+      "sha256": "afb66761bee05c5056a05e1209bcb9145c4f8ca0b41b44d3d4b88e281075a4b2"
+    },
+    {
+      "path": "voices/chapter-3-en.mp3",
+      "bytes": 101607,
+      "sha256": "209ed9025e54704f019ccb8ee8fa8bfdc7999384770b1653dac02a3cfc5a3218"
+    },
+    {
+      "path": "voices/chapter-4-de.mp3",
+      "bytes": 114354,
+      "sha256": "10215a044c080cb35addbe3690fdb3da448848ee444d477f2f2685f02e1c75df"
+    },
+    {
+      "path": "voices/chapter-4-en.mp3",
+      "bytes": 102025,
+      "sha256": "4a03a772bfeeaacaaa930d56ba5e6b60728b46ef44242fa38252af567c894638"
+    },
+    {
+      "path": "voices/frankfurt-credits.json",
+      "bytes": 2004,
+      "sha256": "fd5c8276e5463142805708ee9d6e9d6a99448acc174366e29071dcdef9ba4f2c"
+    },
+    {
+      "path": "voices/frankfurt-de.mp3",
+      "bytes": 149045,
+      "sha256": "b2aaffc7c46343930a1a484036513777185ec597db7d8fcc2ba549f329655ee4"
+    },
+    {
+      "path": "voices/frankfurt-en.mp3",
+      "bytes": 106622,
+      "sha256": "0fcba433d8833c38405bd747b920f2d9f81895b2245e2b95364f044369560b60"
+    },
+    {
+      "path": "voices/hannover-credits.json",
+      "bytes": 2630,
+      "sha256": "10e3d9974018b4a3c2b346466c153b958d5b54517f05ccff5755fd030ab6a9f6"
+    },
+    {
+      "path": "voices/hannover-de.mp3",
+      "bytes": 335037,
+      "sha256": "c45c10a646f465e03d23d24d786b550f12b785c8662c070f5defbf67d3d54ecb"
+    },
+    {
+      "path": "voices/hannover-en.mp3",
+      "bytes": 297003,
+      "sha256": "f522af7ddfc2b5565219354472e40860ab9cc249bd9fe0753b6eb115494ff2d8"
+    },
+    {
+      "path": "voices/harbor-careful-nia-de.mp3",
+      "bytes": 52078,
+      "sha256": "0cf758217ee6a68a2e937df9e891a2989d6492d94f6ea9048ddab93160bd45c7"
+    },
+    {
+      "path": "voices/harbor-careful-nia-en.mp3",
+      "bytes": 40376,
+      "sha256": "4465948c2a36c8d50e49ab3fdb69f67fd2333aa161a2e72d24f5ddc231124335"
+    },
+    {
+      "path": "voices/harbor-careful-player-de.mp3",
+      "bytes": 55840,
+      "sha256": "49c7563d8d7a91a87f68eb9809f2ad29f89463798522e623f8f9e817dbf6293a"
+    },
+    {
+      "path": "voices/harbor-careful-player-en.mp3",
+      "bytes": 36614,
+      "sha256": "d1df150b3af0aa27b9b156aca5cf73be6388d6c54a5f89bdb64784b553cf7cde"
+    },
+    {
+      "path": "voices/harbor-express-emil-de.mp3",
+      "bytes": 48526,
+      "sha256": "cce69585038ed58d5a01daa9fdc8f164ced836bcd5c9cbd92bdb54fa8772f847"
+    },
+    {
+      "path": "voices/harbor-express-emil-en.mp3",
+      "bytes": 31807,
+      "sha256": "de14a692215b0411f40044b2caa0500242672559b057164b2e41249dfc342c07"
+    },
+    {
+      "path": "voices/harbor-express-player-de.mp3",
+      "bytes": 36823,
+      "sha256": "4bd1502d70b01f93bb819198fac95039e5ff8dbe33d16d5bd0b4f5bddec4a9eb"
+    },
+    {
+      "path": "voices/harbor-express-player-en.mp3",
+      "bytes": 28046,
+      "sha256": "d22c0a12d2d17acd4f40d9d86afcdb723224a4537176c3a255e2086d9b3d3893"
+    },
+    {
+      "path": "voices/harbor-intro-emil-de.mp3",
+      "bytes": 87396,
+      "sha256": "9d89773db57810b9f9798342cadad975d89d4e9ccbefa3b6f332c952700ebb6e"
+    },
+    {
+      "path": "voices/harbor-intro-emil-en.mp3",
+      "bytes": 38704,
+      "sha256": "2f6c26f55c444586ff560fb780acacf4c1698fb070e8116af2996173348f5c6c"
+    },
+    {
+      "path": "voices/harbor-intro-leonie-de.mp3",
+      "bytes": 60020,
+      "sha256": "bc297e5171d68f9997279f15533fa47a7b87cb1dc7cf625d67673b7c89976f3c"
+    },
+    {
+      "path": "voices/harbor-intro-leonie-en.mp3",
+      "bytes": 50616,
+      "sha256": "6b98bf413bbae0d79902b63842d4416739aa854bdceff66fcd1a44fdc50f76e9"
+    },
+    {
+      "path": "voices/harbor-intro-nia-de.mp3",
+      "bytes": 86142,
+      "sha256": "34a74d658e2608ffd261baf31e64b8ae1e1ee2337ff1551910239d30067e0360"
+    },
+    {
+      "path": "voices/harbor-intro-nia-en.mp3",
+      "bytes": 86978,
+      "sha256": "6e593e094966d5513b04c469b224dfa390be7941ec43acb72c92c6ba71787f34"
+    },
+    {
+      "path": "voices/harbor-intro-nia-end-de.mp3",
+      "bytes": 93247,
+      "sha256": "7b72aa76d6f5c5bafaabf7af44385d5a8391cb1e6212b8e03bbc7706fcd964e9"
+    },
+    {
+      "path": "voices/harbor-intro-nia-end-en.mp3",
+      "bytes": 95964,
+      "sha256": "b2a79c7fcbdbb45ce4e99c35c29490ac6a1c359d19626ecb355eaa70d9aaab5c"
+    },
+    {
+      "path": "voices/harbor-intro-player-de.mp3",
+      "bytes": 46645,
+      "sha256": "a1ce76a5e44f8205ef99c89e266827415dc00100e6326d97a810809a11d77ba1"
+    },
+    {
+      "path": "voices/harbor-intro-player-en.mp3",
+      "bytes": 30972,
+      "sha256": "bfc97ac9a9f05d3f578789c227f5465bdd86a643c1d84f4b0bc53612d314aa9d"
+    },
+    {
+      "path": "voices/harbor-museum-emil-de.mp3",
+      "bytes": 109757,
+      "sha256": "a689b5edefb7e832020df7866d47c9c3c90b47f6b4773d6a4d887fdfa227f2fe"
+    },
+    {
+      "path": "voices/harbor-museum-emil-en.mp3",
+      "bytes": 52705,
+      "sha256": "fc352a720b950f0a46dc705d5d4251c62f5243307aab63c7269d738f4868d63e"
+    },
+    {
+      "path": "voices/harbor-museum-player-de.mp3",
+      "bytes": 37032,
+      "sha256": "c6073844422d5f2e6d4c762a7b97772840896004b5fab6963a4e2a98b6d51813"
+    },
+    {
+      "path": "voices/harbor-museum-player-en.mp3",
+      "bytes": 25120,
+      "sha256": "07c0424c1ba0067a6fe32bcaa26bda693842c72c87152cde7289fc8264b28b61"
+    },
+    {
+      "path": "voices/harbor-park-leonie-de.mp3",
+      "bytes": 82172,
+      "sha256": "4ed247292ef7bc150d3ba8545f4c565f33db28d8da661748a48eb8328f9f431b"
+    },
+    {
+      "path": "voices/harbor-park-leonie-en.mp3",
+      "bytes": 45182,
+      "sha256": "29c84fb7dcd0f7989f6c0b86228305337b50e61f668f96672a3866b33eba21d6"
+    },
+    {
+      "path": "voices/harbor-park-leonie-next-de.mp3",
+      "bytes": 46645,
+      "sha256": "bdd0c6b1ebb39ff8a1765e579c9dd002228066b076bc7a610e913e58d77b97c2"
+    },
+    {
+      "path": "voices/harbor-park-leonie-next-en.mp3",
+      "bytes": 36196,
+      "sha256": "affa6658871116109233387d3a8828ed753fbad0c97d0a6df13cef11893e22eb"
+    },
+    {
+      "path": "voices/harbor-park-player-de.mp3",
+      "bytes": 30345,
+      "sha256": "5ae2211d8ca1e8790262194de1e578eac5c12d00aabd524096c5612310a19540"
+    },
+    {
+      "path": "voices/harbor-park-player-en.mp3",
+      "bytes": 36196,
+      "sha256": "cb5e744fef1a7da771cd05eda2da8bc45b5ea197ddf043b3e9b38f1080e22bbb"
+    },
+    {
+      "path": "voices/harbor-press-nia-de.mp3",
+      "bytes": 62318,
+      "sha256": "aa54f33505c2cd161b285fea42765336b6f171585f22995ab63a63fbd134b80e"
+    },
+    {
+      "path": "voices/harbor-press-nia-en.mp3",
+      "bytes": 57930,
+      "sha256": "28b8a61c2cdf472ed58b0d801c3843380ec1bb3fee0b06216ea6c50658751046"
+    },
+    {
+      "path": "voices/harbor-press-player-de.mp3",
+      "bytes": 36823,
+      "sha256": "dc18a8303009fefec95b9e05f6eec6e32d131ca2c220e824e2b1eb146b09b2be"
+    },
+    {
+      "path": "voices/harbor-press-player-en.mp3",
+      "bytes": 33688,
+      "sha256": "148f84c7e1fbfdf164578b89ca83b22acf352b41f851c5c7de1f940fbf38f3e4"
+    },
+    {
+      "path": "voices/harbor-return-nia-de.mp3",
+      "bytes": 62318,
+      "sha256": "468214282d544b361730dc3c7cef87fa0bcef1a580dc6ea0db80721b47c52fa1"
+    },
+    {
+      "path": "voices/harbor-return-nia-en.mp3",
+      "bytes": 40167,
+      "sha256": "c58decc07004cebd0631125d3df931f57d6c97a910dcd211c49722f03d6f6a03"
+    },
+    {
+      "path": "voices/harbor-return-player-de.mp3",
+      "bytes": 32643,
+      "sha256": "37475b48c70b8999b3d76a5bdb7acedd2b84f015564ffe6c693c6eba6ebf8973"
+    },
+    {
+      "path": "voices/harbor-return-player-en.mp3",
+      "bytes": 22403,
+      "sha256": "d3615a39e337fca6bfbf87157717b149cd5e6e11995ddc28eca79a5f00225580"
+    },
+    {
+      "path": "voices/identity-emil-de.mp3",
+      "bytes": 81754,
+      "sha256": "5896dc0c07e9bf5828013090de38e4fa2178da012b6cb35d8853d3bafc185c15"
+    },
+    {
+      "path": "voices/identity-emil-en.mp3",
+      "bytes": 68797,
+      "sha256": "2710d8f8b54adf3324665a650216189d9a84174efd957c36241a3a163d73eab3"
+    },
+    {
+      "path": "voices/identity-kade-de.mp3",
+      "bytes": 86351,
+      "sha256": "0bd866030ab6f922d897e501d15ab4580f5430205aca90b20718e7f36814701b"
+    },
+    {
+      "path": "voices/identity-kade-en.mp3",
+      "bytes": 58557,
+      "sha256": "82f8adfcba7c5ecbd64585fedd6f3d5ab1cdbbf368bf16c04a3462c3e364433d"
+    },
+    {
+      "path": "voices/identity-mara-de.mp3",
+      "bytes": 110384,
+      "sha256": "01545e669bc34afee2911fc0c778bb28802e9a6829fc9c0962d4bb2f25ab91d9"
+    },
+    {
+      "path": "voices/identity-mara-en.mp3",
+      "bytes": 98681,
+      "sha256": "c27686deea5c1b5dd54550cde4a4d037a7ab381a9c08e57ed9cb486e786c44b8"
+    },
+    {
+      "path": "voices/identity-nia-de.mp3",
+      "bytes": 93038,
+      "sha256": "90e043677e2b861e2a3a097f7d5c096fd83a928af6208021c5894d847471a0cd"
+    },
+    {
+      "path": "voices/identity-nia-en.mp3",
+      "bytes": 78619,
+      "sha256": "eaa7e8d57483f5aec88c8bf6138614148b4ffc7fe10d028a154b7dd2aaea8a4d"
+    },
+    {
+      "path": "voices/isaac-intro-credits.json",
+      "bytes": 1236,
+      "sha256": "8f35b230653e1a73464b0286e4e362f81717856550129a95ae5ac42b84c9d7de"
+    },
+    {
+      "path": "voices/isaac-intro-pcm.mp3",
+      "bytes": 42668,
+      "sha256": "f11a0287e619ff9be41a41c39afdbdab015a43083869392b910e3b0763ad4e64"
+    },
+    {
+      "path": "voices/manifest.json",
+      "bytes": 35312,
+      "sha256": "e45e263804c5dd1b0678eb71c428f3353cc5907a248a9ab957e41ef14877187c"
+    },
+    {
+      "path": "licenses/characters.md",
+      "bytes": 1744,
+      "sha256": "8a9877401ec610533db38cc578b3ac8fef41399acc653a2625b1aeed7531fe7e"
+    },
+    {
+      "path": "licenses/three-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    },
+    {
+      "path": "licenses/voices.md",
+      "bytes": 4004,
+      "sha256": "dd8acb61eb490dacc5c7e50861d7fc2764dd9e2c98b2b7e809a2423f41f804c2"
+    },
+    {
+      "path": "brand/hephzibah-behulah-banner.jpg",
+      "bytes": 54461,
+      "sha256": "409c401be5189b80593797cbaf00a3a42a91ab8c0645e3648ff91205b47d4c95"
+    },
+    {
+      "path": "brand/source.json",
+      "bytes": 551,
+      "sha256": "cb4ded1a72ad8f6b62c011d1ef0b5aa613c738f8280d0ce62f109326805ecbea"
+    },
+    {
+      "path": "photos/credits.json",
+      "bytes": 2623,
+      "sha256": "bcbd312b26dab4de7bde3e837c5855c99f3b700eb1c0be2985ce67b8adb7b618"
+    },
+    {
+      "path": "photos/lohsepark.jpg",
+      "bytes": 467342,
+      "sha256": "af42bf76c16ba6b65aaaa831a2bd682f7dfe31c1fba96a672ba86eb29c8c52ff"
+    },
+    {
+      "path": "photos/museum.jpg",
+      "bytes": 335958,
+      "sha256": "25a0ec642982402e0c3e0ed5d2e228f81889a5bd7b2d7e1f1f0640c8cd9a15ef"
+    },
+    {
+      "path": "photos/shanghaiallee.jpg",
+      "bytes": 275537,
+      "sha256": "0c2ae5abe7ae247332d0a19decda2b8619cd3b3954a0fe2120acc276c24c747b"
+    },
+    {
+      "path": "photos/spiegel.jpg",
+      "bytes": 225437,
+      "sha256": "1b4b6fed21974dca74069edfa8315c3ae1499431c9c92bf4d823c5a93840460f"
+    },
+    {
+      "path": "characters/adigun-man-mobile.glb",
+      "bytes": 874112,
+      "sha256": "97024a94a9a6a3c7d73d65d463d4924561a812ab86cae9b09ee8892b87b8e641"
+    },
+    {
+      "path": "characters/adigun-man.glb",
+      "bytes": 1678692,
+      "sha256": "0a35b1dfec6c4aa662caa4bb3d4f2d7f288acdb0da8fae9a74beb542c8c5790b"
+    },
+    {
+      "path": "characters/behulah-woman-mobile.glb",
+      "bytes": 954236,
+      "sha256": "07aa20765a558eaea081c759b1501bbd5161587f9f0964be9e9fb19fdd55389a"
+    },
+    {
+      "path": "characters/behulah-woman.glb",
+      "bytes": 1902532,
+      "sha256": "5a160d85a4e93666eeb827676e4bf5b8712f1f86511120354f9a7e78fcfdcff6"
+    },
+    {
+      "path": "characters/manifest.json",
+      "bytes": 3901,
+      "sha256": "d68b83dfd3942fa7b8a3bf86425a890fe1118632860ba2f9c592700c44ce7374"
+    }
+  ],
+  "transport": "Actual normal-CA HTTPS via curl; no fixture game responses",
+  "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence",
+  "browser": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence",
+    "cases": [
+      {
+        "city": "hamburg",
+        "language": "en",
+        "sourceRoad": "Hahntrapp",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "seatedDriverAndStandingRestore": true,
+        "closeVehicleViewAndRestore": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "berlin",
+        "language": "de",
+        "sourceRoad": "Wilhelmstra\u00dfe",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "seatedDriverAndStandingRestore": true,
+        "closeVehicleViewAndRestore": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "frankfurt",
+        "language": "yo",
+        "sourceRoad": "M\u00fcnzgasse",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "seatedDriverAndStandingRestore": true,
+        "closeVehicleViewAndRestore": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "lubeck",
+        "language": "pcm",
+        "sourceRoad": "Schmiedestra\u00dfe",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "seatedDriverAndStandingRestore": true,
+        "closeVehicleViewAndRestore": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "bremen",
+        "language": "en",
+        "sourceRoad": "Kolpingstra\u00dfe",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "seatedDriverAndStandingRestore": true,
+        "closeVehicleViewAndRestore": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      }
+    ],
+    "errors": [],
+    "checkedAt": "2026-12-17T23:17:30.848Z"
+  },
+  "motion": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "scope": "Native spawn driving/turn/brake, visual wheel motion, pause and on-foot isolation; not a new physics model or completed mission",
+    "cases": [
+      {
+        "mobile": false,
+        "input": "Native keyboard",
+        "nativeDrivingAndFrontSteering": true,
+        "brakeAndPause": true,
+        "onFootDoesNotRollCar": true,
+        "cashUnchanged": true,
+        "noOverflow": true,
+        "wheelsWhileTurning": [
+          {
+            "front": true,
+            "steer": 0.437363101361264,
+            "roll": -0.9591873174198868
+          },
+          {
+            "front": false,
+            "steer": 0,
+            "roll": -0.9591873174198868
+          },
+          {
+            "front": true,
+            "steer": 0.437363101361264,
+            "roll": -0.9591873174198868
+          },
+          {
+            "front": false,
+            "steer": 0,
+            "roll": -0.9591873174198868
+          }
+        ],
+        "frameMs": 1390.3066666668158
+      },
+      {
+        "mobile": true,
+        "input": "Native CDP multi-touch acceleration/steering and brake/reverse control",
+        "nativeDrivingAndFrontSteering": true,
+        "brakeAndPause": true,
+        "onFootDoesNotRollCar": true,
+        "cashUnchanged": true,
+        "noOverflow": true,
+        "wheelsWhileTurning": [
+          {
+            "front": true,
+            "steer": 0.29326367288022015,
+            "roll": -0.9773211769605865
+          },
+          {
+            "front": false,
+            "steer": 0,
+            "roll": -0.9773211769605865
+          },
+          {
+            "front": true,
+            "steer": 0.29326367288022015,
+            "roll": -0.9773211769605865
+          },
+          {
+            "front": false,
+            "steer": 0,
+            "roll": -0.9773211769605865
+          }
+        ],
+        "frameMs": 1673.8
+      }
+    ],
+    "errors": [],
+    "checkedAt": "2026-12-17T23:25:33.241Z"
+  },
+  "hannover": {
+    "presentation": true,
+    "nativeCloseViewDriveBrakeRestore": true,
+    "viewports": [
+      "desktop",
+      "phone"
+    ],
+    "scope": "Native spawn driving with normal controls; four written briefings and two spoken clips; handoff HUD is a declared DOM-only layout fixture, not mission success."
+  },
+  "acceptanceNotes": [
+    "Initial combined public attempt passed five city exit/view cases and Hannover presentation, then failed a 30-second Hamburg landing locator; isolated original retry also timed out.",
+    "Diagnostic public page showed expected visible menu and no JavaScript/request errors. Targeted native motion rerun explicitly waited for landing-controller initialization and allowed a 90-second real locator click; desktop keyboard and phone native multi-touch paths passed.",
+    "No gameplay code changed for this test readiness correction. Successful original city/Hannover checks plus targeted rerun are retained; all128public files were independently compared again."
+  ],
+  "logs": [
+    "vehicle-model-initial-public-attempt.log",
+    "vehicle-model-motion-ready.log",
+    "vehicle-model-entry-diagnostic.json"
+  ]
+}

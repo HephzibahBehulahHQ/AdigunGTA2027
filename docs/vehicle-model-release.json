@@ -1,0 +1,49 @@
+{
+  "status": "published and publicly verified",
+  "compiledSourceCommit": "597cfc55ef9fd9fc9c5dbfa5e1e8b7edd9822fe5",
+  "testedHead": "5d8ec1dd39591e480ad1cc4cc43dd62f753602d0",
+  "pullRequest": 38,
+  "requiredCI": {
+    "run": 50179582718,
+    "sourceTests": 144,
+    "browserGroups": 13,
+    "totalJobs": 15,
+    "result": "success"
+  },
+  "public": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "receipt": "previews/vehicle-model-live-files.json",
+    "checkedAt": "2026-12-17T23:25:20.859Z",
+    "exactGameFiles": 128,
+    "nativeCities": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover"
+    ],
+    "motionViewports": [
+      "desktop",
+      "phone"
+    ],
+    "acceptanceNotes": [
+      "Initial combined public attempt passed five city exit/view cases and Hannover presentation, then failed a 30-second Hamburg landing locator; isolated original retry also timed out.",
+      "Diagnostic public page showed expected visible menu and no JavaScript/request errors. Targeted native motion rerun explicitly waited for landing-controller initialization and allowed a 90-second real locator click; desktop keyboard and phone native multi-touch paths passed.",
+      "No gameplay code changed for this test readiness correction. Successful original city/Hannover checks plus targeted rerun are retained; all128public files were independently compared again."
+    ]
+  },
+  "limitations": [
+    "Original stylised base sedan shared by six garage variants, not a manufacturer replica or photoreal vehicle.",
+    "Road wheel roll and front yaw follow actual observed vehicle motion; no new tyre/suspension/traction model or mechanical steering-wheel input.",
+    "Animated road wheels are selected-player presentation in the six mapped-city pilots. Traffic/police wheel motion and occupants remain unfinished; standalone scenario renderers unchanged.",
+    "Five public city exit/view cases use declared source-geometry imports; Hannover native spawn and Hamburg native keyboard/multi-touch checks are not complete new mission evidence.",
+    "Turning wheels can project beyond neutral bounds; existing approximate collision logic unchanged.",
+    "Real-device performance, passengers, boarding/doors, driver changes and full cockpit remain pending."
+  ],
+  "mergeCommit": "0d53a298ee534afd70e03e389bc209d82d085b49",
+  "pages": {
+    "run": 50181039640,
+    "result": "success"
+  }
+}

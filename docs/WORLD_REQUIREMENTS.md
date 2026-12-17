@@ -85,3 +85,7 @@ PR35/PR36 publish the shared seated licensed character, basic original car inter
 ## Existing-city route maps
 
 PR37 extends sourced player-position/route maps to Frankfurt, Lübeck, Bremen and Hannover and adds M/menu entry to Berlin, preserving its existing mini map. Hamburg keeps its separate map. `REGIONAL_NAVIGATION.md` and `regional-navigation-release.json` record actual public controls/bytes, the bidirectional-road-graph limitation and road-access versus final walking-contact distinction. No additional geography, real addresses/shops, full traffic-law GPS or completed missions are claimed.
+
+## Original vehicle body and road-wheel motion milestone
+
+PR38 publishes an original shaped base sedan and player road-wheel roll/front-yaw derived from actual travel in all six mapped-city pilots. `VEHICLE_MODEL.md` and `vehicle-model-release.json` record native controls, geometry limits and actual public bytes/checks. Traffic/police wheel motion, cockpit, boarding/doors, passengers, mechanical steering-wheel input, suspension/traction and real-device performance remain unfinished. This adds neither geography nor completed scenarios.
