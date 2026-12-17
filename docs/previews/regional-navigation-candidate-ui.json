@@ -1,0 +1,140 @@
+{
+  "origin": "http://127.0.0.1:4212",
+  "scope": "Native map/menu/keyboard controls and a real mission start; not full-route or mission-success evidence",
+  "cases": [
+    {
+      "city": "frankfurt",
+      "languages": [
+        {
+          "language": "en",
+          "routePixels": 1191,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "de",
+          "routePixels": 1191,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "yo",
+          "routePixels": 1191,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "pcm",
+          "routePixels": 1191,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        }
+      ],
+      "keyboardMap": true,
+      "activeDestinationLocked": true,
+      "missionClockPaused": true,
+      "noPermanentMapHUD": true
+    },
+    {
+      "city": "lubeck",
+      "languages": [
+        {
+          "language": "en",
+          "routePixels": 536,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "de",
+          "routePixels": 536,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "yo",
+          "routePixels": 536,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "pcm",
+          "routePixels": 536,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        }
+      ],
+      "keyboardMap": true,
+      "activeDestinationLocked": true,
+      "missionClockPaused": true,
+      "noPermanentMapHUD": true
+    },
+    {
+      "city": "bremen",
+      "languages": [
+        {
+          "language": "en",
+          "routePixels": 950,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "de",
+          "routePixels": 950,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "yo",
+          "routePixels": 950,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "pcm",
+          "routePixels": 950,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        }
+      ],
+      "keyboardMap": true,
+      "activeDestinationLocked": true,
+      "missionClockPaused": true,
+      "noPermanentMapHUD": true
+    },
+    {
+      "city": "hannover",
+      "languages": [
+        {
+          "language": "en",
+          "routePixels": 877,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "de",
+          "routePixels": 877,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "yo",
+          "routePixels": 877,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        },
+        {
+          "language": "pcm",
+          "routePixels": 877,
+          "freeBeacon": true,
+          "cashAndPositionUnchanged": true
+        }
+      ],
+      "keyboardMap": true,
+      "activeDestinationLocked": true,
+      "missionClockPaused": true,
+      "noPermanentMapHUD": true
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-17T21:46:12.938Z"
+}
