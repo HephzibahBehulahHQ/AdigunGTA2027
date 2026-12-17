@@ -8,7 +8,7 @@
     "build": "vite build && node scripts/release-info.mjs",
     "preview": "vite preview --host 0.0.0.0",
     "test": "node --test tests/*.test.js",
-    "test:browser": "node tests/browser.mjs && node tests/harbor-browser.mjs && node tests/district-browser.mjs && node tests/public-assets-browser.mjs && node tests/berlin-browser.mjs && node tests/frankfurt-browser.mjs && node tests/world-browser.mjs && node tests/energy-browser.mjs && node tests/characters-browser.mjs && node tests/lubeck-browser.mjs && node tests/heist-browser.mjs && node tests/landing-browser.mjs && node tests/race-browser.mjs && node tests/gallery-browser.mjs && node tests/bremen-browser.mjs && node tests/bridge-browser.mjs",
+    "test:browser": "node tests/browser.mjs && node tests/harbor-browser.mjs && node tests/district-browser.mjs && node tests/public-assets-browser.mjs && node tests/berlin-browser.mjs && node tests/frankfurt-browser.mjs && node tests/world-browser.mjs && node tests/energy-browser.mjs && node tests/characters-browser.mjs && node tests/lubeck-browser.mjs && node tests/heist-browser.mjs && node tests/landing-browser.mjs && node tests/race-browser.mjs && node tests/gallery-browser.mjs && node tests/bremen-browser.mjs && node tests/bridge-browser.mjs && node tests/salvage-browser.mjs",
     "stage:pages": "node scripts/stage-pages.mjs",
     "check:pages": "node scripts/check-pages.mjs"
   },

@@ -1,5 +1,5 @@
 // Original arcade diving trial for supplied Lua 18. Not a real diving model.
-export const SALVAGE_SAVE='hb-adigungta2027-salvage-v1';
+export const SALVAGE_SAVE='hephzibah-behulah-adigun-salvage-v1';
 export const DIVE=Object.freeze({deadline:300,floor:-34,minX:-40,maxX:40,minZ:-15,maxZ:100});
 export const CRATES=Object.freeze([
  Object.freeze({id:'bow',x:-12,y:-27,z:30}),
@@ -7,9 +7,13 @@ export const CRATES=Object.freeze([
  Object.freeze({id:'stern',x:-10,y:-29,z:72}),
 ]);
 export const HULL=Object.freeze([
- Object.freeze({minX:-5,maxX:5,minZ:34,maxZ:48,minY:-33,maxY:-22}),
- Object.freeze({minX:-5,maxX:5,minZ:55,maxZ:69,minY:-33,maxY:-22}),
+ Object.freeze({minX:-5,maxX:5,minZ:34,maxZ:48,minY:-33,maxY:-27}),
+ Object.freeze({minX:-5,maxX:5,minZ:55,maxZ:69,minY:-33,maxY:-27}),
 ]);
+export const CABINS=Object.freeze([Object.freeze({minX:-2,maxX:2,minZ:36,maxZ:40,minY:-27,maxY:-24.5})]);
+export function wreckContact(p,margin=.5){
+ return HULL.some(h=>{if(p.y<h.minY-margin||p.y>h.maxY+margin)return false;const ratio=Math.max(0,Math.min(1,(p.y-h.minY)/(h.maxY-h.minY))),halfWidth=3.5+1.5*ratio,inset=1-ratio;return Math.abs(p.x)<halfWidth+margin&&p.z>h.minZ+inset-margin&&p.z<h.maxZ-inset+margin;})||CABINS.some(h=>p.x>h.minX-margin&&p.x<h.maxX+margin&&p.z>h.minZ-margin&&p.z<h.maxZ+margin&&p.y>h.minY-margin&&p.y<h.maxY+margin);
+}
 const languages=['en','de','yo','pcm'];
 export function createSalvageState(language='en',record={attempts:0,wins:0,bestTime:null}) {
  return {phase:'ready',reason:null,language:languages.includes(language)?language:'en',record:{...record},time:0,remaining:DIVE.deadline,x:0,y:0,z:0,heading:0,speed:0,vy:0,oxygen:100,health:100,cargo:[],interaction:null,progress:0,sharks:[]};
@@ -28,9 +32,13 @@ function wildlife(s,dt){
   const d=diveDistance(s,a),retreat=s.time<(a.retreatUntil||0),chase=!retreat&&s.y< -3&&d<(a.mode==='chase'?26:18);
   a.mode=retreat?'retreat':chase?'chase':'patrol';
   const away=Math.atan2(a.x-s.x,a.z-s.z);
-  const t=retreat?{x:a.x+Math.sin(away)*10,y:-20,z:a.z+Math.cos(away)*10}:chase?s:{x:18*Math.sin(s.time*.12+i*2),y:-22+3*Math.sin(s.time*.08),z:53+19*Math.cos(s.time*.12+i*2)};
+  let t=retreat?{x:a.x+Math.sin(away)*10,y:-20,z:a.z+Math.cos(away)*10}:chase?s:{x:18*Math.sin(s.time*.12+i*2),y:-22+3*Math.sin(s.time*.08),z:53+19*Math.cos(s.time*.12+i*2)};
+  if(a.clearance&&Math.hypot(a.x-t.x,a.z-t.z)<2)a.clearance=false;
+  const blocked=Array.from({length:8},(_,j)=>{const u=(j+1)/8;return wreckContact({x:a.x+(t.x-a.x)*u,y:a.y+(t.y-a.y)*u,z:a.z+(t.z-a.z)*u},1.1);}).some(Boolean);
+  if(blocked)a.clearance=true;
+  if(a.clearance)t=a.y< -22.5?{x:a.x,y:-22,z:a.z}:{x:t.x,y:-22,z:t.z};
   const delta={x:t.x-a.x,y:t.y-a.y,z:t.z-a.z},length=Math.hypot(delta.x,delta.y,delta.z),move=Math.min(length,(chase?3.5:2.5)*dt);
-  if(length>.001){a.x+=delta.x/length*move;a.y+=delta.y/length*move;a.z+=delta.z/length*move;a.heading=Math.atan2(delta.x,delta.z);}
+  if(length>.001){const next={x:a.x+delta.x/length*move,y:a.y+delta.y/length*move,z:a.z+delta.z/length*move};if(!wreckContact(next,1.1)){Object.assign(a,next);a.heading=Math.atan2(delta.x,delta.z);a.pitch=Math.atan2(delta.y,Math.hypot(delta.x,delta.z));}else{a.clearance=true;a.y=Math.min(-22,a.y+2.5*dt);}}
   if(chase&&diveDistance(s,a)<2.3&&s.time>=(a.nextBite||0)){s.health=Math.max(0,s.health-20);a.nextBite=s.time+10;a.retreatUntil=s.time+6;a.mode='retreat';}
  }
 }
@@ -46,9 +54,9 @@ function step(s,k,dt){
  s.vy*=Math.exp(-(k.brake?12:2)*dt);s.vy=Math.max(-3.4,Math.min(3.4,s.vy));
  s.x=Math.max(DIVE.minX,Math.min(DIVE.maxX,s.x+Math.sin(s.heading)*s.speed*dt));
  s.z=Math.max(DIVE.minZ,Math.min(DIVE.maxZ,s.z+Math.cos(s.heading)*s.speed*dt));
- s.y=Math.max(DIVE.floor,Math.min(0,s.y+s.vy*dt));
- if(s.y===0&&s.vy>0||s.y===DIVE.floor&&s.vy<0)s.vy=0;
- if(HULL.some(h=>s.x>h.minX-.5&&s.x<h.maxX+.5&&s.z>h.minZ-.5&&s.z<h.maxZ+.5&&s.y>h.minY-.5&&s.y<h.maxY+.5)){
+ s.y=Math.max(DIVE.floor+.75,Math.min(0,s.y+s.vy*dt));
+ if(s.y===0&&s.vy>0||s.y===DIVE.floor+.75&&s.vy<0)s.vy=0;
+ if(wreckContact(s)){
   s.x=old.x;s.y=old.y;s.z=old.z;s.speed*=.3;s.vy*=.3;
  }
  s.oxygen=Math.max(0,Math.min(100,s.oxygen+(s.y> -1?20:-(.5+Math.abs(s.y)*.008))*dt));

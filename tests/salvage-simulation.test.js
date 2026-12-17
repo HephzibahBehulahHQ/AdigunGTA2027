@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {createSalvageState,startSalvage,cancelSalvage,tickSalvage,CRATES,salvageRecord,parseSalvageRecord,diveDistance} from '../web/src/salvage-simulation.js';
+import {createSalvageState,startSalvage,cancelSalvage,tickSalvage,CRATES,salvageRecord,parseSalvageRecord,diveDistance,wreckContact} from '../web/src/salvage-simulation.js';
 import {diveInput} from './salvage-driver.mjs';
 function inputTo(s,target,done){let n=0;while(s.phase==='running'&&!done()&&n++<10000)tickSalvage(s,diveInput(s,target),.025);assert.equal(s.phase,'running',JSON.stringify({phase:s.phase,reason:s.reason,time:s.time,oxygen:s.oxygen,health:s.health,x:s.x,y:s.y,z:s.z}));assert.ok(done(),'Target not reached');}
 function winDive(s){
@@ -50,4 +50,16 @@ test('salvage swimming is stable across frame batch sizes and surface oxygen rep
  for(const hz of [30,60,120]){const s=createSalvageState();startSalvage(s);for(let i=0;i<hz*4;i++)tickSalvage(s,{up:true,left:true,dive:true},1/hz);states.push(s);}
  for(const s of states.slice(1)){assert.ok(diveDistance(states[0],s)<.15);assert.ok(Math.abs(states[0].oxygen-s.oxygen)<.1);}
  const s=createSalvageState();startSalvage(s);s.oxygen=20;for(let i=0;i<10;i++)tickSalvage(s,{},.25);assert.ok(s.oxygen>69);assert.equal(s.phase,'running');
+});
+
+import {SALVAGE_TEXT} from '../web/src/salvage-text.js';
+test('salvage has complete authored text and outcome keys in all four languages',()=>{
+ const keys=Object.keys(SALVAGE_TEXT.en).sort();for(const lang of ['en','de','yo','pcm']){const d=SALVAGE_TEXT[lang];assert.deepEqual(Object.keys(d).sort(),keys);for(const [k,v]of Object.entries(d)){if(k==='reasons'){assert.deepEqual(Object.keys(v).sort(),['deadline','oxygen','wildlife']);for(const text of Object.values(v))assert.ok(typeof text==='string'&&text.length>10);}else assert.ok(typeof v==='string'&&v.length>0,lang+':'+k);}}
+ assert.equal(new Set(Object.values(SALVAGE_TEXT).map(v=>v.brief)).size,4);
+});
+
+test('salvage wildlife climbs around solid wreck geometry while pursuing the diver',()=>{
+ const s=createSalvageState();startSalvage(s);s.time=20;s.x=-12;s.y=-30;s.z=61;s.sharks=[{id:0,x:8,y:-30,z:61,mode:'chase',heading:0}];let avoidance=false;
+ for(let i=0;i<400&&s.phase==='running';i++){tickSalvage(s,{},.05);const a=s.sharks[0];assert.equal(wreckContact(a,.5),false);avoidance ||= a.clearance===true;}
+ assert.equal(avoidance,true);assert.ok(diveDistance(s.sharks[0],s)<15);
 });
