@@ -1,0 +1,30 @@
+{
+  "origin": "http://127.0.0.1:4210",
+  "mode": "normal-clock-input-only",
+  "started": "2026-12-17T18:39:15.648Z",
+  "legs": [
+    {
+      "stage": 1,
+      "remaining": 785.7008000001024,
+      "vehicle": 100
+    },
+    {
+      "stage": 2,
+      "remaining": 682.9213000001961,
+      "vehicle": 100
+    },
+    {
+      "stage": 3,
+      "remaining": 614.9298000002582,
+      "vehicle": 100
+    }
+  ],
+  "errors": [],
+  "result": {
+    "won": true,
+    "reward": 1800,
+    "cash": 3300,
+    "remaining": 614.9298000002582
+  },
+  "finished": "2026-12-17T18:47:23.380Z"
+}

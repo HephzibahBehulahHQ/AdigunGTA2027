@@ -63,3 +63,12 @@ The owner has now supplied the primary-school → Victory College → Lagos → 
 ## Bremen Altstadt pilot
 
 `BREMEN_PREPARATION.md` records the bounded source dataset and static route feasibility. `BREMEN_PILOT.md` records the published three-stop lighting-inspection loop, English/German synthetic briefings, four-language written/touch controls, validated saves, connected travel and actual public acceptance. Five bounded pilots are available; none establishes whole-city or whole-state completion. Bremen uses approximate building models and simulated traffic. Lübeck currently has a four-language written briefing; its new EN/DE recording work remains a gap against the broader voice target.
+
+
+## Owner realism and navigation gate (2026-12-17)
+
+Apply these requirements to existing pilots before treating geographic expansion as realism progress. Berlin's exhibition courier currently names Friedrichstraße, Gendarmenmarkt and Ebertstraße, but the owner cannot recognise the streets or understand where to drive. Prioritise legible current-street identification, visible destination and handoff names, a player-position map and selectable destination with actual connected road guidance. Street signs, public building numbers, shops and landmarks must use supported source data; never invent real addresses or claim approximate buildings reproduce real facades.
+
+The intended driving experience includes a visible character driving, usable vehicle controls/dashboard, fuel checks, traffic signals and pedestrian yielding, mission-appropriate passengers, driver changes and police interactions. Waterways and city context should be recognisable. Implement and verify these incrementally; this list is a requirement, not evidence that these systems exist. Non-driving standalone games need appropriate functional tools, distinct characters and believable human actions, rather than decorative imitation. Preserve all four written languages, original/licensed assets, independent local packaging and private owner references.
+
+Release evidence must distinguish sourced geography, procedural approximations, implemented mechanics and remaining requirements. Do not call a city photorealistic, a full GTA-scale game, or these requirements complete because a briefing or destination card exists. Each released interaction must work with native player inputs and appropriate save/retry behaviour. No paid services or billing changes.
