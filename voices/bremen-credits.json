@@ -1,0 +1,37 @@
+{
+  "engine": "Piper 1.3.0 offline neural synthesis",
+  "character": "Oluwole, fictional Bremen coordinator",
+  "performances": "Synthetic recordings, not a human actor or live AI",
+  "clips": [
+    {
+      "file": "bremen-en.mp3",
+      "language": "en",
+      "script": "I am Oluwole, your Bremen coordinator. Start at the Am Wall access. Drive to Ostertorsteinweg, then Altenwall near the Weser, and return to Am Wall. Park beside each gold marker, step out with F and hold E for three seconds without moving to complete a simulated lighting inspection. You have fifteen minutes. First completion pays sixteen hundred; replays pay nothing. This is a fictional inspection job on a bounded real map, not a real electrical procedure.",
+      "durationSeconds": 29.362,
+      "words": 76,
+      "wordsPerMinute": 155.3,
+      "speakerId": 2,
+      "model": "en_US-libritts_r-medium",
+      "modelSha256": "10bb85e071d616fcf4071f369f1799d0491492ab3c5d552ec19fb548fac13195",
+      "sha256": "a1a024b5d52a385fc997d4bfaea05a8ba69e6272fe410b23b661e41831f0f2e6",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "file": "bremen-de.mp3",
+      "language": "de",
+      "script": "Ich bin Oluwole, dein Koordinator in Bremen. Starte an der Zufahrt Am Wall. Fahre zum Ostertorsteinweg, dann zum Altenwall nahe der Weser und zurück zum Am Wall. Parke an jeder Goldmarkierung, steige mit F aus und halte E drei Sekunden lang, ohne dich zu bewegen, um eine simulierte Beleuchtungsprüfung abzuschließen. Du hast fünfzehn Minuten. Der erste Abschluss bringt sechzehnhundert; Wiederholungen zahlen nichts. Dies ist ein fiktiver Prüfauftrag auf einem begrenzten echten Kartenausschnitt, keine echte Elektroanleitung.",
+      "durationSeconds": 29.048,
+      "words": 75,
+      "wordsPerMinute": 154.9,
+      "speakerId": 2,
+      "model": "de_DE-mls-medium",
+      "modelSha256": "69cd1d2aa5a35839a518966fcc4924b5f93e5f8c948ed0752b1a616ad53f65bf",
+      "sha256": "5923fac1d45cca1b36f88ac1b9f0f605525c59ef112504bc651f4f829c365df6",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/mls/medium",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "errors": [],
+  "region": "bremen",
+  "spokenBriefings": [
+    "en",
+    "de"
+  ],
+  "prototypeOnly": true,
+  "passed": true
+}

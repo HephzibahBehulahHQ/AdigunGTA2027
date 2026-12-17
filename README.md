@@ -1,4 +1,4 @@
-# AdigunGTA2027 · Hamburg, Berlin, Frankfurt and Lübeck pilots
+# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck and Bremen pilots
 
 An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and separate bounded Berlin Mitte, Frankfurt Innenstadt and Lübeck Altstadt courier studios. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
@@ -168,3 +168,10 @@ The Scenario Library also provides an independent five-lap night race at `race.h
 ## Independent gallery stealth
 
 The third Scenario Library entry, **The Behulah gallery**, opens at `gallery.html`. In an original fictional cutaway interior, two guards patrol with wall-occluded sight. Cut the lights, swap the painting while unseen, then extract beside a parked van. Capture, timeout, cancellation, replay/records and validated separate saves have real outcomes. Keyboard/touch and all four text languages are supported. The van is not driveable; gala crowds, multiplayer and source cash/RP rewards remain unfinished. [Controls, scope and public verification](docs/GALLERY_STEALTH.md).
+
+
+## Bremen Altstadt / Weser lighting inspection
+
+The Bremen release candidate turns the published bounded source dataset into a three-stop inspection round. Drive to Ostertorsteinweg, Altenwall near the Weser and Am Wall; park, exit and hold the inspection action for three seconds. The fifteen-minute deadline, interrupted holds, failure/recovery, first-only $1,600 payment, validated Bremen save and guarded connected transfers are implemented. Text and touch-control labels support English, German, Yorùbá and Nigerian Pidgin; the new stock synthetic briefings are English/German only.
+
+Buildings are approximate and the map covers a finite Altstadt district. This is a fictional game inspection, not real electrical instruction, whole-city/state completion or another standalone source scenario. See [Bremen pilot acceptance and publication status](docs/BREMEN_PILOT.md); the production receipt is added only after CI, deployment and public verification pass.

@@ -8,6 +8,6 @@ export default defineConfig({
   build: {
     outDir: '../dist',
     emptyOutDir: true,
-    rollupOptions: {input: {main:'web/index.html',scenarios:'web/scenarios.html',race:'web/race.html',gallery:'web/gallery.html',berlin:'web/berlin.html',frankfurt:'web/frankfurt.html',lubeck:'web/lubeck.html'},output: {manualChunks: {three: ['three']}}}
+    rollupOptions: {input: {main:'web/index.html',bremen:'web/bremen.html',scenarios:'web/scenarios.html',race:'web/race.html',gallery:'web/gallery.html',berlin:'web/berlin.html',frankfurt:'web/frankfurt.html',lubeck:'web/lubeck.html'},output: {manualChunks: {three: ['three']}}}
   }
 });
