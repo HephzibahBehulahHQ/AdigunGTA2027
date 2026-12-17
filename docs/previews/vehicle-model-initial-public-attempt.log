@@ -1,0 +1,39 @@
+Native vehicle exit regression passed hamburg en
+Native vehicle exit regression passed berlin de
+Native vehicle exit regression passed frankfurt yo
+Native vehicle exit regression passed lubeck pcm
+Native vehicle exit regression passed bremen en
+HUD false 0.049233612060546876
+Desktop presentation passed
+HUD true 0.13720895079045906
+Expanded handoff DOM layout fixture en 0.14387364273358702
+Expanded handoff DOM layout fixture de 0.14387364273358702
+Expanded handoff DOM layout fixture yo 0.14387364273358702
+Expanded handoff DOM layout fixture pcm 0.14387364273358702
+Phone presentation passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+[2m  - waiting for locator('#console-play')[22m
+[2m    - locator resolved to <button id="console-play" aria-expanded="false" aria-controls="console-cities" class="console-choice selected">…</button>[22m
+[2m  - attempting click action[22m
+[2m    - waiting for element to be visible, enabled and stable[22m
+
+    at /workspace/adigun-hannover-toolkit/tests/vehicle-motion-browser.mjs:13:67 {
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.3
+file:///workspace/adigun-hannover-toolkit/scripts/verify-vehicle-model-release.mjs:17
+await new Promise((resolve,reject)=>{const child=spawn(process.execPath,['tests/vehicle-motion-browser.mjs'],{cwd:root,env:{...process.env,VEHICLE_MOTION_ORIGIN:origin,VEHICLE_MOTION_TRANSPORT:new URL('../tests/public-https-transport.mjs',import.meta.url).href},stdio:'inherit'});child.on('error',reject);child.on('exit',code=>code===0?resolve():reject(Error('Public native vehicle motion failed '+code)));});
+                                                                                                                                                                                                                                                                                                                                                                 ^
+
+Error: Public native vehicle motion failed 1
+    at ChildProcess.<anonymous> (file:///workspace/adigun-hannover-toolkit/scripts/verify-vehicle-model-release.mjs:17:354)
+    at ChildProcess.emit (node:events:514:28)
+    at ChildProcess._handle.onexit (node:internal/child_process:324:12)
+
+Node.js v24.22.3
