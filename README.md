@@ -1,8 +1,8 @@
-# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck and Bremen pilots
+# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck, Bremen and Hannover pilots
 
 **Brand division: Trading** — confirmed by the owner for the product, brand and film catalogues.
 
-An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and separate bounded Berlin Mitte, Frankfurt Innenstadt and Lübeck Altstadt courier studios, plus a bounded Bremen Altstadt lighting-inspection pilot. **Playable first milestone; the full Unity/open-world specification is not complete.**
+An original Hephzibah Behulah 3D city-driving browser game with a five-objective Hamburg chapter, living Hamburg districts, the Harbor lights crew mission and separate bounded Berlin Mitte, Frankfurt Innenstadt and Lübeck Altstadt courier studios, plus bounded Bremen Altstadt lighting-inspection and Hannover Mitte toolkit-return pilots. **Playable first milestone; the full Unity/open-world specification is not complete.**
 
 ![Actual game landing screen](docs/previews/district-live-landing.png)
 
@@ -158,7 +158,7 @@ The sourced extract contains 2,553 road segments and 5,765 building footprints. 
 
 The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of five independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
 
-The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 59 gameplay voice clips including this introduction.
+The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 63 gameplay voice clips including this introduction.
 
 ## Floating console landing
 
@@ -187,3 +187,8 @@ Play [the independent drawbridge trial](https://adigungta2027.hephzibahbehulah.c
 ## Behulah underwater salvage
 
 Play [the independent salvage trial](https://adigungta2027.hephzibahbehulah.com/salvage.html) from the Scenario Library. Swim and dive to recover three tethered crates, manage oxygen, avoid moving sharks and return to the surface boat. Keyboard and multi-touch controls, four text languages, physical failure/retry and isolated validated records are verified. This is a short original fictional arcade field, not real ocean geography or a real diving model. [Rules, limits and release evidence](docs/SALVAGE_TRIAL.md).
+
+
+## Hannover Mitte / Lower Saxony
+
+Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Six bounded city pilots and five standalone games are live; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).

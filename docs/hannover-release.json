@@ -1,0 +1,272 @@
+{
+  "product": "AdigunGTA2027",
+  "feature": "Bounded Hannover toolkit return",
+  "testedHead": "203458962c2cca002bc822dd70e5d32db50b8796",
+  "mergeCommit": "79ed6f3f11a4ed0dbf67ac09ad3e70e585ee5158",
+  "validationRun": 50137389980,
+  "validationConclusion": "success",
+  "sourceTests": 130,
+  "browserGroups": 11,
+  "pagesRun": 50139531033,
+  "pagesConclusion": "success",
+  "verifiedAt": "2026-12-17T19:49:16.503Z",
+  "release": {
+    "product": "AdigunGTA2027",
+    "publicAssetRevision": "e88b7c239b08aac46ef2",
+    "sourceCommit": "39c97b01f60f3073bf43366c7324604ff707d171",
+    "entry": "index.html",
+    "studio": "Enter Hamburg",
+    "standaloneScenarios": [
+      {
+        "id": "wreck-salvage",
+        "source": "lua-18",
+        "entry": "salvage.html",
+        "setting": "original fictional underwater wreck field",
+        "physics": "arcade three-dimensional swimming, depth/oxygen, solid wreck contact",
+        "objective": "recover three tethered crates and extract at surface boat",
+        "wildlife": "two scheduled patrol/chase/attack/retreat sharks; original approximate models",
+        "save": "isolated local records; runs restart on refresh",
+        "voice": "written four-language briefing; original synthesized ambience"
+      },
+      {
+        "id": "drawbridge-stunt",
+        "source": "lua-12",
+        "entry": "bridge.html",
+        "setting": "original fictional harbour stunt track",
+        "physics": "arcade bridge contact, ballistic flight, quay landing and parking",
+        "save": "isolated local records; runs restart on refresh",
+        "voice": "written briefing; original synthesized engine sound"
+      },
+      {
+        "id": "gallery-stealth",
+        "source": "js-10",
+        "entry": "gallery.html",
+        "setting": "original fictional gallery",
+        "guards": 2,
+        "save": "isolated local namespace",
+        "voice": "written briefing",
+        "extraction": "parked van; no driving"
+      },
+      {
+        "id": "neon-circuit",
+        "source": "js-03",
+        "entry": "race.html",
+        "laps": 5,
+        "rivals": 7,
+        "setting": "original fictional closed circuit",
+        "save": "isolated local namespace",
+        "voice": "written briefing"
+      },
+      {
+        "id": "armored-heist",
+        "source": "lua-07",
+        "entry": "scenarios.html",
+        "setting": "original fictional port depot",
+        "save": "isolated local namespace",
+        "voice": "written briefing"
+      }
+    ],
+    "chapter": "Earn Your Place",
+    "storyObjectives": 5,
+    "sideMissions": [
+      "Harbor lights"
+    ],
+    "voiceClips": 63,
+    "spokenExtras": {
+      "pcm": [
+        "isaac-intro"
+      ]
+    },
+    "walkingPeople": 48,
+    "civilianTraffic": 36,
+    "hamburgDistrictTravel": [
+      "hafencity",
+      "jungfernstieg",
+      "berliner-tor"
+    ],
+    "populationFollowsPlayer": true,
+    "regions": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover",
+      "legacy"
+    ],
+    "frankfurt": {
+      "entry": "frankfurt.html",
+      "mission": "Main river dispatch",
+      "stops": 3,
+      "progress": "separate local save"
+    },
+    "berlin": {
+      "entry": "berlin.html",
+      "mission": "Mitte exhibition courier",
+      "stops": 3,
+      "progress": "separate local save"
+    },
+    "spokenLanguages": [
+      "en",
+      "de"
+    ],
+    "textLanguages": [
+      "en",
+      "de",
+      "yo",
+      "pcm"
+    ],
+    "connectedRegions": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover"
+    ],
+    "hannover": {
+      "entry": "hannover.html",
+      "scope": "bounded Mitte pilot; approximate building models",
+      "mission": "Leine toolkit return",
+      "stops": 3,
+      "interaction": "park, exit, walk to public walkway contact and hold for two stationary seconds",
+      "cargo": "toolbox pickup, carriage, delivery and report",
+      "progress": "separate validated local save and guarded connected slot",
+      "spokenBriefings": [
+        "en",
+        "de"
+      ]
+    },
+    "bremen": {
+      "entry": "bremen.html",
+      "scope": "bounded Altstadt pilot; approximate building models",
+      "mission": "Weser lighting inspection",
+      "stops": 3,
+      "interaction": "park, exit and hold inspection for three seconds",
+      "progress": "separate validated local save",
+      "spokenBriefings": [
+        "en",
+        "de"
+      ]
+    },
+    "lubeck": {
+      "entry": "lubeck.html",
+      "mission": "Trave courier",
+      "stops": 3,
+      "briefing": "written in en/de/yo/pcm"
+    },
+    "characterModels": {
+      "baseModels": 2,
+      "files": 4,
+      "uniqueMotionClips": 5,
+      "detailedPedestrianLimit": 8,
+      "playerName": "Isaac",
+      "source": "CC0 Quaternius standard bases with original street clothing"
+    },
+    "worldSaveVersion": 1,
+    "vehicleEnergy": {
+      "perVehicle": true,
+      "electricCar": 2,
+      "service": "city entrance",
+      "topUpPoints": 25,
+      "reservePoints": 20
+    },
+    "build": "production"
+  },
+  "verifiedFiles": 127,
+  "native": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "mode": "normal-clock-input-only",
+    "started": "2026-12-17T19:35:49.437Z",
+    "legs": [
+      {
+        "stage": 1,
+        "remaining": 786.2011000001017,
+        "vehicle": 90.51843917612058
+      },
+      {
+        "stage": 2,
+        "remaining": 681.7538000001967,
+        "vehicle": 90.51843917612058
+      },
+      {
+        "stage": 3,
+        "remaining": 592.8791000002775,
+        "vehicle": 90.51843917612058
+      }
+    ],
+    "errors": [],
+    "result": {
+      "won": true,
+      "reward": 1800,
+      "cash": 3300,
+      "remaining": 592.8791000002775
+    },
+    "finished": "2026-12-17T19:44:41.163Z"
+  },
+  "phone": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "scope": "Native touch pickup from genuine keyboard handoff export; not full phone mission",
+    "handoffSha256": "7d03486b35889ec61fcc4636789d0727c1c7c3056911541d3196f1cac2bb69a4",
+    "languages": [
+      {
+        "lang": "en",
+        "driveForward": true,
+        "driveReverse": true,
+        "brake": true,
+        "touchPickup": true,
+        "interruptedHold": true,
+        "pause": true,
+        "reloadCargo": true,
+        "overflow": false
+      },
+      {
+        "lang": "de",
+        "driveForward": true,
+        "driveReverse": true,
+        "brake": true,
+        "touchPickup": true,
+        "interruptedHold": true,
+        "pause": true,
+        "reloadCargo": true,
+        "overflow": false
+      },
+      {
+        "lang": "yo",
+        "driveForward": true,
+        "driveReverse": true,
+        "brake": true,
+        "touchPickup": true,
+        "interruptedHold": true,
+        "pause": true,
+        "reloadCargo": true,
+        "overflow": false
+      },
+      {
+        "lang": "pcm",
+        "driveForward": true,
+        "driveReverse": true,
+        "brake": true,
+        "touchPickup": true,
+        "interruptedHold": true,
+        "pause": true,
+        "reloadCargo": true,
+        "overflow": false
+      }
+    ],
+    "errors": []
+  },
+  "travel": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "scope": "Native UI Hannover/Hamburg roundtrip, active-job and stale-tab guards",
+    "completedSaveSha256": "d8521edd3cd3597a7354ab8642506b1344c46295ee56d2ffa64abb83e76d4058",
+    "errors": [],
+    "playerCash": 3300,
+    "completedRetained": true,
+    "activeJobGuard": true,
+    "staleTabNoWrite": true,
+    "epoch": 5
+  },
+  "evidence": "docs/previews/hannover-live-files.json",
+  "scope": "Four written briefings and both EN/DE decoded recordings, desktop/phone presentation, declared deadline-file fixture/save regression, full normal-clock keyboard mission; actual exported-handoff touch pickup/reload in all four languages; actual completed-export connected roundtrip and stale-tab guard. Does not certify a full phone-driven city mission."
+}

@@ -1,8 +1,12 @@
 # AdigunGTA2027 — current production state
 
+## Latest regional increment: Hannover Mitte
+
+Hannover’s native toolkit-return pilot is published and verified: 130 source tests/all eleven CI browser groups, exact public release-marker/127-file equality, full keyboard completion, four-language touch driving/pickup/reload and guarded connected travel. First completion pays $1,800 once; native public cash was $3,300. Current scope is six bounded city pilots/five standalone games and 63 voice clips. Approximate city models, broader realism, the remaining scenario collection and world expansion remain unfinished. [Verified release and limits](docs/HANNOVER_PILOT.md).
+
 ## Latest navigation increment: Berlin Mitte
 
-Berlin now has a sourced local map with player position/heading, named roads, actual handoff source street, mission waypoint route and free-roam hub selection. Tap Map near the upper right; zoom, fit and touch-pan work, and closing restores native driving. Required CI and actual public 120-file/four-language UI verification pass. Counts remain five bounded city pilots/five standalone games; this does not add complete traffic-law routing or certify the remaining realism requirements. [Verified release and limits](docs/BERLIN_NAVIGATION.md). Hannover is still unpublished.
+Berlin now has a sourced local map with player position/heading, named roads, actual handoff source street, mission waypoint route and free-roam hub selection. Tap Map near the upper right; zoom, fit and touch-pan work, and closing restores native driving. Required CI and actual public 120-file/four-language UI verification pass. At that navigation release, counts remained five bounded city pilots/five standalone games; this does not add complete traffic-law routing or certify the remaining realism requirements. [Verified release and limits](docs/BERLIN_NAVIGATION.md). Hannover has since been verified as the sixth bounded pilot.
 
 ## Latest shared maintenance release: traffic contact
 
@@ -10,9 +14,9 @@ PR #30 prevents NPC junction transitions into the player or parked vehicle and a
 
 ## Latest standalone increment: Behulah salvage
 
-The fifth independent game is published at https://adigungta2027.hephzibahbehulah.com/salvage.html. Actual public HTTPS verification matched the release files and passed native keyboard/touch recovery, physical wildlife failure, four-language phone controls, isolated saves and storage recovery. Three-crate salvage, depth/oxygen, solid wreck contact and wildlife avoidance are implemented in a bounded original fictional arcade field. [Verified release and limits](docs/SALVAGE_TRIAL.md). Current scope is five bounded city pilots and five standalone games; the remaining supplied collection and wider world remain unfinished.
+The fifth independent game is published at https://adigungta2027.hephzibahbehulah.com/salvage.html. Actual public HTTPS verification matched the release files and passed native keyboard/touch recovery, physical wildlife failure, four-language phone controls, isolated saves and storage recovery. Three-crate salvage, depth/oxygen, solid wreck contact and wildlife avoidance are implemented in a bounded original fictional arcade field. [Verified release and limits](docs/SALVAGE_TRIAL.md). Current scope is six bounded city pilots and five standalone games; the remaining supplied collection and wider world remain unfinished.
 
-**Bremen Altstadt / Weser lighting inspection, Lübeck Altstadt / Trave courier, animated nearby human characters, Adigun Energy, four-language regional controls, connected Hamburg/Berlin/Frankfurt progression, Frankfurt Innenstadt, Berlin Mitte, Harbor conversation controls, Hamburg district population/travel, Harbor lights and Chapter One are merged, published and verified.**
+**Bremen Altstadt / Weser lighting inspection, Lübeck Altstadt / Trave courier, animated nearby human characters, Adigun Energy, four-language regional controls, connected progression across all six published pilots, Frankfurt Innenstadt, Berlin Mitte, Harbor conversation controls, Hamburg district population/travel, Harbor lights and Chapter One are merged, published and verified.**
 
 Play Hamburg: https://adigungta2027.hephzibahbehulah.com/
 
@@ -24,17 +28,19 @@ Play Lübeck: https://adigungta2027.hephzibahbehulah.com/lubeck.html
 
 Play Bremen: https://adigungta2027.hephzibahbehulah.com/bremen.html
 
+Play Hannover: https://adigungta2027.hephzibahbehulah.com/hannover.html
+
 **Try the new conversation:** Enter Hamburg → Escape → Harbor crew mission → Play conversation. Select English or Deutsch. Choose the careful or express job to start. Follow the gold route, park, exit with F and hand over with E. Tab opens the existing five-objective chapter. Escape also opens the landmark journal.
 
-## Next geography foundation: Hannover Mitte
+## Hannover source foundation
 
-A bounded ODbL street/building extract and input-driven source-collider feasibility checks are prepared for Hannover, Lower Saxony. No public destination or runtime feature is added. [Counts, provenance and remaining gates](docs/geography/HANNOVER_PREPARATION.md).
+The bounded ODbL Hannover source foundation has been promoted into the verified runtime pilot. Its original foundation release added no public runtime destination; the later pilot release is documented above. [Counts, provenance and remaining gates](docs/geography/HANNOVER_PREPARATION.md).
 
 ## Previous standalone increment: Behulah drawbridge
 
 The fourth independent game is live at https://adigungta2027.hephzibahbehulah.com/bridge.html. Public verification matched 116 game files and passed keyboard success, physical water failure, phone controls, four text languages and isolated records. This is a short original arcade stunt, not real geography or full vehicle physics. [Release evidence and limits](docs/DRAWBRIDGE_STUNT.md). At that release, scope was five bounded city pilots and four standalone games; the remaining source collection/world expansion is unfinished.
 
-## Latest regional increment: Bremen Altstadt
+## Previous regional increment: Bremen Altstadt
 
 The bounded Bremen pilot has three ordered drive/park/on-foot lighting inspections, sustained three-second actions, a fifteen-minute deadline, failure/recovery, first-only $1,600 payment and validated separate/connected progress. Written controls and briefings support all four languages; new stock synthetic speech is EN/DE only. This is a fictional game inspection on approximate sourced geometry, not an electrical procedure or completed city/state. At that regional release, public scope was five bounded city pilots and three standalone games. The owner assigns AdigunGTA2027 to the Trading brand.
 
