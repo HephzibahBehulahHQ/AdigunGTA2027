@@ -1,6 +1,6 @@
-# Behulah drawbridge — browser release candidate
+# Behulah drawbridge — verified browser release
 
-This standalone trial adapts the owner's inventoried Lua 12 concept with original harbour geometry, not FiveM/GTA assets or Leonida Keys geography. It is an arcade stunt course, not another real city import or completion of the full scenario collection. The current public scope remains five bounded city pilots and three standalone games until this candidate is deployed and publicly verified.
+This standalone trial adapts the owner's inventoried Lua 12 concept with original harbour geometry, not FiveM/GTA assets or Leonida Keys geography. It is an arcade stunt course, not another real city import or completion of the full scenario collection. The current public scope is five bounded city pilots and four standalone games.
 
 ## Play and rules
 
@@ -24,4 +24,6 @@ A complete touch-driven win passed on the English phone layout. German, Yorùbá
 
 The renderer component harness separately checks an actual 1280×720 WebGL buffer, raised deck, stopped traffic and resource disposal. It is explicitly a component test, not a substitute for the keyboard/touch acceptance above. Geometry, vehicles and engine tone are original procedural work; Three.js keeps its existing MIT attribution.
 
-Receipts: `previews/drawbridge-evidence.json`, `drawbridge-renderer-evidence.json` and actual `drawbridge-*.png` captures. `tests/bridge-browser.mjs` runs the built app; `scripts/verify-drawbridge-release.mjs` verifies actual public release bytes and repeats the UI checks. CI, final deployment and public receipts are still required before publication is reported complete.
+Receipts: `previews/drawbridge-evidence.json`, `drawbridge-renderer-evidence.json` and actual `drawbridge-*.png` captures. `tests/bridge-browser.mjs` runs the built app; `scripts/verify-drawbridge-release.mjs` verifies actual public release bytes and repeats the UI checks. Public verification passed on 2026-12-17 at 03:54 UTC: all 116 game files matched the deployed release; keyboard success, water failure, four-language phone checks, save isolation and storage recovery passed without page errors. See `previews/drawbridge-live-files.json` and `previews/drawbridge-live-evidence.json`.
+
+PR #27 merged as `8fd1554aacbb92d1b7691330dd452a6d62e7df66`; tested head `6a8f124db50d6d08f9a2293e9bf01af847ff7042`, compiled source `f1e27a64b23c9cd3342735a00df59fb4da0d8f9d`. CI `49969863997` passed 103 pure tests and all 16 browser suites. Pages `49971003011` succeeded.

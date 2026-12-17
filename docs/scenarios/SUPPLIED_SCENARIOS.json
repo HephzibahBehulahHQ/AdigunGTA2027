@@ -238,8 +238,8 @@
       "sourceNumber": 12,
       "title": "Leonida Keys Drawbridge Jump Event",
       "description": "Rotates a bridge deck prop upwards to create a functional stunt ramp, flashes traffic warnings, and applies a slight boost to airborne vehicles.",
-      "implementationStatus": "requires-browser-implementation",
-      "playableInCurrentRelease": false,
+      "implementationStatus": "original-arcade-drawbridge-browser-variant",
+      "playableInCurrentRelease": true,
       "sourceLine": 635,
       "requiredSystems": [
         "bridge deck collision",
@@ -247,7 +247,13 @@
         "traffic closure",
         "vehicle airborne physics"
       ],
-      "plannedBatch": "after-required-systems"
+      "plannedBatch": "after-required-systems",
+      "browserAdaptation": {
+        "entry": "bridge.html",
+        "variant": "original fictional harbour short stunt trial",
+        "documentation": "docs/DRAWBRIDGE_STUNT.md",
+        "limits": "Arcade deck contact and ballistic flight; no source-engine props, real Leonida Keys geography or rigid-body suspension."
+      }
     },
     {
       "id": "lua-13",

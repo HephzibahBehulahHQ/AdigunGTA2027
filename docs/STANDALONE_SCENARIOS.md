@@ -4,7 +4,7 @@ The owner clarified that the supplied scenario collection means **separate playa
 
 ## Counts and current state
 
-The two inventoried scenario documents contain 40 numbered source entries: 20 Lua/FiveM systems and 20 JavaScript mission descriptions, with some overlapping mechanics. This is not proof of 40 complete independent games. The owner's 50+ target remains broader than that verified inventory. The energy system has a published browser adaptation as a shared mechanic; it is not a finished standalone heist game. The first standalone Library entry is the parked-depot variant documented in `ARMORED_HEIST.md`; its release receipt records publication status. The second entry is the independent neon race documented in `NEON_CIRCUIT.md`. The third entry is the independent gallery stealth game documented in `GALLERY_STEALTH.md`. The remaining collection is unfinished. Do not equate the generated 10,000 contract configurations, city pilots or new voice recordings with this scenario collection.
+The two inventoried scenario documents contain 40 numbered source entries: 20 Lua/FiveM systems and 20 JavaScript mission descriptions, with some overlapping mechanics. This is not proof of 40 complete independent games. The owner's 50+ target remains broader than that verified inventory. The energy system has a published browser adaptation as a shared mechanic; it is not a finished standalone heist game. The first standalone Library entry is the parked-depot variant documented in `ARMORED_HEIST.md`; its release receipt records publication status. The second entry is the independent neon race documented in `NEON_CIRCUIT.md`. The third entry is the independent gallery stealth game documented in `GALLERY_STEALTH.md`. The fourth entry is the independent drawbridge stunt documented in `DRAWBRIDGE_STUNT.md`. The remaining collection is unfinished. Do not equate the generated 10,000 contract configurations, city pilots or new voice recordings with this scenario collection.
 
 ## Required experience
 
@@ -31,6 +31,6 @@ Use actual keyboard/touch controls through the whole run against collision geome
 This changes delivery structure, not the completed-state claims of existing city pilots. Geographical expansion remains a longer-term target; standalone games must have truthful explicit settings rather than presenting all Germany/world locations as complete.
 
 
-## Next release candidate: Behulah drawbridge
+## Fourth published game: Behulah drawbridge
 
-The Lua 12 browser candidate is an independent short stunt trial with moving-deck contact, traffic closure/warnings, ballistic flight, physical loss, marked-zone braking and isolated records. It does not reuse a courier route under a new title. Written controls and recovery support all four languages. [Local acceptance and publication status](DRAWBRIDGE_STUNT.md) distinguish the working candidate from the current three published entries; availability and inventory flags change only with its verified release.
+The Lua 12 browser adaptation is an independent short stunt trial with moving-deck contact, traffic closure/warnings, ballistic flight, physical loss, marked-zone braking and isolated records. It does not reuse a courier route under a new title. Written controls and recovery support all four languages. [Public acceptance and release evidence](DRAWBRIDGE_STUNT.md) record its verified publication. Four standalone games are live; the rest of the source collection remains unfinished.

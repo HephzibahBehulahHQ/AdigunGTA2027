@@ -154,7 +154,7 @@ The sourced extract contains 2,553 road segments and 5,765 building footprints. 
 
 ## Standalone Scenario Library
 
-The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of three independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
+The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of four independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
 
 The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 59 gameplay voice clips including this introduction.
 
@@ -177,3 +177,7 @@ The third Scenario Library entry, **The Behulah gallery**, opens at `gallery.htm
 The published Bremen pilot turns the bounded source dataset into a three-stop inspection round. Drive to Ostertorsteinweg, Altenwall near the Weser and Am Wall; park, exit and hold the inspection action for three seconds. The fifteen-minute deadline, interrupted holds, failure/recovery, first-only $1,600 payment, validated Bremen save and guarded connected transfers are implemented. Text and touch-control labels support English, German, Yorùbá and Nigerian Pidgin; the new stock synthetic briefings are English/German only.
 
 Buildings are approximate and the map covers a finite Altstadt district. This is a fictional game inspection, not real electrical instruction, whole-city/state completion or another standalone source scenario. See [Bremen pilot acceptance and publication status](docs/BREMEN_PILOT.md); the receipt records passed CI, deployment and actual public mission/phone verification.
+
+## Behulah drawbridge stunt
+
+Play [the independent drawbridge trial](https://adigungta2027.hephzibahbehulah.com/bridge.html) from the Scenario Library. Time the moving ramp, clear the channel and brake inside the green zone. This short original arcade course has keyboard/touch controls, success, physical failure, retry and isolated records in all four text languages. It is not real city geography or a rigid-body driving simulation. [Verified release and limits](docs/DRAWBRIDGE_STUNT.md).
