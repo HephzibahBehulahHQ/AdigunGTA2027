@@ -6,7 +6,7 @@ Hannover’s native toolkit-return pilot is published and verified: 130 source t
 
 ## Latest navigation increment: Berlin Mitte
 
-Berlin now has a sourced local map with player position/heading, named roads, actual handoff source street, mission waypoint route and free-roam hub selection. Tap Map near the upper right; zoom, fit and touch-pan work, and closing restores native driving. Required CI and actual public 120-file/four-language UI verification pass. At that navigation release, counts remained five bounded city pilots/five standalone games; this does not add complete traffic-law routing or certify the remaining realism requirements. [Verified release and limits](docs/BERLIN_NAVIGATION.md). Hannover has since been verified as the sixth bounded pilot.
+Berlin has a sourced local map with player position/heading, named roads, actual handoff source street, mission route and free-roam hub selection. The matching 3D beacon now follows the selected destination, while active jobs retain their own guidance. Zoom/fit and touch-pan work; closing restores native driving. Required CI and actual public 127-file/four-language UI verification pass. Counts remain six bounded city pilots/five standalone games; complete traffic-law routing and broader realism remain unfinished. [Verified release and limits](docs/BERLIN_NAVIGATION.md).
 
 ## Latest shared maintenance release: traffic contact
 

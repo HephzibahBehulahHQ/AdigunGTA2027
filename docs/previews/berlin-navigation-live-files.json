@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-17T19:29:20.694Z",
+  "checkedAt": "2026-12-17T19:57:52.512Z",
   "release": {
     "product": "AdigunGTA2027",
-    "publicAssetRevision": "df03e59cdaf965a7fbd8",
-    "sourceCommit": "e18b971c0913dbe79eb39cc86b51e536d86a4e4e",
+    "publicAssetRevision": "e88b7c239b08aac46ef2",
+    "sourceCommit": "56fbc4cd9cf26bed8f4fc899658b2a9e6ee1abc0",
     "entry": "index.html",
     "studio": "Enter Hamburg",
     "standaloneScenarios": [
@@ -61,7 +61,7 @@
     "sideMissions": [
       "Harbor lights"
     ],
-    "voiceClips": 61,
+    "voiceClips": 63,
     "spokenExtras": {
       "pcm": [
         "isaac-intro"
@@ -81,6 +81,7 @@
       "frankfurt",
       "lubeck",
       "bremen",
+      "hannover",
       "legacy"
     ],
     "frankfurt": {
@@ -110,8 +111,22 @@
       "berlin",
       "frankfurt",
       "lubeck",
-      "bremen"
+      "bremen",
+      "hannover"
     ],
+    "hannover": {
+      "entry": "hannover.html",
+      "scope": "bounded Mitte pilot; approximate building models",
+      "mission": "Leine toolkit return",
+      "stops": 3,
+      "interaction": "park, exit, walk to public walkway contact and hold for two stationary seconds",
+      "cargo": "toolbox pickup, carriage, delivery and report",
+      "progress": "separate validated local save and guarded connected slot",
+      "spokenBriefings": [
+        "en",
+        "de"
+      ]
+    },
     "bremen": {
       "entry": "bremen.html",
       "scope": "bounded Altstadt pilot; approximate building models",
@@ -154,12 +169,12 @@
     {
       "path": "berlin.html",
       "bytes": 4062,
-      "sha256": "3beb828b644841241365d132c8bc1813b730e3f7910f4cb68e991b3e8db365a0"
+      "sha256": "51e52da1090df7b53e7cdb9d67858a952bf80932678102ac6f6c61264dd64758"
     },
     {
       "path": "bremen.html",
       "bytes": 3736,
-      "sha256": "817451bd216a3bd0e1a3c9bcb2452b4da9b034a72b0dcd5e4716763801bba629"
+      "sha256": "6389d06826d5e3f68791892ddf8554b54557bd9f6649fe355be09bcc4a874cee"
     },
     {
       "path": "bridge.html",
@@ -169,7 +184,7 @@
     {
       "path": "frankfurt.html",
       "bytes": 3675,
-      "sha256": "756d5033972a8680c4c46c250b7282c6629aa2411ea36c4378aae9678ac81d55"
+      "sha256": "2b2cc5935a0b79b9bec498690db9e11b424912305c5dc402ac5c409e2f35adc4"
     },
     {
       "path": "gallery.html",
@@ -177,14 +192,19 @@
       "sha256": "db2f0116525450293e92a9493d685546ddc105156c4797ef1f6a66498a215eb7"
     },
     {
+      "path": "hannover.html",
+      "bytes": 2335,
+      "sha256": "deb210dd13eceb15cac547b620c27121933aa41b50080376a0a5f96c13b5721b"
+    },
+    {
       "path": "index.html",
-      "bytes": 6478,
-      "sha256": "b8788075cf0d3c5e4b936435858e2cd2e70b6e2798df1c346b2573b4967febd7"
+      "bytes": 6556,
+      "sha256": "be1d1f664a363cd694747e6b9431382b455f05cdfbc6b3b2e317382c075e6a13"
     },
     {
       "path": "lubeck.html",
       "bytes": 3654,
-      "sha256": "2a73bf54b5aefafa1132e40e1123386ad5b99c1a484e3630a2e2a4d705f95ec8"
+      "sha256": "606a54b911c1638a7877656337b3a75669abec23fb1e510e15a09a9ad79aa9a4"
     },
     {
       "path": "race.html",
@@ -199,17 +219,17 @@
     {
       "path": "scenarios.html",
       "bytes": 5147,
-      "sha256": "9b7352fb9816917e8ee4a2dc09577bda37fe65e994ab46897f5e8d8774d8ff09"
+      "sha256": "21911948597d8b186d63911d898a3d79b749f1f605b540d929cc4afa49ad3207"
     },
     {
-      "path": "assets/berlin-DMU8_ADx.js",
-      "bytes": 20761,
-      "sha256": "0b1ec47559588e19c429b324deafc29a9a876d255b8b923cf4b1298647dc20e1"
+      "path": "assets/berlin-DrXP6qFd.js",
+      "bytes": 20953,
+      "sha256": "70a12b720452ed34837fd5a17bc3c5ed74d93c6e1514569bcab6d5ab5adcfd1d"
     },
     {
-      "path": "assets/bremen-Cl-UAV9x.js",
+      "path": "assets/bremen-BqndyOWK.js",
       "bytes": 20619,
-      "sha256": "cb0651b75014961510cebaf524861e633ab47de6fc689ec50f16129af1a05df5"
+      "sha256": "0ba1ca8306456896bc731606e24b09d3d3eeda032905591316bf325c31f01be7"
     },
     {
       "path": "assets/bridge-CQ6-qyz5.css",
@@ -227,14 +247,14 @@
       "sha256": "570f85d22418491247bad339ce0c8b0900eb2855ece48ca3436badc2003ee765"
     },
     {
-      "path": "assets/characters-wq3PS4BW.js",
+      "path": "assets/characters-BawmsKGK.js",
       "bytes": 51753,
-      "sha256": "b5b85fbc19bbd021c70467cfc82337098ee50a47a169b604548990e6540acd9c"
+      "sha256": "395a64bd8215755979fbf5dd8edfb04c9567886a691137db12d6342b34bf820a"
     },
     {
-      "path": "assets/frankfurt-Dc-J76mz.js",
+      "path": "assets/frankfurt-DTmHYgHH.js",
       "bytes": 14666,
-      "sha256": "3d5c77801c0e30ea6b48a509913f39238a9ae94f669d96cc87071614cebd68a8"
+      "sha256": "4de1e977a0a4138ad33bb1d13bd65606dc9ee63b78dbeec74f5c371f82e02a30"
     },
     {
       "path": "assets/gallery-kQ_zXpjH.js",
@@ -247,14 +267,24 @@
       "sha256": "3c8e3360c1bba3bf7793417bd975f08379643c7b25ffeab52c9f04b75b5d6216"
     },
     {
-      "path": "assets/hamburg-world-BBVIwTP4.js",
-      "bytes": 112943,
-      "sha256": "bb007bbc9e72a40c604f14896000ffe56543c78550038fb950d68133db77dd7b"
-    },
-    {
       "path": "assets/hamburg-world-BgeoM9o1.css",
       "bytes": 19088,
       "sha256": "70abea3ed697c68b9d8028067c8c862125a2b04793951a883661e05c1158b04d"
+    },
+    {
+      "path": "assets/hamburg-world-CceNUf4G.js",
+      "bytes": 113127,
+      "sha256": "aeb922817c4bf9c5480c3238d0bfb2acbf03af10c3fb8a0dd96f25dc6177328b"
+    },
+    {
+      "path": "assets/hannover-C26tTtKh.js",
+      "bytes": 31080,
+      "sha256": "aca7cacb22be83c11178d66ab80af88bef69f0e1c98d8b855908ce1aeaf86ecf"
+    },
+    {
+      "path": "assets/hannover-DQOyPlp7.css",
+      "bytes": 1571,
+      "sha256": "869fd63381001b8919d2539188fd6a7e6a0e5355856c2de135f95bc298e14bbd"
     },
     {
       "path": "assets/heist-text-BWxDvanX.js",
@@ -267,14 +297,14 @@
       "sha256": "871a0af1664c7b3cc3b0d5d0a040c8f3fb8885df79d359472e4c336db9b0821f"
     },
     {
-      "path": "assets/lubeck-BmECRHWp.js",
+      "path": "assets/lubeck-Cbc0v0KO.js",
       "bytes": 17316,
-      "sha256": "8c68feb05ca5f36c3fbe832dc592b062dd886ad663e2089134cc3ed227e4712a"
+      "sha256": "76c5ea6dadd741991a824a0b2c069d2e7dfdeb51068fae8f468580e95638c23b"
     },
     {
-      "path": "assets/main-YvVR6mIc.js",
-      "bytes": 47953,
-      "sha256": "2ea62f435e744f7f922731f17b3c2efb8b9797912ea871b5548bfedf3c1c6a62"
+      "path": "assets/main-Cm2SBAfl.js",
+      "bytes": 47975,
+      "sha256": "4068585e7c869a04eff7b6613afc57ba20c82be3b83e5daf217eb5132a12c684"
     },
     {
       "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
@@ -312,9 +342,9 @@
       "sha256": "958a31d9c029b27e9c46ed225c6af6ce45db790a0bd9a432a4bfe9d1f6a4e5f9"
     },
     {
-      "path": "assets/scenarios-CSQ39yij.js",
+      "path": "assets/scenarios-DF__45qf.js",
       "bytes": 15072,
-      "sha256": "7896771b899597392ae253a179f21ef67d1a30741bbe040395072811d8f167df"
+      "sha256": "d2bbbce75a3aff4518e84e2c2aafda4f385d39b9d9a9f7b98b9c7348ed64a24d"
     },
     {
       "path": "assets/three-BOsXFWmh.js",
@@ -340,6 +370,11 @@
       "path": "maps/hamburg.json",
       "bytes": 4740567,
       "sha256": "382ca51be9f0f5aa350965796a77d45918e919679b5496897dc4ff16b7a8fa1d"
+    },
+    {
+      "path": "maps/hannover.json",
+      "bytes": 4380725,
+      "sha256": "637ce09fc14107a1afaa209d799e91df734bcd15ee0365036d8b7ab7ab74ac35"
     },
     {
       "path": "maps/lubeck.json",
@@ -440,6 +475,21 @@
       "path": "voices/frankfurt-en.mp3",
       "bytes": 106622,
       "sha256": "0fcba433d8833c38405bd747b920f2d9f81895b2245e2b95364f044369560b60"
+    },
+    {
+      "path": "voices/hannover-credits.json",
+      "bytes": 2630,
+      "sha256": "10e3d9974018b4a3c2b346466c153b958d5b54517f05ccff5755fd030ab6a9f6"
+    },
+    {
+      "path": "voices/hannover-de.mp3",
+      "bytes": 335037,
+      "sha256": "c45c10a646f465e03d23d24d786b550f12b785c8662c070f5defbf67d3d54ecb"
+    },
+    {
+      "path": "voices/hannover-en.mp3",
+      "bytes": 297003,
+      "sha256": "f522af7ddfc2b5565219354472e40860ab9cc249bd9fe0753b6eb115494ff2d8"
     },
     {
       "path": "voices/harbor-careful-nia-de.mp3",
@@ -805,6 +855,7 @@
       }
     ],
     "freeDestination": true,
+    "renderedDestinationMarker": true,
     "freeMissionInactive": true,
     "freeCashUnchanged": true
   }

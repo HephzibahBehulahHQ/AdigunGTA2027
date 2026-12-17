@@ -1,15 +1,17 @@
 {
   "product": "AdigunGTA2027",
-  "feature": "Berlin sourced navigation",
-  "testedHead": "2158702ec2611f11cb539ae465295f243c25f54f",
-  "mergeCommit": "176b17db60409ac1c493fae47cb5f4694bc5413b",
-  "validationRun": 50136179526,
+  "feature": "Berlin sourced navigation and matching world marker",
+  "testedHead": "0d09a29547421fe2add8363380e590a676afa17f",
+  "mergeCommit": "df069c9d4d869fdef0d9ed42e6ac17b24b1d9810",
+  "validationRun": 50140879780,
   "validationConclusion": "success",
-  "pagesRun": 50138102418,
+  "sourceTests": 130,
+  "browserGroups": 11,
+  "pagesRun": 50143673936,
   "pagesConclusion": "success",
-  "publicVerifiedAt": "2026-12-17T19:29:20.694Z",
-  "sourceCommit": "e18b971c0913dbe79eb39cc86b51e536d86a4e4e",
-  "verifiedFiles": 120,
+  "publicVerifiedAt": "2026-12-17T19:57:52.512Z",
+  "sourceCommit": "56fbc4cd9cf26bed8f4fc899658b2a9e6ee1abc0",
+  "verifiedFiles": 127,
   "publicBrowser": {
     "origin": "https://adigungta2027.hephzibahbehulah.com",
     "languages": [
@@ -63,9 +65,22 @@
       }
     ],
     "freeDestination": true,
+    "renderedDestinationMarker": true,
     "freeMissionInactive": true,
     "freeCashUnchanged": true
   },
   "evidence": "docs/previews/berlin-navigation-live-files.json",
-  "scope": "Five existing bounded city pilots/five standalone games unchanged; existing waypoint graph, not complete one-way/turn-restriction navigation. Hannover remains unpublished."
+  "history": [
+    {
+      "pr": 32,
+      "testedHead": "2158702ec2611f11cb539ae465295f243c25f54f",
+      "mergeCommit": "176b17db60409ac1c493fae47cb5f4694bc5413b",
+      "validationRun": 50136179526,
+      "pagesRun": 50138102418,
+      "verifiedFiles": 120,
+      "verifiedAt": "2026-12-17T19:29:20.694Z",
+      "evidenceCommit": "9b6f7010e4c08a5557a19f375a30c3c545bcd91a"
+    }
+  ],
+  "scope": "Six bounded city pilots/five standalone games unchanged; existing waypoint graph, not complete one-way/turn-restriction navigation. Selection does not move the player, activate a mission or change money."
 }
