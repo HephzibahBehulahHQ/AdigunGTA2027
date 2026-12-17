@@ -8,8 +8,15 @@ export function routeKeys(s,cars,memory){
  if(!memory.escape&&memory.stopped>3){memory.stopped=0;memory.escape=[...memory.trail].reverse().find(p=>Math.hypot(s.x-p.x,s.z-p.z)>5&&Math.hypot(s.x-p.x,s.z-p.z)<10);memory.escapeUntil=s.expedition.remaining-3;}
  if(memory.escape){const p=memory.escape,angle=Math.atan2(-(p.x-s.x),-(p.z-s.z)),reverse=Math.abs(Math.atan2(Math.sin(angle-s.heading),Math.cos(angle-s.heading)))>1.8,desired=angle+(reverse?Math.PI:0),error=Math.atan2(Math.sin(desired-s.heading),Math.cos(desired-s.heading)),v=s.speed*(reverse?-1:1),keys=[];if(v<-.5||v>6)keys.push(' ');else if(v<5)keys.push(reverse?'s':'w');if(reverse?error<-.04:error>.04)keys.push('a');if(reverse?error>.04:error<-.04)keys.push('d');return keys;}
 
- const reverse=memory.reverse,p=s.mission.points[s.mission.index],desired=Math.atan2(-(p.x-s.x),-(p.z-s.z))+(reverse?Math.PI:0),error=Math.atan2(Math.sin(desired-s.heading),Math.cos(desired-s.heading));let speed=Math.abs(error)>.8?4:Math.abs(error)>.3?8:24;
- const direction=reverse?-1:1,fx=-Math.sin(s.heading)*direction,fz=-Math.cos(s.heading)*direction;
- for(const c of cars){const x=c.x-s.x,z=c.z-s.z,ahead=x*fx+z*fz,lateral=Math.abs(-x*fz+z*fx);if(ahead>0&&ahead<Math.max(10,Math.abs(s.speed)*2)&&lateral<2.8)speed=Math.min(speed,Math.max(0,(ahead-5)*.8));}
+ const reverse=memory.reverse,p=s.mission.points[s.mission.index],before=s.mission.points[Math.max(0,s.mission.index-1)],after=s.mission.points[Math.min(s.mission.points.length-1,s.mission.index+1)],a=s.mission.index?before:p,b=s.mission.index?p:after,len=Math.hypot(b.x-a.x,b.z-a.z)||1,nx=-(b.z-a.z)/len,nz=(b.x-a.x)/len;
+ let target=p,avoiding=false;
+ const direction=reverse?-1:1,fx=-Math.sin(s.heading)*direction,fz=-Math.cos(s.heading)*direction,dx=(b.x-a.x)/len,dz=(b.z-a.z)/len;
+ const obstacle=cars.map(c=>({...c,ahead:(c.x-s.x)*fx+(c.z-s.z)*fz,lateral:Math.abs(-(c.x-s.x)*fz+(c.z-s.z)*fx)})).filter(c=>c.ahead>0&&c.ahead<25&&c.lateral<3.5).sort((a,b)=>a.ahead-b.ahead)[0];
+ if(obstacle){const along=(obstacle.x-a.x)*dx+(obstacle.z-a.z)*dz,center={x:a.x+dx*along,z:a.z+dz*along};
+ const candidates=[2.6,-2.6,2.8,-2.8,3.2,-3.2].map(offset=>({mid:{x:center.x+nx*offset,z:center.z+nz*offset},point:{x:center.x+dx*6+nx*offset,z:center.z+dz*6+nz*offset}})).filter(q=>(!memory.clear||memory.clear(q.mid)&&memory.clear(q.point))&&cars.every(c=>Math.hypot(c.x-q.mid.x,c.z-q.mid.z)>2.55&&Math.hypot(c.x-q.point.x,c.z-q.point.z)>2.55));candidates.sort((a,b)=>Math.hypot(a.point.x-s.x,a.point.z-s.z)-Math.hypot(b.point.x-s.x,b.point.z-s.z));if(candidates.length){target=candidates[0].point;avoiding=true;}}
+
+ const desired=Math.atan2(-(target.x-s.x),-(target.z-s.z))+(reverse?Math.PI:0),error=Math.atan2(Math.sin(desired-s.heading),Math.cos(desired-s.heading));let speed=Math.abs(error)>.8?4:Math.abs(error)>.3?8:24;if(avoiding)speed=Math.min(speed,5);
+
+ for(const c of cars){const x=c.x-s.x,z=c.z-s.z,ahead=x*fx+z*fz,lateral=Math.abs(-x*fz+z*fx);if(!avoiding&&ahead>0&&ahead<Math.max(10,Math.abs(s.speed)*2)&&lateral<2.8)speed=Math.min(speed,Math.max(0,(ahead-5)*.8));}
  const keys=[];if(reverse?s.speed>-speed+1:s.speed<speed-1)keys.push(reverse?'s':'w');if(reverse?s.speed<-speed-1:s.speed>speed+1)keys.push(' ');if(reverse?error<-.04:error>.04)keys.push('a');if(reverse?error>.04:error<-.04)keys.push('d');return keys;
 }

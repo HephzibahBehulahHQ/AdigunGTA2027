@@ -25,7 +25,7 @@ jobs:
     name: browser (${{ matrix.group }})
     needs: build_check
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: ${{ matrix.group == 'hannover' && 35 || 15 }}
     strategy:
       fail-fast: false
       matrix:
@@ -38,6 +38,8 @@ jobs:
             command: node tests/bridge-browser.mjs
           - group: gallery
             command: node tests/gallery-browser.mjs
+          - group: hannover
+            command: node tests/hannover-browser.mjs
           - group: bremen
             command: node tests/bremen-browser.mjs
           - group: race
