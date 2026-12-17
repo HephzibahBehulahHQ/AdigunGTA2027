@@ -152,7 +152,7 @@ The sourced extract contains 2,553 road segments and 5,765 building footprints. 
 
 ## Standalone Scenario Library
 
-The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is one independent game, not a finished 40/50+ collection or the source's moving-truck implementation.
+The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of three independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
 
 The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 59 gameplay voice clips including this introduction.
 
@@ -164,3 +164,7 @@ The main landing uses an original floating, animated menu over the live city: **
 ## Adigun neon circuit
 
 The Scenario Library also provides an independent five-lap night race at `race.html`, with seven moving rivals, ordered gates, placement, three nitro charges, simplified drift steering, a lap-three physical roadblock, win/loss/replay and separate local race records. Four text languages and keyboard/touch controls are included. Its fictional course does not claim real city geography or completion of all supplied JS 03/Lua 08 features. [Rules and limits](docs/NEON_CIRCUIT.md).
+
+## Independent gallery stealth
+
+The third Scenario Library entry, **The Behulah gallery**, opens at `gallery.html`. In an original fictional cutaway interior, two guards patrol with wall-occluded sight. Cut the lights, swap the painting while unseen, then extract beside a parked van. Capture, timeout, cancellation, replay/records and validated separate saves have real outcomes. Keyboard/touch and all four text languages are supported. The van is not driveable; gala crowds, multiplayer and source cash/RP rewards remain unfinished. [Controls, scope and public verification](docs/GALLERY_STEALTH.md).
