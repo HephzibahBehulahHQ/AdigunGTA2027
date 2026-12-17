@@ -197,3 +197,7 @@ Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **
 ## Checked car exits
 
 The six city pilots share the checked pedestrian exit selector. Keyboard and touch vehicle controls avoid sampled building/traffic/water obstacles or refuse the exit before changing player/car/profile state. Real-map regressions and actual public controls passed at five previously unsafe locations; broader vehicle/driver realism remains unfinished. [Verified scope and limits](docs/VEHICLE_ACCESS.md).
+
+### Seated driver in mapped city pilots
+
+Isaac now remains visible in the original car interior while driving and returns to the authored walking animations on exit. Shared rendering covers all six bounded pilots; actual public driver/vehicle transitions were verified at five declared geometry regression locations. Cars remain stylised, and passengers, cockpit camera and animated steering/wheels are pending. [Verified release and limits](docs/SEATED_DRIVER.md).

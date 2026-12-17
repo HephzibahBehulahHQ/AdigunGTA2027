@@ -1,0 +1,41 @@
+{
+  "status": "published and publicly verified",
+  "compiledSourceCommit": "83f1a9180ceb8df25ff5b61143e486a0bd51842e",
+  "testedHead": "9ff60410fce0aaf1b3adfdfdf0620f3ec16791bd",
+  "mergeCommit": "6a74b09ba058974d1e1cdbcc5941452420fa703c",
+  "pullRequest": 35,
+  "requiredCI": {
+    "run": 50157849085,
+    "result": "success",
+    "sourceTests": 138,
+    "browserGroups": 12,
+    "totalJobs": 14
+  },
+  "pages": {
+    "run": 50159995498,
+    "result": "success"
+  },
+  "public": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "checkedAt": "2026-12-17T21:20:47.090Z",
+    "exactGameFiles": 127,
+    "nativeCities": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen"
+    ],
+    "receipt": "previews/driver-live-files.json",
+    "transport": "Actual normal-CA HTTPS via curl; no fixture game responses",
+    "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence"
+  },
+  "additionalLocalCheck": "Hannover native spawn: seated driver, keyboard exit/standing, return/seated, cash unchanged; required Hannover browser group also passed",
+  "limitations": [
+    "Five public native cases use declared source-geometry imports; not full-route or mission-success evidence.",
+    "Six bounded city pilots share the renderer; training-city character presentation is separate.",
+    "Stylised original cars and licensed stock character, not a photoreal cabin or owner likeness.",
+    "Passengers, steering/wheel animation, cockpit camera and driver changes remain pending.",
+    "Slow software-rendered phone timing is recorded; smooth real-device performance is not certified."
+  ]
+}

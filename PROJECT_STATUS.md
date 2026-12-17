@@ -234,3 +234,7 @@ The thread's Codex Goal remains active: detailed Hamburg, all 16 German states, 
 Higher fidelity architecture/characters, actor-quality performances and facial animation, broader region streaming, full four-language conversation translation/native review, native/Unity/console builds, combat, multiplayer and advanced scenarios remain further work. This verified browser increment does not complete the full original specification. See docs/STREET_LIFE.md, docs/HARBOR_LIGHTS.md, docs/VOICE_PACING.md, docs/REQUIREMENTS.md and docs/geography.
 
 Frankfurt source configuration is in `docs/geography/regions/frankfurt.json`; its bounded pilot is now published. The fetch/import tools can stage future candidates outside public assets without making untested regions available on the website.
+
+## Seated driver release
+
+PR35 merged as `6a74b09ba058974d1e1cdbcc5941452420fa703c` after required CI50157849085 succeeded (138 source tests; 12 browser groups). Pages50159995498 succeeded. Actual normal-CA public checks at 2026-12-17T21:20:47.090Z matched 127 game files and passed five native driver/exit/return cases using declared source-geometry imports. Hannover native spawn and required presentation checks also passed. This adds an original interior and seated licensed character, not photorealism, passengers or a cockpit camera. [Receipt](docs/driver-release.json).
