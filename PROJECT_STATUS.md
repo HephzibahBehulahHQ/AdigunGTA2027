@@ -1,5 +1,9 @@
 # AdigunGTA2027 — current production state
 
+## Latest shared maintenance: checked car exits
+
+Hamburg, Berlin, Frankfurt, Lübeck and Bremen now use Hannover’s checked-path exit selector through their actual keyboard/context/menu controls. Known source poses could previously put a pedestrian inside an obstacle beside a clear parked car. All 138 source tests, twelve required CI browser groups and actual public 127-file/five-city keyboard/touch geometry regressions pass. A blocked exit preserves player/car/profile state; its explanation supports all four written languages. These geometry fixtures do not certify new full-route driving. Counts remain six bounded city pilots/five standalone games and 63 voice clips. [Release evidence and limits](docs/VEHICLE_ACCESS.md).
+
 ## Latest regional increment: Hannover Mitte
 
 Hannover’s native toolkit-return pilot is published and verified: 130 source tests/all eleven CI browser groups, exact public release-marker/127-file equality, full keyboard completion, four-language touch driving/pickup/reload and guarded connected travel. First completion pays $1,800 once; native public cash was $3,300. Current scope is six bounded city pilots/five standalone games and 63 voice clips. Approximate city models, broader realism, the remaining scenario collection and world expansion remain unfinished. [Verified release and limits](docs/HANNOVER_PILOT.md).

@@ -1,0 +1,85 @@
+{
+  "product": "AdigunGTA2027",
+  "feature": "Checked pedestrian exits across existing city pilots",
+  "testedHead": "93a87ac48d01cd019c14090e5f5bee2fad293a32",
+  "mergeCommit": "b5f6a1963378bcbbcb41240cdbec72f966ea3e5b",
+  "validationRun": 50149142261,
+  "validationConclusion": "success",
+  "sourceTests": 138,
+  "browserGroups": 12,
+  "pagesRun": 50151148457,
+  "pagesConclusion": "success",
+  "publicVerifiedAt": "2026-12-17T20:35:09.822Z",
+  "sourceCommit": "ef27a27e76c969a864d2f01b6b5b67d3b9fa2bfb",
+  "verifiedFiles": 127,
+  "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence",
+  "publicBrowser": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence",
+    "cases": [
+      {
+        "city": "hamburg",
+        "language": "en",
+        "sourceRoad": "Hahntrapp",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "berlin",
+        "language": "de",
+        "sourceRoad": "Wilhelmstra\u00dfe",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "frankfurt",
+        "language": "yo",
+        "sourceRoad": "M\u00fcnzgasse",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "lubeck",
+        "language": "pcm",
+        "sourceRoad": "Schmiedestra\u00dfe",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      },
+      {
+        "city": "bremen",
+        "language": "en",
+        "sourceRoad": "Kolpingstra\u00dfe",
+        "fixture": "Own native export modified only for declared geometry pose",
+        "keyboardExit": true,
+        "keyboardReturn": true,
+        "touchExit": true,
+        "clearFootPose": true,
+        "cashUnchanged": true,
+        "noOverflow": true
+      }
+    ],
+    "errors": [],
+    "checkedAt": "2026-12-17T20:35:09.555Z"
+  },
+  "evidence": "docs/previews/vehicle-access-live-files.json"
+}

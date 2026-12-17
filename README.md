@@ -192,3 +192,8 @@ Play [the independent salvage trial](https://adigungta2027.hephzibahbehulah.com/
 ## Hannover Mitte / Lower Saxony
 
 Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Six bounded city pilots and five standalone games are live; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
+
+
+## Checked car exits
+
+The six city pilots share the checked pedestrian exit selector. Keyboard and touch vehicle controls avoid sampled building/traffic/water obstacles or refuse the exit before changing player/car/profile state. Real-map regressions and actual public controls passed at five previously unsafe locations; broader vehicle/driver realism remains unfinished. [Verified scope and limits](docs/VEHICLE_ACCESS.md).
