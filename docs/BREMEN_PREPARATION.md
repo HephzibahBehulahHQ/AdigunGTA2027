@@ -31,3 +31,9 @@ node scripts/check-bremen-source.mjs
 ```
 
 This is the next source foundation for the Germany/world goal. It does not complete Bremen, all sixteen German states, Europe or global coverage.
+
+## Publication receipt
+
+PR #25 merged as `ab0d28c555c821185cd5358bc14c893d16dcaed8`. The exact tested head `7a96578817221d48e6c6fb1716dd9016a142d483` matches the merged tree; compiled source is `2df6dbac7e17ac1eade6f3ac1b901517dcc25ea5`. CI `49945912571` passed all 89 pure tests and all fourteen existing browser suites. Pages `49947553982` succeeded.
+
+`node scripts/verify-bremen-source-release.mjs` then matched 107 actual public HTTPS game/data files plus the release marker to the staged bytes, verified Bremen attribution and confirmed that Bremen remains absent from the available-region registry. Results are in `docs/geography/bremen-live-files.json`. This publishes the source foundation, not a Bremen game or another completed state.

@@ -12,6 +12,12 @@ Play Lübeck: https://adigungta2027.hephzibahbehulah.com/lubeck.html
 
 **Try the new conversation:** Enter Hamburg → Escape → Harbor crew mission → Play conversation. Select English or Deutsch. Choose the careful or express job to start. Follow the gold route, park, exit with F and hand over with E. Tab opens the existing five-objective chapter. Escape also opens the landmark journal.
 
+## Latest source preparation: Bremen Altstadt
+
+The bounded Bremen dataset is published as preparatory data, with four source-tile hashes, ODbL attribution and three collision-safe input-driven road legs. It does not expose a playable destination or add a completed German state. Bremen's mission, spoken briefings, save/travel and browser acceptance remain separate work. See `docs/BREMEN_PREPARATION.md`.
+
+PR #25 merged as `ab0d28c555c821185cd5358bc14c893d16dcaed8`; tested head `7a96578817221d48e6c6fb1716dd9016a142d483`, compiled source `2df6dbac7e17ac1eade6f3ac1b901517dcc25ea5`. CI `49945912571` passed 89 pure tests and all fourteen browser suites; Pages `49947553982` succeeded. The public audit matched 107 game/data files plus release marker (`docs/geography/bremen-live-files.json`). Available scope remains four bounded city pilots and three standalone games.
+
 ## Latest standalone increment: The Behulah gallery
 
 A third independent Scenario Library game is live at `gallery.html`: an original fictional cutaway gallery, two physically patrolling guards with wall-occluded vision, suspicion/capture, timed power cut, sustained unseen painting swap and extraction to a parked van. Keyboard/touch, four text languages, pause/retry/records and validated separate saves are implemented. The van is not driveable; gala crowds, multiplayer and source cash/RP rewards remain unfinished. See `docs/GALLERY_STEALTH.md`.
