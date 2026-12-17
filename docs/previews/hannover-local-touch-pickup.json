@@ -1,0 +1,40 @@
+{
+  "origin": "http://127.0.0.1:5183",
+  "scope": "Native touch pickup from genuine keyboard handoff export; not full phone mission",
+  "handoffSha256": "9e2aab77af4801841bbb08bbbf0a1979698479e4d48bc7c33a3fddb3ecd3398b",
+  "languages": [
+    {
+      "lang": "en",
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    },
+    {
+      "lang": "de",
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    },
+    {
+      "lang": "yo",
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    },
+    {
+      "lang": "pcm",
+      "touchPickup": true,
+      "interruptedHold": true,
+      "pause": true,
+      "reloadCargo": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}
