@@ -34,6 +34,8 @@ jobs:
             command: node tests/heist-browser.mjs && node tests/landing-browser.mjs
           - group: gallery
             command: node tests/gallery-browser.mjs
+          - group: bremen
+            command: node tests/bremen-browser.mjs
           - group: race
             command: node tests/race-browser.mjs
           - group: core
