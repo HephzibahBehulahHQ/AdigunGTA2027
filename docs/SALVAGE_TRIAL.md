@@ -1,6 +1,6 @@
-# Behulah salvage — unpublished release candidate
+# Behulah salvage — verified browser release
 
-This feature branch adapts supplied Lua 18 into an original browser diving trial. It is not yet a publicly verified fifth game. The production baseline remains five bounded city pilots and four independent games until this candidate passes CI, deployment and actual public verification.
+This published fifth independent game adapts supplied Lua 18 into an original browser diving trial. Current production scope is five bounded city pilots and five standalone games; the remaining collection and wider world are unfinished.
 
 ## Play and bounded scope
 
@@ -20,4 +20,12 @@ All 113 pure tests pass locally, including nine salvage tests. The positive path
 
 Iterative local browser runs have completed a real keyboard win, a physical wildlife failure and a full multi-touch phone win, using the browser's normal clock and input events rather than run-state injection. Four-language phone controls/reload, malformed/denied-storage recovery and no document overflow passed. The compass layout measures about 11.5–11.7% ordinary phone HUD coverage. The browser test also checks the actual Library language handoff, isolated save sentinels, pause, camera/audio controls and resource teardown. `tests/salvage-browser.mjs` supports explicitly labelled full, keyboard-only, phone-only and layout-only developer runs; a partial-mode receipt is not a full release acceptance.
 
-Current development captures and receipts are under `previews/salvage-*`. These are iterative local evidence, not proof of public availability. `scripts/verify-salvage-release.mjs` must match every deployed file and repeat the **full** browser route against actual public HTTPS before publication is reported complete. CI and final public receipts remain required.
+Local development captures are separate from the verified `salvage-live-*` public receipts. `scripts/verify-salvage-release.mjs` must match every deployed file and repeat the **full** browser route against actual public HTTPS before publication is reported complete. Actual public acceptance passed; the release receipt below records the deployed verification.
+
+## Verified publication
+
+PR #29 merged as `67332a891af0d42fce0f4f5cd53197766a680ee5`; tested head `bb08268d65eadd367e08bdd3a615bae1e2302cb7`, compiled source `b42d878981e8288c65bb5cb67680b1e47069d867`. CI `49984036984` passed 113 pure tests and all 17 browser suites. Pages `49985053777` succeeded.
+
+At 2026-12-17T05:45:22.420Z, actual public HTTPS checks matched all 120 game files plus the release marker. Native keyboard recovery completed in 69.55 game seconds and the full phone recovery in 88.82; physical wildlife failure occurred at 58.63. All four phone layouts had no document overflow and stayed below 15% ordinary HUD coverage. Ten unrelated save-key sentinels remained byte-for-byte unchanged. Camera/audio toggles, reverse swimming, pause/resume, retry/cancel, record reload, storage recovery and teardown passed without page errors.
+
+Receipts: `previews/salvage-live-files.json`, `previews/salvage-live-browser-evidence.json` and actual `salvage-live-*.png` captures. The browser uses its normal clock and input events; no clock override or run-state injection is used for successful gameplay.

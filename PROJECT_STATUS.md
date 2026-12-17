@@ -1,5 +1,9 @@
 # AdigunGTA2027 — current production state
 
+## Latest standalone increment: Behulah salvage
+
+The fifth independent game is published at https://adigungta2027.hephzibahbehulah.com/salvage.html. Actual public HTTPS verification matched the release files and passed native keyboard/touch recovery, physical wildlife failure, four-language phone controls, isolated saves and storage recovery. Three-crate salvage, depth/oxygen, solid wreck contact and wildlife avoidance are implemented in a bounded original fictional arcade field. [Verified release and limits](docs/SALVAGE_TRIAL.md). Current scope is five bounded city pilots and five standalone games; the remaining supplied collection and wider world remain unfinished.
+
 **Bremen Altstadt / Weser lighting inspection, Lübeck Altstadt / Trave courier, animated nearby human characters, Adigun Energy, four-language regional controls, connected Hamburg/Berlin/Frankfurt progression, Frankfurt Innenstadt, Berlin Mitte, Harbor conversation controls, Hamburg district population/travel, Harbor lights and Chapter One are merged, published and verified.**
 
 Play Hamburg: https://adigungta2027.hephzibahbehulah.com/
@@ -18,9 +22,9 @@ Play Bremen: https://adigungta2027.hephzibahbehulah.com/bremen.html
 
 A bounded ODbL street/building extract and input-driven source-collider feasibility checks are prepared for Hannover, Lower Saxony. No public destination or runtime feature is added. [Counts, provenance and remaining gates](docs/geography/HANNOVER_PREPARATION.md).
 
-## Latest standalone increment: Behulah drawbridge
+## Previous standalone increment: Behulah drawbridge
 
-The fourth independent game is live at https://adigungta2027.hephzibahbehulah.com/bridge.html. Public verification matched 116 game files and passed keyboard success, physical water failure, phone controls, four text languages and isolated records. This is a short original arcade stunt, not real geography or full vehicle physics. [Release evidence and limits](docs/DRAWBRIDGE_STUNT.md). Current scope is five bounded city pilots and four standalone games; the remaining source collection/world expansion is unfinished.
+The fourth independent game is live at https://adigungta2027.hephzibahbehulah.com/bridge.html. Public verification matched 116 game files and passed keyboard success, physical water failure, phone controls, four text languages and isolated records. This is a short original arcade stunt, not real geography or full vehicle physics. [Release evidence and limits](docs/DRAWBRIDGE_STUNT.md). At that release, scope was five bounded city pilots and four standalone games; the remaining source collection/world expansion is unfinished.
 
 ## Latest regional increment: Bremen Altstadt
 
@@ -32,7 +36,7 @@ PR #26 merged as `6954036931bf8b2987029713c062e36542a287eb` from exact tested he
 
 The bounded Bremen dataset is published as preparatory data, with four source-tile hashes, ODbL attribution and three collision-safe input-driven road legs. It does not expose a playable destination or add a completed German state. Bremen's mission, spoken briefings, save/travel and browser acceptance remain separate work. See `docs/BREMEN_PREPARATION.md`.
 
-PR #25 merged as `ab0d28c555c821185cd5358bc14c893d16dcaed8`; tested head `7a96578817221d48e6c6fb1716dd9016a142d483`, compiled source `2df6dbac7e17ac1eade6f3ac1b901517dcc25ea5`. CI `49945912571` passed 89 pure tests and all fourteen browser suites; Pages `49947553982` succeeded. The public audit matched 107 game/data files plus release marker (`docs/geography/bremen-live-files.json`). Available scope remains four bounded city pilots and three standalone games.
+PR #25 merged as `ab0d28c555c821185cd5358bc14c893d16dcaed8`; tested head `7a96578817221d48e6c6fb1716dd9016a142d483`, compiled source `2df6dbac7e17ac1eade6f3ac1b901517dcc25ea5`. CI `49945912571` passed 89 pure tests and all fourteen browser suites; Pages `49947553982` succeeded. The public audit matched 107 game/data files plus release marker (`docs/geography/bremen-live-files.json`). At that foundation release, available scope was four bounded city pilots and three standalone games.
 
 ## Latest standalone increment: The Behulah gallery
 

@@ -1,6 +1,6 @@
 # Behulah drawbridge — verified browser release
 
-This standalone trial adapts the owner's inventoried Lua 12 concept with original harbour geometry, not FiveM/GTA assets or Leonida Keys geography. It is an arcade stunt course, not another real city import or completion of the full scenario collection. The current public scope is five bounded city pilots and four standalone games.
+This standalone trial adapts the owner's inventoried Lua 12 concept with original harbour geometry, not FiveM/GTA assets or Leonida Keys geography. It is an arcade stunt course, not another real city import or completion of the full scenario collection. At its verified release, public scope was five bounded city pilots and four standalone games.
 
 ## Play and rules
 

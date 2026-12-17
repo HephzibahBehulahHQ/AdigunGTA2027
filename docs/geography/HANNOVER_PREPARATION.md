@@ -1,6 +1,6 @@
 # Hannover Mitte — source preparation
 
-This is a bounded **data foundation**, not a playable sixth destination or coverage of Lower Saxony. The live game remains five bounded city pilots and four standalone games. No Hannover button, mission, voice, shared save slot or public runtime map is added by this increment.
+This is a bounded **data foundation**, not a playable sixth destination or coverage of Lower Saxony. At this foundation release, the live game had five bounded city pilots and four standalone games. No Hannover button, mission, voice, shared save slot or public runtime map is added by this increment.
 
 The four OpenStreetMap API extracts cover longitude 9.716–9.755, latitude 52.359–52.384. The source receipt records each tile's SHA-256, retrieval time, requested bounds and attribution. Derived data is in `preparation/hannover.json`, under ODbL 1.0, © OpenStreetMap contributors; see https://www.openstreetmap.org/copyright and https://opendatacommons.org/licenses/odbl/1-0/ . Source data changes over time; a new download is not expected to reproduce an older source hash.
 

@@ -349,8 +349,8 @@
       "sourceNumber": 18,
       "title": "Deep Sea Shipwreck Salvage & Shark Encounter",
       "description": "Spawns underwater salvage crates at deep ocean depths, gives players the ability to collect them, and periodically spawns hostile Tiger Sharks.",
-      "implementationStatus": "requires-browser-implementation",
-      "playableInCurrentRelease": false,
+      "implementationStatus": "original-arcade-salvage-browser-variant",
+      "playableInCurrentRelease": true,
       "sourceLine": 911,
       "requiredSystems": [
         "swimming/diving",
@@ -359,7 +359,13 @@
         "salvage inventory",
         "wildlife AI"
       ],
-      "plannedBatch": "after-required-systems"
+      "plannedBatch": "after-required-systems",
+      "browserAdaptation": {
+        "entry": "salvage.html",
+        "variant": "original fictional three-crate diving trial",
+        "documentation": "docs/SALVAGE_TRIAL.md",
+        "limits": "Arcade oxygen/swimming, approximate original wreck/shark models, two scheduled wildlife actors; no real ocean geography or source-native engine compatibility."
+      }
     },
     {
       "id": "lua-19",
