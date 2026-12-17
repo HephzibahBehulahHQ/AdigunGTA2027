@@ -1,0 +1,45 @@
+{
+  "id": "bremen",
+  "name": "Bremen Altstadt",
+  "status": "source preparation only; not a playable or published destination",
+  "state": "Bremen",
+  "origin": [
+    8.807,
+    53.077
+  ],
+  "bounds": [
+    8.792,
+    53.066,
+    8.828,
+    53.088
+  ],
+  "hubs": [
+    {
+      "id": "wall",
+      "name": "Am Wall road access",
+      "lon": 8.8047,
+      "lat": 53.0802,
+      "streets": [
+        "Am Wall"
+      ]
+    },
+    {
+      "id": "ostertor",
+      "name": "Ostertorsteinweg access",
+      "lon": 8.82,
+      "lat": 53.0727,
+      "streets": [
+        "Ostertorsteinweg"
+      ]
+    },
+    {
+      "id": "tiefer",
+      "name": "Altenwall / Weser road access",
+      "lon": 8.8124,
+      "lat": 53.0714,
+      "streets": [
+        "Tiefer"
+      ]
+    }
+  ]
+}

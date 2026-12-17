@@ -11,7 +11,7 @@ The owner requests an original Adigun GTA-style game with a real, recognizable w
 5. Africa and its cities.
 6. Asia and its cities.
 
-This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic imports cover the documented Hamburg, Berlin Mitte and Frankfurt Innenstadt pilots. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
+This is the long-term requested scope, not a declaration that these regions are implemented. The current bounded geographic imports cover the documented Hamburg, Berlin Mitte, Frankfurt Innenstadt and Lübeck Altstadt pilots. Do not expose unavailable regions as functioning destinations or imply that procedural city-name labels create real places.
 
 Personal residential addresses and home markers must not be published. Shanghaiallee/HafenCity is the public neighborhood reference.
 
@@ -40,7 +40,7 @@ The full-world objective is complete only when these sourced regions and their p
 
 ## Berlin milestone scope
 
-The next sourced region is a bounded Berlin Mitte studio with its own courier mission and independent local save. See docs/BERLIN_PILOT.md and its verification records. This does not complete Berlin state/city coverage or shared regional streaming/travel. Hamburg progress remains separate. Only tested published entries may be offered as available destinations.
+Berlin Mitte is a bounded studio with its own courier mission and independent local save. See docs/BERLIN_PILOT.md and its verification records. This does not complete Berlin state/city coverage or shared regional streaming/travel. Hamburg progress remains separate. Only tested published entries may be offered as available destinations.
 
 ## Frankfurt milestone scope
 
@@ -48,7 +48,7 @@ Frankfurt Innenstadt is a bounded sourced studio with its own courier mission, E
 
 ## Connected progression milestone
 
-The three published region pilots can be connected through guarded fast transfers with one shared player profile and an atomic local world save containing per-city progress. Legacy standalone balances are not summed. Read docs/WORLD_TRAVEL.md. This connects the existing extracts; it adds no geographic coverage and does not complete citywide/state/global streaming, shared multiplayer or the remaining world scope.
+The four published region pilots can be connected through guarded fast transfers with one shared player profile and an atomic local world save containing per-city progress. Legacy standalone balances are not summed. Read docs/WORLD_TRAVEL.md. This connects the existing extracts; it adds no geographic coverage and does not complete citywide/state/global streaming, shared multiplayer or the remaining world scope.
 
 ## New scenario/video references
 
@@ -59,3 +59,7 @@ The owner supplies further scenarios and ten gameplay-style video references as 
 Use the owner-provided names **Adigun, Isaac, Oluwole, Hephzibah and Behulah** in game naming, rather than the shorthand HB in text labels. Use **Ikare Akoko, Nigeria and Hamburg** as requested geographic/story references. Do not equate mentioning a place with implemented geography. The owner identifies these as their own names and offers a photo if needed; a likeness asset has not been supplied for this request. A fact-based personal story must follow events the owner provides; do not invent biographical facts or present fictional criminal actions as their actual history. Keep English/German dialogue and the existing brand-language requirements.
 
 The owner has now supplied the primary-school → Victory College → Lagos → Kwara ND/HND → Ukraine/war → Germany → German learning/employment sequence. Use `story/ISAAC_JOURNEY.md` and `story/ISAAC_JOURNEY.json` as the factual story foundation. Those records do not assert playable chapters or unspecified dates/institutions/employers.
+
+## Bremen source preparation
+
+`BREMEN_PREPARATION.md` records the next bounded dataset and input-driven route feasibility. Bremen is not yet a playable destination and must not be added to public navigation until its remaining mission, recordings, save/travel and browser/public acceptance work passes. Four existing pilots remain available; their bounded extracts do not establish whole-state coverage. Lübeck currently has a four-language written briefing; its new EN/DE recording work remains a gap against the broader voice target.
