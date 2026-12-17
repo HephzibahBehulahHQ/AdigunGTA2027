@@ -1,0 +1,11 @@
+{
+  "origin": "http://127.0.0.1:4210",
+  "scope": "Native UI Hannover/Hamburg roundtrip, active-job and stale-tab guards",
+  "completedSaveSha256": "a3415b614e726ade907b3b7f11136a98e9e2c96a231d65c873733978dcfb6544",
+  "errors": [],
+  "playerCash": 3300,
+  "completedRetained": true,
+  "activeJobGuard": true,
+  "staleTabNoWrite": true,
+  "epoch": 5
+}

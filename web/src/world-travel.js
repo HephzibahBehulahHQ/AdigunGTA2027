@@ -1,7 +1,7 @@
 import {restoreEnergy} from './vehicle-energy.js';
 import {CARS} from './simulation.js';
 export const WORLD_KEY='hb-adigungta2027-world-v1';
-export const REGIONS=Object.freeze({hamburg:{name:'Hamburg',url:'./',key:'hb-adigungta2027-save-v1'},berlin:{name:'Berlin Mitte',url:'./berlin.html',key:'hb-adigungta2027-berlin-v1'},lubeck:{name:'Lübeck Altstadt',url:'./lubeck.html',key:'hb-adigungta2027-lubeck-v1'},frankfurt:{name:'Frankfurt Innenstadt',url:'./frankfurt.html',key:'hb-adigungta2027-frankfurt-v1'},bremen:{name:'Bremen Altstadt',url:'./bremen.html',key:'hb-adigungta2027-bremen-v1'}});
+export const REGIONS=Object.freeze({hamburg:{name:'Hamburg',url:'./',key:'hb-adigungta2027-save-v1'},berlin:{name:'Berlin Mitte',url:'./berlin.html',key:'hb-adigungta2027-berlin-v1'},lubeck:{name:'Lübeck Altstadt',url:'./lubeck.html',key:'hb-adigungta2027-lubeck-v1'},frankfurt:{name:'Frankfurt Innenstadt',url:'./frankfurt.html',key:'hb-adigungta2027-frankfurt-v1'},hannover:{name:'Hannover Mitte',url:'./hannover.html',key:'hephzibah-behulah-adigun-hannover-v1'},bremen:{name:'Bremen Altstadt',url:'./bremen.html',key:'hb-adigungta2027-bremen-v1'}});
 const known=id=>typeof id==='string'&&Object.hasOwn(REGIONS,id);
 const fields=['cash','health','vehicle','armor','car','owned','energy','tuning','language','voiceLanguage'];
 export function playerProfile(s){const p=Object.fromEntries(fields.map(k=>[k,structuredClone(s[k])]));p.energy=restoreEnergy(s.energy);return validProfile(p)?p:null;}

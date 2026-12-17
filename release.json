@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "df03e59cdaf965a7fbd8",
-  "sourceCommit": "e18b971c0913dbe79eb39cc86b51e536d86a4e4e",
+  "publicAssetRevision": "e88b7c239b08aac46ef2",
+  "sourceCommit": "39c97b01f60f3073bf43366c7324604ff707d171",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
@@ -59,7 +59,7 @@
   "sideMissions": [
     "Harbor lights"
   ],
-  "voiceClips": 61,
+  "voiceClips": 63,
   "spokenExtras": {
     "pcm": [
       "isaac-intro"
@@ -79,6 +79,7 @@
     "frankfurt",
     "lubeck",
     "bremen",
+    "hannover",
     "legacy"
   ],
   "frankfurt": {
@@ -108,8 +109,22 @@
     "berlin",
     "frankfurt",
     "lubeck",
-    "bremen"
+    "bremen",
+    "hannover"
   ],
+  "hannover": {
+    "entry": "hannover.html",
+    "scope": "bounded Mitte pilot; approximate building models",
+    "mission": "Leine toolkit return",
+    "stops": 3,
+    "interaction": "park, exit, walk to public walkway contact and hold for two stationary seconds",
+    "cargo": "toolbox pickup, carriage, delivery and report",
+    "progress": "separate validated local save and guarded connected slot",
+    "spokenBriefings": [
+      "en",
+      "de"
+    ]
+  },
   "bremen": {
     "entry": "bremen.html",
     "scope": "bounded Altstadt pilot; approximate building models",
