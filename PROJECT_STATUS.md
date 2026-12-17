@@ -242,3 +242,7 @@ PR35 merged as `6a74b09ba058974d1e1cdbcc5941452420fa703c` after required CI50157
 ## Driver inspection view release
 
 PR36 merged as `58b51f6cf4417f2c5b3d575f43ca1cb821a89189` after required CI50162974684 succeeded (138 source tests; 12 browser groups). Pages50165343411 succeeded. Actual normal-CA public checks at 2026-12-17T21:50:36.030Z matched 127 game files and passed native view/restore checks in six cities: five declared geometry imports plus Hannover native desktop/phone forward driving and braking. Static interiors retain their triangles/bounds with two meshes instead of ten; no frame-rate guarantee follows. [Receipt](docs/vehicle-view-release.json).
+
+## Existing-city route map release
+
+PR37 merged as `a46caf98cc9ce847e389adf50301747cf34cc675` after required CI 50166736260 succeeded (138 source tests; 13 browser groups; 15 jobs). Pages 50168894418 succeeded. Actual normal-CA public checks at 2026-12-17T22:11:50.581Z matched 128 game files, passed four-language native map controls in Frankfurt/Lübeck/Bremen/Hannover and preserved Berlin’s map/pan/zoom/free-beacon/pause regression and new M/menu entry. No poses or mission success were injected. This adds no geographic coverage or completed scenario. [Receipt](docs/regional-navigation-release.json).
