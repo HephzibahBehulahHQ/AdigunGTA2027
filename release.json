@@ -1,10 +1,19 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "df03e59cdaf965a7fbd8",
-  "sourceCommit": "539e72936d991ca416965448b699c9356c2ce823",
+  "sourceCommit": "f1e27a64b23c9cd3342735a00df59fb4da0d8f9d",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "drawbridge-stunt",
+      "source": "lua-12",
+      "entry": "bridge.html",
+      "setting": "original fictional harbour stunt track",
+      "physics": "arcade bridge contact, ballistic flight, quay landing and parking",
+      "save": "isolated local records; runs restart on refresh",
+      "voice": "written briefing; original synthesized engine sound"
+    },
     {
       "id": "gallery-stealth",
       "source": "js-10",

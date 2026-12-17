@@ -29,3 +29,8 @@ Then deliver the remaining distinct scenarios incrementally. Some source systems
 Use actual keyboard/touch controls through the whole run against collision geometry. Verify success, at least one real failure, cancellation, retry and replay, timer/pause rules, NPC/vehicle behavior, save/reload/malformed data and score/reward consistency. Check all four text languages and reachable phone dialogs, no document scrolling in the studio, and compact HUD. Teardown must remove that scenario's actors, police, props, timers and media before another game starts. Record actual captures and provenance; publish/verify each working increment rather than waiting for the entire collection.
 
 This changes delivery structure, not the completed-state claims of existing city pilots. Geographical expansion remains a longer-term target; standalone games must have truthful explicit settings rather than presenting all Germany/world locations as complete.
+
+
+## Next release candidate: Behulah drawbridge
+
+The Lua 12 browser candidate is an independent short stunt trial with moving-deck contact, traffic closure/warnings, ballistic flight, physical loss, marked-zone braking and isolated records. It does not reuse a courier route under a new title. Written controls and recovery support all four languages. [Local acceptance and publication status](DRAWBRIDGE_STUNT.md) distinguish the working candidate from the current three published entries; availability and inventory flags change only with its verified release.

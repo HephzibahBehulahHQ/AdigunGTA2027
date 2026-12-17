@@ -1,0 +1,74 @@
+{
+  "scope": "Local renderer component harness, not a playable release or keyboard/touch acceptance",
+  "errors": [],
+  "closed": {
+    "renderer": "Three.js WebGLRenderer",
+    "objects": 90,
+    "width": 1280,
+    "height": 720,
+    "deckAngle": -0.48,
+    "traffic": [
+      {
+        "x": 12.5,
+        "z": -16,
+        "stopped": true
+      },
+      {
+        "x": 12.5,
+        "z": -24,
+        "stopped": true
+      }
+    ],
+    "drawCalls": 153,
+    "triangles": 5664,
+    "disposed": false
+  },
+  "finish": {
+    "phase": "won",
+    "render": {
+      "renderer": "Three.js WebGLRenderer",
+      "objects": 90,
+      "width": 1280,
+      "height": 720,
+      "deckAngle": -0.48,
+      "traffic": [
+        {
+          "x": 12.5,
+          "z": -62,
+          "stopped": false
+        },
+        {
+          "x": 12.5,
+          "z": -43,
+          "stopped": false
+        }
+      ],
+      "drawCalls": 43,
+      "triangles": 3792,
+      "disposed": false
+    }
+  },
+  "disposed": {
+    "renderer": "Three.js WebGLRenderer",
+    "objects": 0,
+    "width": 1280,
+    "height": 720,
+    "deckAngle": -0.48,
+    "traffic": [
+      {
+        "x": 12.5,
+        "z": -62,
+        "stopped": false
+      },
+      {
+        "x": 12.5,
+        "z": -43,
+        "stopped": false
+      }
+    ],
+    "drawCalls": 43,
+    "triangles": 3792,
+    "disposed": true
+  },
+  "checkedAt": "2026-12-17T03:01:06.926Z"
+}
