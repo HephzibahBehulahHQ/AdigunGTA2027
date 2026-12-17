@@ -1,0 +1,41 @@
+{
+  "status": "published and publicly verified",
+  "compiledSourceCommit": "c319563de2715405587a673c4ab26df94a1eb2f8",
+  "testedHead": "3e344e7a7ccc638c173fecda5de22799db65ad2b",
+  "mergeCommit": "a46caf98cc9ce847e389adf50301747cf34cc675",
+  "pullRequest": 37,
+  "requiredCI": {
+    "run": 50166736260,
+    "result": "success",
+    "sourceTests": 138,
+    "browserGroups": 13,
+    "totalJobs": 15
+  },
+  "pages": {
+    "run": 50168894418,
+    "result": "success"
+  },
+  "public": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "checkedAt": "2026-12-17T22:11:50.581Z",
+    "exactGameFiles": 128,
+    "newMapCities": [
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover"
+    ],
+    "berlinRegression": true,
+    "receipt": "previews/regional-navigation-live-files.json",
+    "transport": "Actual normal-CA HTTPS via curl; no fixture game responses",
+    "scope": "Native map/menu/keyboard controls and a real mission start; not full-route or mission-success evidence"
+  },
+  "limitations": [
+    "Six bounded pilots remain the whole published geographic scope; this release adds no geography.",
+    "Hamburg keeps its separate existing map.",
+    "Bidirectional game road graph is not complete traffic-law GPS.",
+    "Map hubs are road access; Hannover walking contacts and Bremen inspection beacons retain their distinct existing targets.",
+    "Session destination selection is not saved progression.",
+    "Native map/control checks and real mission starts are not completed-route/mission-success evidence."
+  ]
+}

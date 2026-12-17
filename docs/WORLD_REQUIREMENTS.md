@@ -81,3 +81,7 @@ Release evidence must distinguish sourced geography, procedural approximations, 
 ## Seated driver and external inspection milestone
 
 PR35/PR36 publish the shared seated licensed character, basic original car interior and on-demand external driver view in all six bounded pilots. `driver-release.json` and `vehicle-view-release.json` distinguish actual native/public checks and declared geometry fixtures. Full cockpit, passengers, animated wheels/steering, driver changes, photoreal vehicles, police/shop/address completeness and real-device performance remain unfinished. These increments add no geography or completed scenario.
+
+## Existing-city route maps
+
+PR37 extends sourced player-position/route maps to Frankfurt, Lübeck, Bremen and Hannover and adds M/menu entry to Berlin, preserving its existing mini map. Hamburg keeps its separate map. `REGIONAL_NAVIGATION.md` and `regional-navigation-release.json` record actual public controls/bytes, the bidirectional-road-graph limitation and road-access versus final walking-contact distinction. No additional geography, real addresses/shops, full traffic-law GPS or completed missions are claimed.

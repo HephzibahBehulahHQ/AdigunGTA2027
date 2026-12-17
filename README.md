@@ -8,9 +8,9 @@ An original Hephzibah Behulah 3D city-driving browser game with a five-objective
 
 ![Actual game studio](docs/previews/district-live-studio.png)
 
-**Play live:** https://adigungta2027.hephzibahbehulah.com/?v=district-travel
+**Play live:** https://adigungta2027.hephzibahbehulah.com/
 
-**Find your way in Berlin:** open [Berlin Mitte](https://adigungta2027.hephzibahbehulah.com/berlin.html) and tap **Map** near the upper right. View your position, named roads and mission route; zoom, touch-pan or select a destination while free roaming. The map identifies the Friedrichstraße pickup’s nearby Unter den Linden source node. [Release evidence and limits](docs/BERLIN_NAVIGATION.md).
+**Find your way:** in Berlin, Frankfurt, Lübeck, Bremen or Hannover, press **M** or open the pause menu → **Map**. View your position, named roads and native mission route; zoom, fit or select a destination while free roaming. Berlin also keeps its mini map; Hamburg retains its separate existing map. Routes use the current game graph, not complete traffic-law GPS. [Release evidence and limits](docs/REGIONAL_NAVIGATION.md).
 
 **Start the story:** Enter Hamburg → Tab → Story briefing. E interacts with a nearby story contact or the current workshop/property service.
 
@@ -127,7 +127,7 @@ Choose **Frankfurt** on the main landing or open `frankfurt.html`. Main river di
 
 ## Connected journey
 
-Pause → **Connected regions** transfers between Hamburg, Berlin and Frankfurt with your cash, owned/selected vehicle, tuning, health and vehicle condition. City mission progress stays in its own slot. Active objectives/pursuit/movement block travel. The first connection uses the player and balance of the region you leave; separate legacy balances are not merged. **World saves** on the landing exports/imports the whole journey. [Consistency, migration and limits](docs/WORLD_TRAVEL.md). This is fast transfer, not seamless streaming or wider map coverage.
+Pause → **Connected regions** transfers between Hamburg, Berlin, Frankfurt, Lübeck, Bremen and Hannover with your cash, owned/selected vehicle, tuning, health and vehicle condition. City mission progress stays in its own slot. Active objectives/pursuit/movement block travel. The first connection uses the player and balance of the region you leave; separate legacy balances are not merged. **World saves** on the landing exports/imports the whole journey. [Consistency, migration and limits](docs/WORLD_TRAVEL.md). This is fast transfer, not seamless streaming or wider map coverage.
 
 ## New supplied scenario references
 
