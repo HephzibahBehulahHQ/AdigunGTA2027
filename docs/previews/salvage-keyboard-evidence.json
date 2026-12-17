@@ -1,0 +1,32 @@
+{
+  "origin": "http://127.0.0.1:4208",
+  "mode": "keyboard-only",
+  "clock": "Native browser wall clock; no clock override or run-state injection",
+  "errors": [],
+  "mobile": [],
+  "keyboardWin": {
+    "time": 70.77439999999936,
+    "oxygen": 100,
+    "health": 80,
+    "cargo": [
+      "bow",
+      "midship",
+      "stern"
+    ]
+  },
+  "backwardControl": true,
+  "saveIsolationKeys": [
+    "hb-adigungta2027-world-v1",
+    "hb-adigungta2027-save-v1",
+    "hb-adigungta2027-berlin-v1",
+    "hb-adigungta2027-lubeck-v1",
+    "hb-adigungta2027-frankfurt-v1",
+    "hb-adigungta2027-bremen-v1",
+    "hephzibah-behulah-adigun-armored-heist-v1",
+    "hephzibah-behulah-adigun-neon-circuit-v1",
+    "hephzibah-behulah-adigun-gallery-v1",
+    "hb-adigungta2027-bridge-v1"
+  ],
+  "teardown": true,
+  "checkedAt": "2026-12-17T05:28:13.880Z"
+}
