@@ -1,0 +1,78 @@
+{
+  "origin": "http://127.0.0.1:4210",
+  "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence",
+  "cases": [
+    {
+      "city": "hamburg",
+      "language": "en",
+      "sourceRoad": "Hahntrapp",
+      "fixture": "Own native export modified only for declared geometry pose",
+      "keyboardExit": true,
+      "keyboardReturn": true,
+      "seatedDriverAndStandingRestore": true,
+      "closeVehicleViewAndRestore": true,
+      "touchExit": true,
+      "clearFootPose": true,
+      "cashUnchanged": true,
+      "noOverflow": true
+    },
+    {
+      "city": "berlin",
+      "language": "de",
+      "sourceRoad": "Wilhelmstraße",
+      "fixture": "Own native export modified only for declared geometry pose",
+      "keyboardExit": true,
+      "keyboardReturn": true,
+      "seatedDriverAndStandingRestore": true,
+      "closeVehicleViewAndRestore": true,
+      "touchExit": true,
+      "clearFootPose": true,
+      "cashUnchanged": true,
+      "noOverflow": true
+    },
+    {
+      "city": "frankfurt",
+      "language": "yo",
+      "sourceRoad": "Münzgasse",
+      "fixture": "Own native export modified only for declared geometry pose",
+      "keyboardExit": true,
+      "keyboardReturn": true,
+      "seatedDriverAndStandingRestore": true,
+      "closeVehicleViewAndRestore": true,
+      "touchExit": true,
+      "clearFootPose": true,
+      "cashUnchanged": true,
+      "noOverflow": true
+    },
+    {
+      "city": "lubeck",
+      "language": "pcm",
+      "sourceRoad": "Schmiedestraße",
+      "fixture": "Own native export modified only for declared geometry pose",
+      "keyboardExit": true,
+      "keyboardReturn": true,
+      "seatedDriverAndStandingRestore": true,
+      "closeVehicleViewAndRestore": true,
+      "touchExit": true,
+      "clearFootPose": true,
+      "cashUnchanged": true,
+      "noOverflow": true
+    },
+    {
+      "city": "bremen",
+      "language": "en",
+      "sourceRoad": "Kolpingstraße",
+      "fixture": "Own native export modified only for declared geometry pose",
+      "keyboardExit": true,
+      "keyboardReturn": true,
+      "seatedDriverAndStandingRestore": true,
+      "closeVehicleViewAndRestore": true,
+      "touchExit": true,
+      "clearFootPose": true,
+      "cashUnchanged": true,
+      "noOverflow": true
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-17T22:36:42.734Z"
+}

@@ -1,0 +1,72 @@
+{
+  "origin": "http://127.0.0.1:4210",
+  "scope": "Native spawn driving/turn/brake, visual wheel motion, pause and on-foot isolation; not a new physics model or completed mission",
+  "cases": [
+    {
+      "mobile": false,
+      "input": "Native keyboard",
+      "nativeDrivingAndFrontSteering": true,
+      "brakeAndPause": true,
+      "onFootDoesNotRollCar": true,
+      "cashUnchanged": true,
+      "noOverflow": true,
+      "wheelsWhileTurning": [
+        {
+          "front": true,
+          "steer": 0.437363101361264,
+          "roll": -0.9591873174198868
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -0.9591873174198868
+        },
+        {
+          "front": true,
+          "steer": 0.437363101361264,
+          "roll": -0.9591873174198868
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -0.9591873174198868
+        }
+      ],
+      "frameMs": 1472.564285714286
+    },
+    {
+      "mobile": true,
+      "input": "Native CDP multi-touch acceleration/steering and brake/reverse control",
+      "nativeDrivingAndFrontSteering": true,
+      "brakeAndPause": true,
+      "onFootDoesNotRollCar": true,
+      "cashUnchanged": true,
+      "noOverflow": true,
+      "wheelsWhileTurning": [
+        {
+          "front": true,
+          "steer": 0.2810370611351837,
+          "roll": -5.13103737645921
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -5.13103737645921
+        },
+        {
+          "front": true,
+          "steer": 0.2810370611351837,
+          "roll": -5.13103737645921
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -5.13103737645921
+        }
+      ],
+      "frameMs": 1041.6888888890544
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-17T22:51:19.530Z"
+}

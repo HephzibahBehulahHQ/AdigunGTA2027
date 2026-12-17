@@ -1,0 +1,11 @@
+# Original vehicle body and road-wheel motion
+
+Candidate, not yet published. The shared city vehicle gains an original shaped body with wheel openings, sloped glazing, framed windows, mirrors, handles, grille and spoked wheels. It is an original stylised base sedan, not a manufacturer replica or photoreal asset. The six garage vehicles retain their existing names, colours, prices and handling values and still share this base shell.
+
+The selected player car in the six mapped-city pilots has rolling road wheels driven by its actual displacement. Front wheel yaw follows observed signed path curvature; reverse and heading wrap are handled. Held throttle while blocked does not invent wheel travel. Paused frames retain the wheel pose, and walking does not roll the parked car. Imports/recovery/relocation reset the presentation reference instead of treating a jump as travel. Wheel phase is visual session state, not saved progression.
+
+Driving/collision/mission/save logic is unchanged. Neutral surfaces fit inside the previous visual bounds; turning wheels can project beyond those neutral bounds. This does not add a tyre, suspension, traction or rigid-body model, mechanical steering-wheel input, boarding/door animation or cockpit camera. The seated character remains an approximate licensed stock pose, not the owner's likeness.
+
+City traffic/police gain the shared body and wheel details, but their wheel animation/occupants remain unfinished. The separate training renderer gets the static shell; standalone scenario renderers are unchanged. Static parts remain batched. Player wheel groups add eight meshes for animation; police static parts are now batched while the red/blue roof lights stay separately attached and toggle independently. Geometry checks enforce a bounded mesh/triangle budget and finite coordinates, not a real-device frame-rate guarantee.
+
+Local validation: 144 source tests; native keyboard and native multi-touch forward/turn/brake controls, visible wheel state, pause, on-foot isolation and unchanged cash on desktop/phone viewports; five declared source-geometry imports with keyboard/touch exit, re-entry and camera restoration across Hamburg/Berlin/Frankfurt/Lübeck/Bremen. These are control/render checks, not full-route or mission-success evidence. Required CI and actual public verification remain pending.
