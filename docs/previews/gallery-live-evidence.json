@@ -1,0 +1,31 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "checks": [
+    "Actual keyboard movement completes power cut, sustained unseen swap, escape, one-time records and reload/replay; a separate run is caught by actual patrol vision; other save bytes unchanged",
+    "Four-language phone touch movement, pause, cancellation, full-viewport layout, malformed save recovery and quota-protected exit"
+  ],
+  "errors": [],
+  "win": {
+    "elapsed": 31.791999999999263,
+    "suspicion": 0
+  },
+  "hud": [
+    {
+      "lang": "en",
+      "ratio": 0.0799896065932981
+    },
+    {
+      "lang": "de",
+      "ratio": 0.09057106595671557
+    },
+    {
+      "lang": "yo",
+      "ratio": 0.08281423856369242
+    },
+    {
+      "lang": "pcm",
+      "ratio": 0.0799896065932981
+    }
+  ],
+  "checkedAt": "2026-12-17T00:35:18.328Z"
+}

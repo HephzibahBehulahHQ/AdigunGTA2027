@@ -805,8 +805,8 @@
       "description": "Steal a priceless painting from a high-security art gallery during a gala.",
       "objective": "Swap the real painting with a forgery during the gala and escape undetected.",
       "rewards": "$1,300,000 + 13,000 RP + \"Art Thief\" achievement",
-      "implementationStatus": "requires-browser-implementation",
-      "playableInCurrentRelease": false,
+      "implementationStatus": "original-solo-gallery-variant-source-requirements-partial",
+      "playableInCurrentRelease": true,
       "sourceLine": 863,
       "sourceSyntaxValid": false,
       "requiredSystems": [
@@ -838,7 +838,20 @@
         "Power cut tool",
         "Getaway van"
       ],
-      "sourceConfigurationReference": "// Scenario 10 - Art Gallery Heist\nconst scenario = {\n  id: \"art_gallery_heist_10\",\n  location: \"vice_city_art_gallery\",\n  difficulty: \"medium\",\n  players: { min: 2, max: 3 },\n  timer: 600, // 10 minutes\n  socialStealth: true,\n  target: \"priceless_painting\",\n  disguise: \"catering_worker\",\n  rewards: {\n    cash: 1300000,\n    rp: 13000,\n    unlock: \"art_thief_achievement\"\n  }"
+      "sourceConfigurationReference": "// Scenario 10 - Art Gallery Heist\nconst scenario = {\n  id: \"art_gallery_heist_10\",\n  location: \"vice_city_art_gallery\",\n  difficulty: \"medium\",\n  players: { min: 2, max: 3 },\n  timer: 600, // 10 minutes\n  socialStealth: true,\n  target: \"priceless_painting\",\n  disguise: \"catering_worker\",\n  rewards: {\n    cash: 1300000,\n    rp: 13000,\n    unlock: \"art_thief_achievement\"\n  }",
+      "browserAdaptation": {
+        "entry": "gallery.html",
+        "documentation": "docs/GALLERY_STEALTH.md",
+        "publication": "PR #24, actual public byte and browser verification passed",
+        "variant": "solo original gallery with guard vision, power cut, painting swap and parked-van extraction",
+        "remainingSourceRequirements": [
+          "gala crowds/social dialogue",
+          "disguise acquisition",
+          "driveable getaway van",
+          "multiplayer",
+          "cash/RP/achievement rewards"
+        ]
+      }
     },
     {
       "id": "js-11",

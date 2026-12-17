@@ -29,3 +29,11 @@ Publication and completed browser results will be recorded after execution. A pa
 On `2026-12-17T00:22:31Z`, the actual local production-build UI completed the full power-cut/swap/extraction route in 31.802 seconds with zero suspicion, retained exactly one win across reload/replay, and lost a separate run to patrol detection. Four-language phone movement, pause, cancellation, malformed-save and failed-save exit checks passed with no page errors. At 390×844, measured HUD coverage including touch controls was 8.00% EN, 9.06% DE, 8.28% YO and 8.00% PCM, with no overflow. All 87 pure tests passed. These are candidate checks, not a claim of public deployment. See `gallery-evidence.json`.
 
 After deployment, `node scripts/verify-gallery-release.mjs` compares actual HTTPS release/game bytes, then repeats the UI test against the public origin and writes separate `gallery-live-*` evidence only after success.
+
+### Publication receipt
+
+PR #24 merged as `a3e9079224e644ebafb9b836414b6f2c73f75ab9`. Tested head `5cb080fb71dc107552eb7daf597053e9e6a193f1` has the same tree as the merge. Compiled source is `fcac2610c1c6ea547a275c2898d61c9205460b91`. CI `49940829770` passed 87 pure tests and all fourteen browser suites; Pages `49942151619` succeeded.
+
+Completed public verification at `2026-12-17T00:35:22Z` matched 106 actual HTTPS game files plus `release.json`. The public UI completed power/swap/escape in 31.792 seconds with zero suspicion, retained exactly one win across reload/replay and lost a separate actual patrol-vision run. Other world/cargo/race save sentinels remained byte-identical. All four phone-language touch/pause/layout/storage checks passed, with no page errors. Receipts and actual captures: `gallery-live-files.json`, `gallery-live-evidence.json`, `gallery-live-*.png` under `docs/previews`.
+
+Play: https://adigungta2027.hephzibahbehulah.com/gallery.html or Scenario Library → The Behulah gallery. Source JS 10 remains partial as described above; this third independent browser game does not complete the 40-entry inventory or global geography target.
