@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-17T00:52:42.679Z",
+  "mapSha256": "74126ff416c239d7dab320941d2306a61effcc082fcfc28a24d954c3d76715fa",
+  "status": "Source driving feasibility only; no Bremen mission, menu entry or published destination",
+  "legs": [
+    {
+      "to": "ostertor",
+      "frames": 2706,
+      "footDistance": 8.124386968544481,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "tiefer",
+      "frames": 1909,
+      "footDistance": 4.762588066602297,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "wall",
+      "frames": 2197,
+      "footDistance": 4.857201287472132,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "importedAt": "2026-12-17T00:51:42.589872+00:00",
+  "region": "bremen",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 5982,
+    "nodes": 5471,
+    "buildings": 7316,
+    "water": 11,
+    "parks": 11,
+    "features": 4709,
+    "walkways": 5902,
+    "trafficControls": 178
+  },
+  "hubs": {
+    "wall": {
+      "name": "Am Wall road access",
+      "lon": 8.8044863,
+      "lat": 53.0799658,
+      "node": "3275064985",
+      "point": [
+        -168.1,
+        -218.15
+      ],
+      "sourceStreet": "Am Wall",
+      "distanceToRequestedReference": 29.7
+    },
+    "ostertor": {
+      "name": "Ostertorsteinweg access",
+      "lon": 8.8200953,
+      "lat": 53.072654,
+      "node": "366364646",
+      "point": [
+        875.74,
+        595.8
+      ],
+      "sourceStreet": "Ostertorsteinweg",
+      "distanceToRequestedReference": 8.2
+    },
+    "tiefer": {
+      "name": "Altenwall / Weser road access",
+      "lon": 8.8105614,
+      "lat": 53.0718001,
+      "node": "25733987",
+      "point": [
+        238.17,
+        690.85
+      ],
+      "sourceStreet": "Altenwall",
+      "distanceToRequestedReference": 130.8
+    }
+  },
+  "tileHashes": {
+    "2.osm": "0e3a6131ea02dfff4cafb979ef7a8ae1429c01b84b774f047e2c57f5c3f1cdcf",
+    "0.osm": "f38501ba4efccbc6e3a7fd79f1ed7695e703d5367ea8327fa46bdf75da46a872",
+    "3.osm": "1f2ff0a56eb00538c15b9be2ddbfe123d02f45333b69f32dc130d712c5cf71fe",
+    "1.osm": "89bb2f1bc1cf3a05616964eb9e5f0258dc66341c2ec51b87796aa008e5f4229b"
+  },
+  "bounds": [
+    8.792,
+    53.066,
+    8.828,
+    53.088
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice."
+}
