@@ -1,0 +1,11 @@
+# Existing-city route map extension
+
+Candidate, not yet published. Frankfurt, Lübeck, Bremen and Hannover gain the sourced route map already used by Berlin. Open the pause menu and choose Map, or press M while driving/walking. Berlin keeps its existing mini map and also gains the same menu/keyboard entry. Hamburg's existing map remains separate and unchanged. The four newly connected maps add no permanent HUD area.
+
+Each map shows the player position/heading, named source roads, waterways/parks, road-access hubs and the native remaining mission route. Outside a mission, choosing a hub calculates a road route and updates the actual 3D destination beacon. During a mission the destination selector is locked to the current stop. Zoom, fit and pointer pan remain available. Text controls support English, German, Yorùbá and Nigerian Pidgin. Current/destination descriptions update the canvas accessibility label, and the map includes visible OpenStreetMap attribution.
+
+Maps use each product-local district extract, not a remote map service. Geometry/facades remain approximate. Road routing uses the existing bidirectional game graph; it does not certify complete one-way/turn restrictions or traffic-law compliance. The map hubs represent road access. Hannover's final walking/toolkit contacts retain their distinct existing 3D handoff beacons; the map must not replace those contacts with road nodes. Bremen's inspection beacon also keeps its existing mission target.
+
+Free selection does not teleport the player, change mission progress or deduct cash. Opening the map pauses play like the existing menus. Destination choices are session guidance, not saved progression. This adds neither geographic coverage nor a new completed mission.
+
+Local validation: 138 source tests; native phone-sized checks in all four added cities and all four text languages; rendered route pixels beyond the destination dot; actual 3D free destination beacon; source street labels and updated accessibility text; zoom/fit; native M key; real mission start and locked destination; paused mission clock; unchanged cash/position during map selection; no document overflow and no added permanent map HUD. No poses, positive mission outcomes or artificial time advances are injected. Public verification and required CI remain pending.
