@@ -77,3 +77,7 @@ Release evidence must distinguish sourced geography, procedural approximations, 
 ## Hannover published scope
 
 `HANNOVER_PILOT.md` and `hannover-release.json` record the sixth bounded pilot’s actual native mission/save/travel and public evidence. Written controls support all four languages; new speech is EN/DE only. Public phone acceptance covers driving controls and pickup, not an entire phone-driven city mission. This release adds neither completed Lower Saxony nor the remaining seated-driver/cabin/passenger/police/shop/address requirements. Keep improving identifiable/navigation-rich existing pilots before treating additional geography as realism progress.
+
+## Seated driver and external inspection milestone
+
+PR35/PR36 publish the shared seated licensed character, basic original car interior and on-demand external driver view in all six bounded pilots. `driver-release.json` and `vehicle-view-release.json` distinguish actual native/public checks and declared geometry fixtures. Full cockpit, passengers, animated wheels/steering, driver changes, photoreal vehicles, police/shop/address completeness and real-device performance remain unfinished. These increments add no geography or completed scenario.

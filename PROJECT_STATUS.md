@@ -238,3 +238,7 @@ Frankfurt source configuration is in `docs/geography/regions/frankfurt.json`; it
 ## Seated driver release
 
 PR35 merged as `6a74b09ba058974d1e1cdbcc5941452420fa703c` after required CI50157849085 succeeded (138 source tests; 12 browser groups). Pages50159995498 succeeded. Actual normal-CA public checks at 2026-12-17T21:20:47.090Z matched 127 game files and passed five native driver/exit/return cases using declared source-geometry imports. Hannover native spawn and required presentation checks also passed. This adds an original interior and seated licensed character, not photorealism, passengers or a cockpit camera. [Receipt](docs/driver-release.json).
+
+## Driver inspection view release
+
+PR36 merged as `58b51f6cf4417f2c5b3d575f43ca1cb821a89189` after required CI50162974684 succeeded (138 source tests; 12 browser groups). Pages50165343411 succeeded. Actual normal-CA public checks at 2026-12-17T21:50:36.030Z matched 127 game files and passed native view/restore checks in six cities: five declared geometry imports plus Hannover native desktop/phone forward driving and braking. Static interiors retain their triangles/bounds with two meshes instead of ten; no frame-rate guarantee follows. [Receipt](docs/vehicle-view-release.json).

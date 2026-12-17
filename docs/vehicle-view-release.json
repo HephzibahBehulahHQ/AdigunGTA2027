@@ -1,0 +1,51 @@
+{
+  "status": "published and publicly verified",
+  "compiledSourceCommit": "c6b6731cfe4841cd8f468c91bc70382d048e46f6",
+  "testedHead": "830e3abb34cc1766d4e2721433e35d9d50d3133c",
+  "mergeCommit": "58b51f6cf4417f2c5b3d575f43ca1cb821a89189",
+  "pullRequest": 36,
+  "requiredCI": {
+    "run": 50162974684,
+    "result": "success",
+    "sourceTests": 138,
+    "browserGroups": 12,
+    "totalJobs": 14
+  },
+  "pages": {
+    "run": 50165343411,
+    "result": "success"
+  },
+  "public": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "checkedAt": "2026-12-17T21:50:36.030Z",
+    "exactGameFiles": 127,
+    "nativeCities": [
+      "hamburg",
+      "berlin",
+      "frankfurt",
+      "lubeck",
+      "bremen",
+      "hannover"
+    ],
+    "receipt": "previews/vehicle-view-live-files.json",
+    "transport": "Actual normal-CA HTTPS via curl; no fixture game responses",
+    "scope": "Declared source-geometry file fixtures, actual keyboard/touch exits and return to car; not full-route or mission-success evidence",
+    "hannover": {
+      "presentation": true,
+      "nativeCloseViewDriveBrakeRestore": true,
+      "viewports": [
+        "desktop",
+        "phone"
+      ],
+      "scope": "Native spawn driving with normal controls; four written briefings and two spoken clips; handoff HUD is a declared DOM-only layout fixture, not mission success."
+    }
+  },
+  "constructionComparison": "previews/vehicle-view-batching.json",
+  "limitations": [
+    "External driver inspection view, not a cockpit camera or photoreal vehicle.",
+    "Five public city cases use declared geometry imports; Hannover uses native spawn driving/braking. Neither is full-route/mission-success proof.",
+    "Session camera choice is not saved progression.",
+    "Static mesh batching preserves triangles/bounds; smooth real-device performance remains unverified.",
+    "Passengers, animated wheels/steering and driver changes remain pending."
+  ]
+}
