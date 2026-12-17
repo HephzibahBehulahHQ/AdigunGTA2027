@@ -201,3 +201,7 @@ The six city pilots share the checked pedestrian exit selector. Keyboard and tou
 ### Seated driver in mapped city pilots
 
 Isaac now remains visible in the original car interior while driving and returns to the authored walking animations on exit. Shared rendering covers all six bounded pilots; actual public driver/vehicle transitions were verified at five declared geometry regression locations. Cars remain stylised, and passengers, cockpit camera and animated steering/wheels are pending. [Verified release and limits](docs/SEATED_DRIVER.md).
+
+### Driver inspection camera
+
+In any mapped-city pilot, open the pause menu and choose **View driver** for a closer external view; **Restore previous camera** returns to the selected view. The action supports all four written languages without adding permanent HUD buttons. Native view/restore checks passed publicly in all six pilots. This is not a cockpit camera. [Release evidence and limits](docs/VEHICLE_VIEW.md).
