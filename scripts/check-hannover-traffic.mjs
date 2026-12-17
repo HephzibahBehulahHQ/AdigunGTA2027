@@ -8,7 +8,7 @@ import {createRegionState,startRegionMission,tickRegion,toggleVehicle,STOPS} fro
 import {actionPoint} from '../web/src/hannover-points.js';
 import {routeKeys} from '../tests/hannover-driver.mjs';
 const map=JSON.parse(fs.readFileSync(new URL('../public/maps/hannover.json',import.meta.url)));setHamburg(map);
-const buildings=createHamburgColliders(map),life=createCityLife(map,buildings),colliders=[...buildings,{hit:(p,r)=>life.trafficHit(p,r)}],s=createRegionState(),memory={clear:p=>!buildings.some(c=>c.hit(p,1.25))},samples=[];life.focus(s,true);startRegionMission(s);let keys=[];const dt=Number(process.env.HANNOVER_FRAME_STEP||.025);if(!Number.isFinite(dt)||dt<=0||dt>.15)throw Error('Frame step must be positive and at most .15');
+const buildings=createHamburgColliders(map),life=createCityLife(map,buildings),colliders=[...buildings,{hit:(p,r,from)=>life.trafficHit(p,r,from)}],s=createRegionState(),memory={clear:p=>!buildings.some(c=>c.hit(p,1.25))},samples=[];life.focus(s,true);startRegionMission(s);let keys=[];const dt=Number(process.env.HANNOVER_FRAME_STEP||.025);if(!Number.isFinite(dt)||dt<=0||dt>.15)throw Error('Frame step must be positive and at most .15');
 const full=process.env.HANNOVER_FULL_JOB==='1';
 function step(inputKeys){tickRegion(s,{up:inputKeys.includes('w'),down:inputKeys.includes('s'),left:inputKeys.includes('a'),right:inputKeys.includes('d'),brake:inputKeys.includes(' '),inspect:inputKeys.includes('e')},dt,colliders);life.update(dt,s);}
 function drive(){const memory={clear:p=>!buildings.some(c=>c.hit(p,1.25))};for(let frame=0;frame<Math.ceil(Number(process.env.HANNOVER_MAX_SECONDS||900)/dt)&&s.expedition.phase==='route';frame++){
