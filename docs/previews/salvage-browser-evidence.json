@@ -1,0 +1,75 @@
+{
+  "origin": "http://127.0.0.1:4208",
+  "mode": "full",
+  "clock": "Native browser wall clock; no clock override or run-state injection",
+  "errors": [],
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.11490621961963787,
+      "textReload": true,
+      "fullTouchWin": true
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.1151618893547211,
+      "textReload": true,
+      "fullTouchWin": false
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.11676217493012517,
+      "textReload": true,
+      "fullTouchWin": false
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.11582645977640053,
+      "textReload": true,
+      "fullTouchWin": false
+    }
+  ],
+  "keyboardWin": {
+    "time": 70.84789999999911,
+    "oxygen": 100,
+    "health": 80,
+    "cargo": [
+      "bow",
+      "midship",
+      "stern"
+    ]
+  },
+  "saveIsolationKeys": [
+    "hb-adigungta2027-world-v1",
+    "hb-adigungta2027-save-v1",
+    "hb-adigungta2027-berlin-v1",
+    "hb-adigungta2027-lubeck-v1",
+    "hb-adigungta2027-frankfurt-v1",
+    "hb-adigungta2027-bremen-v1",
+    "hephzibah-behulah-adigun-armored-heist-v1",
+    "hephzibah-behulah-adigun-neon-circuit-v1",
+    "hephzibah-behulah-adigun-gallery-v1",
+    "hb-adigungta2027-bridge-v1"
+  ],
+  "teardown": true,
+  "nativeFailure": {
+    "reason": "wildlife",
+    "time": 58.585599999996944
+  },
+  "phoneWin": {
+    "time": 82.04610000000454,
+    "oxygen": 100,
+    "health": 80,
+    "cargo": [
+      "bow",
+      "midship",
+      "stern"
+    ]
+  },
+  "storageRecovery": true,
+  "checkedAt": "2026-12-17T05:07:09.027Z"
+}

@@ -1,0 +1,48 @@
+{
+  "origin": "http://127.0.0.1:4208",
+  "mode": "phone-only",
+  "clock": "Native browser wall clock; no clock override or run-state injection",
+  "errors": [],
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.10695643835824523,
+      "textReload": true,
+      "fullTouchWin": true
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.1068114195983716,
+      "textReload": true,
+      "fullTouchWin": false
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.10815451642058574,
+      "textReload": true,
+      "fullTouchWin": false
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.10736918405942399,
+      "textReload": true,
+      "fullTouchWin": false
+    }
+  ],
+  "phoneWin": {
+    "time": 82.7321000000047,
+    "oxygen": 100,
+    "health": 60,
+    "cargo": [
+      "bow",
+      "midship",
+      "stern"
+    ]
+  },
+  "storageRecovery": true,
+  "checkedAt": "2026-12-17T04:50:10.366Z"
+}

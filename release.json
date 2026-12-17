@@ -1,10 +1,21 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "df03e59cdaf965a7fbd8",
-  "sourceCommit": "f1e27a64b23c9cd3342735a00df59fb4da0d8f9d",
+  "sourceCommit": "59a034083a7593125a4f842d6bc20d427b09d284",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "wreck-salvage",
+      "source": "lua-18",
+      "entry": "salvage.html",
+      "setting": "original fictional underwater wreck field",
+      "physics": "arcade three-dimensional swimming, depth/oxygen, solid wreck contact",
+      "objective": "recover three tethered crates and extract at surface boat",
+      "wildlife": "two scheduled patrol/chase/attack/retreat sharks; original approximate models",
+      "save": "isolated local records; runs restart on refresh",
+      "voice": "written four-language briefing; original synthesized ambience"
+    },
     {
       "id": "drawbridge-stunt",
       "source": "lua-12",
