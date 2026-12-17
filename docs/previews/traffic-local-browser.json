@@ -1,0 +1,30 @@
+{
+  "origin": "http://127.0.0.1:4211",
+  "scope": "Ordinary-clock Hamburg keyboard and Bremen touch input; not full mission acceptance or a staged public NPC overlap",
+  "checks": [
+    {
+      "region": "hamburg",
+      "input": "keyboard",
+      "movement": true,
+      "braking": true,
+      "pause": true,
+      "overflow": false,
+      "vehicle": 100,
+      "traffic": 36,
+      "pedestrians": 48
+    },
+    {
+      "region": "bremen",
+      "input": "native touch",
+      "movement": true,
+      "braking": true,
+      "pause": true,
+      "overflow": false,
+      "vehicle": 100,
+      "traffic": 36,
+      "pedestrians": 48
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-17T18:04:11.150Z"
+}

@@ -43,7 +43,7 @@ jobs:
           - group: race
             command: node tests/race-browser.mjs
           - group: core
-            command: node tests/browser.mjs
+            command: node tests/browser.mjs && node tests/traffic-release-browser.mjs
           - group: harbor_and_maps
             command: node tests/harbor-browser.mjs && node tests/district-browser.mjs && node tests/public-assets-browser.mjs
           - group: regions
