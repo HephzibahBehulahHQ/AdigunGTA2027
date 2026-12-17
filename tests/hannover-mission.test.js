@@ -1,4 +1,5 @@
 import {test} from 'node:test';
+import {routeKeys} from './hannover-driver.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {setHamburg,hub} from '../web/src/geography.js';
@@ -7,8 +8,8 @@ import {createRegionState,startRegionMission,tickRegion,regionHandoff,regionSnap
 import {actionPoint,actionPoints} from '../web/src/hannover-points.js';
 import {distance} from '../web/src/simulation.js';
 const map=JSON.parse(fs.readFileSync('public/maps/hannover.json'));setHamburg(map);const colliders=createHamburgColliders(map);
-function drive(s){const end=s.mission.points.at(-1),angle=Math.atan2(-(end.x-s.x),-(end.z-s.z)),reverse=Math.abs(Math.atan2(Math.sin(angle-s.heading),Math.cos(angle-s.heading)))>1.8;
- for(let i=0;i<40000&&s.expedition.phase==='route';i++){const t=s.mission?.points[s.mission.index];assert.ok(t);const desired=Math.atan2(-(t.x-s.x),-(t.z-s.z))+(reverse?Math.PI:0),error=Math.atan2(Math.sin(desired-s.heading),Math.cos(desired-s.heading)),v=Math.abs(error)>.8?4:Math.abs(error)>.3?8:24;tickRegion(s,reverse?{down:s.speed>-v+1,brake:s.speed<-v-1,left:error<-.04,right:error>.04}:{up:s.speed<v-1,brake:s.speed>v+1,left:error>.04,right:error<-.04},.025,colliders);assert.ok(!s.result||s.result.won);}
+function drive(s){const memory={};
+ for(let i=0;i<40000&&s.expedition.phase==='route';i++){const keys=routeKeys(s,[],memory),input={up:keys.includes('w'),down:keys.includes('s'),left:keys.includes('a'),right:keys.includes('d'),brake:keys.includes(' ')};tickRegion(s,input,.025,colliders);assert.ok(!s.result||s.result.won);}
  assert.equal(s.expedition.phase,'handoff');for(let i=0;i<100;i++)tickRegion(s,{brake:true},.025,colliders);
 }
 function walk(s,p,radius=1.5){assert.equal(s.inCar,false);for(let i=0;i<2000&&distance(s,p)>radius;i++)tickRegion(s,{right:p.x-s.x>.2,left:p.x-s.x<-.2,down:p.z-s.z>.2,up:p.z-s.z<-.2},.025,colliders);tickRegion(s,{},.025,colliders);assert.ok(distance(s,p)<radius+.2,'On-foot target not reached');}
