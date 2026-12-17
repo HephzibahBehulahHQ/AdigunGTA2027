@@ -1,0 +1,38 @@
+[
+  {
+    "language": "en",
+    "mapOpened": true,
+    "actualSourceStreet": true,
+    "pausePreserved": true,
+    "resume": true,
+    "noOverflow": true,
+    "errors": []
+  },
+  {
+    "language": "de",
+    "mapOpened": true,
+    "actualSourceStreet": true,
+    "pausePreserved": true,
+    "resume": true,
+    "noOverflow": true,
+    "errors": []
+  },
+  {
+    "language": "yo",
+    "mapOpened": true,
+    "actualSourceStreet": true,
+    "pausePreserved": true,
+    "resume": true,
+    "noOverflow": true,
+    "errors": []
+  },
+  {
+    "language": "pcm",
+    "mapOpened": true,
+    "actualSourceStreet": true,
+    "pausePreserved": true,
+    "resume": true,
+    "noOverflow": true,
+    "errors": []
+  }
+]
