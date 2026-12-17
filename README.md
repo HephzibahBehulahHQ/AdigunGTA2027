@@ -10,6 +10,8 @@ An original Hephzibah Behulah 3D city-driving browser game with a five-objective
 
 **Play live:** https://adigungta2027.hephzibahbehulah.com/?v=district-travel
 
+**Find your way in Berlin:** open [Berlin Mitte](https://adigungta2027.hephzibahbehulah.com/berlin.html) and tap **Map** near the upper right. View your position, named roads and mission route; zoom, touch-pan or select a destination while free roaming. The map identifies the Friedrichstraße pickup’s nearby Unter den Linden source node. [Release evidence and limits](docs/BERLIN_NAVIGATION.md).
+
 **Start the story:** Enter Hamburg → Tab → Story briefing. E interacts with a nearby story contact or the current workshop/property service.
 
 ## Run the game

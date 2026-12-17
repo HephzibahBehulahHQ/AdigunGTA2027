@@ -1,0 +1,71 @@
+{
+  "product": "AdigunGTA2027",
+  "feature": "Berlin sourced navigation",
+  "testedHead": "2158702ec2611f11cb539ae465295f243c25f54f",
+  "mergeCommit": "176b17db60409ac1c493fae47cb5f4694bc5413b",
+  "validationRun": 50136179526,
+  "validationConclusion": "success",
+  "pagesRun": 50138102418,
+  "pagesConclusion": "success",
+  "publicVerifiedAt": "2026-12-17T19:29:20.694Z",
+  "sourceCommit": "e18b971c0913dbe79eb39cc86b51e536d86a4e4e",
+  "verifiedFiles": 120,
+  "publicBrowser": {
+    "origin": "https://adigungta2027.hephzibahbehulah.com",
+    "languages": [
+      {
+        "language": "en",
+        "mapOpened": true,
+        "actualSourceStreet": true,
+        "pausePreserved": true,
+        "resume": true,
+        "noOverflow": true,
+        "zoomFit": true,
+        "touchPan": true,
+        "activeDestinationLocked": true,
+        "errors": []
+      },
+      {
+        "language": "de",
+        "mapOpened": true,
+        "actualSourceStreet": true,
+        "pausePreserved": true,
+        "resume": true,
+        "noOverflow": true,
+        "zoomFit": true,
+        "touchPan": true,
+        "activeDestinationLocked": true,
+        "errors": []
+      },
+      {
+        "language": "yo",
+        "mapOpened": true,
+        "actualSourceStreet": true,
+        "pausePreserved": true,
+        "resume": true,
+        "noOverflow": true,
+        "zoomFit": true,
+        "touchPan": true,
+        "activeDestinationLocked": true,
+        "errors": []
+      },
+      {
+        "language": "pcm",
+        "mapOpened": true,
+        "actualSourceStreet": true,
+        "pausePreserved": true,
+        "resume": true,
+        "noOverflow": true,
+        "zoomFit": true,
+        "touchPan": true,
+        "activeDestinationLocked": true,
+        "errors": []
+      }
+    ],
+    "freeDestination": true,
+    "freeMissionInactive": true,
+    "freeCashUnchanged": true
+  },
+  "evidence": "docs/previews/berlin-navigation-live-files.json",
+  "scope": "Five existing bounded city pilots/five standalone games unchanged; existing waypoint graph, not complete one-way/turn-restriction navigation. Hannover remains unpublished."
+}

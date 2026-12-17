@@ -1,5 +1,9 @@
 # AdigunGTA2027 — current production state
 
+## Latest navigation increment: Berlin Mitte
+
+Berlin now has a sourced local map with player position/heading, named roads, actual handoff source street, mission waypoint route and free-roam hub selection. Tap Map near the upper right; zoom, fit and touch-pan work, and closing restores native driving. Required CI and actual public 120-file/four-language UI verification pass. Counts remain five bounded city pilots/five standalone games; this does not add complete traffic-law routing or certify the remaining realism requirements. [Verified release and limits](docs/BERLIN_NAVIGATION.md). Hannover is still unpublished.
+
 ## Latest shared maintenance release: traffic contact
 
 PR #30 prevents NPC junction transitions into the player or parked vehicle and allows separating movement from an existing traffic overlap. All 116 source tests and required browser groups pass; actual public release-marker/120-file equality and keyboard/phone movement, braking, pause and viewport checks pass. No region, scenario or voice count is added. [Release evidence and limits](docs/TRAFFIC_COLLISIONS.md).
