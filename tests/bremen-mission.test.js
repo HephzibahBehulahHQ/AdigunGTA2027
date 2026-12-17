@@ -67,7 +67,7 @@ test('Bremen keyboard policy completes all three inspections with live traffic a
  const {createCityLife}=await import('../web/src/city-life.js'),{routeKeys}=await import('./bremen-driver.mjs');
  const s=createRegionState(),life=createCityLife(map,colliders),physical=[...colliders,{hit:(p,r)=>life.trafficHit(p,r)}];
  const step=input=>{for(let i=0;i<4;i++)tickRegion(s,input,.025,physical);life.update(.1,s);};
- startRegionMission(s);const legs=[];
+ life.focus(s,true);startRegionMission(s);const legs=[];
  for(let stage=0;stage<3;stage++){
   const end=s.mission.points.at(-1),angle=Math.atan2(-(end.x-s.x),-(end.z-s.z)),reverse=Math.abs(Math.atan2(Math.sin(angle-s.heading),Math.cos(angle-s.heading)))>1.8,memory={stopped:0,escape:0};
   for(let i=0;i<6000&&s.expedition.active&&s.expedition.phase==='route';i++){const keys=routeKeys(s,life.cars,reverse,memory);step({up:keys.includes('w'),down:keys.includes('s'),left:keys.includes('a'),right:keys.includes('d'),brake:keys.includes(' ')});}
