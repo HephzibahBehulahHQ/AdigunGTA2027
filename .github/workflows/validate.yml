@@ -44,6 +44,8 @@ jobs:
             command: node tests/bremen-browser.mjs
           - group: race
             command: node tests/race-browser.mjs
+          - group: vehicle_access
+            command: node tests/vehicle-access-browser.mjs
           - group: core
             command: node tests/browser.mjs && node tests/traffic-release-browser.mjs
           - group: harbor_and_maps

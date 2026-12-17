@@ -1,0 +1,9 @@
+# Checked pedestrian exits across city pilots
+
+The fixed five-metre exit used by Hamburg, Berlin, Frankfurt, Lübeck and Bremen could place a pedestrian inside a mapped obstacle even when the parked car was clear. Source-geometry regressions reproduce this on Hahntrapp, Wilhelmstraße, Münzgasse, Schmiedestraße and Kolpingstraße. Exact source poses/way IDs are in `tests/data/regional-unsafe-exits.json`; these are geometry fixtures, not completed browser journeys.
+
+The candidate shares Hannover’s existing checked-path exit selector. Native keyboard, contextual and pause-menu vehicle controls now supply the actual world colliders. Each candidate pedestrian path is sampled against building/traffic/water colliders and map bounds. If no candidate is clear, the exit is refused before player, car or profile fields change. The new refusal explanation supports English, German, Yorùbá and Nigerian Pidgin. Existing moving-car refusal is preserved. Hannover uses the same selector without changing its accepted candidate ordering.
+
+All 138 source tests pass, including the five real-map regression poses, blocked-state preservation, moving-car refusal, four-language error coverage and existing complete Hannover traffic tests. The browser gate imports each test's own export with only a clearly declared geometry pose modified, then uses actual keyboard/touch controls and checks the resulting foot position against source colliders. It does not inject a positive mission result or certify a fully driven route. Browser/required CI and actual public verification remain pending.
+
+This fix addresses pedestrian exits. Cabin/driver animation, passenger behavior, entry-path checks and broader physical realism remain separate owner requirements. No geography, scenario count, reward, external service, account or paid dependency is added.

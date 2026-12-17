@@ -1,0 +1,95 @@
+{
+  "scope": "Source geometry/standard exit feasibility only; not browser positive mission proof",
+  "cases": [
+    {
+      "city": "hamburg",
+      "checked": 223,
+      "found": {
+        "city": "hamburg",
+        "road": "Hahntrapp",
+        "car": {
+          "x": -379.655,
+          "z": -607.7650000000001,
+          "heading": -3.104046854375887
+        },
+        "unsafeExit": {
+          "x": -384.65147619638765,
+          "z": -607.9526848926563
+        },
+        "sourceRoad": "22910888"
+      }
+    },
+    {
+      "city": "berlin",
+      "checked": 528,
+      "found": {
+        "city": "berlin",
+        "road": "Wilhelmstra\u00dfe",
+        "car": {
+          "x": -395.69500000000005,
+          "z": 267.575,
+          "heading": 1.9142552389150047
+        },
+        "unsafeExit": {
+          "x": -397.37872998123726,
+          "z": 272.28297762848155
+        },
+        "sourceRoad": "327730128"
+      }
+    },
+    {
+      "city": "frankfurt",
+      "checked": 103,
+      "found": {
+        "city": "frankfurt",
+        "road": "M\u00fcnzgasse",
+        "car": {
+          "x": -217.065,
+          "z": 374.47,
+          "heading": -1.5918089954797037
+        },
+        "unsafeExit": {
+          "x": -217.17005561211906,
+          "z": 369.471103789999
+        },
+        "sourceRoad": "5069757"
+      }
+    },
+    {
+      "city": "lubeck",
+      "checked": 16,
+      "found": {
+        "city": "lubeck",
+        "road": "Schmiedestra\u00dfe",
+        "car": {
+          "x": -73.805,
+          "z": 430.27,
+          "heading": 3.020696356881221
+        },
+        "unsafeExit": {
+          "x": -78.7685046971279,
+          "z": 430.87301005098533
+        },
+        "sourceRoad": "4113336"
+      }
+    },
+    {
+      "city": "bremen",
+      "checked": 220,
+      "found": {
+        "city": "bremen",
+        "road": "Kolpingstra\u00dfe",
+        "car": {
+          "x": 154.575,
+          "z": 504.84,
+          "heading": -1.8874986555434907
+        },
+        "unsafeExit": {
+          "x": 153.01782705228158,
+          "z": 500.08866203992034
+        },
+        "sourceRoad": "4769708"
+      }
+    }
+  ]
+}
