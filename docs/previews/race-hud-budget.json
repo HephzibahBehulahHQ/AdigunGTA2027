@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-16T23:10:45.139Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "method": "Sum of actual visible HUD element rectangles; keyboard/touch controls included; pause dialog excluded.",
+  "measurements": [
+    {
+      "lang": "en",
+      "ratio": 0.10251390376260786,
+      "overflow": false
+    },
+    {
+      "lang": "de",
+      "ratio": 0.13402828411714668,
+      "overflow": false
+    },
+    {
+      "lang": "yo",
+      "ratio": 0.12163987261134403,
+      "overflow": false
+    },
+    {
+      "lang": "pcm",
+      "ratio": 0.11783740833675112,
+      "overflow": false
+    }
+  ]
+}

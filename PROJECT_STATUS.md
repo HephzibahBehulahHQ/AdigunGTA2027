@@ -12,13 +12,21 @@ Play Lübeck: https://adigungta2027.hephzibahbehulah.com/lubeck.html
 
 **Try the new conversation:** Enter Hamburg → Escape → Harbor crew mission → Play conversation. Select English or Deutsch. Choose the careful or express job to start. Follow the gold route, park, exit with F and hand over with E. Tab opens the existing five-objective chapter. Escape also opens the landmark journal.
 
+## Latest standalone increment: Adigun neon circuit
+
+A second independent Scenario Library game is available at `race.html`: five ordered laps, seven moving rivals, race placement, three nitro charges, simplified drift steering, a lap-three physical barrier, win/loss/replay and an isolated local save. Setup and controls support English/German/Yorùbá/Pidgin, keyboard and touch. This is an original fictional closed circuit, not real city geography or all JS 03/Lua 08 features. Named shortcuts, police pursuit, tire punctures, tuning and source cash/RP/livery rewards remain unfinished. See `docs/NEON_CIRCUIT.md`.
+
+PR #22 merged as `c94a097d78e420771d9fe822343c08a00f567de0`; exact tested head `627898f6ab6e30508c7e15e9e77c964418a59004`, compiled source `cf4291908b741c7b223c3d7e290491e51f03b5b8`, matching tree `10bd359753c2a0a84d9779ed3304eaa70cd87246`. CI `49928507305` passed 79 pure tests and all thirteen browser suites; Pages `49929757371` succeeded. The existing floating landing and all four bounded city pilots remain available. Full source collection and world coverage remain unfinished.
+
+PR #23 corrected frame-dependent rival-contact drag and merged as `82e89a346034d4e78285fd14524fa70b4bfefca5`; compiled source `6a8314872b69a32dca3e5e2246845b9870effd4f`. CI `49935902298` passed 81 pure tests and all thirteen browser suites; Pages `49936916523` succeeded. Completed public verification on `2026-12-17T00:14:54Z` matched 102 game files plus the release marker and passed an actual full keyboard win, separate native-clock wreck, records/save isolation and four-language phone/storage checks. See `docs/previews/race-live-evidence.json` and `race-live-files.json`. Next standalone increment is gallery stealth; it is not published yet.
+
 ## Latest landing increment: floating console menu
 
 The main landing retains the animated Hamburg backdrop and adds a floating, staggered entrance menu. Play opens the actual city selector; existing Continue, Scenario Library, Training, World saves, settings and help remain connected to their real actions. Focus/selection uses original synthesized sounds after a browser interaction, with mute and reduced-motion behavior. Four text languages, keyboard/touch controls and browser-standard gamepad mapping are implemented; a physical PS5 controller has not been tested. [Behavior](docs/CONSOLE_LANDING.md).
 
 PR #21 merged as `38097a76a109ad9871a6dca0e312f4cfa3e494c1` after [CI 49924297049](https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49924297049) passed 73 pure tests and all twelve browser suites. Exact tested head `2bbb2b5217831e87a9b6bee7fa6c069e1ae34131`; compiled runtime source `154539a506a3e3c1898bf37c18e069ab84c9ac43`. The merged tree matches the tested candidate. [Pages 49925725069](https://github.com/HephzibahBehulahHQ/AdigunGTA2027/actions/runs/49925725069) succeeded. Public verification matched 98 game files plus the release marker and passed four actual landing browser check groups with no page errors (`docs/previews/landing-live-files.json`, `landing-live-console-evidence.json`). City coverage and the one published standalone scenario are unchanged. The in-progress race is not part of this release.
 
-## Current increment: standalone Scenario Library
+## Previous increment: standalone Scenario Library
 
 The new library at `scenarios.html` contains one original independent game: **The Behulah cargo job**, a parked-depot armored-truck theft/escape variant of source Lua 07. Cargo opening/collection, physical getaway, pursuing guards, stash eligibility, actual capture, timeout/wreck/cancel, replay/records and validated separate local saves are implemented. Written controls and briefing support all four languages. The city journey is not a prerequisite and its save bytes are untouched. This does not claim the source's moving truck, thermal particles, police wanted-system or cash loot, nor a finished 40/50+ collection. See `docs/ARMORED_HEIST.md` for controls and explicit adaptation limits.
 

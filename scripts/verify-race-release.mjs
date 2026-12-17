@@ -1,0 +1,15 @@
+// Verify the actual deployed release bytes and exercise the public race through its UI.
+import {get} from '../tests/public-https-transport.mjs';
+import fs from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+const origin=process.env.RACE_TEST_ORIGIN||'https://adigungta2027.hephzibahbehulah.com',root=fileURLToPath(new URL('../',import.meta.url));
+const release=JSON.parse((await get(origin+'/release.json?v='+Date.now())).body);assert.deepEqual(release,JSON.parse(await fs.readFile(root+'/release.json','utf8')));
+const paths=[];async function flatten(path){if((await fs.stat(root+'/'+path)).isDirectory())for(const n of await fs.readdir(root+'/'+path))await flatten(path+'/'+n);else paths.push(path);}
+for(const p of ['index.html','race.html','scenarios.html','berlin.html','frankfurt.html','lubeck.html','assets','maps','voices','licenses','brand','photos','characters'])await flatten(p);
+const files=[];for(let i=0;i<paths.length;i+=4){const results=await Promise.allSettled(paths.slice(i,i+4).map(async path=>{const local=await fs.readFile(root+'/'+path),remote=await get(origin+'/'+path+'?verify='+Date.now());assert.ok(local.equals(remote.body),'Deployed bytes differ: '+path);return {path,bytes:local.length,sha256:createHash('sha256').update(local).digest('hex')};}));for(const r of results){if(r.status==='rejected')throw r.reason;files.push(r.value);}}
+console.log('Verified actual public release and '+files.length+' game files');
+await new Promise((resolve,reject)=>{const child=spawn(process.execPath,['tests/race-browser.mjs'],{cwd:root,env:{...process.env,RACE_TEST_ORIGIN:origin,RACE_TEST_TRANSPORT:new URL('../tests/public-https-transport.mjs',import.meta.url).href},stdio:'inherit'});child.on('error',reject);child.on('exit',code=>code===0?resolve():reject(Error('Public browser audit exited '+code)));});
+await fs.writeFile(root+'/docs/previews/race-live-files.json',JSON.stringify({checkedAt:new Date().toISOString(),release,transport:'Actual public HTTPS bytes via curl with normal CA validation; no fixture game responses.',files},null,2)+'\n');

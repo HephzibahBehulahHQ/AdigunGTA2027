@@ -19,3 +19,20 @@ Original Three.js procedural cars/buildings/neon geometry use the existing depen
 ## Validation
 
 Pure tests exercise input-driven five-lap success, active rival progress, wrong-way/out-of-order gate rejection, collisions, nitro/drift, race loss/timeout/wreck, validated isolated saves and all four language dictionaries. The browser suite uses actual keyboard events guided by read-only diagnostics through the entire race, then verifies a real wreck, reload/replay, save isolation and four-language touch/pause/layout/storage-failure behavior. Captures/receipts are under `docs/previews/race-*`; live checks use `race-live-*`. Actual pass/publication results are recorded after execution.
+
+
+## Merge receipt
+
+PR #22 merged as `c94a097d78e420771d9fe822343c08a00f567de0` after CI `49928507305` passed 79 pure tests and all thirteen browser suites. Exact tested remote head `627898f6ab6e30508c7e15e9e77c964418a59004`; source/staged local tree `10bd359753c2a0a84d9779ed3304eaa70cd87246`. The connected GitHub tools published the same tree after the CLI token expired; no credential or billing settings changed. Compiled runtime source is `cf4291908b741c7b223c3d7e290491e51f03b5b8`. Public verification is recorded separately after deployment.
+
+## Contact-physics correction and reproducible public check
+
+PR #23 merged as `82e89a346034d4e78285fd14524fa70b4bfefca5`. Compiled source `6a83148` corrects rival-contact slowdown to scale with elapsed time, so subdividing a frame no longer multiplies the collision penalty; zero-duration ticks are inert. Exact tested head `abff34c07f63976f06642a429f4a9bc25f6b8a64` matches the merged tree. CI `49935902298` passed 81 pure tests and all thirteen browser suites; Pages `49936916523` succeeded.
+
+Run `node scripts/verify-race-release.mjs` to compare the public release marker and game files with the staged checkout, then drive the actual public game through Playwright keyboard/touch events. The transport fetches real HTTPS responses with normal CA validation; it does not supply fixture game bytes. The success driver uses a controlled browser clock to avoid software-renderer latency affecting input sampling. A separate native-clock browser context checks physical wreck failure. Both contexts assert other games' save bytes remain unchanged. The driver never changes simulation state. A successful complete run writes `race-live-evidence.json` and finally `race-live-files.json`; an interrupted run is not a pass.
+
+### Completed public verification
+
+At `2026-12-17T00:14:54Z`, all 102 public game files and `release.json` matched the staged release bytes. The actual public keyboard-driven race won after 20 gates in 87.624 seconds with 1.95 damage and all three nitro charges used. Reload/replay retained the single earned win. A separate native-clock run hit the wall and lost by wreck. Both runs preserved the world/cargo save sentinels. Four-language phone touch, pause, countdown freeze, layout, malformed-save recovery and failed-save exit protection passed without browser page errors. Receipts: `docs/previews/race-live-files.json`, `race-live-evidence.json`; captures include success, barrier, wreck and all four phone languages. The 81 pure tests also passed again before this evidence commit.
+
+The measured 390×844 HUD occupies 10.25% (EN), 13.40% (DE), 12.16% (YO), 11.78% (PCM), including touch controls, with no document overflow (`race-hud-budget.json`). This is a viewport measurement, not a 4K or physical-console certification.
