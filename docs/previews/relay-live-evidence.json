@@ -1,0 +1,52 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "scope": "Native keyboard and CDP multi-touch control of two independent licensed characters, original local gate-assistance variant. No pose, clock or success injection.",
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.1066425712419492
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.10422633559667031
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.09860630088710658
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.10564975050127598
+    }
+  ],
+  "checks": [
+    "Native body collision, pause, map/camera, complete keyboard partner relay, interrupted collection, actual guard capture, record reload and clean retry/cancel",
+    "Native complete multi-touch relay with both characters, real hand-attached case and four-language phone persistence/layout"
+  ],
+  "errors": [],
+  "keyboardWin": {
+    "time": 24.87320000000107,
+    "switches": 2,
+    "carrier": 1,
+    "record": {
+      "attempts": 2,
+      "wins": 1,
+      "bestTime": 24.87320000000107
+    }
+  },
+  "touchWin": {
+    "time": 35.4667000000015,
+    "switches": 2,
+    "carrier": 1,
+    "record": {
+      "attempts": 1,
+      "wins": 1,
+      "bestTime": 35.4667000000015
+    }
+  },
+  "checkedAt": "2026-12-18T01:44:12.653Z"
+}

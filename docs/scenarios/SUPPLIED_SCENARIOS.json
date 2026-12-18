@@ -261,8 +261,8 @@
       "sourceNumber": 13,
       "title": "Dual-Protagonist Seamless Switch & Tactical Assist",
       "description": "Commands the outgoing character to lay down suppressing fire while smoothly transitioning camera and player control to a partner ped.",
-      "implementationStatus": "requires-browser-implementation",
-      "playableInCurrentRelease": false,
+      "implementationStatus": "published-local-gate-assistance-browser-variant",
+      "playableInCurrentRelease": true,
       "sourceLine": 682,
       "requiredSystems": [
         "two controllable original characters",
@@ -270,7 +270,13 @@
         "camera blend",
         "inventory/state transfer"
       ],
-      "plannedBatch": "after-required-systems"
+      "plannedBatch": "after-required-systems",
+      "browserAdaptation": {
+        "entry": "relay.html",
+        "variant": "original fictional single-player two-character depot relay",
+        "documentation": "docs/COOPERATIVE_RELAY.md",
+        "limits": "Local gate assistance, camera/control switching, per-character case custody and bounded guard capture. Source suppressive gunfire, weapon system, networked partners and real geography are not implemented."
+      }
     },
     {
       "id": "lua-14",

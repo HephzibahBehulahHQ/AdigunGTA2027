@@ -246,3 +246,7 @@ PR36 merged as `58b51f6cf4417f2c5b3d575f43ca1cb821a89189` after required CI50162
 ## Existing-city route map release
 
 PR37 merged as `a46caf98cc9ce847e389adf50301747cf34cc675` after required CI 50166736260 succeeded (138 source tests; 13 browser groups; 15 jobs). Pages 50168894418 succeeded. Actual normal-CA public checks at 2026-12-17T22:11:50.581Z matched 128 game files, passed four-language native map controls in Frankfurt/Lübeck/Bremen/Hannover and preserved Berlin’s map/pan/zoom/free-beacon/pause regression and new M/menu entry. No poses or mission success were injected. This adds no geographic coverage or completed scenario. [Receipt](docs/regional-navigation-release.json).
+
+## Verified cooperative relay release
+
+PR40 merged as `e42ea8bb6c7da9cd961066f8248efcbbb47cbd5d` after all 17 exact-head required jobs passed (CI 50201230380; 161 source tests and fifteen browser groups). Pages 50202616587 succeeded. Actual normal-CA public checks matched 137 runtime files and passed full native keyboard and CDP multi-touch relay success, guard capture/retry, four-language layouts and records. Seven standalone games and six bounded city pilots are now published. This local two-character gate-assistance variant does not implement source gunfire, multiplayer or wider world completion. [Receipt](docs/relay-release.json).

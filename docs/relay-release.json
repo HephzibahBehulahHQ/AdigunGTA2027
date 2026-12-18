@@ -1,0 +1,71 @@
+{
+  "publishedAt": "2026-12-18T01:44:12.653Z",
+  "entry": "https://adigungta2027.hephzibahbehulah.com/relay.html",
+  "library": "https://adigungta2027.hephzibahbehulah.com/scenarios.html",
+  "brand": "Trading",
+  "compiledSource": "db08d08db69d7ec474b22eca28f938306ff4b00b",
+  "testedHead": "6b8b6be5a16b97a106956341496271c1f676e4d6",
+  "pr": 40,
+  "mergeCommit": "e42ea8bb6c7da9cd961066f8248efcbbb47cbd5d",
+  "ci": {
+    "run": 50201230380,
+    "conclusion": "success",
+    "jobs": 17,
+    "browserGroups": 15,
+    "sourceTests": 161
+  },
+  "publisher": {
+    "run": 50202616587,
+    "conclusion": "success"
+  },
+  "public": {
+    "transport": "Actual normal-CA HTTPS via curl; no fixture game responses",
+    "exactFiles": 137,
+    "nativeAcceptance": "passed",
+    "evidence": "docs/previews/relay-live-evidence.json",
+    "keyboardWin": {
+      "time": 24.87320000000107,
+      "switches": 2,
+      "carrier": 1,
+      "record": {
+        "attempts": 2,
+        "wins": 1,
+        "bestTime": 24.87320000000107
+      }
+    },
+    "touchWin": {
+      "time": 35.4667000000015,
+      "switches": 2,
+      "carrier": 1,
+      "record": {
+        "attempts": 1,
+        "wins": 1,
+        "bestTime": 35.4667000000015
+      }
+    },
+    "mobile": [
+      {
+        "lang": "en",
+        "overflow": false,
+        "hud": 0.1066425712419492
+      },
+      {
+        "lang": "de",
+        "overflow": false,
+        "hud": 0.10422633559667031
+      },
+      {
+        "lang": "yo",
+        "overflow": false,
+        "hud": 0.09860630088710658
+      },
+      {
+        "lang": "pcm",
+        "overflow": false,
+        "hud": 0.10564975050127598
+      }
+    ],
+    "errors": []
+  },
+  "scope": "Seventh independent fictional single-player browser game under Trading, with local two-character gate assistance. Source gunfire/multiplayer, full supplied collection and wider world remain unfinished. Six existing bounded city pilots and all prior games remain available."
+}
