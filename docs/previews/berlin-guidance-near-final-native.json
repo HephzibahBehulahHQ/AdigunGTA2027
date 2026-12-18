@@ -1,0 +1,269 @@
+{
+  "origin": "http://127.0.0.1:4240",
+  "scope": "Declared actual Import UI source-stop replay, native exit and map; targeted HUD and human-scale street-plate visual check only",
+  "views": [
+    {
+      "mobile": false,
+      "startHud": 0.06696669363975524,
+      "localizedHud": [],
+      "camera": {
+        "state": "ready",
+        "active": 2,
+        "allocated": 3,
+        "playerName": "Isaac",
+        "detailedPedestrianLimit": 8,
+        "models": [
+          "adigun-man",
+          "behulah-woman"
+        ],
+        "materialMode": "standard PBR",
+        "actors": [
+          {
+            "role": "Isaac",
+            "sex": 0,
+            "clip": "Idle_Loop",
+            "time": 1.4999999999999998,
+            "visible": true,
+            "position": [
+              358.0266048346868,
+              0.2,
+              167.6617733172722
+            ],
+            "scale": 1,
+            "head": [
+              -0.06669259177225373,
+              0.09592147323773817,
+              -0.00502966026378281,
+              0.9931394019432682
+            ]
+          },
+          {
+            "role": "pedestrian",
+            "sex": 0,
+            "clip": "Idle_Loop",
+            "time": 0.9,
+            "visible": true,
+            "position": [
+              381.482356434487,
+              0.2,
+              174.60921770412162
+            ],
+            "scale": 1,
+            "head": [
+              -0.07107721194614869,
+              0.0957221256505097,
+              -0.007923260682864341,
+              0.9928355989503305
+            ]
+          }
+        ],
+        "cameraDistance": 5.452083064620682,
+        "cameraHeight": 2.9466387543047983
+      },
+      "metrics": {
+        "left": 1159,
+        "right": 1264,
+        "values": [
+          {
+            "text": "000",
+            "left": 1185.171875,
+            "right": 1226.359375
+          },
+          {
+            "text": "100%",
+            "left": 1179,
+            "right": 1210.40625
+          },
+          {
+            "text": "93%",
+            "left": 1234.453125,
+            "right": 1259
+          }
+        ]
+      },
+      "plate": {
+        "key": "market",
+        "x": 356.9116624290382,
+        "z": 177.48860984147527,
+        "sourceWay": "1463158891",
+        "sourceRoad": "Französische Straße",
+        "names": [
+          "Französische Straße"
+        ],
+        "visible": true,
+        "worldPosition": [
+          356.9116624290382,
+          0,
+          177.48860984147527
+        ],
+        "signWidth": 2.8,
+        "signHeight": 0.44,
+        "poleHeight": 3.2,
+        "boardOffsets": [
+          {
+            "x": -0.06521780528349085,
+            "z": -0.14610488655074025,
+            "depthTest": true
+          }
+        ],
+        "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+      },
+      "handoffButton": {
+        "x": 1168,
+        "y": 17.15625,
+        "width": 44,
+        "height": 44
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Französische Straße · Handoff destination: Gendarmenmarkt / Französische Straße · Direct distance 6m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map"
+    },
+    {
+      "mobile": true,
+      "startHud": 0.13364587427561825,
+      "localizedHud": [
+        {
+          "locale": "de",
+          "hud": 0.12698169114421937,
+          "objective": "2/3 · Gendarmenmarkt",
+          "street": "Nahe Französische Straße",
+          "detail": "E · 6m",
+          "handoff": "E · Übergabe"
+        },
+        {
+          "locale": "yo",
+          "hud": 0.1278017710445718,
+          "objective": "2/3 · Gendarmenmarkt",
+          "street": "Nítòsí Französische Straße",
+          "detail": "E · 6m",
+          "handoff": "E · fi ránṣẹ́"
+        },
+        {
+          "locale": "pcm",
+          "hud": 0.12661680118877408,
+          "objective": "2/3 · Gendarmenmarkt",
+          "street": "Near Französische Straße",
+          "detail": "E · 6m",
+          "handoff": "E · handover"
+        },
+        {
+          "locale": "en",
+          "hud": 0.12661680118877408,
+          "objective": "2/3 · Gendarmenmarkt",
+          "street": "Near Französische Straße",
+          "detail": "E · 6m",
+          "handoff": "E · handoff"
+        }
+      ],
+      "camera": {
+        "state": "ready",
+        "active": 2,
+        "allocated": 3,
+        "playerName": "Isaac",
+        "detailedPedestrianLimit": 2,
+        "models": [
+          "adigun-man-mobile",
+          "behulah-woman-mobile"
+        ],
+        "materialMode": "compact diffuse",
+        "actors": [
+          {
+            "role": "Isaac",
+            "sex": 0,
+            "clip": "Idle_Loop",
+            "time": 7.416700000000008,
+            "visible": true,
+            "position": [
+              358.0266048346868,
+              0.2,
+              167.6617733172722
+            ],
+            "scale": 1,
+            "head": [
+              -0.052084335024026325,
+              0.09567303615111512,
+              -0.00851092613641321,
+              0.9940128049150236
+            ]
+          },
+          {
+            "role": "pedestrian",
+            "sex": 0,
+            "clip": "Walk_Loop",
+            "time": 6.983300000000006,
+            "visible": true,
+            "position": [
+              374.15949628988665,
+              0.2,
+              175.34753572858546
+            ],
+            "scale": 1,
+            "head": [
+              -0.08186776584861487,
+              -0.0037696315151058237,
+              -0.012083158529070118,
+              0.9965628209366221
+            ]
+          }
+        ],
+        "cameraDistance": 5.235771280995534,
+        "cameraHeight": 2.8000000000008143
+      },
+      "metrics": {
+        "left": 285,
+        "right": 378,
+        "values": [
+          {
+            "text": "000",
+            "left": 308.03125,
+            "right": 344.078125
+          },
+          {
+            "text": "100%",
+            "left": 345.203125,
+            "right": 374
+          },
+          {
+            "text": "93%",
+            "left": 351.5,
+            "right": 374
+          }
+        ]
+      },
+      "plate": {
+        "key": "market",
+        "x": 356.9116624290382,
+        "z": 177.48860984147527,
+        "sourceWay": "1463158891",
+        "sourceRoad": "Französische Straße",
+        "names": [
+          "Französische Straße"
+        ],
+        "visible": true,
+        "worldPosition": [
+          356.9116624290382,
+          0,
+          177.48860984147527
+        ],
+        "signWidth": 2.8,
+        "signHeight": 0.44,
+        "poleHeight": 3.2,
+        "boardOffsets": [
+          {
+            "x": -0.062426529586823744,
+            "z": -0.14731913794122414,
+            "depthTest": true
+          }
+        ],
+        "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+      },
+      "handoffButton": {
+        "x": 286,
+        "y": 14,
+        "width": 44,
+        "height": 44
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Französische Straße · Handoff destination: Gendarmenmarkt / Französische Straße · Direct distance 6m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map"
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T03:54:48.945Z"
+}
