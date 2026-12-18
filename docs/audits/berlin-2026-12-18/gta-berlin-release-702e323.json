@@ -1,0 +1,16 @@
+{
+  "sourceSha": "702e323a19c6348f5a7f99383db844a58d423b17",
+  "mergeSha": "547268b11464369fdf7cce0fdbcb4610949fac9c",
+  "ciRun": 50224319128,
+  "ciRequiredJobs": 18,
+  "ciConclusion": "success",
+  "publisherRun": 50225578566,
+  "publisherConclusion": "success",
+  "publicOrigin": "https://adigungta2027.hephzibahbehulah.com",
+  "normalCAFiles": 137,
+  "nativeAcceptance": "passed",
+  "firstTurnAcceptance": "passed",
+  "scope": "Actual fresh continuous first turn only; separate declared source save arrival/outage fixtures, not full city journey",
+  "proof": "docs/previews/berlin-guidance-live-files.json",
+  "checkedAt": "2026-12-18T04:38:42.123Z"
+}

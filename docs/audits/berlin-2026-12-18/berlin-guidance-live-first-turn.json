@@ -1,0 +1,22 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "scope": "Actual continuous fresh keyboard drive from Ebertstraße onto Dorotheenstraße only; not a full native city journey",
+  "streets": [
+    {
+      "street": "Ebertstraße",
+      "x": -680.53,
+      "z": 44.36,
+      "vehicle": 100,
+      "remaining": 900
+    },
+    {
+      "street": "Dorotheenstraße",
+      "x": -671.4983586200295,
+      "z": -139.85163095743619,
+      "vehicle": 100,
+      "remaining": 880.9333000000172
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T04:38:30.037Z"
+}
