@@ -1,0 +1,31 @@
+{
+  "origin": "http://127.0.0.1:4201",
+  "checks": [
+    "Actual keyboard movement completes power cut, sustained unseen swap, escape, one-time records and reload/replay; a separate run is caught by actual patrol vision; other save bytes unchanged",
+    "Four-language phone touch movement, pause, cancellation, full-viewport layout, malformed save recovery and quota-protected exit"
+  ],
+  "errors": [],
+  "win": {
+    "elapsed": 31.783999999999264,
+    "suspicion": 0
+  },
+  "hud": [
+    {
+      "lang": "en",
+      "ratio": 0.08108140085748572
+    },
+    {
+      "lang": "de",
+      "ratio": 0.09166286022090321
+    },
+    {
+      "lang": "yo",
+      "ratio": 0.08390603282788006
+    },
+    {
+      "lang": "pcm",
+      "ratio": 0.08108140085748572
+    }
+  ],
+  "checkedAt": "2026-12-18T05:42:44.781Z"
+}

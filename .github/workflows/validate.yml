@@ -41,7 +41,7 @@ jobs:
           - group: drawbridge
             command: node tests/bridge-browser.mjs
           - group: gallery
-            command: node tests/gallery-browser.mjs
+            command: node tests/gallery-browser.mjs && node tests/gallery-catering-browser.mjs && node tests/gallery-catering-assets-browser.mjs
           - group: hannover
             command: node tests/hannover-browser.mjs
           - group: bremen

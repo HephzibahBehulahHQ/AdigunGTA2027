@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "e88b7c239b08aac46ef2",
-  "sourceCommit": "c6c147f7e581ae93d1ba19bed5eba7cba901f8a0",
+  "sourceCommit": "68d5994cf7b7aa4682d74e0da9400f5704912892",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
@@ -54,9 +54,10 @@
       "entry": "gallery.html",
       "setting": "original fictional gallery",
       "guards": 2,
-      "save": "isolated local namespace",
-      "voice": "written briefing",
-      "extraction": "parked van; no driving"
+      "save": "classic key preserved; optional catering has its own strict schema/key",
+      "voice": "four-language written dialogue; no new speech",
+      "extraction": "parked van; no driving",
+      "optionalVariant": "catering preparation: named supervisor conversation, actual tray delivery/return, earned visible uniform and enforced staff access before original stealth trial"
     },
     {
       "id": "neon-circuit",
