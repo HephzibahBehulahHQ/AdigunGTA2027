@@ -1,0 +1,290 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "scope": "Actual fresh native keyboard and CDP multi-touch catering preparation plus existing stealth win, real dialogue choices and earned access; no injected game state or clock.",
+  "runs": [
+    {
+      "mobile": false,
+      "steps": [
+        "Actual staff boundary and restricted core action deny access before assignment",
+        "Actual named supervisor conversation, accepted assignment, visible carried tray, physical delivery, return and earned visible uniform/access",
+        "Actual full original stealth actions after earned access, one win only and actual reload/continue",
+        "Replay resets assignment/access/tray; cancellation and classic/world save bytes remain unchanged"
+      ],
+      "languages": [],
+      "pointerEvents": 0,
+      "carryingRender": {
+        "characters": {
+          "state": "ready",
+          "active": 2,
+          "allocated": 2,
+          "playerName": "Isaac",
+          "detailedPedestrianLimit": 8,
+          "models": [
+            "adigun-man",
+            "behulah-woman"
+          ],
+          "materialMode": "standard PBR",
+          "actors": [
+            {
+              "role": "Isaac",
+              "sex": 0,
+              "clip": "Idle_Loop",
+              "time": 10.46030000001191,
+              "visible": true,
+              "position": [
+                -0.0784267534919238,
+                0,
+                14.054667440611196
+              ],
+              "scale": 1,
+              "head": [
+                -0.07301829613772365,
+                0.09595278170579488,
+                -0.004392448190771991,
+                0.9926943630901482
+              ]
+            },
+            {
+              "role": "Hephzibah",
+              "sex": 1,
+              "clip": "Idle_Loop",
+              "time": 10.46030000001191,
+              "visible": true,
+              "position": [
+                -11,
+                0,
+                12
+              ],
+              "scale": 1,
+              "head": [
+                -0.15245711026200465,
+                0.0950674464898748,
+                -0.013701936578071923,
+                0.9836316724681371
+              ]
+            }
+          ]
+        },
+        "catering": {
+          "trayPosition": [
+            -0.24374806731084844,
+            1.0585613933096913,
+            14.352816692895669
+          ],
+          "uniformVisible": false,
+          "staffBoundaryVisible": true
+        },
+        "guards": 2,
+        "drawCalls": 174,
+        "triangles": 35380
+      },
+      "completed": {
+        "record": {
+          "wins": 1,
+          "best": 31.719999999993338
+        },
+        "prepElapsed": 16.298200000000126,
+        "galleryElapsed": 31.719999999993338,
+        "suspicion": 0
+      }
+    },
+    {
+      "mobile": true,
+      "steps": [
+        "Actual staff boundary and restricted core action deny access before assignment",
+        "Actual named supervisor conversation, accepted assignment, visible carried tray, physical delivery, return and earned visible uniform/access",
+        "Actual full original stealth actions after earned access, one win only and actual reload/continue",
+        "Replay resets assignment/access/tray; cancellation and classic/world save bytes remain unchanged"
+      ],
+      "languages": [
+        {
+          "language": "en",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Isaac: I will deliver it.",
+              "w": 167.71875,
+              "h": 44.390625
+            },
+            {
+              "text": "Isaac: I will leave this assignment.",
+              "w": 253.40625,
+              "h": 44.390625
+            },
+            {
+              "text": "Keep working",
+              "w": 122.328125,
+              "h": 44.390625
+            }
+          ],
+          "dialog": {
+            "x": 12,
+            "right": 378,
+            "bottom": 613.96875
+          },
+          "line": "Isaac, we need this tray at the east service table. Will you deliver it and return? I issue staff uniforms after the work is done."
+        },
+        {
+          "language": "de",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Isaac: Ich bringe es hin.",
+              "w": 186.75,
+              "h": 44.390625
+            },
+            {
+              "text": "Isaac: Ich lehne den Auftrag ab.",
+              "w": 239.46875,
+              "h": 44.390625
+            },
+            {
+              "text": "Weiterarbeiten",
+              "w": 130.0625,
+              "h": 44.390625
+            }
+          ],
+          "dialog": {
+            "x": 12,
+            "right": 378,
+            "bottom": 625.96875
+          },
+          "line": "Isaac, dieses Tablett muss zum östlichen Servicetisch. Bringst du es hin und kommst zurück? Die Personaluniform gibt es nach erledigter Arbeit."
+        },
+        {
+          "language": "yo",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Isaac: Èmi yóò gbé e lọ.",
+              "w": 185.25,
+              "h": 44.390625
+            },
+            {
+              "text": "Isaac: Mi ò ní gba iṣẹ́ yìí.",
+              "w": 189.921875,
+              "h": 44.390625
+            },
+            {
+              "text": "Tẹ̀síwájú iṣẹ́",
+              "w": 110,
+              "h": 44.390625
+            }
+          ],
+          "dialog": {
+            "x": 12,
+            "right": 378,
+            "bottom": 586.78125
+          },
+          "line": "Isaac, a nílò àtẹ yìí lórí tábìlì iṣẹ́ ìlà-oòrùn. Ṣé o lè gbé e lọ kí o sì padà? Mo máa fún ọ ní aṣọ òṣìṣẹ́ lẹ́yìn tí iṣẹ́ bá parí."
+        },
+        {
+          "language": "pcm",
+          "overflow": false,
+          "buttons": [
+            {
+              "text": "Isaac: I go deliver am.",
+              "w": 175.234375,
+              "h": 44.390625
+            },
+            {
+              "text": "Isaac: I no go take this work.",
+              "w": 219.21875,
+              "h": 44.390625
+            },
+            {
+              "text": "Continue work",
+              "w": 128.21875,
+              "h": 44.390625
+            }
+          ],
+          "dialog": {
+            "x": 12,
+            "right": 378,
+            "bottom": 613.96875
+          },
+          "line": "Isaac, we need this tray for east service table. You go carry am go then return? Na after work finish I dey give staff uniform."
+        }
+      ],
+      "pointerEvents": 242,
+      "carryingRender": {
+        "characters": {
+          "state": "ready",
+          "active": 2,
+          "allocated": 2,
+          "playerName": "Isaac",
+          "detailedPedestrianLimit": 2,
+          "models": [
+            "adigun-man-mobile",
+            "behulah-woman-mobile"
+          ],
+          "materialMode": "compact diffuse",
+          "actors": [
+            {
+              "role": "Isaac",
+              "sex": 0,
+              "clip": "Idle_Loop",
+              "time": 17.232899999991055,
+              "visible": true,
+              "position": [
+                0.5018422940663645,
+                0,
+                14.210691007830969
+              ],
+              "scale": 1,
+              "head": [
+                -0.06605738215016108,
+                0.0959103084404902,
+                -0.005234030855422799,
+                0.9931818765560124
+              ]
+            },
+            {
+              "role": "Hephzibah",
+              "sex": 1,
+              "clip": "Idle_Loop",
+              "time": 17.232899999991055,
+              "visible": true,
+              "position": [
+                -11,
+                0,
+                12
+              ],
+              "scale": 1,
+              "head": [
+                -0.13578712980692184,
+                0.09476552908629102,
+                -0.015652562033388957,
+                0.9860711673999928
+              ]
+            }
+          ]
+        },
+        "catering": {
+          "trayPosition": [
+            0.32952695411066274,
+            1.063360684715938,
+            14.511340331141495
+          ],
+          "uniformVisible": false,
+          "staffBoundaryVisible": true
+        },
+        "guards": 2,
+        "drawCalls": 96,
+        "triangles": 11754
+      },
+      "prepHud": 0.10889634612061763,
+      "completed": {
+        "record": {
+          "wins": 1,
+          "best": 43.60909999999764
+        },
+        "prepElapsed": 28.69730000000846,
+        "galleryElapsed": 43.60909999999764,
+        "suspicion": 0
+      }
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T06:01:48.677Z"
+}

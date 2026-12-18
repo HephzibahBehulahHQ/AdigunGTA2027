@@ -1,0 +1,80 @@
+{
+  "checkedAt": "2026-12-18T06:03:34.061Z",
+  "sourceHead": "0fa3dde9b6daee73d5bf5aa1b3e681c5dbb69e60",
+  "runtimeSource": "68d5994cf7b7aa4682d74e0da9400f5704912892",
+  "mergeSha": "4fb765064fbd3ff1f5822142e73cda801f33a78f",
+  "pr": 43,
+  "ciRun": 50234754838,
+  "originalRequiredJobsPassed": 18,
+  "publisherRun": 50236231008,
+  "publisherConclusion": "success",
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "actualNormalCAFiles": 137,
+  "cateringNative": {
+    "runs": [
+      {
+        "mobile": false,
+        "completed": {
+          "record": {
+            "wins": 1,
+            "best": 31.719999999993338
+          },
+          "prepElapsed": 16.298200000000126,
+          "galleryElapsed": 31.719999999993338,
+          "suspicion": 0
+        },
+        "langs": []
+      },
+      {
+        "mobile": true,
+        "completed": {
+          "record": {
+            "wins": 1,
+            "best": 43.60909999999764
+          },
+          "prepElapsed": 28.69730000000846,
+          "galleryElapsed": 43.60909999999764,
+          "suspicion": 0
+        },
+        "phoneHUD": 0.10889634612061763,
+        "langs": [
+          "en",
+          "de",
+          "yo",
+          "pcm"
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "classicActualNative": {
+    "runs": [
+      {
+        "mobile": false,
+        "elapsed": 31.84109999999941,
+        "record": {
+          "wins": 1,
+          "best": 31.84109999999941
+        }
+      },
+      {
+        "mobile": true,
+        "elapsed": 35.611899999997874,
+        "record": {
+          "wins": 1,
+          "best": 35.611899999997874
+        }
+      }
+    ],
+    "errors": []
+  },
+  "declaredCharacterRequestAndBlurFixtures": [
+    "Delayed actual GLBs: Escape cannot start clock/access/progress or expose dummy actors; actual bytes resume after release; explicit blur event fixture closes secondary conversation, pauses only one dialog and preserves task/focus",
+    "Declared aborted GLBs: truthful localized failure, Escape blocked, no clock/access/dummy actors, working actual reload/retry/continue and unchanged classic entry",
+    "Safe leave during delayed character requests ignores late asset failure and does not reopen a disposed session"
+  ],
+  "standaloneGames": 7,
+  "boundedPilots": 6,
+  "scope": "Optional existing-gallery catering variant; partial JS 10; fictional roles and written dialogue. No new game/geography/voice or full Berlin phone journey claim.",
+  "transport": "Actual public normal-CA curl bytes; direct Chromium environment CA error, no trust bypass; request/blur outage fixtures explicitly separate from fresh native whole runs."
+}

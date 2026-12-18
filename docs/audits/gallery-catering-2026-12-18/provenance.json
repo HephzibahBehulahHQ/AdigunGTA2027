@@ -1,0 +1,45 @@
+{
+  "scope": "Executed read-only normal-CA transport/native acceptance harnesses copied byte-for-byte from .work/gallery-public-proof; production runtime untouched",
+  "runtimeSource": "68d5994cf7b7aa4682d74e0da9400f5704912892",
+  "merge": "4fb765064fbd3ff1f5822142e73cda801f33a78f",
+  "harnesses": [
+    {
+      "name": "classic-native.mjs",
+      "sha256": "c575a2d0df955c97e1c7cdb58865687c51f12a899ed4fbb86894f3cfb49044bd"
+    },
+    {
+      "name": "assets.mjs",
+      "sha256": "37013bfa3789ccc4395a2ad52a9994e735352b8f2eec6039db3ff6c626cac08b"
+    },
+    {
+      "name": "native.mjs",
+      "sha256": "aab19617e5df55fe892f992068d59a51eec0310ba3972800c3f288b65a9857b3"
+    },
+    {
+      "name": "bytes.mjs",
+      "sha256": "41a6c49bc4ee60f7763ad69330b0436781984cd55268c11e05f9f3b12832d40d"
+    }
+  ],
+  "publicEvidence": [
+    "gallery-catering-public-asset-gates.json",
+    "gallery-catering-public-character-failure.png",
+    "gallery-catering-public-character-loading.png",
+    "gallery-catering-public-classic-keyboard-won.png",
+    "gallery-catering-public-classic-native.json",
+    "gallery-catering-public-classic-phone-won.png",
+    "gallery-catering-public-de-phone-dialogue.png",
+    "gallery-catering-public-en-phone-dialogue.png",
+    "gallery-catering-public-files.json",
+    "gallery-catering-public-keyboard-carrying.png",
+    "gallery-catering-public-keyboard-earned-dialogue.png",
+    "gallery-catering-public-keyboard-uniform.png",
+    "gallery-catering-public-keyboard-won.png",
+    "gallery-catering-public-pcm-phone-dialogue.png",
+    "gallery-catering-public-phone-carrying.png",
+    "gallery-catering-public-phone-earned-dialogue.png",
+    "gallery-catering-public-phone-uniform.png",
+    "gallery-catering-public-phone-won.png",
+    "gallery-catering-public-yo-phone-dialogue.png",
+    "gallery-catering-public.json"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "scope": "Actual fresh public classic gallery keyboard and CDP touch whole runs, without pose/save/clock injection; separate from original test clock controls",
+  "runs": [
+    {
+      "mobile": false,
+      "won": {
+        "version": 1,
+        "language": "en",
+        "phase": "won",
+        "x": -11.291048109729212,
+        "z": 14.993773479289164,
+        "angle": 1.5707963267948966,
+        "elapsed": 31.84109999999941,
+        "time": 148.15890000000059,
+        "suspicion": 0,
+        "power": 25.37600000000106,
+        "powerUsed": true,
+        "swap": 3,
+        "painting": true,
+        "disguise": true,
+        "forgery": false,
+        "reason": "escaped",
+        "record": {
+          "wins": 1,
+          "best": 31.84109999999941
+        }
+      },
+      "checks": [
+        "actual classic power cut, sustained unseen swap, extraction and one-time record",
+        "actual reload/continue/replay/reset/cancellation",
+        "other save bytes unchanged"
+      ]
+    },
+    {
+      "mobile": true,
+      "won": {
+        "version": 1,
+        "language": "en",
+        "phase": "won",
+        "x": -10.854890403795643,
+        "z": 15.103184226644395,
+        "angle": 1.5707963267948966,
+        "elapsed": 35.611899999997874,
+        "time": 144.3881000000021,
+        "suspicion": 0,
+        "power": 22.301200000001256,
+        "powerUsed": true,
+        "swap": 3,
+        "painting": true,
+        "disguise": true,
+        "forgery": false,
+        "reason": "escaped",
+        "record": {
+          "wins": 1,
+          "best": 35.611899999997874
+        }
+      },
+      "checks": [
+        "actual classic power cut, sustained unseen swap, extraction and one-time record",
+        "actual reload/continue/replay/reset/cancellation",
+        "other save bytes unchanged"
+      ]
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T06:03:04.523Z"
+}
