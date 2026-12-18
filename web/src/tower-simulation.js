@@ -2,10 +2,13 @@
 export const TOWER_SAVE='adigungta2027-signal-tower-v1';
 export const TOWER=Object.freeze({height:12,deadline:210,ladder:{x:0,z:-2.8},console:{x:2,z:2},aerial:{x:-2,z:2},exit:{x:12,z:-10}});
 export const TOWER_SOLIDS=Object.freeze([
+ {kind:'desk',x:-4.5,z:-10,hx:1.45,hz:.55,height:2.6},
  {x:-7,z:-3,hx:2,hz:3,height:3}, {x:7,z:3,hx:2,hz:3,height:3},
  {x:-2.6,z:0,hx:.35,hz:.35,height:12}, {x:2.6,z:0,hx:.35,hz:.35,height:12},
  {x:-2.6,z:4,hx:.35,hz:.35,height:12}, {x:2.6,z:4,hx:.35,hz:.35,height:12}
 ]);
+export const TOWER_PLATFORM_SOLIDS=Object.freeze([{kind:'console',x:2,z:2,hx:.45,hz:.3,height:.9},{kind:'mast',x:-2,z:2,hx:.09,hz:.09,height:1.4}]);
+export function towerPlatformClear(x,z,radius=.32){return Number.isFinite(x)&&Number.isFinite(z)&&x>=-3.5&&x<=3.5&&z>=-1.6&&z<=4.5&&!TOWER_PLATFORM_SOLIDS.some(c=>Math.abs(x-c.x)<c.hx+radius&&Math.abs(z-c.z)<c.hz+radius);}
 const languages=['en','de','yo','pcm'],distance=(a,b)=>Math.hypot(a.x-b.x,a.z-b.z),clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
 export function createTowerState(language='en',record={attempts:0,wins:0,bestTime:null}){
  return {phase:'ready',stage:'climb',reason:null,language:languages.includes(language)?language:'en',record:{...record},x:0,z:-10,y:0,heading:0,mode:'ground',time:0,remaining:TOWER.deadline,progress:0,channel:1,azimuth:0,patch:false,broadcast:false,exposure:0,police:[],lastInteract:false};
@@ -33,8 +36,8 @@ function advancePolice(s,dt){
  if(s.police.length===0)s.police=[{x:-12,z:10,heading:0,route:0}];
  // Original response route avoids containers. Ground pursuit uses the same solid collision tests.
  const route=[{x:-11,z:5},{x:-11,z:-8},{x:-3,z:-8}];
- for(const p of s.police){let target=s.mode==='ground'&&towerSight(p,s)?s:route[p.route];if(distance(p,target)<.7&&target!==s)p.route=(p.route+1)%route.length;const moving=distance(p,target)>=.7,angle=Math.atan2(target.x-p.x,target.z-p.z),dx=moving?Math.sin(angle)*2*dt:0,dz=moving?Math.cos(angle)*2*dt:0;p.heading=angle;if(towerClear(p.x+dx,p.z,.0,.35))p.x+=dx;if(towerClear(p.x,p.z+dz,.0,.35))p.z+=dz;
-  if(s.mode==='ground'&&distance(p,s)<6&&towerSight(p,s))s.exposure=clamp(s.exposure+dt*(distance(p,s)<1.5?1.5:.45),0,1);else s.exposure=clamp(s.exposure-dt*.3,0,1);
+ for(const p of s.police){let target=s.mode==='ground'&&distance(p,s)<12&&towerSight(p,s)?s:route[p.route];if(distance(p,target)<.7&&target!==s)p.route=(p.route+1)%route.length;const moving=distance(p,target)>=.7,angle=Math.atan2(target.x-p.x,target.z-p.z),dx=moving?Math.sin(angle)*2*dt:0,dz=moving?Math.cos(angle)*2*dt:0;p.heading=angle;if(towerClear(p.x+dx,p.z,.0,.35))p.x+=dx;if(towerClear(p.x,p.z+dz,.0,.35))p.z+=dz;
+  if(s.mode==='ground'&&distance(p,s)<6&&towerSight(p,s))s.exposure=clamp(s.exposure+dt*(distance(p,s)<1.5?1.5:.12),0,1);else s.exposure=clamp(s.exposure-dt*.3,0,1);
  }if(s.exposure>=1)lose(s,'caught');
 }
 function step(s,input,dt){
@@ -46,7 +49,7 @@ function step(s,input,dt){
   else if(s.y<=0&&direction<0){s.mode='ground';s.z=-4;}
  }else{
   const dx=(input.right?1:0)-(input.left?1:0),dz=(input.up?1:0)-(input.down?1:0),length=Math.hypot(dx,dz),speed=input.sprint?4:2.8;
-  if(length){const vx=dx/length*speed*dt,vz=dz/length*speed*dt;s.heading=Math.atan2(dx,dz);if(s.mode==='platform'){s.x=clamp(s.x+vx,-3.5,3.5);s.z=clamp(s.z+vz,-1.6,4.5);}else{if(towerClear(s.x+vx,s.z))s.x+=vx;if(towerClear(s.x,s.z+vz))s.z+=vz;}}
+  if(length){const vx=dx/length*speed*dt,vz=dz/length*speed*dt;s.heading=Math.atan2(dx,dz);if(s.mode==='platform'){if(towerPlatformClear(s.x+vx,s.z))s.x+=vx;if(towerPlatformClear(s.x,s.z+vz))s.z+=vz;}else{if(towerClear(s.x+vx,s.z))s.x+=vx;if(towerClear(s.x,s.z+vz))s.z+=vz;}}
   if(pressed&&distance(s,TOWER.ladder)<1.7&&(s.mode==='ground'||s.mode==='platform')){s.mode='ladder';s.x=0;s.z=TOWER.ladder.z;}
  }
  if(s.stage==='broadcast'){

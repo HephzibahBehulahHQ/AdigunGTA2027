@@ -1,0 +1,14 @@
+Native keyboard tower win/failure lifecycle passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+cdpSession.send: Protocol error (Input.dispatchTouchEvent): Must send a TouchStart first to start a new touch.
+    at input (/workspace/adigun-hannover-toolkit/tests/tower-driver.mjs:6:423)
+    at async walk (/workspace/adigun-hannover-toolkit/tests/tower-driver.mjs:8:327)
+    at async Object.toBroadcast (/workspace/adigun-hannover-toolkit/tests/tower-driver.mjs:10:31)
+    at async file:///workspace/adigun-hannover-toolkit/tests/tower-browser.mjs:9:130 {
+  name: 'Error'
+}
+
+Node.js v24.22.3
