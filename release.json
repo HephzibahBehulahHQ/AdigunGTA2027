@@ -1,10 +1,21 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "e88b7c239b08aac46ef2",
-  "sourceCommit": "597cfc55ef9fd9fc9c5dbfa5e1e8b7edd9822fe5",
+  "sourceCommit": "216c60ff9f057f8f81229f0e995286703cee5bb3",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "signal-tower",
+      "source": "lua-19",
+      "entry": "tower.html",
+      "setting": "original fictional tower yard",
+      "objective": "climb, align aerial, tune local console, hold broadcast, descend and evade patrol",
+      "interaction": "solid elevated controls and operator stand-off; authored ladder entry/exit transitions with procedural limbs on licensed characters",
+      "network": "single-player local only; no real RF or connected-client broadcast",
+      "save": "isolated validated records; runs restart on refresh",
+      "voice": "four-language written briefing and original synthesized radio motif; no new speech clips"
+    },
     {
       "id": "wreck-salvage",
       "source": "lua-18",
