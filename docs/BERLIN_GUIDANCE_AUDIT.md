@@ -1,0 +1,23 @@
+# Berlin courier guidance audit — current production
+
+Read-only audit after the seventh standalone release. Native public evidence is in `previews/berlin-guidance-audit-native.json`; actual desktop/start/map/phone captures use the `berlin-guidance-audit-*` prefix. No player pose, save or clock was injected. Source geometry/route calculations are in `previews/berlin-guidance-audit-data.json`. No runtime change is implemented by this audit.
+
+The three stops are on sourced drivable nodes, outside buildings and water. Pickup is the Friedrichstraße/Unter den Linden junction: both names connect to the actual node; its `sourceStreet` is Unter den Linden. The 51.2m offset is from the originally requested reference, not proof that the point is 51.2m away from Friedrichstraße itself. Delivery is on Französische Straße beside Gendarmenmarkt. Return is Ebertstraße. Coordinates and saves should be preserved.
+
+Concrete visibility problems:
+
+- The only Friedrichstraße sign is 848m from its pickup; Unter den Linden is 594m away; the only Französische Straße sign is 612m from its drop-off. Ebertstraße's sign is 493m from spawn. Signs are hidden beyond 480m, so those mission names are not visible at their own stops. Placement chooses one early road segment per name instead of the active journey's intersections.
+- Native default HUD says `1/3 · Friedrichstraße · 900s` and places current street in a long health/fuel/control line. The actual pickup junction and remaining route distance are only in the opened map or desktop hover tooltip. Mobile's 128×83px whole-district minimap cannot show readable street labels; desktop is 180×109px.
+- The gold route marker initially targets a checkpoint about 15m ahead, while the named destination is 810m direct/1118m along the route. It has no text distinguishing a checkpoint from the destination. The nearby gold energy-service ring is a separate functioning feature, adding visual ambiguity.
+- Current game routes are 1118m,448m and 1293m; direct distances are 810m,317m and 1049m. Arrival changes to on-foot handoff but does not display a clearly labelled handoff distance in the main HUD.
+- Existing road routing is undirected despite source `oneway` tags. Pickup reverses 17 Ebertstraße segments/186m, and delivery reverses 8 Charlottenstraße segments/99m. The map currently advises obeying signals, but this route is not a real lawful navigation service.
+- The retained building dataset has names/geometry/heights but no house/address tags. Invented house numbers or facade accuracy would be unjustified.
+
+## Bounded proposal for root review
+
+1. Show a compact, legible current street plus named next stop with actual junction/source street, and a distance explicitly labelled as road-route distance. At handoff, show actual on-foot distance and existing parking/exit/E requirements. All new text supports English, German, Yorùbá and Nigerian Pidgin; keep the approved voice files and provide a separate written junction clarification.
+2. Use the existing active checkpoint path to show sourced upcoming road/turn guidance. Label the near gold checkpoint as route guidance and the actual handoff as a destination; preserve the working energy marker and all controls. The map retains zoom/pan/fit and gets a clearer route/destination distinction.
+3. Add mission-local readable street/junction plaques at the real three stops and useful nearby route junctions, with safe placement from current OSM geometry. Do not move hubs, add addresses, invent shops/facades or claim new geographic coverage. Keep this presentation opt-in for Berlin so the other five pilots and seven games remain unchanged.
+4. Recommended narrow routing option, requiring root's decision: respect source one-way direction for Berlin only while keeping current hubs, save schema and rewards. A read-only directed-graph feasibility check finds all three routes:1178m via Ebertstraße/Dorotheenstraße/Wilhelmstraße/Unter den Linden;451m via Friedrichstraße/Französische Straße;1293m return unchanged. Existing active saves rebuild their current-stage route as before. Other cities retain their current routing defaults. This still does not implement complete turn restrictions or certify real-world navigation. If routing is deferred, label it explicitly as the game route and retain the known direction limitation rather than implying lawful directions.
+
+After approval: meaningful sourced geometry/distance/direction tests, actual native driving/start/arrival and four-language phone/map/body-layout checks, save/mission/currency preservation, root visual review, then required exact-head CI and normal publication/public verification. No new mission or region is proposed.
