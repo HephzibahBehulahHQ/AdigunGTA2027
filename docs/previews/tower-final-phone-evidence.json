@@ -1,0 +1,37 @@
+{
+  "origin": "http://127.0.0.1:4241",
+  "scope": "Targeted native CDP multi-touch complete tower run and recovery checks; earlier completed keyboard section is separately preserved. No player, clock or success injection.",
+  "checks": [
+    "Actual complete CDP multi-touch climb/tool/broadcast/escape win, four-language phone layout and saved language/records",
+    "Declared malformed local-record and denied-storage recovery through actual setup",
+    "Declared aborted model request blocks start with actual translated reload recovery; no dummy player substituted"
+  ],
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.09832779841110706
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.10154052170676875
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.09879632055839106
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.0954006505195042
+    }
+  ],
+  "errors": [],
+  "touchWin": {
+    "time": 39.12770000000081,
+    "input": "Native CDP multi-touch movement/sprint and interact, real tool selectors"
+  },
+  "checkedAt": "2026-12-18T00:30:19.661Z"
+}

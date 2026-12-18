@@ -38,3 +38,7 @@ The Lua 12 browser adaptation is an independent short stunt trial with moving-de
 ## Fifth published game: Behulah salvage
 
 The Lua 18 browser variant provides actual three-dimensional swimming/diving, oxygen and depth, stationary cargo recovery, solid wreck contact, two scheduled wildlife actors and boat extraction. Native keyboard and multi-touch success, physical failure, isolated records and all four text languages are publicly verified. It is an original fictional arcade field with approximate models, not real ocean geography or the full native-engine implementation. [Actual release evidence and limits](SALVAGE_TRIAL.md). Five standalone games are now live; this does not complete the 40-entry inventory or the owner’s broader 50+ target.
+
+## Sixth candidate: Behulah signal tower
+
+The Lua19 single-player variant has a distinct tower/tool/broadcast/escape lifecycle with licensed visible characters, actual cabinet/mast collision, local synthesized radio, pursuing patrol, isolated validated records and four written languages. Local native keyboard and CDP multi-touch component acceptance has passed. Exact-head CI and public release are pending; do not describe it as live until its release receipt is complete. It is not a connected-client radio service or real transmitter. [Scope and proof](SIGNAL_TOWER.md).

@@ -205,3 +205,7 @@ Isaac now remains visible in the original car interior while driving and returns
 ### Driver inspection camera
 
 In any mapped-city pilot, open the pause menu and choose **View driver** for a closer external view; **Restore previous camera** returns to the selected view. The action supports all four written languages without adding permanent HUD buttons. Native view/restore checks passed publicly in all six pilots. This is not a cockpit camera. [Release evidence and limits](docs/VEHICLE_VIEW.md).
+
+## Sixth standalone candidate: Behulah signal tower
+
+The new bounded Lua19 adaptation is implemented and locally native-tested, with a usable ladder, aerial/channel/patch controls, interrupted stationary broadcast, patrol response, solid cover and gate escape. Exact-head CI and actual public release remain pending; the previously verified public baseline is still five standalone games. [Implementation, controls, local proof and limits](docs/SIGNAL_TOWER.md).
