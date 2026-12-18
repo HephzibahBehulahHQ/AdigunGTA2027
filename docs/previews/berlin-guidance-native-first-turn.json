@@ -1,0 +1,777 @@
+{
+  "scope": "Genuine continuous fresh native keyboard driving through the first sourced turn, not a full native courier completion. Stopped after the agreed first-turn evidence; later arrival/save replay checks are separate declared fixtures.",
+  "origin": "http://127.0.0.1:4240",
+  "viewport": {
+    "width": 720,
+    "height": 450
+  },
+  "streetObservations": [
+    "Actual street Ebertstraße vehicle 100 time 900",
+    "Actual street Dorotheenstraße vehicle 100 time 880.5834000000177",
+    "Actual street Wilhelmstraße vehicle 100 time 859.7167000000367"
+  ],
+  "progress": [
+    {
+      "stage": 0,
+      "x": -680.53,
+      "z": 44.36,
+      "speed": 0,
+      "vehicle": 100,
+      "time": 900,
+      "index": 0,
+      "points": 76,
+      "paused": false,
+      "held": []
+    },
+    {
+      "stage": 0,
+      "x": -681.239590025301,
+      "z": 42.01133860438116,
+      "speed": 10.349999999999998,
+      "vehicle": 100,
+      "time": 899.5500000000004,
+      "index": 3,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -681.8083717421285,
+      "z": 36.376250291778085,
+      "speed": 9.40760522332129,
+      "vehicle": 100,
+      "time": 898.950000000001,
+      "index": 3,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -682.6649636738312,
+      "z": 32.27068717444065,
+      "speed": 5.5507634810044975,
+      "vehicle": 100,
+      "time": 898.5000000000014,
+      "index": 4,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -682.7079395884892,
+      "z": 29.508018552296196,
+      "speed": 12.450763481004493,
+      "vehicle": 100,
+      "time": 898.2000000000016,
+      "index": 5,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -682.5711080036597,
+      "z": 27.54287735042432,
+      "speed": 8.68396670875984,
+      "vehicle": 100,
+      "time": 898.0167000000018,
+      "index": 5,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -682.6965099632089,
+      "z": 24.233370637114934,
+      "speed": 11.089610576178497,
+      "vehicle": 100,
+      "time": 897.7167000000021,
+      "index": 5,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -682.4164590863707,
+      "z": 20.582402535124746,
+      "speed": 9.55320489042744,
+      "vehicle": 100,
+      "time": 897.4167000000024,
+      "index": 6,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -680.867551109847,
+      "z": 14.246526693124432,
+      "speed": 10.961429636277437,
+      "vehicle": 100,
+      "time": 896.8167000000029,
+      "index": 7,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -678.3503944294417,
+      "z": 7.010011512282295,
+      "speed": 13.121565831638671,
+      "vehicle": 100,
+      "time": 896.0667000000036,
+      "index": 9,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -676.7474387942268,
+      "z": 4.328933667933133,
+      "speed": 12.071483100672094,
+      "vehicle": 100,
+      "time": 895.7667000000039,
+      "index": 9,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -675.759263655851,
+      "z": 2.9343689636145944,
+      "speed": 11.032504858178847,
+      "vehicle": 100,
+      "time": 895.616700000004,
+      "index": 9,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -671.4281156020044,
+      "z": -2.3527913472778947,
+      "speed": 8.519061281250515,
+      "vehicle": 100,
+      "time": 895.0167000000046,
+      "index": 10,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -666.1780832782016,
+      "z": -8.903837989767993,
+      "speed": 10.657709320390799,
+      "vehicle": 100,
+      "time": 894.1167000000054,
+      "index": 11,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -663.0659083472782,
+      "z": -12.312320595733295,
+      "speed": 6.09044657509121,
+      "vehicle": 100,
+      "time": 893.6667000000058,
+      "index": 12,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -661.4691738058935,
+      "z": -14.769789344176655,
+      "speed": 12.990446575091205,
+      "vehicle": 100,
+      "time": 893.3667000000061,
+      "index": 12,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -657.9586641509719,
+      "z": -22.39468627484692,
+      "speed": 9.463950170850545,
+      "vehicle": 100,
+      "time": 892.6167000000067,
+      "index": 14,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -655.702275926446,
+      "z": -30.877705404197442,
+      "speed": 11.40137213383452,
+      "vehicle": 100,
+      "time": 891.7167000000076,
+      "index": 16,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -655.0397507764587,
+      "z": -38.19590957339208,
+      "speed": 9.437854984562104,
+      "vehicle": 100,
+      "time": 890.9667000000082,
+      "index": 17,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -654.9996865502667,
+      "z": -41.38952652915561,
+      "speed": 8.46792413184415,
+      "vehicle": 100,
+      "time": 890.6667000000085,
+      "index": 18,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -654.928738144939,
+      "z": -43.80788873063881,
+      "speed": 9.779722621263105,
+      "vehicle": 100,
+      "time": 890.3334000000089,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -655.3827881152214,
+      "z": -47.93664195365122,
+      "speed": 13.325735646974286,
+      "vehicle": 100,
+      "time": 889.8834000000093,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -655.8108120096655,
+      "z": -49.43697556138107,
+      "speed": 8.755632228540588,
+      "vehicle": 100,
+      "time": 889.7334000000094,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -655.8108120096655,
+      "z": -49.43697556138107,
+      "speed": 8.755632228540588,
+      "vehicle": 100,
+      "time": 889.7334000000094,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -656.1095598527749,
+      "z": -50.42365002549065,
+      "speed": 5.752860311232809,
+      "vehicle": 100,
+      "time": 889.5834000000095,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -656.2884668428462,
+      "z": -51.57463254320198,
+      "speed": 9.202860311232808,
+      "vehicle": 100,
+      "time": 889.4334000000097,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -656.5468587622718,
+      "z": -53.236974421838276,
+      "speed": 12.652860311232804,
+      "vehicle": 100,
+      "time": 889.2834000000098,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": []
+    },
+    {
+      "stage": 0,
+      "x": -656.8235506609998,
+      "z": -55.01704762133171,
+      "speed": 11.563843621316275,
+      "vehicle": 100,
+      "time": 889.1334000000099,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": []
+    },
+    {
+      "stage": 0,
+      "x": -657.0764280159593,
+      "z": -56.64391203041429,
+      "speed": 10.568557307120713,
+      "vehicle": 100,
+      "time": 888.9834000000101,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -657.6208885948006,
+      "z": -60.14665168065965,
+      "speed": 9.210848497038784,
+      "vehicle": 100,
+      "time": 888.6834000000104,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -657.7935057794342,
+      "z": -64.95514827770403,
+      "speed": 7.602783546483705,
+      "vehicle": 100,
+      "time": 888.2334000000108,
+      "index": 19,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -658.0205903014426,
+      "z": -71.13617166216633,
+      "speed": 6.261004276031118,
+      "vehicle": 100,
+      "time": 887.6334000000113,
+      "index": 20,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -659.1007059972811,
+      "z": -75.52279940568116,
+      "speed": 8.647396005138603,
+      "vehicle": 100,
+      "time": 887.1834000000117,
+      "index": 20,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -661.590089090915,
+      "z": -81.99415959762149,
+      "speed": 9.531244344588837,
+      "vehicle": 100,
+      "time": 886.5834000000123,
+      "index": 21,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -663.0148451393874,
+      "z": -87.4147968643864,
+      "speed": 8.648361541656785,
+      "vehicle": 100,
+      "time": 885.9834000000128,
+      "index": 21,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -665.0592232745292,
+      "z": -94.34239065470318,
+      "speed": 10.509685905947087,
+      "vehicle": 100,
+      "time": 885.2334000000135,
+      "index": 22,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -667.9687404478171,
+      "z": -102.08799793226677,
+      "speed": 9.409917336130416,
+      "vehicle": 100,
+      "time": 884.3334000000143,
+      "index": 22,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -669.8517601336813,
+      "z": -108.30666987261012,
+      "speed": 10.875386093423254,
+      "vehicle": 100,
+      "time": 883.7334000000149,
+      "index": 23,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -673.2258461939261,
+      "z": -121.51968802392831,
+      "speed": 9.413448400758345,
+      "vehicle": 100,
+      "time": 882.533400000016,
+      "index": 25,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -675.8504369190229,
+      "z": -128.78679281617477,
+      "speed": 9.09896515378357,
+      "vehicle": 100,
+      "time": 881.6334000000168,
+      "index": 25,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -665.6401194468876,
+      "z": -144.37514607030036,
+      "speed": 23.668963819472697,
+      "vehicle": 100,
+      "time": 880.1167000000181,
+      "index": 28,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake",
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -639.1768321174884,
+      "z": -150.85760380620653,
+      "speed": 11.87979281774912,
+      "vehicle": 100,
+      "time": 877.5667000000204,
+      "index": 30,
+      "points": 76,
+      "paused": false,
+      "held": []
+    },
+    {
+      "stage": 0,
+      "x": -620.6098102321039,
+      "z": -152.77874213899008,
+      "speed": 8.448809441816113,
+      "vehicle": 100,
+      "time": 875.9167000000219,
+      "index": 30,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -593.263548049033,
+      "z": -158.47649376620075,
+      "speed": 12.575247255832034,
+      "vehicle": 100,
+      "time": 873.0667000000245,
+      "index": 31,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "right"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -574.0251568718248,
+      "z": -160.56827961303063,
+      "speed": 12.515318178393143,
+      "vehicle": 100,
+      "time": 871.2334000000262,
+      "index": 31,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -545.4544835586736,
+      "z": -164.04489823114184,
+      "speed": 10.897315335876515,
+      "vehicle": 100,
+      "time": 868.5500000000286,
+      "index": 31,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -520.6077450824662,
+      "z": -166.97798059056805,
+      "speed": 9.095231966056312,
+      "vehicle": 100,
+      "time": 866.3000000000306,
+      "index": 31,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "brake"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -501.64966891115654,
+      "z": -168.37595950999494,
+      "speed": 12.215765529149454,
+      "vehicle": 100,
+      "time": 864.6334000000322,
+      "index": 31,
+      "points": 76,
+      "paused": false,
+      "held": []
+    },
+    {
+      "stage": 0,
+      "x": -477.5531909690012,
+      "z": -170.15284699009413,
+      "speed": 14.37249322206836,
+      "vehicle": 100,
+      "time": 862.5334000000341,
+      "index": 31,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -459.8422480019501,
+      "z": -171.45886162403565,
+      "speed": 10.871995778755394,
+      "vehicle": 100,
+      "time": 860.9167000000356,
+      "index": 34,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -450.8094136794739,
+      "z": -167.98001124415498,
+      "speed": 11.268704604348937,
+      "vehicle": 100,
+      "time": 859.8667000000365,
+      "index": 37,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up",
+        "left"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -449.67735650492637,
+      "z": -162.0125798751275,
+      "speed": 9.804219668941476,
+      "vehicle": 100,
+      "time": 859.2667000000371,
+      "index": 37,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    },
+    {
+      "stage": 0,
+      "x": -448.0315838095525,
+      "z": -155.5394937016965,
+      "speed": 11.112162900991654,
+      "vehicle": 100,
+      "time": 858.6667000000376,
+      "index": 37,
+      "points": 76,
+      "paused": false,
+      "held": [
+        "up"
+      ]
+    }
+  ],
+  "capture": "docs/previews/berlin-guidance-native-turn.png",
+  "runtimeStateInjection": false,
+  "gameRoutePhysicsOrTagsModifiedForRun": false
+}

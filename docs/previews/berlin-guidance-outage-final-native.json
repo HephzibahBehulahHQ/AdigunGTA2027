@@ -1,0 +1,71 @@
+{
+  "origin": "http://127.0.0.1:4240",
+  "scope": "Declared source-generated near-stop saves imported through the actual Import save UI; actual F/E keyboard and touch interactions. Not a continuous native city journey. Genuine continuous first-turn proof is separate.",
+  "fixtures": {
+    "kind": "Declared source-geometry/save replay fixtures, not continuous native driving or user saves",
+    "mapSha256": "70e64bd54f646ac732e77d5deeadc81d2a0ecd7af4c83ceaefbe475850fc6a68",
+    "sourceGoals": [
+      {
+        "key": "friedrich",
+        "node": "2264199819",
+        "point": [
+          125.22,
+          -39.99
+        ],
+        "sourceStreet": "Unter den Linden"
+      },
+      {
+        "key": "market",
+        "node": "13421374835",
+        "point": [
+          360.44,
+          172.61
+        ],
+        "sourceStreet": "Französische Straße"
+      },
+      {
+        "key": "gate",
+        "node": "10827447159",
+        "point": [
+          -680.53,
+          44.36
+        ],
+        "sourceStreet": "Ebertstraße"
+      }
+    ]
+  },
+  "checks": [
+    "Declared missing-goal-node source outage: no invented road line, no automatic progress or pay, direct distance labelled; actual parked F exit and E manual handoff still work"
+  ],
+  "views": [],
+  "errors": [],
+  "localizedOutage": [
+    {
+      "locale": "de",
+      "detail": "E · Übergabe · 6m · Straßenroute nicht verfügbar",
+      "map": "Ziel\nBrandenburger Tor / Ebertstraße\nFriedrichstraße\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nDu bist hier: Friedrichstraße · Übergabeziel: Friedrichstraße / Unter den Linden · Straßenroute nicht verfügbar · Luftlinie 6m\n\nDer Straßenanschluss am Ziel ist nicht verfügbar. Folge der kartierten Spielroute. Beachte Ampeln und Fußgänger; manche Abbiegebeschränkungen sind nicht abgebildet.\n\n© OpenStreetMap · ODbL\nKarte schließen"
+    },
+    {
+      "locale": "yo",
+      "detail": "E · fi ránṣẹ́ · 6m · Ọ̀nà ojú pópó kò sí",
+      "map": "Ibi tí o ń lọ\nBrandenburger Tor / Ebertstraße\nFriedrichstraße\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nO wà níbí: Friedrichstraße · Ibi ìfijiṣẹ́: Friedrichstraße / Unter den Linden · Ọ̀nà ojú pópó kò sí · Ìjìnnà tààrà 6m\n\nÌsopọ̀ ojú pópó ní ibi ìfijiṣẹ́ kò sí. Tẹ̀lé ọ̀nà eré lórí máàpù. Ṣọ́ àmì àti arìnrìn-àjò; gbogbo ìdènà yíyí kò sí nínú eré.\n\n© OpenStreetMap · ODbL\nPa máàpù dé"
+    },
+    {
+      "locale": "pcm",
+      "detail": "E · handover · 6m · Road route no dey",
+      "map": "Where you dey go\nBrandenburger Tor / Ebertstraße\nFriedrichstraße\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nNa here you dey: Friedrichstraße · Handover place: Friedrichstraße / Unter den Linden · Road route no dey · Straight distance 6m\n\nDestination road connection no dey. Follow mapped game road. Watch light and people; some turn restrictions no dey for game.\n\n© OpenStreetMap · ODbL\nClose map"
+    }
+  ],
+  "declaredOutage": {
+    "changedField": "hubs.friedrich.node only",
+    "fixtureStage": 0,
+    "actualGoalPoint": [
+      125.22,
+      -39.99
+    ],
+    "noRouteMap": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Unter den Linden · Handoff destination: Friedrichstraße / Unter den Linden · Road route unavailable · Direct distance 4m\n\nThe destination road connection is unavailable. Follow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map",
+    "stageAfterManualHandoff": 1,
+    "cashAfter": 1500
+  },
+  "checkedAt": "2026-12-18T03:04:33.974Z"
+}
