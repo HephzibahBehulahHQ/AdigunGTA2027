@@ -117,6 +117,8 @@ Enter Hamburg → Escape → Harbor crew mission. Play conversation runs the exi
 
 Choose **Berlin Mitte** on the landing page for the second sourced studio. Complete three parked, on-foot exhibition handoffs within fifteen minutes. First completion pays $1,200 once. English/German briefings, source geometry, traffic, walkers, collisions, failure/retry and separate local save/export/import are included. Hamburg progress is preserved. This is bounded Mitte with approximate models; it does not complete Berlin or provide seamless intercity travel. [Scope, sources and controls](docs/BERLIN_PILOT.md).
 
+Berlin navigation now distinguishes road-route distance from direct distance, names the Friedrichstraße / Unter den Linden pickup junction, shows nearby source-name plates, and respects retained one-way road directions. [Guidance, source limits and evidence](docs/BERLIN_ROUTE_GUIDANCE.md).
+
 [Actual live Berlin frame](docs/previews/berlin-live-studio.png) · [Actual touch-screen capture](docs/previews/berlin-mobile.png) · [Live publication audit](docs/previews/berlin-live-evidence.json).
 
 ## Frankfurt Innenstadt

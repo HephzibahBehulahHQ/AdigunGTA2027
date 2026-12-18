@@ -1,0 +1,968 @@
+{
+  "origin": "http://127.0.0.1:4240",
+  "scope": "Declared source-generated near-stop saves imported through the actual Import save UI; actual F/E keyboard and touch interactions. Not a continuous native city journey. Genuine continuous first-turn proof is separate.",
+  "fixtures": {
+    "kind": "Declared source-geometry/save replay fixtures, not continuous native driving or user saves",
+    "mapSha256": "70e64bd54f646ac732e77d5deeadc81d2a0ecd7af4c83ceaefbe475850fc6a68",
+    "sourceGoals": [
+      {
+        "key": "friedrich",
+        "node": "2264199819",
+        "point": [
+          125.22,
+          -39.99
+        ],
+        "sourceStreet": "Unter den Linden"
+      },
+      {
+        "key": "market",
+        "node": "13421374835",
+        "point": [
+          360.44,
+          172.61
+        ],
+        "sourceStreet": "Französische Straße"
+      },
+      {
+        "key": "gate",
+        "node": "10827447159",
+        "point": [
+          -680.53,
+          44.36
+        ],
+        "sourceStreet": "Ebertstraße"
+      }
+    ]
+  },
+  "checks": [
+    "Phone native parked exit and all three E handoffs, map names, reward once, saved completion and untouched Hamburg sentinel"
+  ],
+  "views": [
+    {
+      "mobile": true,
+      "language": "de",
+      "stage": 0,
+      "coverage": "Actual UI locale change at imported arrival; no repeated journey or new handoff claimed",
+      "overflow": false,
+      "objective": "1/3 · Friedrichstraße / Unter den Linden",
+      "street": "Friedrichstraße",
+      "detail": "E · Übergabe · 6m",
+      "metrics": "847s000 km/h$1,500100%95%",
+      "controls": [
+        {
+          "id": "brief",
+          "x": 190,
+          "y": 14,
+          "right": 234,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "interact",
+          "x": 238,
+          "y": 14,
+          "right": 282,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "handoff",
+          "x": 286,
+          "y": 14,
+          "right": 330,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "menu",
+          "x": 334,
+          "y": 14,
+          "right": 378,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "left",
+          "x": 12,
+          "y": 704,
+          "right": 56,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "right",
+          "x": 61,
+          "y": 704,
+          "right": 105,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "brake",
+          "x": 236,
+          "y": 704,
+          "right": 280,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "down",
+          "x": 285,
+          "y": 704,
+          "right": 329,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "up",
+          "x": 334,
+          "y": 704,
+          "right": 378,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "navigation",
+          "x": 334,
+          "y": 70,
+          "right": 378,
+          "bottom": 114,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "metricBounds": [
+        {
+          "text": "000",
+          "x": 308.03125,
+          "y": 761.109375,
+          "right": 344.078125,
+          "bottom": 789.109375,
+          "width": 36.046875,
+          "height": 28
+        },
+        {
+          "text": "100%",
+          "x": 304,
+          "y": 800.703125,
+          "right": 332.796875,
+          "bottom": 815,
+          "width": 28.796875,
+          "height": 14.296875
+        },
+        {
+          "text": "95%",
+          "x": 351.5,
+          "y": 800.703125,
+          "right": 374,
+          "bottom": 815,
+          "width": 22.5,
+          "height": 14.296875
+        }
+      ],
+      "metricsBounds": {
+        "x": 285,
+        "y": 746.8125,
+        "right": 378,
+        "bottom": 819,
+        "width": 93,
+        "height": 72.1875
+      },
+      "credit": {
+        "x": 12,
+        "y": 823,
+        "right": 139.84375,
+        "bottom": 839,
+        "width": 127.84375,
+        "height": 16
+      },
+      "map": "Ziel\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nDu bist hier: Friedrichstraße · Übergabeziel: Friedrichstraße / Unter den Linden · Luftlinie 6m\n\nFolge der kartierten Spielroute. Beachte Ampeln und Fußgänger; manche Abbiegebeschränkungen sind nicht abgebildet.\n\n© OpenStreetMap · ODbL\nKarte schließen"
+    },
+    {
+      "mobile": true,
+      "language": "yo",
+      "stage": 0,
+      "coverage": "Actual UI locale change at imported arrival; no repeated journey or new handoff claimed",
+      "overflow": false,
+      "objective": "1/3 · Friedrichstraße / Unter den Linden",
+      "street": "Friedrichstraße",
+      "detail": "E · fi ránṣẹ́ · 6m",
+      "metrics": "846s000 km/h$1,500100%95%",
+      "controls": [
+        {
+          "id": "brief",
+          "x": 190,
+          "y": 14,
+          "right": 234,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "interact",
+          "x": 238,
+          "y": 14,
+          "right": 282,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "handoff",
+          "x": 286,
+          "y": 14,
+          "right": 330,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "menu",
+          "x": 334,
+          "y": 14,
+          "right": 378,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "left",
+          "x": 12,
+          "y": 704,
+          "right": 56,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "right",
+          "x": 61,
+          "y": 704,
+          "right": 105,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "brake",
+          "x": 236,
+          "y": 704,
+          "right": 280,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "down",
+          "x": 285,
+          "y": 704,
+          "right": 329,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "up",
+          "x": 334,
+          "y": 704,
+          "right": 378,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "navigation",
+          "x": 334,
+          "y": 70,
+          "right": 378,
+          "bottom": 116,
+          "width": 44,
+          "height": 46
+        }
+      ],
+      "metricBounds": [
+        {
+          "text": "000",
+          "x": 308.03125,
+          "y": 761.109375,
+          "right": 344.078125,
+          "bottom": 789.109375,
+          "width": 36.046875,
+          "height": 28
+        },
+        {
+          "text": "100%",
+          "x": 304,
+          "y": 800.703125,
+          "right": 332.796875,
+          "bottom": 815,
+          "width": 28.796875,
+          "height": 14.296875
+        },
+        {
+          "text": "95%",
+          "x": 351.5,
+          "y": 800.703125,
+          "right": 374,
+          "bottom": 815,
+          "width": 22.5,
+          "height": 14.296875
+        }
+      ],
+      "metricsBounds": {
+        "x": 285,
+        "y": 746.8125,
+        "right": 378,
+        "bottom": 819,
+        "width": 93,
+        "height": 72.1875
+      },
+      "credit": {
+        "x": 12,
+        "y": 823,
+        "right": 139.84375,
+        "bottom": 839,
+        "width": 127.84375,
+        "height": 16
+      },
+      "map": "Ibi tí o ń lọ\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nO wà níbí: Friedrichstraße · Ibi ìfijiṣẹ́: Friedrichstraße / Unter den Linden · Ìjìnnà tààrà 6m\n\nTẹ̀lé ọ̀nà eré lórí máàpù. Ṣọ́ àmì àti arìnrìn-àjò; gbogbo ìdènà yíyí kò sí nínú eré.\n\n© OpenStreetMap · ODbL\nPa máàpù dé"
+    },
+    {
+      "mobile": true,
+      "language": "pcm",
+      "stage": 0,
+      "coverage": "Actual UI locale change at imported arrival; no repeated journey or new handoff claimed",
+      "overflow": false,
+      "objective": "1/3 · Friedrichstraße / Unter den Linden",
+      "street": "Friedrichstraße",
+      "detail": "E · handover · 6m",
+      "metrics": "844s000 km/h$1,500100%95%",
+      "controls": [
+        {
+          "id": "brief",
+          "x": 190,
+          "y": 14,
+          "right": 234,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "interact",
+          "x": 238,
+          "y": 14,
+          "right": 282,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "handoff",
+          "x": 286,
+          "y": 14,
+          "right": 330,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "menu",
+          "x": 334,
+          "y": 14,
+          "right": 378,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "left",
+          "x": 12,
+          "y": 704,
+          "right": 56,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "right",
+          "x": 61,
+          "y": 704,
+          "right": 105,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "brake",
+          "x": 236,
+          "y": 704,
+          "right": 280,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "down",
+          "x": 285,
+          "y": 704,
+          "right": 329,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "up",
+          "x": 334,
+          "y": 704,
+          "right": 378,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "navigation",
+          "x": 334,
+          "y": 70,
+          "right": 378,
+          "bottom": 114,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "metricBounds": [
+        {
+          "text": "000",
+          "x": 308.03125,
+          "y": 761.109375,
+          "right": 344.078125,
+          "bottom": 789.109375,
+          "width": 36.046875,
+          "height": 28
+        },
+        {
+          "text": "100%",
+          "x": 304,
+          "y": 800.703125,
+          "right": 332.796875,
+          "bottom": 815,
+          "width": 28.796875,
+          "height": 14.296875
+        },
+        {
+          "text": "95%",
+          "x": 351.5,
+          "y": 800.703125,
+          "right": 374,
+          "bottom": 815,
+          "width": 22.5,
+          "height": 14.296875
+        }
+      ],
+      "metricsBounds": {
+        "x": 285,
+        "y": 746.8125,
+        "right": 378,
+        "bottom": 819,
+        "width": 93,
+        "height": 72.1875
+      },
+      "credit": {
+        "x": 12,
+        "y": 823,
+        "right": 139.84375,
+        "bottom": 839,
+        "width": 127.84375,
+        "height": 16
+      },
+      "map": "Where you dey go\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nNa here you dey: Friedrichstraße · Handover place: Friedrichstraße / Unter den Linden · Straight distance 6m\n\nFollow mapped game road. Watch light and people; some turn restrictions no dey for game.\n\n© OpenStreetMap · ODbL\nClose map"
+    },
+    {
+      "mobile": true,
+      "language": "en",
+      "stage": 0,
+      "sourceGoalNode": "2264199819",
+      "fixtureCar": {
+        "x": 122.24010259955978,
+        "z": -39.343337150886384
+      },
+      "actualActor": {
+        "x": 122.58400896110096,
+        "z": -44.33149597098138
+      },
+      "overflow": false,
+      "objective": "1/3 · Friedrichstraße / Unter den Linden",
+      "street": "Unter den Linden",
+      "detail": "F · step out · 4m",
+      "metrics": "847s000 km/h$1,500100%95%",
+      "controls": [
+        {
+          "id": "brief",
+          "x": 190,
+          "y": 14,
+          "right": 234,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "interact",
+          "x": 238,
+          "y": 14,
+          "right": 282,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "handoff",
+          "x": 286,
+          "y": 14,
+          "right": 330,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "menu",
+          "x": 334,
+          "y": 14,
+          "right": 378,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "left",
+          "x": 12,
+          "y": 704,
+          "right": 56,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "right",
+          "x": 61,
+          "y": 704,
+          "right": 105,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "brake",
+          "x": 236,
+          "y": 704,
+          "right": 280,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "down",
+          "x": 285,
+          "y": 704,
+          "right": 329,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "up",
+          "x": 334,
+          "y": 704,
+          "right": 378,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "navigation",
+          "x": 334,
+          "y": 70,
+          "right": 378,
+          "bottom": 114,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "metricBounds": [
+        {
+          "text": "000",
+          "x": 308.03125,
+          "y": 761.109375,
+          "right": 344.078125,
+          "bottom": 789.109375,
+          "width": 36.046875,
+          "height": 28
+        },
+        {
+          "text": "100%",
+          "x": 304,
+          "y": 800.703125,
+          "right": 332.796875,
+          "bottom": 815,
+          "width": 28.796875,
+          "height": 14.296875
+        },
+        {
+          "text": "95%",
+          "x": 351.5,
+          "y": 800.703125,
+          "right": 374,
+          "bottom": 815,
+          "width": 22.5,
+          "height": 14.296875
+        }
+      ],
+      "metricsBounds": {
+        "x": 285,
+        "y": 746.8125,
+        "right": 378,
+        "bottom": 819,
+        "width": 93,
+        "height": 72.1875
+      },
+      "credit": {
+        "x": 12,
+        "y": 823,
+        "right": 139.84375,
+        "bottom": 839,
+        "width": 127.84375,
+        "height": 16
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Friedrichstraße · Handoff destination: Friedrichstraße / Unter den Linden · Direct distance 6m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map",
+      "cashBefore": 1500,
+      "cashAfter": 1500
+    },
+    {
+      "mobile": true,
+      "language": "en",
+      "stage": 1,
+      "sourceGoalNode": "13421374835",
+      "fixtureCar": {
+        "x": 357.4873846518373,
+        "z": 172.63261244104274
+      },
+      "actualActor": {
+        "x": 358.0266048346868,
+        "z": 167.6617733172722
+      },
+      "overflow": false,
+      "objective": "2/3 · Gendarmenmarkt / Französische Straße",
+      "street": "Französische Straße",
+      "detail": "F · step out · 3m",
+      "metrics": "826s000 km/h$1,500100%93%",
+      "controls": [
+        {
+          "id": "brief",
+          "x": 190,
+          "y": 14,
+          "right": 234,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "interact",
+          "x": 238,
+          "y": 14,
+          "right": 282,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "handoff",
+          "x": 286,
+          "y": 14,
+          "right": 330,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "menu",
+          "x": 334,
+          "y": 14,
+          "right": 378,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "left",
+          "x": 12,
+          "y": 688,
+          "right": 56,
+          "bottom": 732,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "right",
+          "x": 61,
+          "y": 688,
+          "right": 105,
+          "bottom": 732,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "brake",
+          "x": 236,
+          "y": 688,
+          "right": 280,
+          "bottom": 732,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "down",
+          "x": 285,
+          "y": 688,
+          "right": 329,
+          "bottom": 732,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "up",
+          "x": 334,
+          "y": 688,
+          "right": 378,
+          "bottom": 732,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "navigation",
+          "x": 334,
+          "y": 70,
+          "right": 378,
+          "bottom": 114,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "metricBounds": [
+        {
+          "text": "000",
+          "x": 308.03125,
+          "y": 761.109375,
+          "right": 344.078125,
+          "bottom": 789.109375,
+          "width": 36.046875,
+          "height": 28
+        },
+        {
+          "text": "100%",
+          "x": 304,
+          "y": 800.703125,
+          "right": 332.796875,
+          "bottom": 815,
+          "width": 28.796875,
+          "height": 14.296875
+        },
+        {
+          "text": "93%",
+          "x": 351.5,
+          "y": 800.703125,
+          "right": 374,
+          "bottom": 815,
+          "width": 22.5,
+          "height": 14.296875
+        }
+      ],
+      "metricsBounds": {
+        "x": 285,
+        "y": 746.8125,
+        "right": 378,
+        "bottom": 819,
+        "width": 93,
+        "height": 72.1875
+      },
+      "credit": {
+        "x": 12,
+        "y": 823,
+        "right": 139.84375,
+        "bottom": 839,
+        "width": 127.84375,
+        "height": 16
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Französische Straße · Handoff destination: Gendarmenmarkt / Französische Straße · Direct distance 6m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map",
+      "cashBefore": 1500,
+      "cashAfter": 1500
+    },
+    {
+      "mobile": true,
+      "language": "en",
+      "stage": 2,
+      "sourceGoalNode": "10827447159",
+      "fixtureCar": {
+        "x": -678.7586044707302,
+        "z": 46.41618998585506
+      },
+      "actualActor": {
+        "x": -674.8174216778846,
+        "z": 49.49305173012917
+      },
+      "overflow": false,
+      "objective": "3/3 · Brandenburger Tor / Ebertstraße",
+      "street": "Ebertstraße",
+      "detail": "F · step out · 3m",
+      "metrics": "765s000 km/h$1,500100%86%",
+      "controls": [
+        {
+          "id": "brief",
+          "x": 190,
+          "y": 14,
+          "right": 234,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "interact",
+          "x": 238,
+          "y": 14,
+          "right": 282,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "handoff",
+          "x": 286,
+          "y": 14,
+          "right": 330,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "menu",
+          "x": 334,
+          "y": 14,
+          "right": 378,
+          "bottom": 58,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "left",
+          "x": 12,
+          "y": 704,
+          "right": 56,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "right",
+          "x": 61,
+          "y": 704,
+          "right": 105,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "brake",
+          "x": 236,
+          "y": 704,
+          "right": 280,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "down",
+          "x": 285,
+          "y": 704,
+          "right": 329,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "up",
+          "x": 334,
+          "y": 704,
+          "right": 378,
+          "bottom": 748,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "id": "navigation",
+          "x": 334,
+          "y": 70,
+          "right": 378,
+          "bottom": 114,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "metricBounds": [
+        {
+          "text": "000",
+          "x": 308.03125,
+          "y": 761.109375,
+          "right": 344.078125,
+          "bottom": 789.109375,
+          "width": 36.046875,
+          "height": 28
+        },
+        {
+          "text": "100%",
+          "x": 304,
+          "y": 800.703125,
+          "right": 332.796875,
+          "bottom": 815,
+          "width": 28.796875,
+          "height": 14.296875
+        },
+        {
+          "text": "86%",
+          "x": 351.5,
+          "y": 800.703125,
+          "right": 374,
+          "bottom": 815,
+          "width": 22.5,
+          "height": 14.296875
+        }
+      ],
+      "metricsBounds": {
+        "x": 285,
+        "y": 746.8125,
+        "right": 378,
+        "bottom": 819,
+        "width": 93,
+        "height": 72.1875
+      },
+      "credit": {
+        "x": 12,
+        "y": 823,
+        "right": 139.84375,
+        "bottom": 839,
+        "width": 127.84375,
+        "height": 16
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Ebertstraße · Handoff destination: Brandenburger Tor / Ebertstraße · Direct distance 8m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map",
+      "cashBefore": 1500,
+      "cashAfter": 2700
+    }
+  ],
+  "errors": [],
+  "failure": "page.waitForFunction: Timeout 120000ms exceeded.\n    at /workspace/adigun-hannover-toolkit/tests/berlin-guidance-browser.mjs:43:344"
+}

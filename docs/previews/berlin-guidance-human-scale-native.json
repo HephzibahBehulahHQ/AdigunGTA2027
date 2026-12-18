@@ -1,0 +1,246 @@
+{
+  "origin": "http://127.0.0.1:4240",
+  "scope": "Declared actual Import UI near-junction save, native exit and map; targeted human-scale street-plate visual check only",
+  "views": [
+    {
+      "mobile": false,
+      "startHud": 0.05706567525863648,
+      "localizedHud": [],
+      "camera": {
+        "state": "ready",
+        "active": 1,
+        "allocated": 2,
+        "playerName": "Isaac",
+        "detailedPedestrianLimit": 8,
+        "models": [
+          "adigun-man",
+          "behulah-woman"
+        ],
+        "materialMode": "standard PBR",
+        "actors": [
+          {
+            "role": "Isaac",
+            "sex": 0,
+            "clip": "Idle_Loop",
+            "time": 1.3499999999999999,
+            "visible": true,
+            "position": [
+              122.58400896110096,
+              0.2,
+              -44.33149597098138
+            ],
+            "scale": 1,
+            "head": [
+              -0.05615988348295757,
+              0.09581325135387218,
+              -0.006771818116380618,
+              0.9937907379481752
+            ]
+          }
+        ],
+        "cameraDistance": 5.437979792819083,
+        "cameraHeight": 2.9466387543047983
+      },
+      "metrics": {
+        "left": 1159,
+        "right": 1264,
+        "values": [
+          {
+            "text": "000",
+            "left": 1185.171875,
+            "right": 1226.359375
+          },
+          {
+            "text": "100%",
+            "left": 1179,
+            "right": 1210.40625
+          },
+          {
+            "text": "95%",
+            "left": 1234.453125,
+            "right": 1259
+          }
+        ]
+      },
+      "plate": {
+        "key": "friedrich",
+        "x": 128.68031759020914,
+        "z": -44.872098977375316,
+        "sourceWay": "461526152",
+        "sourceRoad": "Unter den Linden",
+        "names": [
+          "Unter den Linden",
+          "Friedrichstraße"
+        ],
+        "visible": true,
+        "worldPosition": [
+          128.68031759020914,
+          0,
+          -44.872098977375316
+        ],
+        "signWidth": 2.8,
+        "signHeight": 0.44,
+        "poleHeight": 3.2,
+        "boardOffsets": [
+          {
+            "x": -0.15925357009106705,
+            "z": 0.01543698199939344,
+            "depthTest": true
+          },
+          {
+            "x": -0.15925357009106705,
+            "z": 0.01543698199939344,
+            "depthTest": true
+          }
+        ],
+        "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+      },
+      "handoffButton": {
+        "x": 1168,
+        "y": 17.15625,
+        "width": 44,
+        "height": 44
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Friedrichstraße · Handoff destination: Friedrichstraße / Unter den Linden · Direct distance 6m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map"
+    },
+    {
+      "mobile": true,
+      "startHud": 0.10859496343438602,
+      "localizedHud": [
+        {
+          "locale": "de",
+          "hud": 0.13175332902311945
+        },
+        {
+          "locale": "yo",
+          "hud": 0.13202067620989794
+        },
+        {
+          "locale": "pcm",
+          "hud": 0.13175332902311945
+        },
+        {
+          "locale": "en",
+          "hud": 0.13175332902311945
+        }
+      ],
+      "camera": {
+        "state": "ready",
+        "active": 2,
+        "allocated": 2,
+        "playerName": "Isaac",
+        "detailedPedestrianLimit": 2,
+        "models": [
+          "adigun-man-mobile",
+          "behulah-woman-mobile"
+        ],
+        "materialMode": "compact diffuse",
+        "actors": [
+          {
+            "role": "Isaac",
+            "sex": 0,
+            "clip": "Idle_Loop",
+            "time": 6.3332999999999995,
+            "visible": true,
+            "position": [
+              122.58400896110096,
+              0.2,
+              -44.33149597098138
+            ],
+            "scale": 1,
+            "head": [
+              -0.055308787737771044,
+              0.09579883763599001,
+              -0.006973296227124404,
+              0.9938384646643037
+            ]
+          },
+          {
+            "role": "pedestrian",
+            "sex": 0,
+            "clip": "Walk_Loop",
+            "time": 1.8166000000000018,
+            "visible": true,
+            "position": [
+              95.59081492413446,
+              0.2,
+              -64.41674204146848
+            ],
+            "scale": 1,
+            "head": [
+              -0.08218335559079161,
+              -0.01512389593217185,
+              0.01393348322351657,
+              0.9964050491044947
+            ]
+          }
+        ],
+        "cameraDistance": 5.226500799591943,
+        "cameraHeight": 2.8000000000444665
+      },
+      "metrics": {
+        "left": 285,
+        "right": 378,
+        "values": [
+          {
+            "text": "000",
+            "left": 308.03125,
+            "right": 344.078125
+          },
+          {
+            "text": "100%",
+            "left": 345.203125,
+            "right": 374
+          },
+          {
+            "text": "95%",
+            "left": 351.5,
+            "right": 374
+          }
+        ]
+      },
+      "plate": {
+        "key": "friedrich",
+        "x": 128.68031759020914,
+        "z": -44.872098977375316,
+        "sourceWay": "461526152",
+        "sourceRoad": "Unter den Linden",
+        "names": [
+          "Unter den Linden",
+          "Friedrichstraße"
+        ],
+        "visible": true,
+        "worldPosition": [
+          128.68031759020914,
+          0,
+          -44.872098977375316
+        ],
+        "signWidth": 2.8,
+        "signHeight": 0.44,
+        "poleHeight": 3.2,
+        "boardOffsets": [
+          {
+            "x": -0.15932355344276278,
+            "z": 0.014697119390244845,
+            "depthTest": true
+          },
+          {
+            "x": -0.15932355344276278,
+            "z": 0.014697119390244845,
+            "depthTest": true
+          }
+        ],
+        "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+      },
+      "handoffButton": {
+        "x": 286,
+        "y": 14,
+        "width": 44,
+        "height": 44
+      },
+      "map": "Destination\nBrandenburger Tor / Ebertstraße\nFriedrichstraße / Unter den Linden\nGendarmenmarkt / Französische Straße\n+\n−\n⊡\n\nYou are here: Friedrichstraße · Handoff destination: Friedrichstraße / Unter den Linden · Direct distance 6m\n\nFollow the mapped game route. Watch signals and pedestrians; some turning restrictions are not modelled.\n\n© OpenStreetMap · ODbL\nClose map"
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T03:21:12.563Z"
+}

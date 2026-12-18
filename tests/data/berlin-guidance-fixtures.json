@@ -1,0 +1,306 @@
+{
+  "kind": "Declared source-geometry/save replay fixtures, not continuous native driving or user saves",
+  "preparation": "Actual input-driven source simulation on retained static building/water colliders, braking and source-safe vehicle exit; no coordinate/time/goal injection in preparation. Native tests import these via the existing product UI.",
+  "mapSha256": "70e64bd54f646ac732e77d5deeadc81d2a0ecd7af4c83ceaefbe475850fc6a68",
+  "sourceGoals": [
+    {
+      "key": "friedrich",
+      "node": "2264199819",
+      "point": [
+        125.22,
+        -39.99
+      ],
+      "sourceStreet": "Unter den Linden"
+    },
+    {
+      "key": "market",
+      "node": "13421374835",
+      "point": [
+        360.44,
+        172.61
+      ],
+      "sourceStreet": "Französische Straße"
+    },
+    {
+      "key": "gate",
+      "node": "10827447159",
+      "point": [
+        -680.53,
+        44.36
+      ],
+      "sourceStreet": "Ebertstraße"
+    }
+  ],
+  "records": [
+    {
+      "stage": 0,
+      "key": "friedrich",
+      "goalNode": "2264199819",
+      "goalPoint": [
+        125.22,
+        -39.99
+      ],
+      "sourceStreet": "Unter den Linden",
+      "carSave": {
+        "version": 1,
+        "region": "berlin",
+        "player": {
+          "x": 122.24010259955978,
+          "z": -39.343337150886384,
+          "carX": 122.24010259955978,
+          "carZ": -39.343337150886384,
+          "heading": -1.5019607062380826,
+          "carHeading": -1.5019607062380826,
+          "health": 100,
+          "vehicle": 100,
+          "cash": 1500,
+          "inCar": true,
+          "armor": 0,
+          "car": 0,
+          "owned": [
+            0
+          ],
+          "energy": [
+            94.23760299278807,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "tuning": 0,
+          "language": "en",
+          "voiceLanguage": "en"
+        },
+        "expedition": {
+          "active": true,
+          "completed": false,
+          "stage": 0,
+          "phase": "handoff",
+          "remaining": 848.1250000000472
+        }
+      },
+      "footSave": {
+        "version": 1,
+        "region": "berlin",
+        "player": {
+          "x": 122.58400896110096,
+          "z": -44.33149597098138,
+          "carX": 122.24010259955978,
+          "carZ": -39.343337150886384,
+          "heading": -1.5019607062380826,
+          "carHeading": -1.5019607062380826,
+          "health": 100,
+          "vehicle": 100,
+          "cash": 1500,
+          "inCar": false,
+          "armor": 0,
+          "car": 0,
+          "owned": [
+            0
+          ],
+          "energy": [
+            94.23760299278807,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "tuning": 0,
+          "language": "en",
+          "voiceLanguage": "en"
+        },
+        "expedition": {
+          "active": true,
+          "completed": false,
+          "stage": 0,
+          "phase": "handoff",
+          "remaining": 848.1250000000472
+        }
+      }
+    },
+    {
+      "stage": 1,
+      "key": "market",
+      "goalNode": "13421374835",
+      "goalPoint": [
+        360.44,
+        172.61
+      ],
+      "sourceStreet": "Französische Straße",
+      "carSave": {
+        "version": 1,
+        "region": "berlin",
+        "player": {
+          "x": 357.4873846518373,
+          "z": 172.63261244104274,
+          "carX": 357.4873846518373,
+          "carZ": 172.63261244104274,
+          "heading": -1.4627421447943567,
+          "carHeading": -1.4627421447943567,
+          "health": 100,
+          "vehicle": 100,
+          "cash": 1500,
+          "inCar": true,
+          "armor": 0,
+          "car": 0,
+          "owned": [
+            0
+          ],
+          "energy": [
+            92.02038505481377,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "tuning": 0,
+          "language": "en",
+          "voiceLanguage": "en"
+        },
+        "expedition": {
+          "active": true,
+          "completed": false,
+          "stage": 1,
+          "phase": "handoff",
+          "remaining": 826.0750000000672
+        }
+      },
+      "footSave": {
+        "version": 1,
+        "region": "berlin",
+        "player": {
+          "x": 358.0266048346868,
+          "z": 167.6617733172722,
+          "carX": 357.4873846518373,
+          "carZ": 172.63261244104274,
+          "heading": -1.4627421447943567,
+          "carHeading": -1.4627421447943567,
+          "health": 100,
+          "vehicle": 100,
+          "cash": 1500,
+          "inCar": false,
+          "armor": 0,
+          "car": 0,
+          "owned": [
+            0
+          ],
+          "energy": [
+            92.02038505481377,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "tuning": 0,
+          "language": "en",
+          "voiceLanguage": "en"
+        },
+        "expedition": {
+          "active": true,
+          "completed": false,
+          "stage": 1,
+          "phase": "handoff",
+          "remaining": 826.0750000000672
+        }
+      }
+    },
+    {
+      "stage": 2,
+      "key": "gate",
+      "goalNode": "10827447159",
+      "goalPoint": [
+        -680.53,
+        44.36
+      ],
+      "sourceStreet": "Ebertstraße",
+      "carSave": {
+        "version": 1,
+        "region": "berlin",
+        "player": {
+          "x": -678.7586044707302,
+          "z": 46.41618998585506,
+          "carX": -678.7586044707302,
+          "carZ": 46.41618998585506,
+          "heading": -5.620327045614432,
+          "carHeading": -5.620327045614432,
+          "health": 100,
+          "vehicle": 100,
+          "cash": 1500,
+          "inCar": true,
+          "armor": 0,
+          "car": 0,
+          "owned": [
+            0
+          ],
+          "energy": [
+            85.62385617616104,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "tuning": 0,
+          "language": "en",
+          "voiceLanguage": "en"
+        },
+        "expedition": {
+          "active": true,
+          "completed": false,
+          "stage": 2,
+          "phase": "handoff",
+          "remaining": 765.5250000001223
+        }
+      },
+      "footSave": {
+        "version": 1,
+        "region": "berlin",
+        "player": {
+          "x": -674.8174216778846,
+          "z": 49.49305173012917,
+          "carX": -678.7586044707302,
+          "carZ": 46.41618998585506,
+          "heading": -5.620327045614432,
+          "carHeading": -5.620327045614432,
+          "health": 100,
+          "vehicle": 100,
+          "cash": 1500,
+          "inCar": false,
+          "armor": 0,
+          "car": 0,
+          "owned": [
+            0
+          ],
+          "energy": [
+            85.62385617616104,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "tuning": 0,
+          "language": "en",
+          "voiceLanguage": "en"
+        },
+        "expedition": {
+          "active": true,
+          "completed": false,
+          "stage": 2,
+          "phase": "handoff",
+          "remaining": 765.5250000001223
+        }
+      }
+    }
+  ],
+  "sourceCompletion": {
+    "cash": 2700,
+    "remaining": 765.5250000001223,
+    "vehicle": 100,
+    "firstReward": 1200
+  }
+}

@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "e88b7c239b08aac46ef2",
-  "sourceCommit": "db08d08db69d7ec474b22eca28f938306ff4b00b",
+  "sourceCommit": "c6c147f7e581ae93d1ba19bed5eba7cba901f8a0",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
@@ -115,7 +115,10 @@
     "entry": "berlin.html",
     "mission": "Mitte exhibition courier",
     "stops": 3,
-    "progress": "separate local save"
+    "progress": "separate local save",
+    "guidance": "Berlin-only directed retained OSM edges; exact existing hub nodes; no invented fallback",
+    "presentation": "current source road, named junction/stop, road versus direct distance, nearby source-name plates, four written languages",
+    "limits": "not complete traffic-law navigation or exact facades; physical manual handoff remains available when route unavailable"
   },
   "spokenLanguages": [
     "en",

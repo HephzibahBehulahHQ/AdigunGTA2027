@@ -30,3 +30,7 @@ English/German briefing recordings use the existing cleared LibriTTS-R/MLS mediu
 `tests/region-mission.test.js` completes every stop using real steering/acceleration/braking against the actual collision map, and tests handoff restrictions, reward, failure/recovery and save rejection/restoration. `tests/berlin-browser.mjs` tests actual rendering/audio, keyboard driving, separate active save/reload, navigation and narrow-screen overflow. Existing Hamburg browser suites remain required. Captures/receipts are stored under `docs/previews/berlin-*` only after successful checks.
 
 Remaining: full Yorùbá/Pidgin Berlin UI and native language review, all citywide coverage, precise landmark facades, physical Berlin cast scenes, richer dialogue branches, shared region economy/travel, region streaming and the rest of Germany/world. Berlin's bounded pilot does not complete the entire Berlin state or Germany target.
+
+## Named streets and directed route guidance
+
+[BERLIN_ROUTE_GUIDANCE.md](BERLIN_ROUTE_GUIDANCE.md) documents the bounded current-road, junction/stop plates, road/direct distance and retained one-way edge correction. Hub positions, existing controls, physical handoffs, rewards, saves and approved EN/DE audio remain unchanged. The written junction clarification supplements the approved spoken briefing, which names Friedrichstraße without the full junction.

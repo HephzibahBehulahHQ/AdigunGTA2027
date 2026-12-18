@@ -1,0 +1,343 @@
+{
+  "map": "Berlin Mitte",
+  "bounds": [
+    [
+      -1219.38,
+      -722.9
+    ],
+    [
+      1219.38,
+      946.9
+    ]
+  ],
+  "spawn": {
+    "x": -680.53,
+    "z": 44.36
+  },
+  "spawnStreet": "Ebertstraße",
+  "hubs": {
+    "gate": {
+      "name": "Brandenburger Tor / Ebertstraße",
+      "lon": 13.3769543,
+      "lat": 52.5161076,
+      "node": "10827447159",
+      "point": [
+        -680.53,
+        44.36
+      ],
+      "sourceStreet": "Ebertstraße",
+      "distanceToRequestedReference": 25.6,
+      "nearestAny": "Ebertstraße",
+      "nearestDrive": {
+        "street": "Ebertstraße",
+        "kind": "primary",
+        "distance": 0
+      },
+      "water": false,
+      "solid": false
+    },
+    "friedrich": {
+      "name": "Friedrichstraße",
+      "lon": 13.3888484,
+      "lat": 52.5168653,
+      "node": "2264199819",
+      "point": [
+        125.22,
+        -39.99
+      ],
+      "sourceStreet": "Unter den Linden",
+      "distanceToRequestedReference": 51.2,
+      "nearestAny": "Unter den Linden",
+      "nearestDrive": {
+        "street": "Unter den Linden",
+        "kind": "primary",
+        "distance": 0
+      },
+      "water": false,
+      "solid": false,
+      "junctionRoads": [
+        "Friedrichstraße",
+        "Unter den Linden"
+      ]
+    },
+    "market": {
+      "name": "Gendarmenmarkt / Französische Straße",
+      "lon": 13.3923207,
+      "lat": 52.5149555,
+      "node": "13421374835",
+      "point": [
+        360.44,
+        172.61
+      ],
+      "sourceStreet": "Französische Straße",
+      "distanceToRequestedReference": 50.7,
+      "nearestAny": "Französische Straße",
+      "nearestDrive": {
+        "street": "Französische Straße",
+        "kind": "tertiary",
+        "distance": 0
+      },
+      "water": false,
+      "solid": false
+    }
+  },
+  "legs": [
+    {
+      "key": "friedrich",
+      "from": {
+        "x": -680.53,
+        "z": 44.36
+      },
+      "to": {
+        "x": 125.22,
+        "z": -39.99
+      },
+      "points": 77,
+      "routeMeters": 1118.0564853404637,
+      "directMeters": 810.1530626986483,
+      "first": [
+        {
+          "x": -680.53,
+          "z": 44.36
+        },
+        {
+          "x": -679.51,
+          "z": 47.08
+        },
+        {
+          "x": -676.99,
+          "z": 51.19
+        }
+      ],
+      "last": [
+        {
+          "x": 126.78,
+          "z": -25.17
+        },
+        {
+          "x": 126.52,
+          "z": -27.66
+        },
+        {
+          "x": 125.22,
+          "z": -39.99
+        }
+      ],
+      "streetRuns": [
+        {
+          "street": "Ebertstraße",
+          "meters": 186.29378122481393
+        },
+        {
+          "street": "Behrenstraße",
+          "meters": 795.204767049046
+        },
+        {
+          "street": "Friedrichstraße",
+          "meters": 136.55793706660378
+        }
+      ],
+      "reverseOneWaySegments": 17,
+      "reverseOneWayMeters": 186.29378122481393
+    },
+    {
+      "key": "market",
+      "from": {
+        "x": 125.22,
+        "z": -39.99
+      },
+      "to": {
+        "x": 360.44,
+        "z": 172.61
+      },
+      "points": 28,
+      "routeMeters": 447.7067351616056,
+      "directMeters": 317.06025988761195,
+      "first": [
+        {
+          "x": 125.22,
+          "z": -39.99
+        },
+        {
+          "x": 126.52,
+          "z": -27.66
+        },
+        {
+          "x": 126.78,
+          "z": -25.17
+        }
+      ],
+      "last": [
+        {
+          "x": 292.97,
+          "z": 179.42
+        },
+        {
+          "x": 298.36,
+          "z": 178.87
+        },
+        {
+          "x": 360.44,
+          "z": 172.61
+        }
+      ],
+      "streetRuns": [
+        {
+          "street": "Friedrichstraße",
+          "meters": 136.5579370666038
+        },
+        {
+          "street": "Behrenstraße",
+          "meters": 127.82134367485511
+        },
+        {
+          "street": "Charlottenstraße",
+          "meters": 98.87460976732223
+        },
+        {
+          "street": "Französische Straße",
+          "meters": 84.45284465282451
+        }
+      ],
+      "reverseOneWaySegments": 8,
+      "reverseOneWayMeters": 98.87460976732223
+    },
+    {
+      "key": "gate",
+      "from": {
+        "x": 360.44,
+        "z": 172.61
+      },
+      "to": {
+        "x": -680.53,
+        "z": 44.36
+      },
+      "points": 87,
+      "routeMeters": 1292.6256563201243,
+      "directMeters": 1048.8405996146412,
+      "first": [
+        {
+          "x": 360.44,
+          "z": 172.61
+        },
+        {
+          "x": 298.36,
+          "z": 178.87
+        },
+        {
+          "x": 292.97,
+          "z": 179.42
+        }
+      ],
+      "last": [
+        {
+          "x": -676.99,
+          "z": 51.19
+        },
+        {
+          "x": -679.51,
+          "z": 47.08
+        },
+        {
+          "x": -680.53,
+          "z": 44.36
+        }
+      ],
+      "streetRuns": [
+        {
+          "street": "Französische Straße",
+          "meters": 415.59551381604217
+        },
+        {
+          "street": "Glinkastraße",
+          "meters": 98.56445314961788
+        },
+        {
+          "street": "Behrenstraße",
+          "meters": 592.1719081296507
+        },
+        {
+          "street": "Ebertstraße",
+          "meters": 186.2937812248139
+        }
+      ],
+      "reverseOneWaySegments": 0,
+      "reverseOneWayMeters": 0
+    }
+  ],
+  "signs": [
+    {
+      "name": "Französische Straße",
+      "x": -245.93448702719587,
+      "z": 257.5007414662182,
+      "distanceToHubs": {
+        "gate": 484.0477616608345,
+        "friedrich": 475.66416146115233,
+        "market": 612.2878869487614
+      }
+    },
+    {
+      "name": "Ebertstraße",
+      "x": -670.1081212819566,
+      "z": 537.6463053410297,
+      "distanceToHubs": {
+        "gate": 493.39638688686927,
+        "friedrich": 982.9600814630887,
+        "market": 1093.2890443495717
+      }
+    },
+    {
+      "name": "Unter den Linden",
+      "x": -467.7705954705266,
+      "z": -12.062493070679462,
+      "distanceToHubs": {
+        "gate": 220.1137477306835,
+        "friedrich": 593.647868655971,
+        "market": 848.5497747018641
+      }
+    },
+    {
+      "name": "Friedrichstraße",
+      "x": 204.16571022581053,
+      "z": 804.2915199028723,
+      "distanceToHubs": {
+        "gate": 1166.268585975735,
+        "friedrich": 847.9644509132219,
+        "market": 650.7251310893334
+      }
+    }
+  ],
+  "directedFeasibility": [
+    {
+      "from": "gate",
+      "to": "friedrich",
+      "routeMeters": 1177.533366687022,
+      "roads": [
+        "Ebertstraße",
+        "Dorotheenstraße",
+        "Wilhelmstraße",
+        "Unter den Linden"
+      ]
+    },
+    {
+      "from": "friedrich",
+      "to": "market",
+      "routeMeters": 451.25559436660046,
+      "roads": [
+        "Friedrichstraße",
+        "Französische Straße"
+      ]
+    },
+    {
+      "from": "market",
+      "to": "gate",
+      "routeMeters": 1292.6256563201243,
+      "roads": [
+        "Französische Straße",
+        "Glinkastraße",
+        "Behrenstraße",
+        "Ebertstraße"
+      ]
+    }
+  ]
+}
