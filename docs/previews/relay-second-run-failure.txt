@@ -1,0 +1,18 @@
+Native relay keyboard success passed
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Native relay observation timed out {"state":{"phase":"lost","language":"de","record":{"attempts":1,"wins":0,"bestTime":null},"active":1,"actors":[{"name":"Isaac","x":-2.780847474415164,"z":-2.008100980958249,"heading":0,"holding":true},{"name":"Hephzibah","x":0.036531169427573534,"z":9.607331169427503,"heading":0,"holding":false}],"gate":1,"item":false,"carrier":null,"progress":0,"time":16.722199999999816,"remaining":223.27780000000018,"exposure":1,"reason":"caught","guard":{"x":0.0698785098220286,"z":8.860516037438556,"heading":-0.04462309620754524,"route":2},"lastInteract":false,"lastSwitch":false,"switches":1},"paused":true,"render":{"characters":{"state":"ready","active":3,"allocated":3,"playerName":"Isaac","detailedPedestrianLimit":2,"models":["adigun-man-mobile","behulah-woman-mobile"],"materialMode":"compact diffuse","actors":[{"role":"Isaac","sex":0,"clip":"Interact","time":16.63219999999997,"visible":true,"position":[-2.780847474415164,0,-2.008100980958249],"scale":1,"head":[-0.05834151431918144,0.09560999274253845,-0.009176905266940594,0.993665337562561]},{"role":"Hephzibah","sex":1,"clip":"Idle_Loop","time":16.63219999999997,"visible":true,"position":[0.036531169427573534,0,9.607331169427503],"scale":1,"head":[-0.13673655201529172,0.09477935353642768,-0.015568853350740198,0.9859399577517535]},{"role":"Depot guard","sex":0,"clip":"Idle_Loop","time":16.63219999999997,"visible":true,"position":[0.0698785098220286,0,8.860516037438556],"scale":1,"head":[-0.0820486735818262,-0.004243098462590675,-0.01110970094148653,0.996557367051135]}]},"controlledName":"Hephzibah","camera":"chase","drawCalls":56,"triangles":19862,"width":390,"height":844,"disposed":false,"gateY":3,"casePosition":[0,0.3,9],"carryHand":null},"camera":"chase"}
+    at Object.until (file:///workspace/adigun-hannover-toolkit/tests/relay-driver.mjs:7:103)
+    at async mission (file:///workspace/adigun-hannover-toolkit/tests/relay-browser.mjs:5:688)
+    at async file:///workspace/adigun-hannover-toolkit/tests/relay-browser.mjs:7:114 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.3

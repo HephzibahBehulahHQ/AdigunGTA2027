@@ -1,0 +1,41 @@
+{
+  "origin": "http://127.0.0.1:4241",
+  "scope": "Targeted full native phone relay after separately completed keyboard lifecycle; no pose, clock or success injection.",
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.1066425712419492
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.10422633559667031
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.09860630088710658
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.10564975050127598
+    }
+  ],
+  "checks": [
+    "Native complete multi-touch relay with both characters, real hand-attached case and four-language phone persistence/layout"
+  ],
+  "errors": [],
+  "touchWin": {
+    "time": 74.28620000000114,
+    "switches": 2,
+    "carrier": 1,
+    "record": {
+      "attempts": 1,
+      "wins": 1,
+      "bestTime": 74.28620000000114
+    }
+  },
+  "checkedAt": "2026-12-18T01:23:06.321Z"
+}

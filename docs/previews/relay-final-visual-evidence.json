@@ -1,0 +1,146 @@
+{
+  "origin": "http://127.0.0.1:4241",
+  "scope": "Targeted compiled final wide yard, map and actual continued native body-collision input; full keyboard/phone missions are separate evidence.",
+  "errors": [],
+  "bodyCollision": {
+    "separation": 0.7040000000000002,
+    "blockedX": -1.2959999999999998,
+    "finalX": -1.2959999999999998,
+    "input": "Native keyboard left held into partner body, continued hold remains blocked"
+  },
+  "yard": {
+    "state": {
+      "phase": "running",
+      "language": "en",
+      "record": {
+        "attempts": 1,
+        "wins": 0,
+        "bestTime": null
+      },
+      "active": 0,
+      "actors": [
+        {
+          "name": "Isaac",
+          "x": -1.2959999999999998,
+          "z": -7,
+          "heading": -1.5707963267948966,
+          "holding": false
+        },
+        {
+          "name": "Hephzibah",
+          "x": -2,
+          "z": -7,
+          "heading": 0,
+          "holding": false
+        }
+      ],
+      "gate": 0,
+      "item": false,
+      "carrier": null,
+      "progress": 0,
+      "time": 1.2167000000000017,
+      "remaining": 238.7833,
+      "exposure": 0,
+      "reason": null,
+      "guard": {
+        "x": -5.9316099999999565,
+        "z": 5,
+        "heading": 1.5707963267948966,
+        "route": 0
+      },
+      "lastInteract": false,
+      "lastSwitch": false,
+      "switches": 0
+    },
+    "paused": false,
+    "render": {
+      "characters": {
+        "state": "ready",
+        "active": 3,
+        "allocated": 3,
+        "playerName": "Isaac",
+        "detailedPedestrianLimit": 8,
+        "models": [
+          "adigun-man",
+          "behulah-woman"
+        ],
+        "materialMode": "standard PBR",
+        "actors": [
+          {
+            "role": "Isaac",
+            "sex": 0,
+            "clip": "Idle_Loop",
+            "time": 1.2167000000000008,
+            "visible": true,
+            "position": [
+              -1.2959999999999998,
+              0,
+              -7
+            ],
+            "scale": 1,
+            "head": [
+              -0.08385893475717905,
+              0.09587496375589827,
+              -0.005800164252413102,
+              0.9918377026917466
+            ]
+          },
+          {
+            "role": "Hephzibah",
+            "sex": 1,
+            "clip": "Idle_Loop",
+            "time": 1.2167000000000008,
+            "visible": true,
+            "position": [
+              -2,
+              0,
+              -7
+            ],
+            "scale": 1,
+            "head": [
+              -0.1255299765128242,
+              0.09483817919504306,
+              -0.015216158710534273,
+              0.9874291940578597
+            ]
+          },
+          {
+            "role": "Depot guard",
+            "sex": 0,
+            "clip": "Walk_Loop",
+            "time": 1.2167000000000008,
+            "visible": true,
+            "position": [
+              -5.9316099999999565,
+              0,
+              5
+            ],
+            "scale": 1,
+            "head": [
+              -0.08317459769615355,
+              -0.012210844664882356,
+              0.00751382701159142,
+              0.9964318461261126
+            ]
+          }
+        ]
+      },
+      "controlledName": "Isaac",
+      "camera": "high",
+      "drawCalls": 81,
+      "triangles": 53516,
+      "width": 1280,
+      "height": 800,
+      "disposed": false,
+      "gateY": 0,
+      "casePosition": [
+        0,
+        0.3,
+        9
+      ],
+      "carryHand": null
+    },
+    "camera": "high"
+  },
+  "checkedAt": "2026-12-18T01:24:26.267Z"
+}

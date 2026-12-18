@@ -1,0 +1,27 @@
+{
+  "origin": "http://127.0.0.1:4241",
+  "languages": [
+    {
+      "lang": "en",
+      "title": "Behulah cooperative relay",
+      "href": "./relay.html?lang=en"
+    },
+    {
+      "lang": "de",
+      "title": "Behulah-Partnerstaffel",
+      "href": "./relay.html?lang=de"
+    },
+    {
+      "lang": "yo",
+      "title": "Iṣẹ́ alábàáṣiṣẹ́ Behulah",
+      "href": "./relay.html?lang=yo"
+    },
+    {
+      "lang": "pcm",
+      "title": "Behulah partner relay",
+      "href": "./relay.html?lang=pcm"
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T01:26:15.037Z"
+}

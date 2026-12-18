@@ -1,10 +1,22 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "e88b7c239b08aac46ef2",
-  "sourceCommit": "216c60ff9f057f8f81229f0e995286703cee5bb3",
+  "sourceCommit": "db08d08db69d7ec474b22eca28f938306ff4b00b",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "cooperative-relay",
+      "brand": "Trading",
+      "source": "lua-13",
+      "entry": "relay.html",
+      "setting": "original fictional depot",
+      "objective": "switch between Isaac and Hephzibah, hold physical gate, recover case and extract both",
+      "interaction": "two solid licensed bodies, local partner gate assistance, camera handoff, hand-attached case and occluded guard capture",
+      "network": "single player only; source suppressive fire and connected-client multiplayer not implemented",
+      "save": "isolated validated records; runs restart on refresh",
+      "voice": "four-language written briefing; no new speech clips"
+    },
     {
       "id": "signal-tower",
       "source": "lua-19",
