@@ -32,6 +32,8 @@ jobs:
         include:
           - group: standalone
             command: node tests/heist-browser.mjs && node tests/landing-browser.mjs
+          - group: relay
+            command: node tests/relay-browser.mjs && node tests/relay-recovery.mjs
           - group: tower
             command: node tests/tower-browser.mjs
           - group: salvage

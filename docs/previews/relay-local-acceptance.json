@@ -1,0 +1,14 @@
+{
+  "status": "candidate; exact-head CI/public release pending",
+  "physicsSha256": "62899a3139a030dbd8bf33a0eca7b852e78a49a0c096f2025abe60e871721001",
+  "sourceTests": {
+    "passed": 161,
+    "log": "/tmp/relay-all-unit.log"
+  },
+  "keyboardAndInitialPhone": "docs/previews/relay-candidate-evidence.json",
+  "preservedRealGuardLoss": "docs/previews/relay-second-run-failure.txt",
+  "frozenPhone": "docs/previews/relay-patrol-phone-evidence.json",
+  "recoveryAndSaveIsolation": "docs/previews/relay-recovery-evidence.json",
+  "finalVisualAndNativeBodyCollision": "docs/previews/relay-final-visual-evidence.json",
+  "limits": "Component receipts span visual/text refinements, with unchanged mechanics. Final integrated exact-head CI and actual public proof remain mandatory. Local phone-only switch is never a release substitute."
+}

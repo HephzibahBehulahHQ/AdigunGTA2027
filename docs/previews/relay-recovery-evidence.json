@@ -1,0 +1,26 @@
+{
+  "origin": "http://127.0.0.1:4241",
+  "fixtures": [
+    "Malformed own record",
+    "Denied localStorage",
+    "Aborted actual character GLB request",
+    "Unrelated save sentinel strings, not user saves"
+  ],
+  "untouchedSaveKeys": [
+    "hb-adigungta2027-world-v1",
+    "hb-adigungta2027-save-v1",
+    "hb-adigungta2027-berlin-v1",
+    "hb-adigungta2027-lubeck-v1",
+    "hb-adigungta2027-frankfurt-v1",
+    "hephzibah-behulah-adigun-hannover-v1",
+    "hb-adigungta2027-bremen-v1",
+    "hephzibah-behulah-adigun-armored-heist-v1",
+    "hephzibah-behulah-adigun-neon-circuit-v1",
+    "hephzibah-behulah-adigun-gallery-v1",
+    "hb-adigungta2027-bridge-v1",
+    "hephzibah-behulah-adigun-salvage-v1",
+    "adigungta2027-signal-tower-v1"
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-18T01:23:49.585Z"
+}
