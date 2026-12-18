@@ -1,0 +1,64 @@
+{
+  "publishedAt": "2026-12-18T00:51:39.853Z",
+  "entry": "https://adigungta2027.hephzibahbehulah.com/tower.html",
+  "library": "https://adigungta2027.hephzibahbehulah.com/scenarios.html",
+  "compiledSource": "216c60ff9f057f8f81229f0e995286703cee5bb3",
+  "testedHead": "13bb45e26a093a076de3fa313cd354ddcc5c06cf",
+  "pr": 39,
+  "mergeCommit": "0da757f63c0f2f2c42bdbac5cdaf9918d7fea300",
+  "ci": {
+    "run": 50193751999,
+    "conclusion": "success",
+    "jobs": 16,
+    "browserGroups": 14,
+    "sourceTests": 154
+  },
+  "publisher": {
+    "run": 50195400949,
+    "conclusion": "success"
+  },
+  "public": {
+    "transport": "Actual normal-CA HTTPS via curl; no fixture game responses",
+    "exactFiles": 133,
+    "nativeAcceptance": "passed",
+    "evidence": "docs/previews/tower-live-evidence.json",
+    "keyboardWin": {
+      "time": 33.94950000000185,
+      "remaining": 176.05049999999815,
+      "exposure": 0,
+      "record": {
+        "attempts": 1,
+        "wins": 1,
+        "bestTime": 33.94950000000185
+      }
+    },
+    "touchWin": {
+      "time": 37.92710000000101,
+      "input": "Native CDP multi-touch movement/sprint and interact, real tool selectors"
+    },
+    "mobile": [
+      {
+        "lang": "en",
+        "overflow": false,
+        "hud": 0.09832779841110706
+      },
+      {
+        "lang": "de",
+        "overflow": false,
+        "hud": 0.10154052170676875
+      },
+      {
+        "lang": "yo",
+        "overflow": false,
+        "hud": 0.09879632055839106
+      },
+      {
+        "lang": "pcm",
+        "overflow": false,
+        "hud": 0.0954006505195042
+      }
+    ],
+    "errors": []
+  },
+  "scope": "Sixth independent fictional browser game; six bounded city pilots remain unchanged. Wider world and supplied scenario collection unfinished; no connected-client radio, photorealism or real-device performance certification."
+}

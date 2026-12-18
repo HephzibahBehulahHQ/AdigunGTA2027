@@ -373,8 +373,8 @@
       "sourceNumber": 19,
       "title": "Radio Station Hijack & Custom Broadcast",
       "description": "Allows a player at a broadcast tower console to override the active radio station across all connected clients while triggering a police response.",
-      "implementationStatus": "requires-browser-implementation",
-      "playableInCurrentRelease": false,
+      "implementationStatus": "published-single-player-browser-variant",
+      "playableInCurrentRelease": true,
       "sourceLine": 961,
       "requiredSystems": [
         "tower interaction",
@@ -383,7 +383,13 @@
         "police response",
         "server for shared broadcast"
       ],
-      "plannedBatch": "after-required-systems"
+      "plannedBatch": "after-required-systems",
+      "browserAdaptation": {
+        "entry": "tower.html",
+        "variant": "original fictional single-player tower/tool/broadcast/escape trial",
+        "documentation": "docs/SIGNAL_TOWER.md",
+        "limits": "Local synthesized radio and bounded ground patrol only; no connected-client broadcast, real RF, real-world geography or full source-native engine compatibility."
+      }
     },
     {
       "id": "lua-20",

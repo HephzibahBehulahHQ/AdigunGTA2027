@@ -1,0 +1,61 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "scope": "Native wall-clock keyboard and CDP multi-touch complete tower runs; no player pose, tool, timer or success injection. Invalid/blocked storage and failed model download are explicitly declared recovery fixtures.",
+  "checks": [
+    "Four written briefings; actual keyboard climb/tools/interrupted hold/patrol response/escape win; near-contact capture loss, reload records, retry/cancel, pause/audio/camera, unrelated save isolation and actual teardown",
+    "Actual complete CDP multi-touch climb/tool/broadcast/escape win, four-language phone layout and saved language/records",
+    "Declared malformed local-record and denied-storage recovery through actual setup"
+  ],
+  "mobile": [
+    {
+      "lang": "en",
+      "overflow": false,
+      "hud": 0.09832779841110706
+    },
+    {
+      "lang": "de",
+      "overflow": false,
+      "hud": 0.10154052170676875
+    },
+    {
+      "lang": "yo",
+      "overflow": false,
+      "hud": 0.09879632055839106
+    },
+    {
+      "lang": "pcm",
+      "overflow": false,
+      "hud": 0.0954006505195042
+    }
+  ],
+  "errors": [],
+  "keyboardWin": {
+    "time": 33.94950000000185,
+    "remaining": 176.05049999999815,
+    "exposure": 0,
+    "record": {
+      "attempts": 1,
+      "wins": 1,
+      "bestTime": 33.94950000000185
+    }
+  },
+  "untouchedSaveKeys": [
+    "hb-adigungta2027-world-v1",
+    "hb-adigungta2027-save-v1",
+    "hb-adigungta2027-berlin-v1",
+    "hb-adigungta2027-lubeck-v1",
+    "hb-adigungta2027-frankfurt-v1",
+    "hephzibah-behulah-adigun-hannover-v1",
+    "hb-adigungta2027-bremen-v1",
+    "hephzibah-behulah-adigun-armored-heist-v1",
+    "hephzibah-behulah-adigun-neon-circuit-v1",
+    "hephzibah-behulah-adigun-gallery-v1",
+    "hb-adigungta2027-bridge-v1",
+    "hephzibah-behulah-adigun-salvage-v1"
+  ],
+  "touchWin": {
+    "time": 37.92710000000101,
+    "input": "Native CDP multi-touch movement/sprint and interact, real tool selectors"
+  },
+  "checkedAt": "2026-12-18T00:51:39.853Z"
+}

@@ -156,7 +156,7 @@ The sourced extract contains 2,553 road segments and 5,765 building footprints. 
 
 ## Standalone Scenario Library
 
-The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of five independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
+The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of six independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
 
 The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 63 gameplay voice clips including this introduction.
 
@@ -191,7 +191,7 @@ Play [the independent salvage trial](https://adigungta2027.hephzibahbehulah.com/
 
 ## Hannover Mitte / Lower Saxony
 
-Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Six bounded city pilots and five standalone games are live; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
+Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Six bounded city pilots and six standalone games are live; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
 
 
 ## Checked car exits
@@ -209,3 +209,7 @@ In any mapped-city pilot, open the pause menu and choose **View driver** for a c
 ## Sixth standalone candidate: Behulah signal tower
 
 The new bounded Lua19 adaptation is implemented and locally native-tested, with a usable ladder, aerial/channel/patch controls, interrupted stationary broadcast, patrol response, solid cover and gate escape. Exact-head CI and actual public release remain pending; the previously verified public baseline is still five standalone games. [Implementation, controls, local proof and limits](docs/SIGNAL_TOWER.md).
+
+## Behulah signal tower
+
+Play [the independent signal-tower trial](https://adigungta2027.hephzibahbehulah.com/tower.html) from the Scenario Library. Climb, align the aerial, connect the console and hold the local broadcast before escaping the responding patrol. Licensed visible characters, actual elevated tool collisions, four written languages, keyboard/multi-touch success, capture/retry and isolated records are publicly verified. This fictional single-player adaptation adds no real-world geography or connected-client radio service. [Controls and verified limits](docs/SIGNAL_TOWER.md).

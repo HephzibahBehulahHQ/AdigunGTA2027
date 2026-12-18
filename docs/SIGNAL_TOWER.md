@@ -1,6 +1,6 @@
-# Behulah signal tower — sixth standalone candidate
+# Behulah signal tower — sixth published standalone
 
-This is an original bounded single-player adaptation of supplied Lua19. It is a fictional tower yard, not real-world geography or the owner's biography. It adds no Germany/world coverage. Required CI and actual public release remain pending until the release receipt is completed.
+This is an original bounded single-player adaptation of supplied Lua19. It is a fictional tower yard, not real-world geography or the owner's biography. It adds no Germany/world coverage. Published through PR39 after all 16 exact-head CI jobs passed. Actual normal-CA verification matched 133 deployed runtime files and completed native keyboard and multi-touch missions, failure/retry, isolated saves and four-language phone checks. See `tower-release.json` and `previews/tower-live-files.json`.
 
 Start through the Scenario Library. Move with WASD/arrows; E attaches to the ladder, up/down climbs or descends, and Shift runs. Touch controls support simultaneous movement/run and the E interaction. Reach the aerial from the upper platform, open its native control, align it to90°, then walk to the separate console, select channel3 and connect its patch. Hold E stationary for12continuous seconds; interruption resets the hold. A patrol responds after four seconds. Descend and reach the marked east gate; a nearby pursuer can capture Isaac. The time limit is210simulation seconds. Menus pause the run. Retry/cancel clears the run's patrol/tool state while retaining validated records.
 
