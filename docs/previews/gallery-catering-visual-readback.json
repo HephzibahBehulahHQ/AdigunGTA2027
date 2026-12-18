@@ -1,0 +1,99 @@
+{
+  "scope": "Targeted actual CDP touch carry-away-from-shelf and SVG pause icon visual readback; whole variant proof separate",
+  "icon": {
+    "aria": "Game pause",
+    "svg": true,
+    "text": "",
+    "width": 44,
+    "height": 44
+  },
+  "state": {
+    "schema": 1,
+    "variant": "catering",
+    "language": "pcm",
+    "phase": "playing",
+    "stage": "delivery",
+    "x": 0.7682298926100948,
+    "z": 13.851514946305059,
+    "angle": 1.5707963267948966,
+    "elapsed": 6.841699999998538,
+    "time": 113.15830000000146,
+    "accepted": true,
+    "delivered": false,
+    "uniform": false,
+    "access": false,
+    "tray": "carried",
+    "reason": null,
+    "record": {
+      "wins": 0,
+      "best": 0
+    },
+    "gallery": null
+  },
+  "render": {
+    "characters": {
+      "state": "ready",
+      "active": 2,
+      "allocated": 2,
+      "playerName": "Isaac",
+      "detailedPedestrianLimit": 2,
+      "models": [
+        "adigun-man-mobile",
+        "behulah-woman-mobile"
+      ],
+      "materialMode": "compact diffuse",
+      "actors": [
+        {
+          "role": "Isaac",
+          "sex": 0,
+          "clip": "Idle_Loop",
+          "time": 7.630799999997021,
+          "visible": true,
+          "position": [
+            0.7682298926100948,
+            0,
+            13.851514946305059
+          ],
+          "scale": 1,
+          "head": [
+            -0.18573412255130572,
+            0.13309628815405175,
+            -0.049148244231987215,
+            0.9723027634891424
+          ]
+        },
+        {
+          "role": "Hephzibah",
+          "sex": 1,
+          "clip": "Idle_Loop",
+          "time": 7.630799999997021,
+          "visible": true,
+          "position": [
+            -11,
+            0,
+            12
+          ],
+          "scale": 1,
+          "head": [
+            -0.15922450609438388,
+            0.09528406398957026,
+            -0.012112547454889815,
+            0.9825587972242597
+          ]
+        }
+      ]
+    },
+    "catering": {
+      "trayPosition": [
+        0.6179969395781706,
+        1.2975429829834069,
+        14.220847574222942
+      ],
+      "uniformVisible": false,
+      "staffBoundaryVisible": true
+    },
+    "guards": 2,
+    "drawCalls": 103,
+    "triangles": 11838
+  }
+}

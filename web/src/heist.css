@@ -3,3 +3,4 @@
 .studio-brand{width:100px;height:auto;object-fit:contain;flex-shrink:0}.hud-top b{margin-right:auto}@media(max-width:600px){.studio-brand{width:70px}.hud-top b{max-width:calc(100% - 114px)}}
 
 #track-map{width:100px;height:80px;background:#0b1528dd;border:1px solid #6c7788;position:absolute;right:4px;bottom:55px;pointer-events:none}.actions [data-key]{touch-action:none}article+article{margin-top:24px}
+body.catering button{min-height:44px;min-width:44px}body.catering #objective{font-size:13px;line-height:1.3}body.catering #status{font-size:12px;line-height:1.3}body.catering .actions button{font-size:12px;min-height:44px}body.catering #catering-dialog button{font-size:14px;text-align:left}body.catering #catering-dialog p{font-size:15px;line-height:1.6}
