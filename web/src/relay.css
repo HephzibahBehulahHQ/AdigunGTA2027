@@ -1,0 +1,2 @@
+@import './tower.css';
+#map-view{position:fixed;left:16px;top:80px;width:180px;height:180px;border:1px solid #8295a6;border-radius:9px;overflow:hidden;background:#102335}#map-canvas{position:static;width:180px;height:180px}.metrics strong{font-size:18px} @media(max-width:600px){.metrics strong{font-size:14px}#map-view{top:70px}}
