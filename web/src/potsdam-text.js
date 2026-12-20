@@ -19,6 +19,12 @@ const rows={
  'Isaac, tún ìmọ́lẹ̀ àjọyọ̀ tan ní Jägertor, Nauener Tor àti Brandenburger Tor. Dá ọkọ̀ dúró nítòsí, jáde kí o sì rìn sí ọ̀pá ìmọ́lẹ̀ kọ̀ọ̀kan. Mú ìlù àti àkókò rẹ̀ bá àmì mu, kí o sì di bọ́tìnì ìṣọ̀kan mú.',
  'Isaac, make festival light shine again for Jägertor, Nauener Tor and Brandenburger Tor. Park near each one, comot for motor waka reach light. Match beat and timing, then hold sync.'
  ],
+ touchGuide:[
+  "Hold ↑ to drive, steer with ‹ › and brake with ■. Tap F to get out and walk to the light. Match both numbers with −/+, then hold E for 2 seconds. Tap 🗺.",
+  "Halte ↑ zum Fahren, lenke mit ‹ › und bremse mit ■. Tippe auf F, geh zur Leuchte und gleiche beide Zahlen mit −/+ an. Halte E 2 Sekunden. Karte über 🗺.",
+  "Di ↑ mú láti wakọ̀, lo ‹ › láti darí ọkọ̀ àti ■ láti dúró. Tẹ F láti jáde, rìn sí ìmọ́lẹ̀. Lo −/+ láti mú iye méjèèjì dọ́gba, di E mú fún ìṣẹ́jú àáyá 2. Tẹ 🗺.",
+  "Hold ↑ drive, use ‹ › steer, press ■ brake. Tap F comot, waka reach light. Use −/+ match both numbers, hold E for 2 seconds. Tap 🗺."
+],
  guide:[
  'WASD or arrows to move, Space to brake, F to exit or enter. At each light, match both numbers with ← → and ↓ ↑ or tap −/+. Stand still and hold E for 2 seconds. Press M for the map.',
  'WASD oder Pfeile zum Bewegen, Leertaste zum Bremsen, F zum Ein- und Aussteigen. Stelle beide Zahlen mit ← → und ↓ ↑ oder −/+ ein. Bleib stehen und halte E 2 Sekunden lang. M öffnet die Karte.',
@@ -35,4 +41,9 @@ const rows={
  best:['Best','Bestzeit','Àkókò tó dára jù','Best time'],
  store:['Save unavailable. Export your progress.','Speichern nicht möglich. Exportiere den Spielstand.','Kò ṣeé fi pamọ́. Gbé fáìlì ìlọsíwájú rẹ jáde.','Save no work. Export your progress.']
 };
-export const POTSDAM_TEXT=Object.fromEntries(['en','de','yo','pcm'].map((l,i)=>[l,Object.fromEntries(Object.entries(rows).map(([k,v])=>[k,v[i]]))]));
+export const POTSDAM_TEXT=Object.fromEntries(['en','de','yo','pcm'].map((lang,i)=>{
+ const labels=Object.fromEntries(Object.entries(rows).map(([key,values])=>[key,values[i]]));
+ return [lang,{...labels,get guide(){
+  return globalThis.matchMedia?.('(pointer:coarse)').matches?labels.touchGuide:labels.guide;
+ }}];
+}));

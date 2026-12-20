@@ -1,3 +1,4 @@
+import {mountRouteHud} from './route-hud.js';
 import {createRegionNavigation} from './region-navigation.js';
 import {addVehicleViewControl} from './vehicle-view-control.js';
 import {BREMEN_TEXT} from './bremen-text.js';
@@ -11,7 +12,7 @@ import {setHamburg,hamburg,roadInfo,hub} from './geography.js';
 import {createHamburgWorld} from './hamburg-world.js';
 import {createRegionState,startRegionMission,tickRegion,cameraAccess,submitPhoto,recoverRegion,regionSnapshot,restoreRegion,STOPS,toggleVehicle} from './schwerin-mission.js';
 import {publicAsset} from './public-assets.js';
-const $=id=>document.getElementById(id),modal=$('modal'),voice=new Audio();let epoch=0,s,world,navigation,keys={},lang='en',last=performance.now(),saved=0,shown=null,toastTimer;
+const $=id=>document.getElementById(id),modal=$('modal'),voice=new Audio();let epoch=0,s,world,navigation,updateRoute,keys={},lang='en',last=performance.now(),saved=0,shown=null,toastTimer;
 import {photoLens} from './schwerin-camera.js';
 import {SCHWERIN_TEXT} from './schwerin-text.js';
 let lens;const q=()=>SCHWERIN_TEXT[s?.language||lang];
@@ -40,7 +41,11 @@ function album(){
 function vehicle(){
  keys={};
  if(lens.active){lens.close();return;}
- toast(toggleVehicle(s,world.colliders));save();
+ const wasDriving=s.inCar;
+ const message=toggleVehicle(s,world.colliders);
+ if(wasDriving===s.inCar)toast(message);
+ else $('toast').classList.remove('show');
+ save();
 }
 function interact(){
  keys={};
@@ -59,9 +64,9 @@ $('close').onclick=close;modal.addEventListener('cancel',e=>{e.preventDefault();
 const keyMap={w:'up',ArrowUp:'up',s:'down',ArrowDown:'down',a:'left',ArrowLeft:'left',d:'right',ArrowRight:'right',' ':'brake',Shift:'boost'};
 addEventListener('keydown',e=>{if(!s||!world)return;if(e.key==='Escape'){e.preventDefault();modal.open?close():lens.active?lens.close():menu();return;}if(modal.open)return;if(keyMap[e.key]){e.preventDefault();keys[keyMap[e.key]]=true;}if(!e.repeat&&e.key.toLowerCase()==='f')vehicle();if(!e.repeat&&e.key.toLowerCase()==='e')interact();});addEventListener('keyup',e=>{if(keyMap[e.key])keys[keyMap[e.key]]=false;});addEventListener('blur',()=>{keys={};if(s&&!modal.open)menu();});
 for(const b of document.querySelectorAll('[data-key]')){b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys[b.dataset.key]=true;};b.onpointerup=b.onpointercancel=()=>{keys[b.dataset.key]=false;};}addEventListener('pagehide',()=>s&&save());document.addEventListener('visibilitychange',()=>{keys={};if(document.hidden&&s){save();if(!modal.open)menu();}});
-async function boot(){try{const r=await fetch(publicAsset('./maps/schwerin.json'));if(!r.ok)throw Error('Schwerin map unavailable');setHamburg(await r.json());const session=await claimSession(localStorage,'schwerin');if(session.redirect){location.replace(session.redirect);return;}epoch=session.epoch;const fresh=createRegionState();const restored=restoreRegion(session.slot);if(session.world&&session.slot&&!restored)throw Error('Saved city slot is invalid');s=restored||fresh;if(session.world){applyArrival(s,session.world,fresh);if(!await save())throw Error('Connected arrival could not be saved');}lang=s.language;setLanguage(lang);world=createHamburgWorld($('game'),{regional:true,targetForState:state=>state.expedition.active&&state.expedition.phase==='photo'?hub(STOPS[state.expedition.stage]):navigation?.target(),onCharacterError:()=>toast(characterDownloadMessage(s.language))});world.relocate(s);lens=photoLens(world);navigation=createRegionNavigation({state:()=>s,stopKey:state=>STOPS[state.expedition.stage],open:dialog,close,showMiniMap:false});localizeChrome();addEventListener('resize',()=>world.resize());dialog(q().title,`<p class="region-brief">${STOPS.map(k=>hamburg().hubs[k].name).join(" · ")}</p><p class="region-note">${q().scope} © OpenStreetMap contributors.</p><div class="buttons"><button id="enter" class="primary">${q().enter}</button><a href="./">Hamburg</a></div>`);$('enter').onclick=()=>{close();briefing();};window.__ADIGUN_REGION__=()=>({region:'schwerin',state:structuredClone(s),render:{...world.stats(),lens:lens.active?lens.angle:null},voice:{src:voice.src,time:voice.currentTime,paused:voice.paused}});requestAnimationFrame(frame);}catch(error){dialog('Schwerin',q().error+' <a href="./">Hamburg</a>');console.error(error);}}boot();
+async function boot(){try{const r=await fetch(publicAsset('./maps/schwerin.json'));if(!r.ok)throw Error('Schwerin map unavailable');setHamburg(await r.json());const session=await claimSession(localStorage,'schwerin');if(session.redirect){location.replace(session.redirect);return;}epoch=session.epoch;const fresh=createRegionState();const restored=restoreRegion(session.slot);if(session.world&&session.slot&&!restored)throw Error('Saved city slot is invalid');s=restored||fresh;if(session.world){applyArrival(s,session.world,fresh);if(!await save())throw Error('Connected arrival could not be saved');}lang=s.language;setLanguage(lang);world=createHamburgWorld($('game'),{regional:true,targetForState:state=>state.expedition.active&&state.expedition.phase==='photo'?hub(STOPS[state.expedition.stage]):navigation?.target(),onCharacterError:()=>toast(characterDownloadMessage(s.language))});world.relocate(s);lens=photoLens(world);navigation=createRegionNavigation({state:()=>s,stopKey:state=>STOPS[state.expedition.stage],open:dialog,close,showMiniMap:false});updateRoute=mountRouteHud(navigation);localizeChrome();addEventListener('resize',()=>world.resize());dialog(q().title,`<p class="region-brief">${STOPS.map(k=>hamburg().hubs[k].name).join(" · ")}</p><p class="region-note">${q().scope} © OpenStreetMap contributors.</p><div class="buttons"><button id="enter" class="primary">${q().enter}</button><a href="./">Hamburg</a></div>`);$('enter').onclick=()=>{close();briefing();};window.__ADIGUN_REGION__=()=>({region:'schwerin',state:structuredClone(s),render:{...world.stats(),lens:lens.active?lens.angle:null},voice:{src:voice.src,time:voice.currentTime,paused:voice.paused}});requestAnimationFrame(frame);}catch(error){dialog('Schwerin',q().error+' <a href="./">Hamburg</a>');console.error(error);}}boot();
 function frame(now){const dt=Math.min(.15,(now-last)/1000);last=now;if(!modal.open){let left=dt;while(left>1e-8){const step=Math.min(.025,left);tickRegion(s,lens.active?{}:keys,step,world.colliders);left-=step;}saved+=dt;if(saved>5){saved=0;save();}if(s.result&&s.result!==shown){shown=s.result;save();dialog(say(s.result.won?q().done:'Mission failed',s.result.won?q().done:'Mission fehlgeschlagen'),`<p>${s.result.won?q().done :say('Deadline expired or vehicle/player disabled.','Zeit abgelaufen oder Fahrzeug/Spieler ausgefallen.')}</p><h3>+$${s.result.reward}</h3><button id="retry">${say('Replay / retry','Wiederholen')}</button>`);$('retry').onclick=()=>{recoverRegion(s);world.relocate(s);briefing();};}}
- world.update(s,modal.open?0:dt);navigation.update(now);
+ world.update(s,modal.open?0:dt);navigation.update(now);updateRoute(s,modal.open||lens.active);
  const e=s.expedition,access=cameraAccess(s);
  if(lens.active)lens.update(s,keys,dt);
  $('objective').textContent=e.active?(e.stage+1)+'/3 · '+hamburg().hubs[STOPS[e.stage]].name+' · '+Math.ceil(e.remaining)+'s':q().free;
