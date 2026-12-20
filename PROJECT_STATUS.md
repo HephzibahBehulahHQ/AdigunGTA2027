@@ -1,6 +1,12 @@
 # AdigunGTA2027 — current production state
 
-## Latest shared maintenance: checked car exits
+## Eight mapped districts
+
+Hamburg, Berlin, Hannover, Bremen, Frankfurt, Lübeck, Schwerin and Potsdam share cockpit controls, a rear camera and a collision response. Hamburg has the five-step chapter and Nia’s branching witness route. The six other districts outside Hamburg and Berlin also offer passenger rides. PR #59 brought the police and witness story to production. Earlier numbered milestones below describe smaller map sets at the time of those releases.
+
+The street visibility update adds textured roads, paved paths, tree clearance for external cameras and moving contact shadows. See [world scope and tests](docs/WORLD_REQUIREMENTS.md). The districts remain bounded. Full-city coverage, physical phone performance and console parity remain unverified.
+
+## Earlier shared maintenance: checked car exits
 
 Hamburg, Berlin, Frankfurt, Lübeck and Bremen now use Hannover’s checked-path exit selector through their actual keyboard/context/menu controls. Known source poses could previously put a pedestrian inside an obstacle beside a clear parked car. All 138 source tests, twelve required CI browser groups and actual public 127-file/five-city keyboard/touch geometry regressions pass. A blocked exit preserves player/car/profile state; its explanation supports all four written languages. These geometry fixtures do not certify new full-route driving. Counts remain six bounded city pilots/five standalone games and 63 voice clips. [Release evidence and limits](docs/VEHICLE_ACCESS.md).
 
