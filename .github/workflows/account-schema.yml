@@ -7,9 +7,11 @@ on:
       - tests/account-source-integration.test.js
       - tests/account-controller.test.js
       - tests/private-storage.test.js
+      - tests/account-entry-browser.mjs
       - tests/account-ui-browser.mjs
       - cloudflare/**
       - supabase/**
+      - scripts/account-entry.mjs
       - scripts/test-account-sql.py
       - tests/account-schema.sql
       - tests/product-account-worker.test.js
@@ -29,6 +31,7 @@ jobs:
       - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js
       - run: npm ci
       - run: npx playwright install --with-deps chromium
+      - run: node tests/account-entry-browser.mjs
       - run: node tests/account-ui-browser.mjs
       - run: python3 scripts/test-account-sql.py
       - run: npm run build
