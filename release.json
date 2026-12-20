@@ -1,10 +1,20 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "46768420fa6135346fb8",
-  "sourceCommit": "eae9da26200699a9f7a1539aa24db858efc02f98",
+  "sourceCommit": "dedc9386bd6ee86a1ac08d447ff75fc57ee835fd",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "harbour-pulse",
+      "source": "lua-20",
+      "entry": "bounce.html",
+      "setting": "original fictional dockside car meet",
+      "objective": "lift four hydraulic corners on beat",
+      "levels": 3,
+      "network": "solo rhythm challenge",
+      "save": "isolated records"
+    },
     {
       "id": "quay-vault",
       "source": "js-01",
