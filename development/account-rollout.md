@@ -77,3 +77,11 @@ Forty-four focused Node tests and a real IndexedDB browser fixture pass for thes
 Known current-document guest drafts can be exported read-only after expiry via a non-serialised continuity capability; this grants no play, cloud access or account authority and is invalidated on account transition. Guest UI/navigation/adoption remains BLOCKED for policy review: per-document RAM intentionally quarantines reload/duplicate, but existing connected-region page transfers require a deliberate preservation design. No game function is disabled or silently changed.
 
 The coordinating Root reviewer became unavailable. No replacement approval/signature is assumed, no migration/provider changes are made, and this follow-up is not merged or activated. The separate PR55 candidate remains frozen at 998a35b, with normal game validation blocked by the unchanged mobile vehicle-motion cash assertion on attempts1 and2. Existing gameplay/tests remain untouched; no further blind reruns.
+
+### Upstream integration after the exact failed retry
+
+Normal run50648145665 on account head998a35b failed its unchanged mobile vehicle-motion cash assertion on attempts1 and2; every other26 job passed. No further retries or account-authored gameplay/test changes were made.
+
+The independent game owner subsequently published road-guidance PR61/main9240ca570d58c1180b0f03301b5a301f2dfcd060. That upstream change includes a bounded mobile pedal-duration fixture, retains the cash assertion and adds vehicle/wanted assertions. It is preserved by a normal upstream merge, not a local test relaxation. New full validation is required for the integrated account source; old successes are not relabelled. Game source consumers differ only by their storage-adapter import, and the vehicle test/simulation/incident code match published upstream exactly. Generated-only merge conflicts were resolved with published upstream outputs before regeneration from the combined source.
+
+Coordinating Root review is currently unavailable. No Root approval is assumed and no merge/deployment/provider activation is performed on that basis.

@@ -88,6 +88,7 @@ try{
  assert.equal(route.state.story.witness.phase,'verify');
  assert.ok(!route.paused&&route.playing);
  assert.equal(route.state.cash,cleared.state.cash);
+ assert.ok(route.render.roadArrows.count>0,'witness road arrows');
  await shot('verify');
  assert.deepEqual(errors,[]);
  console.log('PASS Hamburg keyboard collision, patrol, stop, ticket and Nia verification route',
