@@ -42,7 +42,7 @@ function plan(position,goal){
  // edge. Prepending its far end would create two opposite, overlapping legs.
  if(distance(from,path[0])>.001)path.unshift(copy(from));
  // A player away from the street needs to rejoin it before following the lane.
- if(from.distance>corridor)path.unshift(copy(position));
+ if(from.distance>corridor){path.unshift(copy(position));path.approach=true;}
  return path;
 }
 
@@ -84,5 +84,11 @@ export function createFreeDriveRoute(){
   }
   return {...empty,points:route.slice(match.index)};
  }
- return {update,clear};
+ function trace(position,goal){
+  const result=update(position,goal);
+  if(!result.points.length)return null;
+  const index=route.length-result.points.length;
+  return {points:route,index:route.approach?Math.max(index,2):index};
+ }
+ return {update,clear,trace};
 }

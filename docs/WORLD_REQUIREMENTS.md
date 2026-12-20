@@ -157,3 +157,9 @@ The eight mapped districts share deterministic asphalt, staggered paving and wor
 Each source tree uses a tapered trunk and branching canopy. An external camera hides only instances intersecting its view of the player. Cockpit and rear camera views restore the trees. A single instanced layer places soft footprints under moving vehicles and people. These are approximate contact shadows. The game still lacks full directional shadows.
 
 Local Chrome captures show [Hamburg roads](previews/streets-hamburg.png) and [Hannover at phone dimensions](previews/streets-hannover.png). The street browser test enters all eight districts, checks active renderer statistics, visible playfield detail and browser errors. Unit tests cover bend geometry, paint spacing, contact transforms, selective occlusion and exact restoration.
+
+## Driving directions on the road
+
+Select a destination from the regional map with M or the map button, or start a mission. Follow the cyan chevrons. They use the road geometry already chosen for the mission or map, with a maximum of ten marks over the next 75 m. They clear on foot and at handoffs. Unavailable routes have no trail. Berlin retains its directed one-way network. The other routes retain their existing restrictions and limitations. The trail does not establish a safe lane, traffic clearance or right of way. It changes no mission checkpoints, saved progress or language settings.
+
+[Berlin selection](previews/road-arrows-berlin.png) and [Bremen phone view](previews/road-arrows-bremen.png) are local Chrome captures. The Berlin browser test switches from Gendarmenmarkt to the Friedrichstraße courier job, checks the first marker against a mapped segment and drives forward. Regional touch checks select two destinations, clear them and drive. Hamburg's collision check confirms guidance after choosing Nia's witness recording.

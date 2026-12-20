@@ -4,6 +4,8 @@
 
 Hamburg, Berlin, Hannover, Bremen, Frankfurt, Lübeck, Schwerin and Potsdam share cockpit controls, a rear camera and a collision response. Hamburg has the five-step chapter and Nia’s branching witness route. The six other districts outside Hamburg and Berlin also offer passenger rides. PR #59 brought the police and witness story to production. Earlier numbered milestones below describe smaller map sets at the time of those releases.
 
+Cyan arrows now follow planned road segments during driving. Berlin uses the existing directed map route. The regional map supports selecting or clearing a destination. Hamburg shows the active chapter, exploration and witness paths.
+
 The street visibility update adds textured roads, paved paths, tree clearance for external cameras and moving contact shadows. See [world scope and tests](docs/WORLD_REQUIREMENTS.md). The districts remain bounded. Full-city coverage, physical phone performance and console parity remain unverified.
 
 ## Earlier shared maintenance: checked car exits
