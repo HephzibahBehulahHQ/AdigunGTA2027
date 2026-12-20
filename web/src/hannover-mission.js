@@ -1,6 +1,6 @@
 import {findVehicleExit} from './vehicle-access.js';
 import {reserveEnergy,restoreEnergy} from './vehicle-energy.js';
-import {playerProfile,validProfile} from './world-travel.js';
+import {playerProfile,validProfile,profileFields,regionFields} from './world-travel.js';
 import {createState,tick,toggleVehicle as baseToggleVehicle,distance} from './simulation.js';
 import {hamburg,hub,routeBetween} from './geography.js';
 import {actionPoint} from './hannover-points.js';
@@ -26,7 +26,7 @@ function step(s,input,dt,colliders){const e=s.expedition;if(e.active)e.remaining
 }
 export function tickRegion(s,input={},dt=0,colliders=[]){if(!Number.isFinite(dt)||dt<=0)return;let left=Math.min(dt,.25);while(left>1e-8){const d=Math.min(left,.025);step(s,input,d,colliders);left-=d;}}
 export function recoverRegion(s){reserveEnergy(s);const fresh=createRegionState();for(const k of ['x','z','carX','carZ','heading','carHeading','speed','health','vehicle','inCar','wanted','police','rivals','result','mission'])s[k]=fresh[k];s.expedition=freshJob(s.expedition.completed);}
-export function regionSnapshot(s){return {version:1,region:'hannover',player:Object.fromEntries(['x','z','carX','carZ','heading','carHeading','health','vehicle','cash','inCar','armor','car','owned','energy','tuning','language','voiceLanguage'].map(k=>[k,structuredClone(s[k])])),expedition:{...s.expedition,visited:[...s.expedition.visited]}};}
+export function regionSnapshot(s){return {version:1,region:'hannover',player:Object.fromEntries(regionFields.map(k=>[k,structuredClone(s[k])])),expedition:{...s.expedition,visited:[...s.expedition.visited]}};}
 export function restoreRegion(value){try{
  if(value?.version!==1||value.region!=='hannover')return null;const p=value.player,e=value.expedition,s=createRegionState(),[min,max]=hamburg().bounds;if(!p||!e)return null;
  for(const k of ['x','carX'])if(!Number.isFinite(p[k])||p[k]<min[0]||p[k]>max[0])return null;for(const k of ['z','carZ'])if(!Number.isFinite(p[k])||p[k]<min[1]||p[k]>max[1])return null;
@@ -35,7 +35,7 @@ export function restoreRegion(value){try{
  if(e.active){if(!['route','handoff'].includes(e.phase)||e.remaining<=0||p.health<=0||p.vehicle<=0||e.visited.length!==e.stage||e.hasToolkit!==(e.stage===1))return null;}
  else{if(e.progress!==0||e.hasToolkit)return null;if(e.phase==='route'&&(e.stage!==0||e.visited.length!==0)||e.phase==='handoff')return null;if(e.phase==='failed'&&(e.visited.length!==e.stage||e.remaining>0&&p.health>0&&p.vehicle>0))return null;if(e.phase==='complete'&&(!e.completed||e.stage!==2||e.visited.length!==3||e.remaining<=0))return null;}
  if(e.phase!=='handoff'&&e.progress!==0||e.progress>0&&(p.inCar||distance(p,actionPoint(STOPS[e.stage]))>=3||distance({x:p.carX,z:p.carZ},hub(STOPS[e.stage]))>=25))return null;
- const profile={...playerProfile(s),...Object.fromEntries(['cash','health','vehicle','armor','car','owned','energy','tuning','language','voiceLanguage'].filter(k=>p[k]!==undefined).map(k=>[k,p[k]]))};if(!validProfile(profile))return null;profile.energy=restoreEnergy(profile.energy);Object.assign(s,Object.fromEntries(['x','z','carX','carZ','heading','carHeading','inCar'].map(k=>[k,p[k]])),profile);s.expedition={active:e.active,completed:e.completed,stage:e.stage,phase:e.phase,remaining:e.remaining,progress:e.progress,visited:[...e.visited],hasToolkit:e.hasToolkit};if(e.active&&e.phase==='route')route(s);if(e.phase==='failed')s.result={won:false,reason:e.remaining===0?'Deadline expired.':'Vehicle or player disabled.',reward:0};return s;
+ const profile={...playerProfile(s),...Object.fromEntries(profileFields.filter(k=>p[k]!==undefined).map(k=>[k,p[k]]))};if(!validProfile(profile))return null;profile.energy=restoreEnergy(profile.energy);Object.assign(s,Object.fromEntries(['x','z','carX','carZ','heading','carHeading','inCar'].map(k=>[k,p[k]])),profile);s.expedition={active:e.active,completed:e.completed,stage:e.stage,phase:e.phase,remaining:e.remaining,progress:e.progress,visited:[...e.visited],hasToolkit:e.hasToolkit};if(e.active&&e.phase==='route')route(s);if(e.phase==='failed')s.result={won:false,reason:e.remaining===0?'Deadline expired.':'Vehicle or player disabled.',reward:0};return s;
  }catch{return null;}}
 // A fixed sideways exit can place a player inside a nearby source building.
 export function toggleVehicle(s,colliders=[]){

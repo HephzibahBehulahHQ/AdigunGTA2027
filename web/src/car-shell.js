@@ -9,6 +9,17 @@ profile.quadraticCurveTo(3.88,1.45,3.85,.75);profile.lineTo(3.38,.75);
 profile.absarc(2.5,.75,.88,0,Math.PI,false);profile.lineTo(1.4,.63);profile.lineTo(-1.4,.63);profile.lineTo(-1.62,.75);
 profile.absarc(-2.5,.75,.88,0,Math.PI,false);profile.closePath();
 const body=mergeVertices(new THREE.ExtrudeGeometry(profile,{depth:3.6,bevelEnabled:true,bevelSize:.055,bevelThickness:.055,bevelSegments:2,steps:1,curveSegments:10}).translate(0,0,-1.8).rotateY(-Math.PI/2));
+// Open the top panel between the front and rear glazing. Keep the sill,
+// bonnet, roof, wheel arches and vertical body panels intact.
+const cabinBody=body.clone();
+const positions=body.attributes.position,indices=body.index.array,faces=[];
+for(let i=0;i<indices.length;i+=3){
+ const tri=indices.slice(i,i+3);
+ const crossesCabin=tri.some(j=>positions.getZ(j)<-1.6)&&tri.some(j=>positions.getZ(j)>1.8);
+ if(crossesCabin&&tri.every(j=>positions.getY(j)>1.7))continue;
+ faces.push(...tri);
+}
+cabinBody.setIndex(faces);
 const roof=mergeVertices(new RoundedBoxGeometry(2.85,.14,2,2,.055));
 function surface(points){const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(points.flat(),3));g.setAttribute('uv',new THREE.Float32BufferAttribute([0,0,1,0,1,1,0,1],2));g.setIndex([0,1,2,0,2,3]);g.computeVertexNormals();return g;}
 const panes=[
@@ -20,8 +31,8 @@ for(const side of [-1,1]){
  panes.push([[side*1.6,1.78,.53],[side*1.6,1.78,1.85],[side*1.4,2.38,1.05],[side*1.4,2.38,.53]]);
 }
 const windows=panes.map(surface),unit=new THREE.BoxGeometry(1,1,1),vertical=new THREE.Vector3(0,1,0);
-export function addOriginalCarShell(parent,{paint,glass,rubber,chrome}){
- const bodyMesh=new THREE.Mesh(body,paint);bodyMesh.name='adigun-original-shell';parent.add(bodyMesh);
+export function addOriginalCarShell(parent,{paint,glass,rubber,chrome,openCabin=false}){
+ const bodyMesh=new THREE.Mesh(openCabin?cabinBody:body,paint);bodyMesh.name='adigun-original-shell';parent.add(bodyMesh);
  const top=new THREE.Mesh(roof,paint);top.position.set(0,2.42,.25);parent.add(top);
  glass.side=THREE.DoubleSide;glass.forceSinglePass=true;
  for(const geometry of windows)parent.add(new THREE.Mesh(geometry,glass));

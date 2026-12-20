@@ -12,6 +12,7 @@ import {streetMaterials,frontCounts,prepareFront} from './street-front.js';
 import {facadeGeometry} from './facades.js';
 import {LANDMARKS,explorationTarget} from './landmarks.js';
 import {createRoadSurfaces} from './road-surfaces.js';
+import {driverGrip} from './driver-grip.js';
 import {activeTrace,createRoadArrows} from './road-arrows.js';
 import {streetShadows} from './street-shadows.js';
 import {streetRibbons} from './street-ribbons.js';
@@ -55,7 +56,20 @@ export function createHamburgWorld(canvas,{incidentAudio,routeForState,regional=
  const compactCharacters=matchMedia('(pointer:coarse)').matches,pedestrianDetailLimit=compactCharacters?2:8,characters=createCharacterSystem(human,onCharacterError);let activeSpeaker=null,speakerPlaying=false,interactionLeft=0;
 
  let passenger=null;
- const person=characters.create(0xd4af37,'Isaac');scene.add(person);const npcs=[];for(const [name,key,color,dx,dz] of (regional?[]:[['Nia','hafencity',0x22d3ee,3,3],['Emil','hafencity',0xd4af37,-3,3],['Mara','hafencity',0xf97316,3,-3],['Kade','jungfernstieg',0xa78bfa,3,3],['Leonie','park',0xde7b88,2,2]])){const g=characters.create(color,name,['Nia','Mara','Leonie'].includes(name)?1:0),p=key==='park'?harborDestination(1):hub(key);g.position.set(p.x+dx,.2,p.z+dz);const label=document.createElement('canvas');label.width=256;label.height=64;const ctx=label.getContext('2d');ctx.fillStyle='#0b1220dd';ctx.fillRect(0,0,256,64);ctx.fillStyle='#f8fafc';ctx.font='bold 34px Arial';ctx.textAlign='center';ctx.fillText(name,128,45);const sprite=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(label),transparent:true}));sprite.position.y=2.6;sprite.scale.set(1.3,.325,1);g.add(sprite);scene.add(g);npcs.push({name,key,mesh:g,label:sprite,dx,dz});}
+ let driver=null,grip=null;
+ const controls=new WeakMap();
+ const drivers={isaac:characters.create(0xd4af37,'Isaac'),hephzibah:characters.create(0xae75dc,'Hephzibah',1)};
+ let driverId='isaac',person=drivers.isaac;
+ scene.add(person);
+ function chooseDriver(id){
+  const next=id==='hephzibah'?'hephzibah':'isaac';
+  if(next===driverId)return;
+  // Restore full-body geometry before the character system can reuse the rig.
+  driver?.restore();driver=grip=null;
+  characters.animate(person,{near:false});scene.remove(person);
+  driverId=next;person=drivers[next];scene.add(person);
+ }
+ const npcs=[];for(const [name,key,color,dx,dz] of (regional?[]:[['Nia','hafencity',0x22d3ee,3,3],['Emil','hafencity',0xd4af37,-3,3],['Mara','hafencity',0xf97316,3,-3],['Kade','jungfernstieg',0xa78bfa,3,3],['Leonie','park',0xde7b88,2,2]])){const g=characters.create(color,name,['Nia','Mara','Leonie'].includes(name)?1:0),p=key==='park'?harborDestination(1):hub(key);g.position.set(p.x+dx,.2,p.z+dz);const label=document.createElement('canvas');label.width=256;label.height=64;const ctx=label.getContext('2d');ctx.fillStyle='#0b1220dd';ctx.fillRect(0,0,256,64);ctx.fillStyle='#f8fafc';ctx.font='bold 34px Arial';ctx.textAlign='center';ctx.fillText(name,128,45);const sprite=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(label),transparent:true}));sprite.position.y=2.6;sprite.scale.set(1.3,.325,1);g.add(sprite);scene.add(g);npcs.push({name,key,mesh:g,label:sprite,dx,dz});}
  const staticColliders=[...colliders],life=createCityLife(map,staticColliders),traffic=life.cars.map((actor,i)=>{const mesh=carMesh([0x4d7180,0xb7b9b4,0x9f4f3d,0xc0ad71][i%4],false,false,{sharedWheels:true});mesh.scale.setScalar(.6);scene.add(mesh);return {actor,mesh};}),walkers=life.people.map((actor,i)=>{const mesh=characters.create([0x367b91,0x7d536f,0x626e53,0xab7a4d,0x6a75a0][i%5],'',i%2);scene.add(mesh);return {actor,mesh};});colliders.push({contact:(s,old,dt)=>roadContact(life,s,old,dt),hit:(p,r,from)=>life.trafficHit(p,r,from)});
  const signalPositions=[];for(const control of map.trafficControls||[]){if(control.kind!=='traffic_signals')continue;const road=map.roads.find(r=>r.a===control.id||r.b===control.id);if(!road)continue;const a=map.nodes[road.a],b=map.nodes[road.b],len=Math.hypot(b[0]-a[0],b[1]-a[1])||1,dx=(b[0]-a[0])/len,dz=(b[1]-a[1])/len;signalPositions.push({x:control.p[0]-dz*(road.width/2+.6),z:control.p[1]+dx*(road.width/2+.6),axis:Math.abs(dx)>Math.abs(dz)?0:1});}
  const poleGeo=new THREE.CylinderGeometry(.07,.1,3.8,5),poleMat=new THREE.MeshStandardMaterial({color:0x454c50}),poles=new THREE.InstancedMesh(poleGeo,poleMat,signalPositions.length),heads=new THREE.InstancedMesh(unit,poleMat,signalPositions.length),bulbs=new THREE.InstancedMesh(new THREE.SphereGeometry(.13,6,5),new THREE.MeshBasicMaterial({color:0xffffff}),signalPositions.length*3);const sm=new THREE.Matrix4(),sc=new THREE.Color();signalPositions.forEach((p,i)=>{sm.makeTranslation(p.x,1.9,p.z);poles.setMatrixAt(i,sm);sm.compose(new THREE.Vector3(p.x,3.6,p.z),new THREE.Quaternion(),new THREE.Vector3(.36,1.05,.26));heads.setMatrixAt(i,sm);for(let n=0;n<3;n++){sm.makeTranslation(p.x,3.94-n*.34,p.z+.18);bulbs.setMatrixAt(i*3+n,sm);bulbs.setColorAt(i*3+n,sc.set(0x18202a));}});scene.add(poles,heads,bulbs);let signalFrame=-1;
@@ -75,12 +89,13 @@ export function createHamburgWorld(canvas,{incidentAudio,routeForState,regional=
  function update(s,dt,attract=false,visualDt=dt){incidentHud.update(s,attract||dt===0);elapsed+=dt;interactionLeft=Math.max(0,interactionLeft-visualDt);if(selected!==s.car){scene.remove(player);const fresh=carMesh(CARS[s.car].color,false,true);player.clear();while(fresh.children.length)player.add(fresh.children[0]);scene.add(player);selected=s.car;}player.position.set(s.inCar?s.x:s.carX,.25,s.inCar?s.z:s.carZ);player.rotation.y=s.inCar?s.heading:s.carHeading;
   const vehiclePose={x:player.position.x,z:player.position.z,heading:player.rotation.y},motion=wheelMotion(previousVehiclePose,vehiclePose,dt);
   if(motion.valid){wheelRoll=(wheelRoll+motion.roll)%(Math.PI*2);wheelSteer+=(motion.steer-wheelSteer)*(1-Math.exp(-dt*12));}
+  chooseDriver(s.driver);
   applyWheelPose(player,wheelRoll,wheelSteer);previousVehiclePose=vehiclePose;person.visible=true;person.rotation.y=s.heading;
-  if(s.inCar){const side=-.52,forward=.15;person.position.set(s.x+Math.cos(s.heading)*side+Math.sin(s.heading)*forward,.15,s.z-Math.sin(s.heading)*side+Math.cos(s.heading)*forward);person.scale.setScalar(.85);}else{person.position.set(s.x,.2,s.z);person.scale.setScalar(1);}
+  if(s.inCar){const side=-.52,forward=-.16;person.position.set(s.x+Math.cos(s.heading)*side+Math.sin(s.heading)*forward,.30,s.z-Math.sin(s.heading)*side+Math.cos(s.heading)*forward);person.scale.setScalar(.85);}else{person.position.set(s.x,.2,s.z);person.scale.setScalar(1);}
   for(const npc of npcs){const p=npc.key==='park'?harborDestination(1):npc.name==='Emil'&&s.mission?.harborMission?harborDestination(0):hub(npc.name==='Nia'&&s.story.step===3?'berliner-tor':npc.key);npc.mesh.position.set(p.x+npc.dx,.2,p.z+npc.dz);const d=Math.hypot(npc.mesh.position.x-s.x,npc.mesh.position.z-s.z);npc.mesh.visible=d<120;npc.label.visible=d<35;if(d<10)npc.mesh.rotation.y=Math.atan2(-(s.x-npc.mesh.position.x),-(s.z-npc.mesh.position.z));characters.animate(npc.mesh,{near:d<(compactCharacters?28:42),dt:activeSpeaker===npc.name?(speakerPlaying?visualDt:0):dt,mode:activeSpeaker===npc.name?'talk':'idle'});}
   for(const c of cells.values())for(const m of c.meshes)m.visible=Math.hypot(c.x-s.x,c.z-s.z)<(attract?650:480);
   for(const entry of signObjects)entry.sign.visible=entry.post.visible=Math.hypot(entry.x-s.x,entry.z-s.z)<480;
-  life.update(dt,attract?null:s);for(const {actor:t,mesh}of traffic){mesh.position.set(t.x,.25,t.z);mesh.rotation.y=t.heading;mesh.visible=Math.hypot(t.x-s.x,t.z-s.z)<350;}const detailed=detailedPedestrians(life.people,s,pedestrianDetailLimit);for(const [i,{actor:p,mesh}]of walkers.entries()){mesh.position.set(p.x,.2,p.z);mesh.rotation.y=p.heading;mesh.visible=Math.hypot(p.x-s.x,p.z-s.z)<230;characters.animate(mesh,{near:mesh.visible&&detailed.has(i),dt,speed:mesh.visible?p.speed:0,phase:p.gait});}characters.animate(person,{near:true,dt:activeSpeaker==='Player'?(speakerPlaying?visualDt:0):interactionLeft>0?visualDt:dt,speed:s.inCar||dt===0?0:s.speed,phase:s.elapsed*9,mode:s.inCar?'drive':activeSpeaker==='Player'?'talk':interactionLeft>0?'interact':'idle'});
+  life.update(dt,attract?null:s);for(const {actor:t,mesh}of traffic){mesh.position.set(t.x,.25,t.z);mesh.rotation.y=t.heading;mesh.visible=Math.hypot(t.x-s.x,t.z-s.z)<350;}const detailed=detailedPedestrians(life.people,s,pedestrianDetailLimit);for(const [i,{actor:p,mesh}]of walkers.entries()){mesh.position.set(p.x,.2,p.z);mesh.rotation.y=p.heading;mesh.visible=Math.hypot(p.x-s.x,p.z-s.z)<230;characters.animate(mesh,{near:mesh.visible&&detailed.has(i),dt,speed:mesh.visible?p.speed:0,phase:p.gait});}characters.animate(person,{near:true,steering:s.inCar,dt:activeSpeaker==='Player'?(speakerPlaying?visualDt:0):interactionLeft>0?visualDt:dt,speed:s.inCar||dt===0?0:s.speed,phase:s.elapsed*9,mode:s.inCar?'drive':activeSpeaker==='Player'?'talk':interactionLeft>0?'interact':'idle'});
   if(signalFrame!==Math.floor(life.time)){signalFrame=Math.floor(life.time);signalPositions.forEach((p,i)=>{const color=signalColor(p.axis,life.time);for(let n=0;n<3;n++)bulbs.setColorAt(i*3+n,sc.set(['red','amber','green'][n]===color?[0xff3d35,0xffbb33,0x4ed079][n]:0x18202a));});bulbs.instanceColor.needsUpdate=true;}
 
   for(const [list,source,police] of [[cops,s.police,true],[rivals,s.rivals,false]]){for(let i=0;i<source.length;i++){if(!list[i]){list[i]=carMesh(police?0xf8fafc:[0xc25e52,0xa78bfa,0x2b9095][i],police);list[i].scale.setScalar(.65);scene.add(list[i]);}list[i].visible=true;list[i].position.set(source[i].x,.25,source[i].z);list[i].rotation.y=source[i].heading||0;}for(let i=source.length;i<list.length;i++)list[i].visible=false;}
@@ -96,16 +111,26 @@ export function createHamburgWorld(canvas,{incidentAudio,routeForState,regional=
   const leaving=!!cockpit.reading()&&!inside;
   if(leaving){rearView?.dispose();rearView=null;}
   cockpit.update(player,s,inside);
+  const rig=person.userData.character.rig;
+  if(rig&&s.inCar){
+   if(!driver){
+    driver=controls.get(rig.root)??driverGrip(rig.root);
+    controls.set(rig.root,driver);
+   }
+   grip=driver.update(player.getObjectByName('driver-steering'),inside);
+  }else{
+   driver?.restore();grip=null;
+  }
   if(inside){
    clearance.update(camera.position,look,false);
-   person.visible=false;
+   person.visible=!!rig;
    rearView??=createRearView(scene);
    rearView.render(renderer,player,camera.aspect,dt);
    look.set(0,0,-1).applyQuaternion(camera.quaternion).add(camera.position);
    renderer.render(scene,camera);
    return;
   }
-  look.set(s.x,s.inCar?2:1.3,s.z);if(attract){desired.set(s.x+Math.sin(elapsed*.04)*100+50,95,s.z+Math.cos(elapsed*.04)*100);look.set(s.x,7,s.z-70);}else if(mode==='top')desired.set(s.x+10,100,s.z+30);else{if(mode==='vehicle'&&s.inCar){look.y=1.35;desired.set(s.x-Math.cos(s.heading)*4.5-Math.sin(s.heading)*5,2.25,s.z+Math.sin(s.heading)*4.5-Math.cos(s.heading)*5);}else{const back=s.inCar?24:7;desired.set(s.x+Math.sin(s.heading)*back+(s.inCar?4:2),s.inCar?16:2.8,s.z+Math.cos(s.heading)*back);}const dir=desired.clone().sub(look),len=dir.length();ray.set(look,dir.normalize());ray.far=len;const hits=ray.intersectObjects([...cells.values()].flatMap(c=>c.meshes.filter(m=>m.visible&&!m.userData.tree)),false);if(hits[0])desired.copy(look).addScaledVector(dir,Math.max(mode==='vehicle'?1.2:4,hits[0].distance-(mode==='vehicle'?.4:2)));}
+  look.set(s.x,s.inCar?2:1.3,s.z);if(attract){desired.set(s.x+Math.sin(elapsed*.04)*100+50,95,s.z+Math.cos(elapsed*.04)*100);look.set(s.x,7,s.z-70);}else if(mode==='top')desired.set(s.x+10,100,s.z+30);else{if(mode==='vehicle'&&s.inCar){look.y=1.47;desired.set(s.x-Math.cos(s.heading)*5.5-Math.sin(s.heading)*1.4,1.98,s.z+Math.sin(s.heading)*5.5-Math.cos(s.heading)*1.4);}else{const back=s.inCar?24:7;desired.set(s.x+Math.sin(s.heading)*back+(s.inCar?4:2),s.inCar?16:2.8,s.z+Math.cos(s.heading)*back);}const dir=desired.clone().sub(look),len=dir.length();ray.set(look,dir.normalize());ray.far=len;const hits=ray.intersectObjects([...cells.values()].flatMap(c=>c.meshes.filter(m=>m.visible&&!m.userData.tree)),false);if(hits[0])desired.copy(look).addScaledVector(dir,Math.max(mode==='vehicle'?1.2:4,hits[0].distance-(mode==='vehicle'?.4:2)));}
   camera.position.lerp(desired,leaving?1:attract?.04:1-Math.exp(-dt*5));camera.lookAt(look);clearance.update(camera.position,look,!attract);renderer.render(scene,camera);
  }
  const spawn=regional?{x:map.spawn[0],z:map.spawn[1]}:hub('hafencity');camera.position.set(spawn.x+70,95,spawn.z+100);camera.lookAt(spawn.x,0,spawn.z);
@@ -121,5 +146,5 @@ export function createHamburgWorld(canvas,{incidentAudio,routeForState,regional=
    if(mode!=='vehicle'&&mode!=='cockpit')previousMode=mode;
    mode=view;
   }
- },setCamera(v){mode=v;},relocate(s){previousVehiclePose=null;wheelRoll=wheelSteer=0;life.focus(s,true);camera.position.set(s.x+Math.sin(s.heading)*24+4,16,s.z+Math.cos(s.heading)*24);camera.lookAt(s.x,2,s.z);},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',emergency:emergency.stats(),cameraMode:mode,roadArrows:roadArrows.stats(),contactShadows:shadows.count(),ribbons,clearance:clearance.stats(),frontages,passenger:passenger?.stats()??null,instruments:cockpit.reading(),rearView:rearView?.stats()??null,trafficWheels:trafficWheels.stats(),vehicleWheels:wheelPose(player),steeringAngle:player.getObjectByName('driver-steering')?.rotation.z,guidanceTarget:{x:ring.position.x,z:ring.position.z,visible:ring.visible},characters:{...characters.stats(),detailedPedestrianLimit:pedestrianDetailLimit,cameraDistance:camera.position.distanceTo(look),cameraHeight:camera.position.y},region:map.name+' OSM district',width:v.x,height:v.y,buildings:map.buildings.length,roadSegments:map.roads.length,parks:map.parks.length,streetFeatures:featureCounts,landmarkProfiles:(regional?[]:LANDMARKS).filter(l=>l.building).map(l=>l.id),storyCharacters:npcs.length,traffic:traffic.length,pedestrians:walkers.length,streetSigns,signalHeads:signalPositions.length,ambient:life.stats(),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
+ },setCamera(v){mode=v;},relocate(s){previousVehiclePose=null;wheelRoll=wheelSteer=0;life.focus(s,true);camera.position.set(s.x+Math.sin(s.heading)*24+4,16,s.z+Math.cos(s.heading)*24);camera.lookAt(s.x,2,s.z);},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',emergency:emergency.stats(),cameraMode:mode,driver:driverId,driverGrip:grip,roadArrows:roadArrows.stats(),contactShadows:shadows.count(),ribbons,clearance:clearance.stats(),frontages,passenger:passenger?.stats()??null,instruments:cockpit.reading(),rearView:rearView?.stats()??null,trafficWheels:trafficWheels.stats(),vehicleWheels:wheelPose(player),steeringAngle:player.getObjectByName('driver-steering')?.rotation.z,guidanceTarget:{x:ring.position.x,z:ring.position.z,visible:ring.visible},characters:{...characters.stats(),playerName:person.userData.character.role,detailedPedestrianLimit:pedestrianDetailLimit,cameraDistance:camera.position.distanceTo(look),cameraHeight:camera.position.y},region:map.name+' OSM district',width:v.x,height:v.y,buildings:map.buildings.length,roadSegments:map.roads.length,parks:map.parks.length,streetFeatures:featureCounts,landmarkProfiles:(regional?[]:LANDMARKS).filter(l=>l.building).map(l=>l.id),storyCharacters:npcs.length,traffic:traffic.length,pedestrians:walkers.length,streetSigns,signalHeads:signalPositions.length,ambient:life.stats(),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
 }
