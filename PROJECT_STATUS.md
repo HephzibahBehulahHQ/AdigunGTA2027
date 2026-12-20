@@ -254,3 +254,11 @@ PR40 merged as `e42ea8bb6c7da9cd961066f8248efcbbb47cbd5d` after all 17 exact-hea
 ## Driver steering increment
 
 The shared six-city player sedan now turns its three-spoke steering wheel at ten times the smoothed front-wheel angle inferred from travel. The existing external vehicle view shows the cabin. This visual link adds no physics, hand tracking, full cockpit or passenger system. Local Hamburg Chrome keyboard and simulated mobile multi-touch runs checked column and front yaw, braking, pause, exit and scroll bounds. See [phone capture](docs/previews/steering-phone.png) and [measurements](docs/previews/steering-local.json). These captures show the stopped inspection view. The measurements record motion.
+
+## Driver cockpit
+
+While in a car, open Pause / Menu and choose Cockpit. Choose Restore previous camera to leave. Exiting on foot automatically leaves the cockpit. The shared renderer places a camera at the left driving position with a live km/h, D/R and fuel or battery display. The driver's body is hidden for this view to avoid clipping. The external inspection view remains available. No save format, vehicle handling or collision changes. No animated hands, passenger changes, working mirrors or real-device performance certification.
+
+Local Chrome checks cover Hamburg keyboard and simulated touch driving, camera restoration, braking and on-foot unavailability. Captures are from Hamburg at rest.
+
+[Desktop](docs/previews/cockpit-desktop.png) · [Phone](docs/previews/cockpit-phone.png) · [Driving](docs/previews/cockpit-local.json)

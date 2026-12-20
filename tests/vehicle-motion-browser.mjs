@@ -12,21 +12,34 @@ try{
   const context=await browser.newContext({viewport:mobile?{width:390,height:844}:{width:1280,height:800},isMobile:mobile,hasTouch:mobile});if(transport)await transport.configure(context,origin);const page=await context.newPage(),cdp=mobile?await context.newCDPSession(page):null;page.on('pageerror',e=>receipt.errors.push(e.message));const diag=()=>page.evaluate(()=>window.__ADIGUN_DIAGNOSTICS__());
   await page.goto(origin+'/');await page.waitForFunction(()=>typeof window.__ADIGUN_LANDING__==='function',null,{timeout:90000});await page.locator('#console-play').click({timeout:90000});await page.locator('#start').click();await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__?.().render.characters?.state==='ready',null,{timeout:90000});
   const start=(await diag()).state;assert.equal((await diag()).render.vehicleWheels.length,4);
+  await page.locator('#pause').click();
+  if(mobile)await page.locator('#cockpit-view').tap();else await page.locator('#cockpit-view').click();
+  await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().render.instruments?.gear==='D');
+  const cabin=(await diag()).render;
+  assert.equal(cabin.cameraMode,'cockpit');
+  assert.equal(cabin.instruments.energy,Math.ceil(start.energy[start.car]));
+  await page.screenshot({path:'test-results/cockpit-'+(mobile?'phone':'desktop')+'.png'});
   async function point(key,id){const box=await page.locator('#touch [data-key="'+key+'"]').boundingBox();assert.ok(box);return {x:box.x+box.width/2,y:box.y+box.height/2,id};}
   const up=mobile?await point('up',1):null,left=mobile?await point('left',2):null;
   if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up]});else await page.keyboard.down('w');await page.waitForFunction(({x,z})=>{const s=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(s.x-x,s.z-z)>3;},{x:start.x,z:start.z});if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up,left]});else await page.keyboard.down('a');
   await page.waitForFunction(()=>{const w=window.__ADIGUN_DIAGNOSTICS__().render.vehicleWheels;return w.some(x=>x.front&&Math.abs(x.steer)>.03)&&w.every(x=>Math.abs(x.roll)>.1);});
   const turning=await diag();
+  assert.equal(turning.render.instruments.gear,'D');
+  assert.equal(turning.render.instruments.speed,Math.round(Math.abs(turning.state.speed)*3.6));
   const front=turning.render.vehicleWheels.find(w=>w.front);
   assert.ok(Math.abs(front.steer)>.03);
   assert.equal(turning.render.steeringAngle,front.steer*10);
   assert.ok(turning.render.vehicleWheels.filter(w=>!w.front).every(w=>w.steer===0));if(mobile){await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const down=await point('down',3);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[down]});await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().state.speed<=.2);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await page.waitForFunction(()=>Math.abs(window.__ADIGUN_DIAGNOSTICS__().state.speed)<.1);}else{await page.keyboard.up('a');await page.keyboard.up('w');await page.keyboard.down('Space');await page.waitForFunction(()=>Math.abs(window.__ADIGUN_DIAGNOSTICS__().state.speed)<.1);await page.keyboard.up('Space');}
-  await page.locator('#pause').click();const paused=await diag();await page.waitForTimeout(300);assert.deepEqual((await diag()).render.vehicleWheels,paused.render.vehicleWheels);assert.equal((await diag()).state.elapsed,paused.state.elapsed);await page.locator('#vehicle-view').click();
+  await page.locator('#pause').click();const paused=await diag();await page.waitForTimeout(300);assert.deepEqual((await diag()).render.vehicleWheels,paused.render.vehicleWheels);assert.equal((await diag()).state.elapsed,paused.state.elapsed);await page.locator('#cockpit-view').click();
+  await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().render.cameraMode==='chase');
+  await page.locator('#pause').click();await page.locator('#vehicle-view').click();
   await page.waitForFunction(()=>{const r=window.__ADIGUN_DIAGNOSTICS__().render;return r.cameraMode==='vehicle'&&r.characters.cameraHeight<2.5&&r.characters.cameraDistance<8;});await page.screenshot({path:`test-results/vehicle-motion-${mobile?'phone':'desktop'}.png`});
   if(mobile){await page.locator('#pause').tap();await page.locator('#menu-vehicle').tap();}else await page.keyboard.press('f');await page.waitForFunction(()=>!window.__ADIGUN_DIAGNOSTICS__().state.inCar);const onFoot=await diag();if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up]});else await page.keyboard.down('w');await page.waitForFunction(({x,z})=>{const s=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(s.x-x,s.z-z)>.7;},{x:onFoot.state.x,z:onFoot.state.z});if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});else await page.keyboard.up('w');const afterFoot=await diag();
+  await page.locator('#pause').click();
+  assert.ok(await page.locator('#cockpit-view').isDisabled());
   assert.deepEqual(afterFoot.render.vehicleWheels.map(w=>w.roll),onFoot.render.vehicleWheels.map(w=>w.roll));assert.equal(afterFoot.state.carX,onFoot.state.carX);assert.equal(afterFoot.state.carZ,onFoot.state.carZ);assert.equal(afterFoot.state.cash,start.cash);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&document.documentElement.scrollHeight<=innerHeight+1),true);
-  receipt.cases.push({mobile,input:mobile?'Native CDP multi-touch acceleration/steering and brake/reverse control':'Native keyboard',nativeDrivingAndFrontSteering:true,brakeAndPause:true,onFootDoesNotRollCar:true,cashUnchanged:true,noOverflow:true,steeringAngle:turning.render.steeringAngle,wheelsWhileTurning:turning.render.vehicleWheels,frameMs:turning.frameMs});await context.close();console.log('Native vehicle motion passed',mobile?'phone':'desktop');
+  receipt.cases.push({mobile,input:mobile?'Native CDP multi-touch acceleration/steering and brake/reverse control':'Native keyboard',nativeDrivingAndFrontSteering:true,brakeAndPause:true,onFootDoesNotRollCar:true,cashUnchanged:true,noOverflow:true,instruments:turning.render.instruments,steeringAngle:turning.render.steeringAngle,wheelsWhileTurning:turning.render.vehicleWheels,frameMs:turning.frameMs});await context.close();console.log('Native vehicle motion passed',mobile?'phone':'desktop');
  }
  assert.deepEqual(receipt.errors,[]);receipt.checkedAt=new Date().toISOString();await fs.writeFile('test-results/vehicle-motion-ui.json',JSON.stringify(receipt,null,2)+'\n');
 }finally{await browser?.close();server?.kill();}
