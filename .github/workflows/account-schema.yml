@@ -9,6 +9,7 @@ on:
       - tests/account-source-integration.test.js
       - tests/account-controller.test.js
       - tests/account-retry-copy.test.js
+      - tests/account-profile-browser.mjs
       - tests/private-storage.test.js
       - tests/account-entry-browser.mjs
       - tests/account-ui-browser.mjs
@@ -39,6 +40,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node tests/account-entry-browser.mjs
       - run: node tests/account-ui-browser.mjs
+      - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-profile-browser.mjs
       - run: node tests/account-native-project-store-browser.mjs
       - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-dialog-browser.mjs
       - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-game-browser.mjs
