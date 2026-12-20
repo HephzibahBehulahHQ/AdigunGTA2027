@@ -52,10 +52,16 @@ try{
     await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id:1}]});
     await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
    }else await page.keyboard.press(key);
-   if(i===2){
-    await page.waitForTimeout(120);
-    raised=(await diag()).state.lifts.some(l=>l.height>.01);
-    await snap('lift');
+   if(!raised&&i>=2&&i<7){
+    // CPU-rendered Chrome may not advance physics in a fixed 120 ms window.
+    // Sample the struck corner on animation frames, before the next cue.
+    const lift=await page.waitForFunction(({corner,i})=>{
+     const {state,cue}=window.__ADIGUN_BOUNCE__();
+     if(state.lifts[corner].height>.01)return 'raised';
+     return state.index>i+1||cue.remaining<.40?'next':false;
+    },{corner:d.cue.corner,i});
+    raised=(await lift.jsonValue())==='raised';
+    if(raised)await snap('lift');
    }
   }
   const end=await diag();
