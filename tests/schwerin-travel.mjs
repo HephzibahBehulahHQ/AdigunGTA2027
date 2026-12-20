@@ -41,7 +41,7 @@ try{
   },lang);
  }
  const initial=await page.evaluate(()=>window.__ADIGUN_REGION__().state.cash);
- for(const id of ['bremen','schwerin']){
+ for(const id of ['bremen','potsdam','schwerin']){
   await page.locator('#close').click();
   await page.locator('#menu').click();
   await page.locator('#world-travel').click();

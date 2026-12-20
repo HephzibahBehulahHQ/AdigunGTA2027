@@ -1,0 +1,79 @@
+import {createRegionNavigation} from './region-navigation.js';
+import {addVehicleViewControl} from './vehicle-view-control.js';
+import {BREMEN_TEXT} from './bremen-text.js';
+import {characterDownloadMessage} from './characters.js';
+import {REGION_TEXT} from './region-text.js';
+import {setLanguage,text,translate} from './languages.js';
+import {energyMenu,energyLabel} from './energy-ui.js';
+import {claimSession,applyArrival,lockedSave as saveConnected} from './world-travel.js';
+import {worldTravelMenu,REASONS} from './world-travel-ui.js';
+import {setHamburg,hamburg,roadInfo,hub} from './geography.js';
+import {createHamburgWorld} from './hamburg-world.js';
+import {createRegionState,startRegionMission,tickRegion,access,adjust,aligned,BEACONS,recoverRegion,regionSnapshot,restoreRegion,STOPS,toggleVehicle} from './potsdam-mission.js';
+import {publicAsset} from './public-assets.js';
+const $=id=>document.getElementById(id),modal=$('modal'),voice=new Audio();let epoch=0,s,world,navigation,keys={},lang='en',last=performance.now(),saved=0,shown=null,toastTimer;
+import {gateLights} from './potsdam-lights.js';
+import {POTSDAM_TEXT} from './potsdam-text.js';
+let lights;const q=()=>POTSDAM_TEXT[s?.language||lang];
+const de=()=>(s?.language||lang)==='de',say=(en,deText)=>de()?deText:BREMEN_TEXT[en]?.[s?.language||lang]||REGION_TEXT[en]?.[s?.language||lang]||text(en);
+function toast(t){$('toast').textContent=BREMEN_TEXT[t]?.[s?.language||lang]||REGION_TEXT[t]?.[s?.language||lang]||text(t);$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),3500);}
+async function save(){const status=await saveConnected(localStorage,'potsdam',epoch,s,regionSnapshot(s));if(status==='ok')return true;toast(REASONS[status]||q().store);return false;}
+function close(){voice.pause();last=performance.now();modal.close();keys={};$('game').focus();}
+function dialog(title,html){if(s)s.expedition.hold=0;voice.pause();keys={};$('modal-title').textContent=title;$('modal-body').innerHTML=html;translate(document.body);if(!modal.open)modal.showModal();$('close').focus();}
+function briefing(){lang=s.language;setLanguage(lang);localizeChrome();dialog(q().title,`<p class="eyebrow">ADIGUN / POTSDAM</p><p class="region-brief">${q().brief+" "+q().guide}</p><label>${say('Text language','Textsprache')}<select id="language" aria-label="${say('Text language','Textsprache')}"><option value="en">English</option><option value="de">Deutsch</option><option value="yo">Yorùbá</option><option value="pcm">Nigerian Pidgin</option></select></label><div class="buttons"><button id="speak">${say('Play briefing','Besprechung anhören')}</button><label>${say('Spoken language','Gesprochene Sprache')}<select id="spoken-language"><option value="en">English</option><option value="de">Deutsch</option></select></label><button id="begin" class="primary">${say(s.expedition.active?'Resume mission':'Begin mission',s.expedition.active?'Mission fortsetzen':'Mission beginnen')}</button></div><p>${records()}</p><p class="region-note">${q().voice}</p>`);$('language').value=lang;$('language').onchange=()=>{lang=$('language').value;s.language=lang;setLanguage(lang);save();briefing();};$('spoken-language').value=s.voiceLanguage;$('spoken-language').onchange=()=>{s.voiceLanguage=$('spoken-language').value;voice.pause();save();};$('speak').onclick=()=>{voice.pause();voice.src=publicAsset('./voices/potsdam-'+s.voiceLanguage+'.mp3');voice.play().catch(()=>toast(say('Audio unavailable; the full briefing remains readable.','Audio nicht verfügbar; die Besprechung bleibt lesbar.')));};$('begin').onclick=()=>{if(!s.expedition.active){if(s.result&&!s.result.won)recoverRegion(s);startRegionMission(s);}shown=null;save();close();};}
+function localizeChrome(){for(const [key,en,de] of [['left','Steer left','Links lenken'],['right','Steer right','Rechts lenken'],['brake','Brake','Bremsen'],['down','Reverse','Rückwärts'],['up','Accelerate','Beschleunigen']])document.querySelector(`[data-key="${key}"]`).setAttribute('aria-label',say(en,de));$('menu').setAttribute('aria-label',say('Pause menu','Pausenmenü'));  $('handoff').textContent=q().hold; $('brief').textContent='?';$('game').setAttribute('aria-label',q().title);$('close').setAttribute('aria-label',say('Close dialog','Dialog schließen'));}
+
+function menu(){lang=s.language;setLanguage(lang);dialog(q().title,`<div class="buttons"><button id="energy-service">Adigun Energy</button><button id="world-travel">${say('Connected regions','Verbundene Regionen')}</button><button id="resume">${say('Resume','Fortsetzen')}</button><button id="save">${say('Save progress','Fortschritt speichern')}</button><button id="export">${say('Export save','Spielstand exportieren')}</button><button id="import">${say('Import save','Spielstand importieren')}</button><button id="recover">${say('Recover / cancel mission','Bergen / Mission abbrechen')}</button></div><p class="region-brief">${q().guide}</p><p class="region-note">${q().scope}</p><a id="hamburg" href="./">← ${say('Return to Hamburg landing','Zur Hamburg-Startseite')}</a>`);addVehicleViewControl(world,s,close);navigation?.addMenuControl();$('energy-service').onclick=()=>energyMenu({state:s,open:dialog,save});$('world-travel').onclick=()=>worldTravelMenu({state:s,from:'potsdam',epoch,slot:()=>regionSnapshot(s),open:dialog,toast});$('resume').onclick=close;$('save').onclick=async()=>{if(await save())toast(q().saved);};$('import').onclick=()=>{const input=document.createElement('input');input.type='file';input.accept='.json,application/json';input.onchange=async()=>{const f=input.files[0];if(!f)return;if(f.size>1000000){toast(say('Save file too large.','Spielstanddatei zu groß.'));return;}let restored;try{restored=restoreRegion(JSON.parse(await f.text()));}catch{}if(!restored){toast(q().invalid);return;}s=restored;lang=s.language;setLanguage(lang);localizeChrome();shown=null;world.relocate(s);save();close();};input.click();};$('recover').onclick=()=>{recoverRegion(s);world.relocate(s);save();shown=null;close();};$('hamburg').onclick=()=>save();$('export').onclick=()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(regionSnapshot(s),null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='adigun-potsdam-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);};}
+function records(){
+ const e=s.expedition;
+ return q().wins+' '+e.wins+' · '+q().best+' '+(e.bestTime===null?'—':e.bestTime.toFixed(1)+'s');
+}
+function vehicle(){
+ keys={};toast(toggleVehicle(s,world.colliders));save();
+}
+for(const button of document.querySelectorAll('[data-dial]')){
+ button.onclick=()=>adjust(s,button.dataset.dial,Number(button.dataset.step));
+}
+$('handoff').onpointerdown=e=>{
+ e.preventDefault();$('handoff').setPointerCapture(e.pointerId);keys.sync=true;
+};
+$('handoff').onpointerup=$('handoff').onpointercancel=$('handoff').onlostpointercapture=()=>{keys.sync=false;};
+function gauges(e){
+ const b=BEACONS[e.stage];
+ for(const key of ['pulse','offset']){
+  const label=q()[key==='pulse'?'pulse':'phase'];
+  $(key).textContent=label;
+  const output=$(key+'-value');
+  output.textContent=e[key]+' → '+b[key];
+  output.classList.toggle('match',e[key]===b[key]);
+  for(const button of document.querySelectorAll('[data-dial="'+key+'"]'))button.ariaLabel=label+' '+button.textContent;
+ }
+ $('handoff').disabled=!aligned(e);
+ $('handoff').textContent=q().hold+' '+(2-e.hold).toFixed(1);
+}
+$('close').onclick=close;modal.addEventListener('cancel',e=>{e.preventDefault();close();});$('brief').onclick=()=>s&&briefing();$('menu').onclick=()=>s&&menu();$('interact').onclick=vehicle;
+const keyMap={w:'up',ArrowUp:'up',s:'down',ArrowDown:'down',a:'left',ArrowLeft:'left',d:'right',ArrowRight:'right',' ':'brake',Shift:'boost'};
+addEventListener('keydown',e=>{if(!s||!world)return;if(e.key==='Escape'){e.preventDefault();modal.open?close():menu();return;}if(modal.open)return;
+ if(e.code==='KeyE'){keys.sync=true;e.preventDefault();return;}
+ if(access(s)==='tune'&&e.key.startsWith('Arrow')){
+  e.preventDefault();
+  if(!e.repeat)adjust(s,['ArrowLeft','ArrowRight'].includes(e.key)?'pulse':'offset',['ArrowLeft','ArrowDown'].includes(e.key)?-1:1);
+  return;
+ }
+ if(keyMap[e.key]){e.preventDefault();keys[keyMap[e.key]]=true;}if(!e.repeat&&e.key.toLowerCase()==='f')vehicle();});addEventListener('keyup',e=>{if(e.code==='KeyE')keys.sync=false;if(keyMap[e.key])keys[keyMap[e.key]]=false;});addEventListener('blur',()=>{keys={};if(s&&!modal.open)menu();});
+for(const b of document.querySelectorAll('[data-key]')){b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture(e.pointerId);keys[b.dataset.key]=true;};b.onpointerup=b.onpointercancel=()=>{keys[b.dataset.key]=false;};}addEventListener('pagehide',()=>s&&save());document.addEventListener('visibilitychange',()=>{keys={};if(document.hidden&&s){save();if(!modal.open)menu();}});
+async function boot(){try{const r=await fetch(publicAsset('./maps/potsdam.json'));if(!r.ok)throw Error('Potsdam map unavailable');setHamburg(await r.json());const session=await claimSession(localStorage,'potsdam');if(session.redirect){location.replace(session.redirect);return;}epoch=session.epoch;const fresh=createRegionState();const restored=restoreRegion(session.slot);if(session.world&&session.slot&&!restored)throw Error('Saved city slot is invalid');s=restored||fresh;if(session.world){applyArrival(s,session.world,fresh);if(!await save())throw Error('Connected arrival could not be saved');}lang=s.language;setLanguage(lang);world=createHamburgWorld($('game'),{regional:true,targetForState:state=>state.expedition.active&&state.expedition.phase==='tune'?BEACONS[state.expedition.stage]:navigation?.target(),onCharacterError:()=>toast(characterDownloadMessage(s.language))});world.relocate(s);lights=gateLights(world.scene,world.camera);navigation=createRegionNavigation({state:()=>s,stopKey:state=>STOPS[state.expedition.stage],open:dialog,close,showMiniMap:false});localizeChrome();addEventListener('resize',()=>world.resize());dialog(q().title,`<p class="region-brief">${STOPS.map(k=>BEACONS[STOPS.indexOf(k)].name).join(" · ")}</p><p class="region-note">${q().scope} © OpenStreetMap contributors.</p><div class="buttons"><button id="enter" class="primary">${q().enter}</button><a href="./">Hamburg</a></div>`);$('enter').onclick=()=>{close();briefing();};window.__ADIGUN_REGION__=()=>({region:'potsdam',state:structuredClone(s),render:{...world.stats(),access:access(s)},voice:{src:voice.src,time:voice.currentTime,paused:voice.paused}});requestAnimationFrame(frame);}catch(error){dialog('Potsdam',q().error+' <a href="./">Hamburg</a>');console.error(error);}}boot();
+function frame(now){const dt=Math.min(.15,(now-last)/1000);last=now;if(!modal.open){let left=dt;while(left>1e-8){const step=Math.min(.025,left);tickRegion(s,keys,step,world.colliders);left-=step;}saved+=dt;if(saved>5){saved=0;save();}if(s.result&&s.result!==shown){shown=s.result;save();dialog(say(s.result.won?q().done:'Mission failed',s.result.won?q().done:'Mission fehlgeschlagen'),`<p>${s.result.won?q().done :say('Deadline expired or vehicle/player disabled.','Zeit abgelaufen oder Fahrzeug/Spieler ausgefallen.')}</p><h3>+$${s.result.reward}</h3><p>${records()}</p><button id="retry">${say('Replay / retry','Wiederholen')}</button>`);$('retry').onclick=()=>{recoverRegion(s);world.relocate(s);briefing();};}}
+ lights(s);world.update(s,modal.open?0:dt);navigation.update(now);
+ const e=s.expedition,mode=access(s),b=BEACONS[e.stage],street=roadInfo(s);
+ $('objective').textContent=e.active?(e.stage+1)+'/3 · '+b.name+' · '+Math.ceil(e.remaining)+'s':q().free;
+ const instruction=mode==='walk'?q().walk+' '+Math.ceil(Math.hypot(s.x-b.x,s.z-b.z))+'m':e.active?q()[mode]:'';
+ $('street').textContent=[instruction,street.edge?.name!==street.edge?.kind?street.street:'Potsdam',Math.ceil(s.vehicle)+'%',energyLabel(s)].filter(Boolean).join(' · ');
+ $('street').title=$('street').textContent;
+ $('speed').textContent=String(Math.round(Math.abs(s.speed)*3.6)).padStart(3,'0');
+ $('cash').textContent='$'+s.cash.toLocaleString();
+ $('handoff').hidden=$('tuner').hidden=mode!=='tune';
+ if(mode==='tune')gauges(e);
+ $('interact').ariaLabel=s.inCar?q().exit:q().enterCar;
+ requestAnimationFrame(frame);
+}

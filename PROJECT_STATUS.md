@@ -292,3 +292,9 @@ The street network, Pfaffenteich water and castle footprint use attributed OpenS
 The ninth Scenario Library game adapts Lua 20 as a solo hydraulic rhythm challenge. Use D, F, J and K or the four touch pads to lift individual suspension corners on the beat. Three charts run at 60, 88 and 115 BPM. Personal scores and wins stay separate from the city wallet. This is a fictional dockside meet with original rhythm audio and no multiplayer synchronization.
 
 Local Chrome checks launched the game from the library, completed all eight opening beats via keyboard and simulated touch, and tested failure, pause, replay and record recovery.
+
+## Potsdam festival lights
+
+Brandenburg's bounded Potsdam pilot adds Jägertor, Nauener Tor and Brandenburger Tor. Follow the street route and leave the car to tune the fictional festival beacons at mapped pedestrian locations. Match pulse and phase, then hold sync. The first successful circuit awards $1,900. The connected profile and mission records persist independently of standalone games. Local verification covered full keyboard driving and reload, plus all four phone languages at a declared first-gate fixture. The phone fixture does not establish a full touch drive. Buildings and gate heights remain approximate.
+
+[Geography and source credits](docs/geography/potsdam-preparation.md) · [Stock speech credits](public/voices/potsdam-credits.json) · [Phone](docs/previews/potsdam-en-phone.png)
