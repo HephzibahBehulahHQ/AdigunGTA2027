@@ -46,8 +46,9 @@ export default {async fetch(request,env){
   const body=await readBody(request);if(body===oversized)return reply(413,{error:'request-too-large'});if(!body)return reply(400,{error:'invalid-workspace-request'});
   let input;try{input=validateWorkspaceInput(body.operation,body.input);}catch{return reply(400,{error:'invalid-workspace-request'});}
   const result=await verifiedWorkspaceRequest(request,env,body.operation,input);if(!result)return reply(401,{error:'verified-account-required'});
-  const data=await result.json();if(result.ok)return reply(200,{value:data});
-  if(data.code==='42501'||[401,403].includes(result.status))return reply(403,{error:'verified-account-required'});
+  if(result.changed)return reply(409,{error:'account-changed'});
+  const data=await result.response.json();if(result.response.ok)return reply(200,{value:data,userID:result.userID,identityEpoch:result.identityEpoch});
+  if(data.code==='42501'||[401,403].includes(result.response.status))return reply(403,{error:'verified-account-required'});
   if(data.code==='P0002')return reply(404,{error:'project-not-found'});
   if(data.code==='40001')return reply(409,{error:'revision-conflict'});
   if(data.code==='22023')return reply(400,{error:'invalid-workspace-request'});

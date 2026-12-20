@@ -35,7 +35,10 @@ function trafficKeys(s,m){
  const near=a=>Math.hypot(s.x-a.x,s.z-a.z)<26;
  const scene={cars:m.life.cars.filter(near),people:m.life.people.filter(near)};
  const pathReady=p=>distance(p)<2.6;
- const hit=(p,before)=>!m.clear(p)||roadContact(scene,p,before,.025);
+ // A clear 0.4 m search endpoint can lie beyond a narrow building contact.
+ // Check the immediately departing footprint with the same native clearance
+ // predicate before accepting an arc; never steer through that contact.
+ const hit=(p,before)=>{const distance=Math.hypot(p.x-before.x,p.z-before.z),part=distance?Math.min(.025/distance,1):1;const first={x:before.x+(p.x-before.x)*part,z:before.z+(p.z-before.z)*part};return !m.clear(first)||!m.clear(p)||roadContact(scene,p,before,.025);};
  const root={x:s.x,z:s.z,heading:s.heading,cost:0,depth:0,gear:Math.sign(s.speed)};
  const queue=[root],seen=new Set();
  let best=null,least=Infinity;

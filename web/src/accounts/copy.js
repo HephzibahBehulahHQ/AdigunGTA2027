@@ -1,4 +1,5 @@
 const rows={
+ retryseconds:['Server retry delay (seconds): {value}.','Wartezeit des Servers (Sekunden): {value}.','Ìdádúró olupèsè fún àtúngbìyànjú (ìṣẹ́jú-àáyá): {value}.','Server retry delay (seconds): {value}.'],retryat:['Server retry time (UTC): {value}.','Wiederholungszeit des Servers (UTC): {value}.','Àkókò olupèsè fún àtúngbìyànjú (UTC): {value}.','Server retry time (UTC): {value}.'],
  signinhelp:['Use your GTA2027 password and an email code to sign in.','Mit deinem GTA2027-Passwort und einem E-Mail-Code anmelden.','Lo ọ̀rọ̀ aṣínà GTA2027 rẹ àti kóòdù ímeèlì láti wọlé.','Use your GTA2027 password and email code to sign in.'],
  create:['Create account','Konto erstellen','Dá àkọọ́lẹ̀','Create account'],forgot:['Forgot password?','Passwort vergessen?','Ṣé o gbàgbé ọ̀rọ̀ aṣínà?','You forget password?'],back:['Back','Zurück','Padà','Back'],
  showpassword:['Show password','Passwort anzeigen','Fi ọ̀rọ̀ aṣínà hàn','Show password'],
