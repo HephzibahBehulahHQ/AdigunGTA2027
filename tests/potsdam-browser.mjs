@@ -1,3 +1,4 @@
+import {footKeys} from './footpath-driver.mjs';
 // Native clock and real keyboard input; never inject player state or success.
 import {chromium} from '@playwright/test';
 import assert from 'node:assert/strict';
@@ -27,7 +28,7 @@ try{
   let observation=await diag(),s=observation.state;
   const memory={clear:p=>!staticColliders.some(c=>c.hit(p,1.25))};
   let lastMotion={x:s.x,z:s.z,remaining:s.expedition.remaining};
- for(let frame=0;s.expedition.phase==='route';frame++){assert.ok(frame<25000,'Road leg exceeded allowance');assert.equal(s.expedition.active,true);assert.ok(s.health>0&&s.vehicle>0);await input(routeKeys(s,observation.render.ambient.carsSample,memory));observation=await diag();s=observation.state;if(Math.hypot(s.x-lastMotion.x,s.z-lastMotion.z)>1)lastMotion={x:s.x,z:s.z,remaining:s.expedition.remaining};if(lastMotion.remaining-s.expedition.remaining>30){await fs.writeFile('test-results/potsdam-native-blocked.json',JSON.stringify({stage,frame,state:{x:s.x,z:s.z,heading:s.heading,speed:s.speed,vehicle:s.vehicle,remaining:s.expedition.remaining,index:s.mission?.index,next:s.mission?.points.slice(s.mission.index,s.mission.index+2)},keys:[...held],nearbyCars:observation.render.ambient.carsSample.filter(c=>Math.hypot(c.x-s.x,c.z-s.z)<30)},null,2));console.error(await fs.readFile('test-results/potsdam-native-blocked.json','utf8'));throw Error('Native driving stalled for 30 simulation seconds; see blocked diagnostics');}if(frame%100===0)console.log('DRIVE',stage,frame,JSON.stringify({x:s.x,z:s.z,speed:s.speed,remaining:s.expedition.remaining,vehicle:s.vehicle,index:s.mission?.index,heading:s.heading,keys:[...held]}));}
+ for(let frame=0;s.expedition.phase==='route';frame++){assert.ok(frame<25000,'Road leg exceeded allowance');assert.equal(s.expedition.active,true);assert.ok(s.health>0&&s.vehicle>0);memory.life={cars:observation.render.ambient.carsSample,people:observation.render.ambient.peopleSample};await input(routeKeys(s,memory.life.cars,memory));observation=await diag();s=observation.state;if(Math.hypot(s.x-lastMotion.x,s.z-lastMotion.z)>1)lastMotion={x:s.x,z:s.z,remaining:s.expedition.remaining};if(lastMotion.remaining-s.expedition.remaining>30){await fs.writeFile('test-results/potsdam-native-blocked.json',JSON.stringify({stage,frame,state:{x:s.x,z:s.z,heading:s.heading,speed:s.speed,vehicle:s.vehicle,remaining:s.expedition.remaining,index:s.mission?.index,next:s.mission?.points.slice(s.mission.index,s.mission.index+2)},keys:[...held],nearbyCars:observation.render.ambient.carsSample.filter(c=>Math.hypot(c.x-s.x,c.z-s.z)<30)},null,2));console.error(await fs.readFile('test-results/potsdam-native-blocked.json','utf8'));throw Error('Native driving stalled for 30 simulation seconds; see blocked diagnostics');}if(frame%100===0)console.log('DRIVE',stage,frame,JSON.stringify({x:s.x,z:s.z,speed:s.speed,remaining:s.expedition.remaining,vehicle:s.vehicle,index:s.mission?.index,heading:s.heading,keys:[...held]}));}
   assert.equal(s.expedition.phase,'tune');
   await input([' ']);
   await page.waitForFunction(()=>Math.abs(window.__ADIGUN_REGION__().state.speed)<.25);
@@ -35,16 +36,27 @@ try{
   await page.keyboard.press('f');
   await page.waitForFunction(()=>!window.__ADIGUN_REGION__().state.inCar);
   async function walk(p,tolerance){
-   for(let i=0;i<200;i++){
-    const current=(await diag()).state;
-    const dx=p.x-current.x,dz=p.z-current.z;
-    if(Math.hypot(dx,dz)<tolerance){await input([]);return;}
-    const keys=[];
-    if(Math.abs(dx)>.7)keys.push(dx>0?'d':'a');
-    if(Math.abs(dz)>.7)keys.push(dz>0?'s':'w');
-    await input(keys,60);
+   const blocked=[];
+   let observation=await diag();
+   for(let i=0;i<240;i++){
+    const current=observation.state;
+    assert.ok(!current.inCar&&current.expedition.active);
+    if(Math.hypot(p.x-current.x,p.z-current.z)<tolerance){await input([]);return;}
+    const keys=footKeys(staticColliders,current,p,tolerance,observation.render.ambient.carsSample,blocked);
+    await input(keys,80);
+    observation=await diag();
+    const next=observation.state;
+    if(!keys.length)blocked.length=0;
+    else if(next.elapsed>current.elapsed&&Math.hypot(next.x-current.x,next.z-current.z)<.01){
+     const x=current.x+.8*(Number(keys.includes('d'))-Number(keys.includes('a')));
+     const z=current.z+.8*(Number(keys.includes('s'))-Number(keys.includes('w')));
+     blocked.push({x,z});
+     if(blocked.length>5)blocked.shift();
+    }
    }
-   throw Error('Footpath blocked on stage '+stage);
+   await input([],0);
+   const {x,z}=observation.state;
+   throw Error('Footpath blocked on stage '+stage+' '+JSON.stringify({x,z,target:p,blocked}));
   }
   const b=BEACONS[stage];await walk(b,2.1);
   await page.locator('#tuner').waitFor();

@@ -127,3 +127,25 @@ Brandenburg's bounded Potsdam pilot adds Jägertor, Nauener Tor and Brandenburge
 The folded map button opens the existing street map and pauses the mission. M remains the keyboard shortcut. During a drive, the arrow points to the required checkpoint relative to vehicle heading. Metres measure straight-line distance to that point. This does not predict road turns or reroute around closures. Touch briefings cover driving, braking, leaving the car and each destination interaction in all four languages.
 
 Run node tests/route-hud-browser.mjs after building. Set ROUTE_ORIGIN for a deployed site. The test drives the UI through the opening photo in Schwerin, checks both routes, checks the map pause and resume, and checks for overlapping controls at three viewport sizes.
+
+## Regional passenger rides
+
+In Frankfurt, Lübeck, Bremen, Hannover, Schwerin or Potsdam, close the briefing for free drive. Open the map with M or the folded-map button, choose a destination and select Pick up passenger. The nearest different mapped stop becomes the pickup. Follow the arrow and stop within six metres for two seconds at both ends. The passenger walks to the car and occupies the front seat. Use Pause and View driver to inspect the occupied car.
+
+The clock stops while menus are open. Open the map again to cancel. A city mission, travel or a page reload ends the optional trip. The best time, trip count and best score persist separately per district under adigun.passenger-rides.v1. The ride pays no city cash. Existing energy consumption, traffic and collision damage remain active. Passenger movement is visual and does not model opening doors, a full pedestrian road-crossing system or seat switching. The two other cities retain their own mission interfaces.
+
+Run node --test tests/ride-game.test.js for timings and outcomes. Run node tests/ride-browser.mjs after building for touch selection and cancellation in all six cities plus keyboard in Schwerin. RIDE_FULL=1 adds a keyboard drive from Grunthalplatz to Alexandrinenstraße with score and reload checks. RIDE_ORIGIN selects the public deployment. Captures in docs/previews/ride-* show local Chrome gameplay.
+
+## Street frontages across eight districts
+
+The 39,086 loaded building records retain their sourced footprints and original height handling. Wall rendering uses four original 640 × 832 texture sheets and a plain finish for utility structures and thin roof plates. Ground bays have separate doors, and elevated parts start on an upper storey. The renderer repeats only upper floors above the retail or entrance level. The mesh remains one quad per source wall segment.
+
+The Hamburg museum and Ericusspitze glass profiles take visual cues from public/photos/museum.jpg and public/photos/spiegel.jpg, credited in public/photos/credits.json. All finishes are procedural illustrations. The map files do not establish window counts, exact cladding or door locations. No new signs or addresses are asserted. The eight-city test compares the number of classified buildings to each public map, checks browser and shader errors, and captures the playfield. It does not certify street accuracy, phone hardware performance or photorealism.
+
+## On the record
+
+In Hamburg free drive, serious impacts summon a patrol. Hold Space to brake, then stay still for four seconds. The game fines Isaac $120 for a building collision, $200 for traffic or $450 for a pedestrian, up to available cash. Leaving the scene starts pursuit and doubles the fine on capture. Twelve uninterrupted seconds out of sight ends pursuit. These are fictional gameplay rules.
+
+Nia remembers whether Isaac stayed, was caught or escaped. Deliver the account directly or collect a witness recording at Jungfernstieg first. Follow the route, stop, exit with F and use E on foot at each marker. Trust and the chosen route persist in Hamburg saves. Other mapped cities share the driving response. Nia's story is set in Hamburg.
+
+Local Chrome captures show the [patrol](previews/incident-patrol.png), [choice](previews/incident-witness.png) and [recording route](previews/incident-verify.png).

@@ -1,3 +1,4 @@
+import {createEmergencyDisplay,fitEmergencyLights} from './emergency-display.js';
 import {addVehicleWheels} from './vehicle-wheels.js';
 import {addOriginalCarShell} from './car-shell.js';
 import {addEnergyMarker} from './energy-marker.js';
@@ -43,8 +44,14 @@ export function carMesh(color=0xd4af37,police=false,animated=false,{sharedWheels
  }else interior.add(steering);
  box(interior,0,1.48,.5,.3,.2,1.2,animated?rubber:paint);
 
- if(police){box(g,0,2.65,.3,2.5,.25,.6,mat(0x172236));g.userData.red=box(g,-.7,2.85,.3,1,.2,.6,mat(0xf53f52,{emissive:0xf53f52,emissiveIntensity:2}));g.userData.blue=box(g,.7,2.85,.3,1,.2,.6,mat(0x3e81ff,{emissive:0x3e81ff,emissiveIntensity:2}));}
- batch(interior);const signals=police?[g.userData.red,g.userData.blue]:[];for(const light of signals)g.remove(light);batch(g);for(const light of signals)g.add(light);return g;
+ if(police){
+  box(g,0,2.595,.22,2.527,.125,.642,rubber);
+  box(g,0,2.682,.22,2.527,.075,.642,chrome);
+  box(g,0,2.81,.22,.346,.239,.562,rubber);
+ }
+ batch(interior);batch(g);
+ if(police)fitEmergencyLights(g);
+ return g;
 }
 function sign(parent,text,x,y,z,color='#d4af37',width=22){const canvas=document.createElement('canvas');canvas.width=512;canvas.height=128;const c=canvas.getContext('2d');c.fillStyle='#0b1220';c.fillRect(0,0,512,128);c.fillStyle=color;c.font='bold 54px Arial';c.textAlign='center';c.fillText(text,256,84);const tx=new THREE.CanvasTexture(canvas);tx.colorSpace=THREE.SRGBColorSpace;const p=new THREE.Mesh(new THREE.PlaneGeometry(width,width/4),new THREE.MeshBasicMaterial({map:tx}));p.position.set(x,y,z);parent.add(p);return p;}
 export function createWorld(canvas){
@@ -90,7 +97,7 @@ export function createWorld(canvas){
  const person=new THREE.Group();box(person,0,1.1,0,.9,1.4,.6,mat(0xd4af37));const head=new THREE.Mesh(new THREE.SphereGeometry(.35,10,8),mat(0x825a42));head.position.y=2.15;person.add(head);for(const x of [-.24,.24])box(person,x,.35,0,.25,.7,.3,dark);scene.add(person);
  const traffic=[];for(let i=0;i<32;i++){const g=carMesh([0xbdc7cb,0x864d46,0x2d6878,0x49637a,0xc0ad85][i%5]);scene.add(g);traffic.push({mesh:g,lane:GRID[i%7],offset:rand()*460-230,vertical:i%2===0,dir:i%4<2?1:-1,speed:9+rand()*7});}
  const pedestrians=[];for(let i=0;i<32;i++){const g=person.clone();const x=GRID[i%7]+13,z=rand()*460-230;g.position.set(x,0,z);scene.add(g);pedestrians.push({mesh:g,x,z,dir:i%2?1:-1});}
- const cops=[],rivals=[];
+ const cops=[],rivals=[],emergency=createEmergencyDisplay();
  const ring=new THREE.Mesh(new THREE.TorusGeometry(8,.18,8,64),new THREE.MeshBasicMaterial({color:0xd4af37}));ring.rotation.x=Math.PI/2;scene.add(ring);
  const beam=new THREE.Mesh(new THREE.CylinderGeometry(.18,.18,35,8),new THREE.MeshBasicMaterial({color:0xd4af37,transparent:true,opacity:.45}));scene.add(beam);
  const beacon=new THREE.Mesh(new THREE.OctahedronGeometry(1.8),new THREE.MeshBasicMaterial({color:0xffde85}));scene.add(beacon);
@@ -107,8 +114,9 @@ export function createWorld(canvas){
   player.position.set(s.inCar?s.x:s.carX,0,s.inCar?s.z:s.carZ);player.rotation.y=s.inCar?s.heading:s.carHeading;person.visible=!s.inCar;person.position.set(s.x,0,s.z);person.rotation.y=s.heading;
   for(const t of traffic){t.offset+=t.speed*dt*t.dir;if(Math.abs(t.offset)>245)t.offset=-Math.sign(t.offset)*244;const pos=t.vertical?{x:t.lane+4*t.dir,z:t.offset}:{x:t.offset,z:t.lane-4*t.dir};t.mesh.position.set(pos.x,0,pos.z);t.mesh.rotation.y=t.vertical?(t.dir>0?Math.PI:0):(t.dir>0?-Math.PI/2:Math.PI/2);}
   for(const p of pedestrians){p.z+=dt*p.dir*1.6;if(Math.abs(p.z)>245)p.dir*=-1;p.mesh.position.set(p.x,0,p.z);}
-  for(let i=0;i<s.police.length;i++){if(!cops[i]){cops[i]=carMesh(0xf8fafc,true);scene.add(cops[i]);}cops[i].visible=true;cops[i].position.set(s.police[i].x,0,s.police[i].z);cops[i].rotation.y=s.police[i].heading;cops[i].userData.red.visible=Math.sin(s.elapsed*12)>0;cops[i].userData.blue.visible=!cops[i].userData.red.visible;}
+  for(let i=0;i<s.police.length;i++){if(!cops[i]){cops[i]=carMesh(0xf8fafc,true);scene.add(cops[i]);}cops[i].visible=true;cops[i].position.set(s.police[i].x,0,s.police[i].z);cops[i].rotation.y=s.police[i].heading;}
   for(let i=s.police.length;i<cops.length;i++)cops[i].visible=false;
+  emergency.update(cops,dt);
   for(let i=0;i<s.rivals.length;i++){if(!rivals[i]){rivals[i]=carMesh([0xd95654,0x9f87d5,0x3ba9a5][i]);scene.add(rivals[i]);}rivals[i].visible=true;rivals[i].position.set(s.rivals[i].x,0,s.rivals[i].z);rivals[i].rotation.y=s.rivals[i].heading||0;}for(let i=s.rivals.length;i<rivals.length;i++)rivals[i].visible=false;
   const target=s.mission?.points[s.mission.index]||{x:0,z:72};const visible=!s.mission||s.mission.phase==='route';
   for(const m of [ring,beam,beacon,destinationLight])m.visible=visible;
@@ -123,5 +131,5 @@ export function createWorld(canvas){
   lastTime+=dt;renderer.render(scene,camera);
  }
  camera.position.set(105,100,215);camera.lookAt(0,0,20);
- return {renderer,scene,camera,colliders,traffic,update,resize,setCamera(v){mode=v;},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',width:v.x,height:v.y,buildings:buildings.length,traffic:traffic.length,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
+ return {renderer,scene,camera,colliders,traffic,update,resize,setCamera(v){mode=v;},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',emergency:emergency.stats(),width:v.x,height:v.y,buildings:buildings.length,traffic:traffic.length,drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
 }

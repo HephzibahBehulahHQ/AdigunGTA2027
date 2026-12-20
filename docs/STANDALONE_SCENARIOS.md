@@ -68,3 +68,13 @@ The tenth independent game adapts Lua 15 as a solo aerial delivery. Enter throug
 Three levels vary horizontal wind and mission time. The truck inherits aircraft velocity at ramp exit. A fixed substep integrates gravity, drag, wind and limited flare. The fictional airfield uses an original vehicle, plane, ramp and canopy with the project's licensed animated driver. The plane follows a controlled approach. The player controls cargo deployment and recovery, not the aircraft. Audio consists of action cues. Best scores live in adigun.sky-freight.v1, separate from city saves.
 
 Run node --test tests/freight-game.test.js for physics, losses and persistence. After building, run node tests/freight-browser.mjs for the library, keyboard, simulated touch, missed drop, delivery, pause and reload. Run node tests/freight-wind-browser.mjs for keyboard flights in crosswind and strong wind. Set FREIGHT_ORIGIN for deployed checks. The source inventory records the supplied systems. The release manifest identifies playable adaptations.
+
+## Adigun · Breakwater Watch
+
+The eleventh game adapts Lua 17 as a single-player defense of one owned waterfront loft. The property is included with the game. There is no property marketplace or multiplayer session. Each difficulty has three waves. The last difficulty requires collecting supplies from the southwest locker. Keep both the player and console intact. The game ends if either reaches zero health. A new run resets each wave, opponent, projectile, supply and inventory counter. The separate adigun.breakwater-watch.v1 record holds the property ID, language, difficulty and best scores only.
+
+Use WASD, arrows or the touch stick to move. Hold Space or the fire button to engage visible rivals, or press and drag on the scene to aim. Press R or ↻ to reload and H or ✚ to heal. Solid furniture and walls block movement and shots. The camera follows the player horizontally on narrow screens. The cyan shield marks the console, amber rounds mark the locker, and red edge indicators count opponents beyond the portrait view.
+
+The waterfront and interior are fictional. The game uses the existing licensed character rigs with new animation adjustments and original action sounds. It has no voice recordings. The main city campaign does not gain these combat mechanics.
+
+Run node --test tests/watch-game.test.js for simulation coverage. Run node tests/watch-browser.mjs for the library launch, four languages, keyboard and simulated touch, loss, pause, replay and record isolation. Run node tests/watch-advanced-browser.mjs for the two higher levels using keyboard inputs. Set WATCH_ORIGIN to check the public site.

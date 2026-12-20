@@ -13,3 +13,11 @@ Local validation: 138 source tests; native phone-sized checks in all four added 
 ## Berlin directed guidance increment
 
 Berlin now opts into a separate directed source-road graph and named current-road/next-stop presentation; [BERLIN_ROUTE_GUIDANCE.md](BERLIN_ROUTE_GUIDANCE.md) records scope and acceptance. The original shared/default route function remains unchanged in Hamburg and the other four regional studios. The bidirectional limitation above describes the original PR37 baseline and still applies to those default routes. No complete traffic-law certification is claimed.
+
+## Live driving directions for six districts
+
+Frankfurt, Lübeck, Bremen, Hannover, Schwerin and Potsdam have a folded-map button below the logo. Press M or tap that button. During a mission the destination is locked. Outside a mission, choose a stop and close the map. The arrow shows the next waypoint relative to vehicle heading. The number beside it is metres to that point. The expanded map reports total remaining road distance. Select the empty destination to clear guidance.
+
+Free driving tracks the nearest route segment, recalculates after leaving a five-metre corridor and shows ✓ within six metres of the stop. A warning indicates that no connected route could be found. These six road graphs remain bidirectional and do not enforce legal one-way access. Berlin retains its own directed router. Hamburg retains its own map. The free-drive selection is transient and never edits the mission or saved wallet.
+
+Browser checks use ROUTE_ORIGIN for deployed tests. tests/route-hud-browser.mjs checks mission map locking and resume on desktop and two simulated touch orientations. tests/free-drive-browser.mjs changes and clears destinations, verifies the 3D beacon and drives with the touch accelerator. tests/free-drive-route.test.js checks graph paths and off-route recovery.
