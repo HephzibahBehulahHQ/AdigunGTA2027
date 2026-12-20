@@ -45,7 +45,7 @@ export function createRearView(scene){
  let frames=0,elapsed=0;
  function render(renderer,car,aspect,dt){
   const height=Math.min(.069,aspect*.16);
-  offset.value=aspect<.8?-.13:-.193;
+  offset.value=aspect<.8?.54:.61;
   ratio.set(4*height/aspect,height);
   elapsed+=dt;
   if(glass.visible&&elapsed<1/15)return;
