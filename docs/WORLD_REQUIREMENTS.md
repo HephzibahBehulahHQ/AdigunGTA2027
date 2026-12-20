@@ -105,3 +105,7 @@ Local Chrome checks cover Hamburg keyboard and simulated touch driving, camera r
 All six mapped city pilots use shared instanced tires and rims on civilian cars. The wheel phase follows each actor's accumulated lane travel. Turning uses a short front-wheel deflection from observed heading changes. Junction position snaps and traffic redistribution add no roll. This visual change leaves civilian controls, right-of-way, physics, police and race rivals unchanged. Two shared draw batches cover the civilian wheels. No frame rate claim follows.
 
 Local Hamburg keyboard and Bremen simulated touch checks verified motion, braking, paused wheel state and viewport bounds. See the [measurements](previews/traffic-wheels-local.json) and [Bremen capture](previews/traffic-wheels-phone.png).
+
+## Live rear-view monitor
+
+The six city cockpit cameras now include a horizontally mirrored rear feed over the hood. A separate 384 × 96 render target shows the road behind the car, with a maximum update rate of 15 frames per simulation second. The target is released when returning to an exterior view. This is a central rear camera, with no side mirrors or real-device performance certification. Hamburg keyboard and simulated touch checks verified motion, pause and camera restoration. [Phone](previews/rear-view-phone.png) · [Desktop](previews/rear-view-desktop.png) · [Measurements](previews/rear-view-local.json)

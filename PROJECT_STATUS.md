@@ -276,3 +276,7 @@ The eighth [Scenario Library](web/scenarios.html) entry adds an independent solo
 This JS-01 adaptation includes a bank interior, interrupted vault hold, two cases, a pursuing guard, two boat routes, a patrol and a safehouse delivery. Networked crew roles, the wider city, five-star dispatch and account payouts remain outside this version.
 
 Local Chrome passed full keyboard and simulated phone playthroughs on opposite routes. Checks covered guard capture and replay, four translated setups, cancellation, pause, reload and independent records. The simulation tests additionally cover water capture, island impact, missed landing and timeout. [Phone start](docs/previews/quay-phone-start.png) · [Vault](docs/previews/quay-desktop-vault.png) · [Channel](docs/previews/quay-phone-channel.png) · [Delivery](docs/previews/quay-phone-won.png)
+
+## Live rear-view monitor
+
+The six city cockpit cameras now include a horizontally mirrored rear feed over the hood. A separate 384 × 96 render target shows the road behind the car, with a maximum update rate of 15 frames per simulation second. The target is released when returning to an exterior view. This is a central rear camera, with no side mirrors or real-device performance certification. Hamburg keyboard and simulated touch checks verified motion, pause and camera restoration. [Phone](docs/previews/rear-view-phone.png) · [Desktop](docs/previews/rear-view-desktop.png) · [Measurements](docs/previews/rear-view-local.json)
