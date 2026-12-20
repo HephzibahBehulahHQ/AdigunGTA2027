@@ -39,15 +39,18 @@ try{
   const session=mobile?await context.newCDPSession(page):null;
   const pads=await page.locator('#pads button').evaluateAll(bs=>bs.map(b=>{const r=b.getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2,key:b.dataset.key};}));
   assert.equal((await diag()).render.actors.find(a=>a.role==='Isaac').clip,'seated-driver');
-  await snap('start');
+  // Avoid screenshot stalls inside the timed chart.
   let raised=false;
   for(let i=0;i<8;i++){
-   await page.waitForFunction(i=>{
+   const handle=await page.waitForFunction(i=>{
     const d=window.__ADIGUN_BOUNCE__();
-    return d.state.index>i||d.cue.remaining<.185;
-   },i);
-   const d=await diag();if(d.state.index!==i)continue;
-   const {x,y,key}=pads[d.cue.corner];
+    // Extrapolate elapsed wall time between paints exactly as the input handler does.
+    const left=d.cue.remaining-(performance.now()-d.sampledAt)/1000;
+    return d.state.index>i?{missed:true}:d.state.index===i&&left<=.12?{corner:d.cue.corner}:false;
+   },i,{polling:10});
+   const {missed,corner}=await handle.jsonValue();
+   if(missed)continue;
+   const {x,y,key}=pads[corner];
    if(mobile){
     await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y,id:1}]});
     await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
@@ -56,16 +59,17 @@ try{
     // CPU-rendered Chrome may not advance physics in a fixed 120 ms window.
     // Sample the struck corner on animation frames, before the next cue.
     const lift=await page.waitForFunction(({corner,i})=>{
-     const {state,cue}=window.__ADIGUN_BOUNCE__();
-     if(state.lifts[corner].height>.01)return 'raised';
+     const {state,cue,render}=window.__ADIGUN_BOUNCE__();
+     if(render.lifts[corner]>.01&&state.lifts[corner].height>.01)return 'raised';
      return state.index>i+1||cue.remaining<.40?'next':false;
-    },{corner:d.cue.corner,i});
+    },{corner,i});
     raised=(await lift.jsonValue())==='raised';
-    if(raised)await snap('lift');
+    // Inspect the rendered rod during play, then capture the result after the chart.
    }
   }
+  await page.waitForFunction(()=>window.__ADIGUN_BOUNCE__().state.phase!=='running');
   const end=await diag();
-  console.log({mobile,score:end.state.score,hits:end.state.hits,raised,errors});
+  console.log({mobile,score:end.state.score,hits:end.state.hits,raised,scale:end.render.scale,errors});
   assert.equal(end.state.phase,'won');assert.ok(raised);
   await snap('won');await click('begin');
   assert.equal((await diag()).state.score,0);

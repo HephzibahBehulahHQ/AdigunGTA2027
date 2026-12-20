@@ -90,16 +90,30 @@ export function world(canvas){
   rod.position.set(w.position.x*.82,1,w.position.z);scene.add(rod);
   return {pad,rod};
  });
- let close=false;
+ let close=false,scale=1,slow=0,fast=0,lastPaint=0;
+ // Keep input, audio and HUD at native resolution. Only resize the WebGL buffer.
+ function sampleFrame(now){
+  const ms=now-lastPaint;
+  lastPaint=now;
+  if(ms<=0||document.hidden)return;
+  slow=ms>65?slow+1:0;
+  fast=ms<23?fast+1:0;
+  const next=slow>=4?Math.max(.5,scale-.25):fast>=120?Math.min(1,scale+.25):scale;
+  if(next!==scale){
+   scale=next;slow=fast=0;
+   resize();
+  }
+ }
  function resize(){
   camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();
-  renderer.setPixelRatio(Math.min(1.5,devicePixelRatio));renderer.setSize(innerWidth,innerHeight,false);
+  renderer.setPixelRatio(Math.min(1.5,devicePixelRatio)*scale);renderer.setSize(innerWidth,innerHeight,false);
   const r=Math.max(1,1.15/camera.aspect);
   camera.position.set(close?-5:-11,close?2.2:2.8,close?-10:-5).multiplyScalar(r);
   camera.lookAt(0,1.36,0);
  }
  resize();
  function render(s,dt,active){
+  sampleFrame(performance.now());
   const pose=bodyPose(s);
   car.rotation.set(pose.x,0,pose.z);
   car.position.y=pose.y;
@@ -112,6 +126,6 @@ export function world(canvas){
   });
   renderer.render(scene,camera);
  }
- return {resize,render,stats:()=>characters.stats(),switchView(){close=!close;resize();},
+ return {resize,render,stats:()=>({...characters.stats(),scale,lifts:pads.map(({rod})=>rod.scale.y-.57)}),switchView(){close=!close;resize();},
  dispose(){scene.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.map?.dispose();o.material.dispose();}});renderer.dispose();}};
 }
