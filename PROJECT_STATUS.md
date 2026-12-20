@@ -286,3 +286,9 @@ The six city cockpit cameras now include a horizontally mirrored rear feed over 
 The first Mecklenburg-Vorpommern pilot covers part of Schwerin. From Grunthalplatz, photograph three public street views at the station, lake and palace road accesses. Park, step out and centre the target in the viewfinder. The camera captures rendered street images, not real photographs. Completing the timed job pays $1,750 once. Camera progress uses the separate Schwerin save and connected travel keeps the same shared wallet.
 
 The street network, Pfaffenteich water and castle footprint use attributed OpenStreetMap extracts. Facades and building heights are approximate. See [source and route checks](docs/geography/schwerin.md). English and German spoken briefings use the same licensed Piper models as Hannover. [Voice provenance](public/voices/schwerin-credits.json). Text also supports Yorùbá and Nigerian Pidgin. Playback and duration checks do not certify natural pronunciation.
+
+## Adigun · Harbour Pulse
+
+The ninth Scenario Library game adapts Lua 20 as a solo hydraulic rhythm challenge. Use D, F, J and K or the four touch pads to lift individual suspension corners on the beat. Three charts run at 60, 88 and 115 BPM. Personal scores and wins stay separate from the city wallet. This is a fictional dockside meet with original rhythm audio and no multiplayer synchronization.
+
+Local Chrome checks launched the game from the library, completed all eight opening beats via keyboard and simulated touch, and tested failure, pause, replay and record recovery.

@@ -8,6 +8,13 @@ The first Mecklenburg-Vorpommern pilot covers part of Schwerin. From Grunthalpla
 
 The street network, Pfaffenteich water and castle footprint use attributed OpenStreetMap extracts. Facades and building heights are approximate. See [source and route checks](docs/geography/schwerin.md). English and German spoken briefings use the same licensed Piper models as Hannover. [Voice provenance](public/voices/schwerin-credits.json). Text also supports Yorùbá and Nigerian Pidgin. Playback and duration checks do not certify natural pronunciation.
 
+
+## Adigun · Harbour Pulse
+
+The ninth Scenario Library game adapts Lua 20 as a solo hydraulic rhythm challenge. Use D, F, J and K or the four touch pads to lift individual suspension corners on the beat. Three charts run at 60, 88 and 115 BPM. Personal scores and wins stay separate from the city wallet. This is a fictional dockside meet with original rhythm audio and no multiplayer synchronization.
+
+Local Chrome checks launched the game from the library, completed all eight opening beats via keyboard and simulated touch, and tested failure, pause, replay and record recovery.
+
 ## Adigun · Quay Vault
 
 The eighth [Scenario Library](./scenarios.html) entry adds an independent solo bank escape at a fictional port. Enter the gold ring, stand still and hold E for three seconds. Collect both cases with E, then use either side pier. On the water, accelerate with ↑, steer with ← → and brake with ↓ at the gold buoys. Stop in a green ring and press E. The run ends on capture, collision or timeout. Records are separate from city saves.
@@ -172,7 +179,7 @@ The sourced extract contains 2,553 road segments and 5,765 building footprints. 
 
 ## Standalone Scenario Library
 
-The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of eight independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
+The landing's **Scenario Library** opens `scenarios.html`, separate from the Hamburg journey. Its first game, **The Behulah cargo job**, is an original parked-depot armored-truck theft/escape variant: sustained cargo interaction, collection, pursuing guards, drivable getaway, stash, win/failure/replay and an isolated local save. Written text supports all four project languages. [Controls, adaptation and limits](docs/ARMORED_HEIST.md). This is the first of nine independent browser games now published in the Library; the full 40/50+ collection and the source's moving-truck implementation remain unfinished.
 
 The approved stock-character Pidgin introduction is also integrated in Hamburg/training: **Escape → Isaac's introduction (Pidgin)**. Full conversations remain EN/DE; the extra introduction does not imply a full Pidgin or Yorùbá voice pack. The owner recording is not used as the character voice. There are 63 gameplay voice clips including this introduction.
 
@@ -207,7 +214,7 @@ Play [the independent salvage trial](https://adigungta2027.hephzibahbehulah.com/
 
 ## Hannover Mitte / Lower Saxony
 
-Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Seven bounded city pilots and eight standalone games are included; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
+Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Seven bounded city pilots and nine standalone games are included; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
 
 
 ## Checked car exits

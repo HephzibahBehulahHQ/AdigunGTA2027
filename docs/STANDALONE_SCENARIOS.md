@@ -54,3 +54,9 @@ The eighth [Scenario Library](../web/scenarios.html) entry adds an independent s
 This JS-01 adaptation includes a bank interior, interrupted vault hold, two cases, a pursuing guard, two boat routes, a patrol and a safehouse delivery. Networked crew roles, the wider city, five-star dispatch and account payouts remain outside this version.
 
 Local Chrome passed full keyboard and simulated phone playthroughs on opposite routes. Checks covered guard capture and replay, four translated setups, cancellation, pause, reload and independent records. The simulation tests additionally cover water capture, island impact, missed landing and timeout. [Phone start](previews/quay-phone-start.png) · [Vault](previews/quay-desktop-vault.png) · [Channel](previews/quay-phone-channel.png) · [Delivery](previews/quay-phone-won.png)
+
+## Adigun · Harbour Pulse
+
+The ninth Scenario Library game adapts Lua 20 as a solo hydraulic rhythm challenge. Use D, F, J and K or the four touch pads to lift individual suspension corners on the beat. Three charts run at 60, 88 and 115 BPM. Personal scores and wins stay separate from the city wallet. This is a fictional dockside meet with original rhythm audio and no multiplayer synchronization.
+
+Local Chrome checks launched the game from the library, completed all eight opening beats via keyboard and simulated touch, and tested failure, pause, replay and record recovery.
