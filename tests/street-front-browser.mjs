@@ -75,6 +75,23 @@ async function check(city){
   assert.equal(image.width,viewport.width);
   assert.equal(image.height,viewport.height);
   assert.ok(image.colors>32,city+' central playfield looks blank');
+  const menu=page.locator(hamburg?'#pause':'#menu'),input=mobile?'tap':'click';
+  await menu[input]();
+  await page.locator('#cockpit-view')[input]();
+  await page.waitForFunction(()=>{
+   const {render:r}=window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__();
+   return r.cameraMode==='cockpit'&&r.driverGrip?.cockpit&&r.rearView?.frames>0;
+  });
+  const grips=await page.evaluate(()=>(window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__()).render.driverGrip.grips);
+  assert.equal(grips.length,2);
+  assert.ok(grips.every(g=>g.error<.005));
+  await page.screenshot({path:'test-results/grip-'+city+'.png'});
+  await menu[input]();
+  await page.locator('#cockpit-view')[input]();
+  await page.waitForFunction(()=>{
+   const {render:r}=window.__ADIGUN_REGION__?.()||window.__ADIGUN_DIAGNOSTICS__();
+   return r.cameraMode!=='cockpit'&&r.driverGrip?.cockpit===false&&!r.rearView;
+  });
   assert.deepEqual(errors,[]);
   console.log('PASS',city,{...stats,...image});
  }catch(error){
