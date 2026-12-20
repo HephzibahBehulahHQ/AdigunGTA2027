@@ -1,0 +1,84 @@
+{
+  "status": "Input-driven source driving feasibility only; not a playable mission or published destination",
+  "legs": [
+    {
+      "to": "hunter",
+      "frames": 1094,
+      "footDistance": 8.53408079810646,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "nauen",
+      "frames": 643,
+      "footDistance": 8.71643586924047,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "brandenburg",
+      "frames": 2533,
+      "footDistance": 5.87531042571325,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "brandenburg",
+      "name": "Schopenhauerstraße",
+      "way": "50637691",
+      "label": "Brandenburger Tor",
+      "pathId": "1410049228",
+      "walk": [
+        -344.45,
+        386.57
+      ],
+      "nearestVertexMetres": 10,
+      "vertices": 50
+    },
+    {
+      "id": "hunter",
+      "name": "Hegelallee",
+      "way": "28400919",
+      "label": "Jägertor",
+      "pathId": "671021509",
+      "walk": [
+        -32.42,
+        45.04
+      ],
+      "nearestVertexMetres": 15,
+      "vertices": 38
+    },
+    {
+      "id": "nauen",
+      "name": "Hegelallee",
+      "way": "28400920",
+      "label": "Nauener Tor",
+      "pathId": "28428568",
+      "walk": [
+        306.49,
+        -61.25
+      ],
+      "nearestVertexMetres": 7,
+      "vertices": 46
+    }
+  ],
+  "route": [
+    {
+      "goal": "hunter",
+      "points": 34,
+      "metres": 623
+    },
+    {
+      "goal": "nauen",
+      "points": 19,
+      "metres": 368
+    },
+    {
+      "goal": "brandenburg",
+      "points": 52,
+      "metres": 991
+    }
+  ]
+}

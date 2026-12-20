@@ -115,3 +115,9 @@ The six city cockpit cameras now include a horizontally mirrored rear feed over 
 The first Mecklenburg-Vorpommern pilot covers part of Schwerin. From Grunthalplatz, photograph three public street views at the station, lake and palace road accesses. Park, step out and centre the target in the viewfinder. The camera captures rendered street images, not real photographs. Completing the timed job pays $1,750 once. Camera progress uses the separate Schwerin save and connected travel keeps the same shared wallet.
 
 The street network, Pfaffenteich water and castle footprint use attributed OpenStreetMap extracts. Facades and building heights are approximate. See [source and route checks](geography/schwerin.md). English and German spoken briefings use the same licensed Piper models as Hannover. [Voice provenance](../public/voices/schwerin-credits.json). Text also supports Yorùbá and Nigerian Pidgin. Playback and duration checks do not certify natural pronunciation.
+
+## Potsdam festival lights
+
+Brandenburg's bounded Potsdam pilot adds Jägertor, Nauener Tor and Brandenburger Tor. Follow the street route and leave the car to tune the fictional festival beacons at mapped pedestrian locations. Match pulse and phase, then hold sync. The first successful circuit awards $1,900. The connected profile and mission records persist independently of standalone games. Local verification covered full keyboard driving and reload, plus all four phone languages at a declared first-gate fixture. The phone fixture does not establish a full touch drive. Buildings and gate heights remain approximate.
+
+[Geography and source credits](geography/potsdam-preparation.md) · [Stock speech credits](../public/voices/potsdam-credits.json) · [Phone](previews/potsdam-en-phone.png)

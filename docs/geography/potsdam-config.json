@@ -1,0 +1,9 @@
+{
+  "id":"potsdam","name":"Potsdam Innenstadt","state":"Brandenburg",
+  "origin":[13.053,52.402],"bounds":[13.037,52.393,13.069,52.411],
+  "hubs":[
+    {"id":"brandenburg","name":"Schopenhauerstraße","lon":13.04785,"lat":52.39957,"streets":["Schopenhauerstraße"]},
+    {"id":"hunter","name":"Hegelallee","lon":13.05227,"lat":52.40262,"streets":["Hegelallee"]},
+    {"id":"nauen","name":"Hegelallee","lon":13.05768,"lat":52.40362,"streets":["Hegelallee"]}
+  ]
+}

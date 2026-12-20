@@ -1,0 +1,87 @@
+{
+  "importedAt": "2026-12-20T09:47:04.933534+00:00",
+  "region": "potsdam",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 3518,
+    "nodes": 3347,
+    "buildings": 3793,
+    "water": 18,
+    "parks": 16,
+    "features": 4119,
+    "walkways": 8622,
+    "trafficControls": 105
+  },
+  "hubs": {
+    "brandenburg": {
+      "name": "Schopenhauerstra\u00dfe",
+      "lon": 13.04785,
+      "lat": 52.3995232,
+      "node": "244396635",
+      "point": [
+        -349.78,
+        387.72
+      ],
+      "sourceStreet": "Schopenhauerstra\u00dfe",
+      "distanceToRequestedReference": 5.2
+    },
+    "hunter": {
+      "name": "Hegelallee",
+      "lon": 13.052444,
+      "lat": 52.4026508,
+      "node": "12961342864",
+      "point": [
+        -37.76,
+        39.55
+      ],
+      "sourceStreet": "Hegelallee",
+      "distanceToRequestedReference": 12.3
+    },
+    "nauen": {
+      "name": "Hegelallee",
+      "lon": 13.057625,
+      "lat": 52.4036162,
+      "node": "2229110940",
+      "point": [
+        314.12,
+        -67.92
+      ],
+      "sourceStreet": "Hegelallee",
+      "distanceToRequestedReference": 3.8
+    }
+  },
+  "tileHashes": {
+    "0.osm": "093b40a249c91cf0a8dc6ff377505a4da7f741170e90cdd58e10146a6a7081cf",
+    "1.osm": "44ba82149b41db742bf8d4d401770868454e75490c3346cc777db2122cf2560f",
+    "2.osm": "d7a6286c0cd89c834fd05968dc201cf664ca18a0e6d9c8ac70e52538d6242c19",
+    "3.osm": "a63d879a8557c8322c5a87b653bed516aa765f9eb660cb48611a777ac826f0a0"
+  },
+  "bounds": [
+    13.037,
+    52.393,
+    13.069,
+    52.411
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.",
+  "tiles": {
+    "0.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=13.0370000,52.3930000,13.0530000,52.4020000",
+      "fileTimeUTC": "2026-12-20T09:46:22.008930+00:00"
+    },
+    "1.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=13.0530000,52.3930000,13.0690000,52.4020000",
+      "fileTimeUTC": "2026-12-20T09:46:24.816315+00:00"
+    },
+    "2.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=13.0370000,52.4020000,13.0530000,52.4110000",
+      "fileTimeUTC": "2026-12-20T09:46:26.626225+00:00"
+    },
+    "3.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=13.0530000,52.4020000,13.0690000,52.4110000",
+      "fileTimeUTC": "2026-12-20T09:46:28.493781+00:00"
+    }
+  },
+  "mapSha256": "e7cd32104ee148c0b87d927e63c4aca3e30f36795f04de08ac808e4162cec7e8"
+}

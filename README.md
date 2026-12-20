@@ -1,6 +1,13 @@
-# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck, Bremen, Hannover and Schwerin pilots
+# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck, Bremen, Hannover, Schwerin and Potsdam pilots
 
 
+
+
+## Potsdam festival lights
+
+Brandenburg's bounded Potsdam pilot adds Jägertor, Nauener Tor and Brandenburger Tor. Follow the street route and leave the car to tune the fictional festival beacons at mapped pedestrian locations. Match pulse and phase, then hold sync. The first successful circuit awards $1,900. The connected profile and mission records persist independently of standalone games. Local verification covered full keyboard driving and reload, plus all four phone languages at a declared first-gate fixture. The phone fixture does not establish a full touch drive. Buildings and gate heights remain approximate.
+
+[Geography and source credits](docs/geography/potsdam-preparation.md) · [Stock speech credits](public/voices/potsdam-credits.json) · [Phone](docs/previews/potsdam-en-phone.png)
 
 ## Schwerin street survey
 
@@ -214,7 +221,7 @@ Play [the independent salvage trial](https://adigungta2027.hephzibahbehulah.com/
 
 ## Hannover Mitte / Lower Saxony
 
-Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Seven bounded city pilots and nine standalone games are included; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
+Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Eight bounded city pilots and nine standalone games are included; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
 
 
 ## Checked car exits
