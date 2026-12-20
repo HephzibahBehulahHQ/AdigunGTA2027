@@ -1,5 +1,6 @@
 import{accountCopy}from'./copy.js';
 import{validateSave,snapshot}from'../simulation.js';
+export function nativeSnapshotFromState(state){return snapshot(state);}
 export const NATIVE_PROJECT_FORMAT='AdigunGTA2027/native-game';
 // First native project workspace: the actual original training-city save format.
 // Other scenes retain their own autosave/export until an adapter is verified.

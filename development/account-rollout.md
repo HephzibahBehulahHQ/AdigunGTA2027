@@ -66,3 +66,14 @@ The next source slice uses the ORIGINAL training-game version2 snapshot/validate
 The one read-only main integration import and registerNativeProjectSource(()=>snapshot(state)) call make current unsaved native state available to account-owned saves. They do not change simulation, render, controls, geography or game state. Captures bind the verified owner/epoch/guest continuity; suspension invalidates pending operations, while a fresh same-owner verification can capture again. This remains groundwork: named browser storage/UI, cloud/profile, actual native OS chooser focus/revalidation and the other scene adapters are not yet certified or activated.
 
 Native pause is requested before storage suspension so existing menus can read their own data; a pause/UI failure must still suspend access and attempt remote logout. Signout copy distinguishes confirmed remote revocation, unconfirmed revocation and unavailable local lock storage without retaining a signed-in status. Forty-one focused Node tests currently pass for this separate source slice; real hosted two-account authorization and all scene-specific acceptance remain pending.
+
+The proposed extra main snapshot registration was subsequently removed: account code now consumes the game’s EXISTING read-only __ADIGUN_DIAGNOSTICS__().state contract after native load. Thus every native game consumer again differs only by its original storage-adapter import; no new game hook or gameplay/test change is required.
+
+
+### Frozen next-slice inventory (review required)
+
+Forty-four focused Node tests and a real IndexedDB browser fixture pass for these account-only modules. The browser test verifies stable rename IDs/new copy IDs, stale-delete rejection, A/logout/B/A namespace isolation, transaction abortion on suspension, truthful storage denial and retained/unread unknown legacy data. Named records use the original native training schema; writes acknowledge only transaction completion. This is local browser storage, never a computer file or cloud claim.
+
+Known current-document guest drafts can be exported read-only after expiry via a non-serialised continuity capability; this grants no play, cloud access or account authority and is invalidated on account transition. Guest UI/navigation/adoption remains BLOCKED for policy review: per-document RAM intentionally quarantines reload/duplicate, but existing connected-region page transfers require a deliberate preservation design. No game function is disabled or silently changed.
+
+The coordinating Root reviewer became unavailable. No replacement approval/signature is assumed, no migration/provider changes are made, and this follow-up is not merged or activated. The separate PR55 candidate remains frozen at 998a35b, with normal game validation blocked by the unchanged mobile vehicle-motion cash assertion on attempts1 and2. Existing gameplay/tests remain untouched; no further blind reruns.

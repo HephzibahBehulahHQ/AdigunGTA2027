@@ -2,8 +2,9 @@
 export const PRIVATE_PREFIX='hb-adigungta2027-private-v1:';
 const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i;
 export function createPrivateStorage(raw,{now=Date.now}={}){
- let owner=null,epoch=null,expiresAt=0,suspended=true,retired=false,kind=null,generation=0;
- const guestValues=new Map();
+ let owner=null,epoch=null,expiresAt=0,suspended=true,retired=false,kind=null,generation=0,guestContinuity=null;
+ const guestValues=new Map(),listeners=new Set();
+ function notify(){for(const listener of listeners)try{listener();}catch{}}
  function active(){if(suspended||retired||now()>=expiresAt)throw new DOMException('Verified game access required','SecurityError');return kind;}
  function prefix(){active();if(kind!=='account')throw new DOMException('Verified game owner required','SecurityError');return PRIVATE_PREFIX+owner+':';}
  function keys(){if(active()==='guest')return [...guestValues.keys()];const p=prefix(),result=[];for(let i=0;i<raw.length;i++){const key=raw.key(i);if(key?.startsWith(p))result.push(key.slice(p.length));}return result;}
@@ -29,11 +30,14 @@ export function createPrivateStorage(raw,{now=Date.now}={}){
    const deadline=now()+result.remainingMs;
    expiresAt=kind==='guest'?Math.min(expiresAt,deadline):deadline;
    if(expiresAt<=now()){retired=true;suspended=true;return false;}
-   kind='guest';suspended=false;return true;
+   guestContinuity??=Symbol('current-document-guest');kind='guest';suspended=false;return true;
   },
-  suspend(){generation++;suspended=true;},
-  retire(){generation++;retired=true;suspended=true;},
+  suspend(){generation++;suspended=true;notify();},
+  retire(){generation++;retired=true;suspended=true;notify();},
   get remainingMs(){return suspended||retired?0:Math.max(0,expiresAt-now());},
+  subscribe(listener){if(typeof listener!=='function')throw Error('invalid-native-listener');listeners.add(listener);return()=>listeners.delete(listener);},
+  get guestContinuity(){return kind==='guest'&&!retired?guestContinuity:null;},
+  get requiresReload(){return retired;},
   get generation(){return generation;},
   get identityEpoch(){return suspended||retired||now()>=expiresAt||kind!=='account'?null:epoch;},
   get owner(){return suspended||retired||now()>=expiresAt||kind!=='account'?null:owner;},

@@ -4,6 +4,8 @@ on:
     paths:
       - web/**
       - vite.config.js
+      - tests/account-native-*.test.js
+      - tests/account-native-*.mjs
       - tests/account-source-integration.test.js
       - tests/account-controller.test.js
       - tests/private-storage.test.js
@@ -28,11 +30,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js
+      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js tests/account-native-*.test.js
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: node tests/account-entry-browser.mjs
       - run: node tests/account-ui-browser.mjs
+      - run: node tests/account-native-project-store-browser.mjs
       - run: python3 scripts/test-account-sql.py
       - run: npm run build
       - uses: actions/upload-artifact@v4
