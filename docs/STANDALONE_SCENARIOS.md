@@ -46,3 +46,11 @@ The Lua19 single-player variant has a distinct tower/tool/broadcast/escape lifec
 ## Seventh published game: Behulah cooperative relay
 
 The Lua13-inspired local variant switches control and camera between Isaac and Hephzibah. One holds a physical gate while the other retrieves a case; both must escape a guard with occluded sight. Visible licensed characters, hand attachment, real body collision, keyboard/CDP multi-touch success, capture/retry, isolated saves and four written languages are publicly verified. It replaces source suppressive fire with original gate assistance and does not implement multiplayer. [Actual release evidence and limits](COOPERATIVE_RELAY.md). Seven standalone games are live under Trading; the full source collection and world remain unfinished.
+
+## Adigun · Quay Vault
+
+The eighth [Scenario Library](../web/scenarios.html) entry adds an independent solo bank escape at a fictional port. Enter the gold ring, stand still and hold E for three seconds. Collect both cases with E, then use either side pier. On the water, accelerate with ↑, steer with ← → and brake with ↓ at the gold buoys. Stop in a green ring and press E. The run ends on capture, collision or timeout. Records are separate from city saves.
+
+This JS-01 adaptation includes a bank interior, interrupted vault hold, two cases, a pursuing guard, two boat routes, a patrol and a safehouse delivery. Networked crew roles, the wider city, five-star dispatch and account payouts remain outside this version.
+
+Local Chrome passed full keyboard and simulated phone playthroughs on opposite routes. Checks covered guard capture and replay, four translated setups, cancellation, pause, reload and independent records. The simulation tests additionally cover water capture, island impact, missed landing and timeout. [Phone start](previews/quay-phone-start.png) · [Vault](previews/quay-desktop-vault.png) · [Channel](previews/quay-phone-channel.png) · [Delivery](previews/quay-phone-won.png)

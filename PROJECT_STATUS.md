@@ -268,3 +268,11 @@ Local Chrome checks cover Hamburg keyboard and simulated touch driving, camera r
 All six mapped city pilots use shared instanced tires and rims on civilian cars. The wheel phase follows each actor's accumulated lane travel. Turning uses a short front-wheel deflection from observed heading changes. Junction position snaps and traffic redistribution add no roll. This visual change leaves civilian controls, right-of-way, physics, police and race rivals unchanged. Two shared draw batches cover the civilian wheels. No frame rate claim follows.
 
 Local Hamburg keyboard and Bremen simulated touch checks verified motion, braking, paused wheel state and viewport bounds. See the [measurements](docs/previews/traffic-wheels-local.json) and [Bremen capture](docs/previews/traffic-wheels-phone.png).
+
+## Adigun · Quay Vault
+
+The eighth [Scenario Library](web/scenarios.html) entry adds an independent solo bank escape at a fictional port. Enter the gold ring, stand still and hold E for three seconds. Collect both cases with E, then use either side pier. On the water, accelerate with ↑, steer with ← → and brake with ↓ at the gold buoys. Stop in a green ring and press E. The run ends on capture, collision or timeout. Records are separate from city saves.
+
+This JS-01 adaptation includes a bank interior, interrupted vault hold, two cases, a pursuing guard, two boat routes, a patrol and a safehouse delivery. Networked crew roles, the wider city, five-star dispatch and account payouts remain outside this version.
+
+Local Chrome passed full keyboard and simulated phone playthroughs on opposite routes. Checks covered guard capture and replay, four translated setups, cancellation, pause, reload and independent records. The simulation tests additionally cover water capture, island impact, missed landing and timeout. [Phone start](docs/previews/quay-phone-start.png) · [Vault](docs/previews/quay-desktop-vault.png) · [Channel](docs/previews/quay-phone-channel.png) · [Delivery](docs/previews/quay-phone-won.png)
