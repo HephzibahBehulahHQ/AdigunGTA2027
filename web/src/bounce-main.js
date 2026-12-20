@@ -137,7 +137,7 @@ function loop(){
 }
 try{view=world($('scene'));show();loop();}
 catch(error){mode='failed';show();console.error(error);}
-window.__ADIGUN_BOUNCE__=()=>({state:structuredClone(s),render:view?.stats(),settings:structuredClone(settings),cue:cue(s)});
+window.__ADIGUN_BOUNCE__=()=>({state:structuredClone(s),render:view?.stats(),settings:structuredClone(settings),cue:cue(s),sampledAt:last});
 addEventListener('resize',()=>view?.resize());
 addEventListener('pagehide',()=>{cancelAnimationFrame(frame);audio?.close();view?.dispose();});
 addEventListener('pageshow',e=>{if(e.persisted)location.reload();});
