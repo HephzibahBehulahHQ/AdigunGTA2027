@@ -1,7 +1,7 @@
 {
   "product": "AdigunGTA2027",
-  "publicAssetRevision": "e88b7c239b08aac46ef2",
-  "sourceCommit": "65c86cf5eca92d76fe11f6ad205b6d3b91175892",
+  "publicAssetRevision": "46768420fa6135346fb8",
+  "sourceCommit": "eae9da26200699a9f7a1539aa24db858efc02f98",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
@@ -92,7 +92,7 @@
   "sideMissions": [
     "Harbor lights"
   ],
-  "voiceClips": 63,
+  "voiceClips": 65,
   "spokenExtras": {
     "pcm": [
       "isaac-intro"
@@ -113,6 +113,7 @@
     "lubeck",
     "bremen",
     "hannover",
+    "schwerin",
     "legacy"
   ],
   "frankfurt": {
@@ -146,8 +147,19 @@
     "frankfurt",
     "lubeck",
     "bremen",
-    "hannover"
+    "hannover",
+    "schwerin"
   ],
+  "schwerin": {
+    "entry": "schwerin.html",
+    "scope": "bounded street survey on sourced Schwerin geometry",
+    "mission": "Photo desk",
+    "stops": 3,
+    "spokenBriefings": [
+      "en",
+      "de"
+    ]
+  },
   "hannover": {
     "entry": "hannover.html",
     "scope": "bounded Mitte pilot; approximate building models",
