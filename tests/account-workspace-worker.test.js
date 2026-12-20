@@ -7,7 +7,7 @@ import {createState,snapshot} from '../web/src/simulation.js';
 import {nativeProjectDocument} from '../web/src/accounts/native-project.js';
 const origin='https://gta-fixture.example.test',A='11111111-1111-4111-8111-111111111111',B='22222222-2222-4222-8222-222222222222';
 const env={SUPABASE_URL:'https://fixture.supabase.co',SUPABASE_PUBLISHABLE_KEY:'fixture-public-key',ACCOUNT_SECRET:'fixture-private-cookie-key-at-least-thirty-two-characters',ACCOUNT_RPC_PROOF:'p'.repeat(72),ACCOUNT_LIMITER:{limit:async()=>({success:true})}};
-const post=(path,body,cookie='',from=origin)=>worker.fetch(new Request(origin+path,{method:'POST',headers:{Origin:from,'Content-Type':'application/json',Cookie:cookie},body:JSON.stringify(body)}),env);
+const post=(path,body,cookie='',from=origin,epoch='')=>worker.fetch(new Request(origin+path,{method:'POST',headers:{Origin:from,'Content-Type':'application/json',Cookie:cookie,'X-Account-Epoch':epoch},body:JSON.stringify(body)}),env);
 const native=()=>nativeProjectDocument(snapshot(createState()));
 test('private workspace uses verified product/provider binding, native codec and no client owner authority',async()=>{
  let providerOwner=A,verified=true,rpcError=null,rpcCalls=0,workspaceResult=[];
@@ -25,12 +25,13 @@ test('private workspace uses verified product/provider binding, native codec and
   const began=await post('/api/account',{step:'begin',mode:'sign-in',email:'native@example.test',password:'synthetic-fixture-password'}),challenge=await began.clone().json();
   const verifiedResponse=await post('/api/account',{step:'verify',challengeID:challenge.challengeID,code:'123456'},began.headers.getSetCookie().map(value=>value.split(';')[0]).join('; '));
   assert.equal(verifiedResponse.status,200);
+  const identity=await verifiedResponse.clone().json();
   const cookie=verifiedResponse.headers.getSetCookie().find(value=>value.startsWith('__Host-adigungta2027-session=')).split(';')[0];
-  const list=()=>post('/api/workspace',{operation:'project-list',input:{}},cookie);
-  let response=await list();assert.equal(response.status,200);assert.deepEqual(await response.clone().json(),{value:[]});assert.equal(response.headers.get('Cache-Control'),'no-store');assert.doesNotMatch(await response.text(),/fixture-access-token|fixture-refresh-token/);
+  const list=()=>post('/api/workspace',{operation:'project-list',input:{}},cookie,origin,identity.identityEpoch);
+  let response=await list();assert.equal(response.status,200);assert.deepEqual(await response.clone().json(),{value:[],userID:A,identityEpoch:identity.identityEpoch});const freshCount=rpcCalls;assert.equal((await post('/api/workspace',{operation:'project-list',input:{}},cookie,origin,'old-epoch')).status,409);assert.equal(rpcCalls,freshCount);assert.equal(response.headers.get('Cache-Control'),'no-store');assert.doesNotMatch(await response.text(),/fixture-access-token|fixture-refresh-token/);
   const before=rpcCalls;assert.equal((await post('/api/workspace',{operation:'project-list',input:{userID:B}},cookie)).status,400);assert.equal(rpcCalls,before);
   assert.equal((await post('/api/workspace',{operation:'project-save',input:{title:'Native A',document:{version:2,city:'legacy'}}},cookie)).status,400);
-  workspaceResult={id:B,title:'Native A',revision:1};response=await post('/api/workspace',{operation:'project-save',input:{title:'Native A',document:native()}},cookie);assert.equal(response.status,200);
+  workspaceResult={id:B,title:'Native A',revision:1};response=await post('/api/workspace',{operation:'project-save',input:{title:'Native A',document:native()}},cookie,origin,identity.identityEpoch);assert.equal(response.status,200);
   rpcError={code:'40001'};assert.equal((await list()).status,409);rpcError={code:'P0002'};assert.equal((await list()).status,404);rpcError={code:'42501'};assert.equal((await list()).status,403);rpcError={code:'XX000',message:'private database details'};response=await list();assert.equal(response.status,503);assert.doesNotMatch(await response.text(),/database details/);rpcError=null;
   verified=false;const prior=rpcCalls;assert.equal((await list()).status,401);assert.equal(rpcCalls,prior);verified=true;providerOwner=B;assert.equal((await list()).status,401);assert.equal(rpcCalls,prior);providerOwner=A;
   assert.equal((await post('/api/workspace',{operation:'project-list',input:{}},cookie, 'https://other.example.test')).status,403);

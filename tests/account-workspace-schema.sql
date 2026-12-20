@@ -51,8 +51,8 @@ do $$declare result jsonb;begin
  result:=public.adigungta2027_workspace_request('project-save',jsonb_build_object('title','Separate A copy','document',current_setting('fixture.native_document')::jsonb));
  assert result->>'id'<>current_setting('fixture.a_project');
  perform public.adigungta2027_workspace_request('project-delete',jsonb_build_object('id',result->>'id','expectedRevision',1));
- assert public.adigungta2027_preview_activate_product_account(repeat('v',72),'a@example.test',repeat('v',64));
- assert public.adigungta2027_preview_verify_product_session(repeat('v',72),'a@example.test',repeat('v',64));
+ assert public.adigungta2027_preview_activate_product_account(repeat('v',72),'a@example.test',repeat('d',64));
+ assert public.adigungta2027_preview_verify_product_session(repeat('v',72),'a@example.test',repeat('d',64));
  assert public.adigungta2027_preview_workspace_request('project-list','{}')='[]'::jsonb;
  assert public.adigungta2027_preview_workspace_request('profile-read','{}')->>'displayName'='';
  perform public.adigungta2027_preview_workspace_request('project-save',jsonb_build_object('title','Preview A','document',current_setting('fixture.native_document')::jsonb));
