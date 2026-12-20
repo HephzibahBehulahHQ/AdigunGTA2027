@@ -32,7 +32,7 @@ The attachments are source requirements/reference code. Their installation comma
 ## Next bounded increments
 
 1. Qualify driving/racing handling on real desktop/mobile hardware and add traffic avoidance/collisions.
-2. Add a spatial bank mission with approach, hold, pursuit and safehouse handoff; prove a full playthrough.
+2. Quay Vault supplies the solo spatial bank approach, hold, pursuit and safehouse handoff. Keyboard and simulated touch playthroughs are covered by tests/quay-browser.mjs. Networked crew systems remain pending.
 3. Implement an original combat/inventory system and one contained enemy scenario before expanding turf, VIP, fight-club and gunship missions.
 4. Add track/lap validation and the eight-event racing career.
 5. Reassess native Unity scope after the browser mechanics and acceptance criteria are approved. Do not copy uncompiled attachment scripts into a supposedly released native project.
