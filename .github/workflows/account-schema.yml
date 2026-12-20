@@ -40,6 +40,7 @@ jobs:
       - run: node tests/account-entry-browser.mjs
       - run: node tests/account-ui-browser.mjs
       - run: node tests/account-native-project-store-browser.mjs
+      - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-dialog-browser.mjs
       - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-game-browser.mjs
       - run: python3 scripts/test-account-sql.py
       - run: python3 scripts/test-workspace-sql.py
