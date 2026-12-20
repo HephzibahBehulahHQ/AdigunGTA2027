@@ -18,3 +18,10 @@ logged or placed in screenshots/artifacts. The harness must run actual assertion
 skips do not establish acceptance. Stop only this job's unique ephemeral stack with
 `--no-backup`. This test-only workflow has no release permissions and does not change
 the existing native/account release gates or activate accounts.
+
+Required runner clients: Node24, pinned Supabase CLI3.7.0, Docker on the dedicated
+hosted runner, PostgreSQL client, OpenSSL, NSS certutil and the original Chrome.
+The setup verifies mounted confirmation/magic_link/recovery templates after Kong
+readiness and restarts only its disposable Auth once before testing. The native
+case also verifies valid session restoration sends no mail and rejects a stale
+A session epoch before any new-project write with B's cookie.
