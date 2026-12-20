@@ -22,6 +22,7 @@ await context.route('**/api/account',async route=>{
  else result=owner?signed():{step:'guest',remainingMs:0,trialAvailable:false};
  await route.fulfill({json:result});
 });
+await context.route('**/api/workspace',async route=>{const body=route.request().postDataJSON();assert.equal(body.operation,'profile-read');await route.fulfill({json:{value:{displayName:owner===A?'Native fixture A':'',revision:owner===A?1:0,avatar:null},userID:owner,identityEpoch:epoch}});});
 let page;
 try{
  page=await context.newPage();const host=page.locator('#product-account-controls');
@@ -35,6 +36,7 @@ try{
  await page.waitForFunction(start=>{const state=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(state.x-start.x,state.z-start.z)>3;},{x:initial.x,z:initial.z});
  await page.keyboard.up('w');await host.locator('#open').click();
  const paused=await diagnostics();assert.equal(paused.paused,true);assert.equal(paused.voice.paused,true);
+ await host.locator('#profile').click();await host.locator('#profile-name').filter({visible:true}).waitFor();await page.waitForFunction(()=>!document.getElementById('product-account-controls').shadowRoot.getElementById('profile-name').disabled);assert.equal(await host.locator('#profile-name').inputValue(),'Native fixture A');if(process.env.GTA_TEST_SCREENSHOT_DIR)await page.screenshot({path:path.join(process.env.GTA_TEST_SCREENSHOT_DIR,'gta-profile-native-fixture.png')});await host.locator('#profile-back').click();
  await page.keyboard.down('w');await page.waitForTimeout(300);await page.keyboard.up('w');
  const still=await diagnostics();assert.equal(still.state.x,paused.state.x);assert.equal(still.state.z,paused.state.z);assert.equal(still.state.elapsed,paused.state.elapsed);
  await host.locator('#close').click();assert.equal((await diagnostics()).paused,true);
@@ -55,5 +57,5 @@ try{
  await host.locator('#open').click();const reopened=(await diagnostics()).state;
  assert.equal(reopened.city,saved.city);assert.equal(reopened.x,saved.x);assert.equal(reopened.z,saved.z);assert.equal(reopened.cash,saved.cash);
  assert.deepEqual(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),storageKey),saved);
- console.log(JSON.stringify({original3DGame:true,actualKeyboardMovement:true,nativeSaveAndContinue:true,accountDialogPausesNativeClockAndInput:true,voicePaused:true,sameBrowserABA:true,returnToAOwnSave:true,identity:'synthetic transport; not hosted account certification'}));
+ console.log(JSON.stringify({original3DGame:true,actualKeyboardMovement:true,nativeSaveAndContinue:true,accountDialogPausesNativeClockAndInput:true,profileNativeIntegration:true,voicePaused:true,sameBrowserABA:true,returnToAOwnSave:true,identity:'synthetic transport; not hosted account certification'}));
 }catch(error){if(page){console.error('NATIVE ACCOUNT FAILURE',await page.evaluate(()=>({path:location.pathname,training:!!document.getElementById('training'),ready:document.readyState,account:document.getElementById('product-account-controls')?.shadowRoot?.getElementById('status')?.textContent,dialogOpen:document.getElementById('product-account-controls')?.shadowRoot?.querySelector('dialog')?.open,gameVisible:document.getElementById('game')?getComputedStyle(document.getElementById('game')).visibility:null,welcomeVisible:document.getElementById('welcome')?getComputedStyle(document.getElementById('welcome')).visibility:null})));await page.evaluate(()=>{const root=document.getElementById('product-account-controls')?.shadowRoot;for(const id of ['email','password','code']){const field=root?.getElementById(id);if(field)field.value='';}});await page.screenshot({path:'/workspace/account-rollout-previews/gta-native-account-failure.png'});}throw error;}finally{await context.close();await browser.close();await server.close();}
