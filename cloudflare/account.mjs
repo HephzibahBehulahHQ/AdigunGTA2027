@@ -69,7 +69,7 @@ function readCookie(request, name) {
 async function guestTrial(body, request, env) {
   const session = await checkedSession(request,env);
   if(session)return reply(200,{step:'signed-in',userID:session.userID,identityEpoch:session.identityEpoch,email:session.email,remainingMs:session.expiresAt-Date.now()});
-  const challenge=await open(env,readCookie(request,cookieName));const pending=challenge?.expiresAt>Date.now()&&challenge.origin===new URL(request.url).origin&&['register','sign-in','reset-password'].includes(challenge.mode)?{challengePending:true,mode:challenge.mode}:{};
+  const challenge=await open(env,readCookie(request,cookieName));const pending=challenge?.expiresAt>Date.now()&&challenge.origin===new URL(request.url).origin&&typeof challenge.challengeID==='string'&&/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i.test(challenge.challengeID)&&['register','sign-in','reset-password'].includes(challenge.mode)?{challengePending:true,mode:challenge.mode,challengeID:challenge.challengeID}:{};
   const saved = readCookie(request, guestCookieName);
   const trial = saved ? await open(env, saved) : null;
   const now = Date.now();
@@ -136,7 +136,7 @@ async function begin(body, env, origin) {
     email,
     create_user: mode === "register",
   });
-  if (sent.status === 429) return reply(429, { error: "wait-and-retry" });
+  if (sent.status === 429) return reply(429, { error: "wait-and-retry" },undefined,credibleRetryAfter(sent));
   if (!sent.ok) {
     const detail = await sent.json().catch(() => null);
     const code = detail?.error_code ?? detail?.code;
@@ -148,7 +148,9 @@ async function begin(body, env, origin) {
     }
   }
 
+  const challengeID=crypto.randomUUID();
   const challenge = await seal(env, {
+    challengeID,
     mode,
     email,
     passwordProof,
@@ -157,7 +159,7 @@ async function begin(body, env, origin) {
   });
   return reply(
     200,
-    { step: "verify" },
+    { step: "verify",challengeID },
     cookie(challenge, challengeTime / 1000),
   );
 }
@@ -168,6 +170,7 @@ async function verify(body, request, env, origin) {
   if (
     !challenge ||
     challenge.origin !== origin ||
+    typeof body.challengeID!=='string'||body.challengeID!==challenge.challengeID ||
     challenge.expiresAt <= Date.now()
   )
     return reply(400, { error: "email-code-request-required" });
@@ -178,7 +181,7 @@ async function verify(body, request, env, origin) {
     token: body.code,
     type: "email",
   });
-  if (checked.status === 429) return reply(429, { error: "wait-and-retry" });
+  if (checked.status === 429) return reply(429, { error: "wait-and-retry" },undefined,credibleRetryAfter(checked));
   if (checked.status >= 500)
     return reply(503, { error: "account-unavailable" });
   if (!checked.ok)
@@ -265,12 +268,15 @@ async function rpc(env, name, data, token) {
   return allowed;
 }
 
-function reply(status, payload, setCookie) {
+function credibleRetryAfter(response){const value=response.headers.get('Retry-After');if(!value)return;if(/^\d{1,6}$/.test(value)&&Number(value)<=86400)return value;const date=Date.parse(value);if(!/^\d+$/.test(value)&&Number.isFinite(date)&&date>=Date.now()-60000&&date<=Date.now()+604800000)return value}
+
+function reply(status, payload, setCookie,retryAfter) {
   const headers = new Headers({
     "Cache-Control": "private, no-store",
     "Cloudflare-CDN-Cache-Control":"no-store",
     "X-Content-Type-Options": "nosniff",
   });
+  if(retryAfter)headers.set('Retry-After',retryAfter);
   for (const value of [setCookie].flat().filter(Boolean))
     headers.append("Set-Cookie", value);
   return Response.json(payload, { status, headers });

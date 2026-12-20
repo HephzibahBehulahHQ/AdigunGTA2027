@@ -27,10 +27,10 @@ function post(data, cookie = "", from = origin) {
     env,
   );
 }
-const begin = (mode, value = password) =>
-  post({ step: "begin", mode, email, password: value });
-const verify = (cookie, code = "123456") =>
-  post({ step: "verify", code }, cookie);
+const attempts=new Map();
+const begin = async(mode,value=password)=>{const response=await post({step:'begin',mode,email,password:value});const data=await response.clone().json();if(data.challengeID)attempts.set(cookieFrom(response),data.challengeID);return response};
+const verify = (cookie, code = "123456",challengeID=attempts.get(cookie)) =>
+  post({ step: "verify", code,challengeID }, cookie);
 const cookieFrom = (response) =>
   response.headers.get("Set-Cookie").split(";")[0];
 
@@ -93,7 +93,7 @@ test("product registration and every sign-in require email OTP before releasing 
     );
     assert.equal(crossOrigin.status, 403);
     const registration = await begin("register");
-    assert.deepEqual(await registration.json(), { step: "verify" });
+    assert.deepEqual(await registration.json(), { step: "verify",challengeID:attempts.get(cookieFrom(registration)) });
     assert.match(
       registration.headers.get("Set-Cookie"),
       /Secure; HttpOnly; SameSite=Lax/,
@@ -111,7 +111,7 @@ test("product registration and every sign-in require email OTP before releasing 
     assert.equal((await begin("sign-in", "An unrelated password")).status, 401);
     assert.equal(sent, 1);
     const login = await begin("sign-in");
-    assert.deepEqual(await login.json(), { step: "verify" });
+    assert.deepEqual(await login.json(), { step: "verify",challengeID:attempts.get(cookieFrom(login)) });
     assert.equal(sent, 2);
     const signedIn = await verify(cookieFrom(login));
     assert.equal(signedIn.headers.get("Cache-Control"), "private, no-store");
@@ -129,7 +129,7 @@ test("product registration and every sign-in require email OTP before releasing 
       /^__Host-adigungta2027-session=;.*Max-Age=0/);
     const replacement = "New product password 222";
     const recovery = await begin("reset-password", replacement);
-    assert.deepEqual(await recovery.json(), { step: "verify" });
+    assert.deepEqual(await recovery.json(), { step: "verify",challengeID:attempts.get(cookieFrom(recovery)) });
     assert.equal((await verify(cookieFrom(recovery), "000000")).status, 401);
     assert.deepEqual(await (await verify(cookieFrom(recovery))).json(), {
       step: "password-reset",
@@ -191,3 +191,8 @@ test('oversized bodies cancel the stream before JSON/provider work',async()=>{le
 
 
 test('provider JWT cookie budget fails closed rather than minting an oversized session',async()=>{let token='x'.repeat(2500);const provider=mock.method(globalThis,'fetch',async url=>url.pathname==='/auth/v1/verify'?Response.json({access_token:token,refresh_token:'provider-only-refresh',expires_in:3600,user:{id:'11111111-1111-4111-8111-111111111111',email,email_confirmed_at:'now',is_anonymous:false}}):url.pathname==='/auth/v1/otp'?Response.json({}):Response.json(true));try{let start=await begin('sign-in');let result=await verify(cookieFrom(start));assert.equal(result.status,200);const cookies=result.headers.getSetCookie();assert.ok(cookies.some(value=>value.startsWith('__Host-adigungta2027-session=')));for(const value of cookies)assert.ok(Buffer.byteLength(value)<=3800);token='x'.repeat(2800);start=await begin('sign-in');result=await verify(cookieFrom(start));assert.equal(result.status,503);assert.equal(result.headers.getSetCookie().some(value=>value.startsWith('__Host-adigungta2027-session=')),false)}finally{provider.mock.restore()}});
+
+
+test('cross-tab or missing challenge identifiers are rejected before provider verification',async()=>{let verified=0;const provider=mock.method(globalThis,'fetch',async url=>{if(url.pathname==='/auth/v1/verify')verified++;return Response.json({})});try{const first=await begin('register');const second=await begin('register');const firstID=attempts.get(cookieFrom(first)),secondCookie=cookieFrom(second);assert.notEqual(firstID,attempts.get(secondCookie));assert.equal((await verify(secondCookie,'123456',firstID)).status,400);assert.equal((await post({step:'verify',code:'123456'},secondCookie)).status,400);assert.equal(verified,0);const resumed=await(await post({step:'guest'},secondCookie)).json();assert.equal(resumed.challengeID,attempts.get(secondCookie));assert.equal(resumed.challengePending,true);assert.equal(JSON.stringify(resumed).includes(email),false)}finally{provider.mock.restore()}});
+
+test('credible provider Retry-After is forwarded for request and verify without an invented countdown',async()=>{let limited=true,header='90';const provider=mock.method(globalThis,'fetch',async url=>url.pathname==='/auth/v1/otp'?limited?Response.json({},{status:429,headers:{'Retry-After':header}}):Response.json({}):Response.json({},{status:429,headers:{'Retry-After':header}}));try{let result=await begin('register');assert.equal(result.status,429);assert.equal(result.headers.get('Retry-After'),'90');header='not-a-delay';result=await begin('register');assert.equal(result.headers.has('Retry-After'),false);limited=false;const start=await begin('register');header=new Date(Date.now()+120000).toUTCString();result=await verify(cookieFrom(start));assert.equal(result.status,429);assert.equal(result.headers.get('Retry-After'),header)}finally{provider.mock.restore()}});
