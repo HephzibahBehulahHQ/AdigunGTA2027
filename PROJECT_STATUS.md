@@ -262,3 +262,9 @@ While in a car, open Pause / Menu and choose Cockpit. Choose Restore previous ca
 Local Chrome checks cover Hamburg keyboard and simulated touch driving, camera restoration, braking and on-foot unavailability. Captures are from Hamburg at rest.
 
 [Desktop](docs/previews/cockpit-desktop.png) · [Phone](docs/previews/cockpit-phone.png) · [Driving](docs/previews/cockpit-local.json)
+
+## Civilian traffic wheels
+
+All six mapped city pilots use shared instanced tires and rims on civilian cars. The wheel phase follows each actor's accumulated lane travel. Turning uses a short front-wheel deflection from observed heading changes. Junction position snaps and traffic redistribution add no roll. This visual change leaves civilian controls, right-of-way, physics, police and race rivals unchanged. Two shared draw batches cover the civilian wheels. No frame rate claim follows.
+
+Local Hamburg keyboard and Bremen simulated touch checks verified motion, braking, paused wheel state and viewport bounds. See the [measurements](docs/previews/traffic-wheels-local.json) and [Bremen capture](docs/previews/traffic-wheels-phone.png).
