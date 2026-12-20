@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/freight-main-CGGEZLsv.js","assets/bootstrap-CeL56Xpa.js","assets/freight-text-C_k05fYi.js","assets/three-D4M9Y6F8.js","assets/characters-C8Rdcb3Z.js","assets/RoundedBoxGeometry-BwlW5YQp.js"])))=>i.map(i=>d[i]);
-import{b as o,_}from"./bootstrap-CeL56Xpa.js";o(()=>_(()=>import("./freight-main-CGGEZLsv.js"),__vite__mapDeps([0,1,2,3,4,5])));

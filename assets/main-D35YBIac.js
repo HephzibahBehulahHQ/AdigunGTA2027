@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/main-CKUpsAXH.js","assets/bootstrap-CeL56Xpa.js","assets/hamburg-world-DT6nToTU.js","assets/world-vI2lwxfA.js","assets/characters-C8Rdcb3Z.js","assets/three-D4M9Y6F8.js","assets/RoundedBoxGeometry-BwlW5YQp.js"])))=>i.map(i=>d[i]);
-import{b as o,_}from"./bootstrap-CeL56Xpa.js";/* empty css              */o(()=>_(()=>import("./main-CKUpsAXH.js"),__vite__mapDeps([0,1,2,3,4,5,6])));
