@@ -1,10 +1,20 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "88c4521fe9f122cade55",
-  "sourceCommit": "a09b052cff80dfeec650b371f81c01bb45cdad48",
+  "sourceCommit": "9ad061b8bafc809cfd2101990777610b7807076d",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "sky-freight",
+      "source": "lua-15",
+      "entry": "freight.html",
+      "setting": "fictional offshore airfield",
+      "objective": "board, release, land and deliver a truck",
+      "levels": 3,
+      "network": "solo",
+      "save": "isolated records"
+    },
     {
       "id": "harbour-pulse",
       "source": "lua-20",
