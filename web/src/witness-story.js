@@ -22,9 +22,46 @@ const lines={
  cautious:['It’ll take time to trust you again.','Es dauert, bis ich dir wieder vertraue.','Yóò gba àkókò kí n tó tún gbẹ́kẹ̀ lé ọ.','E go take time before I trust you again.'],
  continue:['Continue','Weiter','Tẹ̀ síwájú','Continue'],
 };
+// Hephzibah distinguishes what she saw at the wheel from the witness's view.
+// The route, incident facts and trust rewards remain the same for both drivers.
+const hephzibahLines={
+ cleared:[
+  'Hephzibah, you stopped. Tell me what you saw from the driver’s seat.',
+  'Hephzibah, du hast angehalten. Was hast du vom Steuer aus gesehen?',
+  'Hephzibah, o dúró. Kí lo rí níbi tí o jókòó sí gẹ́gẹ́ bí awakọ̀?',
+  'Hephzibah, you stop. Wetin you see from where you sit dey drive?'],
+ caught:[
+  'Hephzibah, the patrol stopped you. What made you keep driving?',
+  'Hephzibah, die Streife hat dich angehalten. Warum bist du weitergefahren?',
+  'Hephzibah, ọlọ́pàá dá ọ dúró. Kí ló mú kí o máa wakọ̀ lọ?',
+  'Hephzibah, police stop you. Wetin make you keep driving?'],
+ escaped:[
+  'Hephzibah, you lost the patrol. I still need to know what you saw.',
+  'Hephzibah, du hast die Streife abgehängt. Was hast du selbst gesehen?',
+  'Hephzibah, o sá fún ọlọ́pàá. Mo ṣì fẹ́ mọ ohun tí o rí fúnra rẹ.',
+  'Hephzibah, you escape police. I still wan know wetin you see yourself.'],
+ question:[
+  'They may have seen more. Will you bring me your account now or get their recording at Jungfernstieg first?',
+  'Vielleicht hat die Person mehr gesehen. Bringst du mir gleich deinen Bericht oder holst du erst die Aufnahme am Jungfernstieg?',
+  'Ẹlẹ́rìí náà lè ti rí ju ìwọ lọ. Ṣé o máa mú àlàyé rẹ wá báyìí, àbí o máa kọ́kọ́ lọ gba ohùn rẹ̀ ní Jungfernstieg?',
+  'The witness fit see more. You go bring your own story now or collect the recording for Jungfernstieg first?'],
+ direct:['I’ll report just what I saw','Ich berichte nur, was ich sah','Ohun tí mo rí nìkan ni màá sọ','Na wetin I see I go talk'],
+ verify:['I’ll get the other side too','Ich hole auch die andere Aussage','Màá tún gba ọ̀rọ̀ ẹlẹ́rìí náà','I go collect the other side too'],
+ filed:[
+  'Hephzibah, thanks for sticking to what you saw. I’ll ask the witness about the rest.',
+  'Hephzibah, danke für deinen Bericht. Zum Rest befrage ich die Person vor Ort.',
+  'Hephzibah, o ṣe fún ṣíṣàlàyé ohun tí o rí. Màá béèrè ìyókù lọ́wọ́ ẹlẹ́rìí náà.',
+  'Hephzibah, thanks as you talk wetin you see. I go ask the witness about the rest.'],
+ both:[
+  'Hephzibah, now I can compare the view from the car with the witness recording.',
+  'Hephzibah, jetzt kann ich deine Sicht aus dem Wagen mit der Aufnahme vergleichen.',
+  'Hephzibah, mo lè fi ohun tí o rí nínú ọkọ wé ọ̀rọ̀ ẹlẹ́rìí náà báyìí.',
+  'Hephzibah, now I fit compare wetin you see from the motor with wetin the witness talk.'],
+};
 export function witnessText(s,key){
  const index={en:0,de:1,yo:2,pcm:3}[s.language];
- return lines[key][index];
+ const script=s.driver==='hephzibah'&&Object.hasOwn(hephzibahLines,key)?hephzibahLines:lines;
+ return script[key][index];
 }
 function trustLine(s){return witnessText(s,'trust')+' '+s.story.witness.trust;}
 export function witnessAction(s){
@@ -59,9 +96,10 @@ export function witnessInteract(s,{open,close,toast,save}){
  const w=s.story.witness,t=k=>witnessText(s,k);
  if(w.phase==='choice'){
   offered.add(w);
+  const driver=s.driver==='hephzibah'?'Hephzibah':'Isaac';
   open(t('title'),'<p class="eyebrow">'+trustLine(s)+'</p><p class="modal-desc"><b>Nia</b> · '+
    t(w.outcome)+' '+t(w.kind)+' '+t('question')+'</p><div class="buttons">'+
-   ['direct','verify'].map((key,i)=>'<button id="witness-'+key+'">Isaac · '+t(key)+' (+'+(i+1)+')</button>').join('')+'</div>');
+   ['direct','verify'].map((key,i)=>'<button id="witness-'+key+'">'+driver+' · '+t(key)+' (+'+(i+1)+')</button>').join('')+'</div>');
   for(const key of ['direct','verify'])document.getElementById('witness-'+key).onclick=()=>{
    if(!witnessDecide(s,key))return;
    close();save();toast(witnessObjective(s));

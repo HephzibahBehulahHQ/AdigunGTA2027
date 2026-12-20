@@ -27,6 +27,11 @@ try{
  await page.locator('#console-play').click();
  await page.locator('#start').click();
  await page.locator('#hud').waitFor();
+ if(process.env.PARTNER_TEST==='1'){
+  await page.locator('#pause').click();
+  await page.locator('#change-driver').click();
+  await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().render.driver==='hephzibah');
+ }
  const start=await diag();
  assert.ok(start.playing&&!start.paused&&start.state.inCar);
  assert.equal(start.state.wanted,0);
@@ -80,6 +85,7 @@ try{
  assert.equal(choice.state.story.witness.kind,'building');
  assert.match(await page.locator('#modal').innerText(),/Nia/);
  assert.equal(await page.locator('#witness-direct').isVisible(),true);
+ assert.ok((await verify.innerText()).includes(process.env.PARTNER_TEST==='1'?'Hephzibah':'Isaac'));
  await shot('witness');
  await verify.click();
  await page.locator('#objective').filter({hasText:'Jungfernstieg'}).waitFor();
@@ -90,6 +96,8 @@ try{
  assert.equal(route.state.cash,cleared.state.cash);
  assert.ok(route.render.roadArrows.count>0,'witness road arrows');
  await shot('verify');
+ await page.locator('#pause').click();
+ assert.ok(await page.locator('#change-driver').isDisabled());
  assert.deepEqual(errors,[]);
  console.log('PASS Hamburg keyboard collision, patrol, stop, ticket and Nia verification route',
   {origin,emergency,ticket,cash:cleared.state.cash,witness:route.state.story.witness});
