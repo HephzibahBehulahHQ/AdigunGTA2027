@@ -1,10 +1,20 @@
 {
   "product": "AdigunGTA2027",
   "publicAssetRevision": "88c4521fe9f122cade55",
-  "sourceCommit": "5e47ac9b897c6d3a071854a47382363ceadf4684",
+  "sourceCommit": "1d22d02965316330f66869dffe689e3bd5816006",
   "entry": "index.html",
   "studio": "Enter Hamburg",
   "standaloneScenarios": [
+    {
+      "id": "breakwater-watch",
+      "source": "lua-17",
+      "entry": "watch.html",
+      "setting": "owned waterfront loft",
+      "objective": "defend the console against three waves",
+      "levels": 3,
+      "network": "solo",
+      "save": "isolated records"
+    },
     {
       "id": "sky-freight",
       "source": "lua-15",
