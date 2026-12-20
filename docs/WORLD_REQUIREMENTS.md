@@ -89,3 +89,7 @@ PR37 extends sourced player-position/route maps to Frankfurt, Lübeck, Bremen an
 ## Original vehicle body and road-wheel motion milestone
 
 PR38 publishes an original shaped base sedan and player road-wheel roll/front-yaw derived from actual travel in all six mapped-city pilots. `VEHICLE_MODEL.md` and `vehicle-model-release.json` record native controls, geometry limits and actual public bytes/checks. Traffic/police wheel motion, cockpit, boarding/doors, passengers, mechanical steering-wheel input, suspension/traction and real-device performance remain unfinished. This adds neither geography nor completed scenarios.
+
+## Driver steering increment
+
+The shared six-city player sedan now turns its three-spoke steering wheel at ten times the smoothed front-wheel angle inferred from travel. The existing external vehicle view shows the cabin. This visual link adds no physics, hand tracking, full cockpit or passenger system. Local Hamburg Chrome keyboard and simulated mobile multi-touch runs checked column and front yaw, braking, pause, exit and scroll bounds. See [phone capture](previews/steering-phone.png) and [measurements](previews/steering-local.json). These captures show the stopped inspection view. The measurements record motion.

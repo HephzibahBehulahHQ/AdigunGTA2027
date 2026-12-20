@@ -250,3 +250,7 @@ PR37 merged as `a46caf98cc9ce847e389adf50301747cf34cc675` after required CI 5016
 ## Verified cooperative relay release
 
 PR40 merged as `e42ea8bb6c7da9cd961066f8248efcbbb47cbd5d` after all 17 exact-head required jobs passed (CI 50201230380; 161 source tests and fifteen browser groups). Pages 50202616587 succeeded. Actual normal-CA public checks matched 137 runtime files and passed full native keyboard and CDP multi-touch relay success, guard capture/retry, four-language layouts and records. Seven standalone games and six bounded city pilots are now published. This local two-character gate-assistance variant does not implement source gunfire, multiplayer or wider world completion. [Receipt](docs/relay-release.json).
+
+## Driver steering increment
+
+The shared six-city player sedan now turns its three-spoke steering wheel at ten times the smoothed front-wheel angle inferred from travel. The existing external vehicle view shows the cabin. This visual link adds no physics, hand tracking, full cockpit or passenger system. Local Hamburg Chrome keyboard and simulated mobile multi-touch runs checked column and front yaw, braking, pause, exit and scroll bounds. See [phone capture](docs/previews/steering-phone.png) and [measurements](docs/previews/steering-local.json). These captures show the stopped inspection view. The measurements record motion.

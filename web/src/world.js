@@ -23,8 +23,20 @@ export function carMesh(color=0xd4af37,police=false,animated=false){
  const interior=new THREE.Group();interior.name='vehicle-interior';g.add(interior);
  for(const x of [-.8,.8]){box(interior,x,1.53,.2,.85,.18,1.1,rubber);box(interior,x,1.88,.65,.85,.78,.18,rubber);}
  box(interior,0,1.75,-1.35,3.05,.32,.45,rubber);
- const steering=new THREE.Mesh(new THREE.TorusGeometry(.3,.045,6,16),rubber);steering.name='steering-wheel';steering.position.set(-.8,1.95,-.85);steering.rotation.x=-.45;interior.add(steering);
- box(interior,0,1.48,.5,.3,.2,1.2,paint);
+ const steering=new THREE.Mesh(new THREE.TorusGeometry(.3,.045,6,16),rubber);steering.name='steering-wheel';steering.position.set(-.8,1.95,-.85);steering.rotation.x=-.45;
+ if(animated){
+  // Batch rim, hub and spokes separately from the fixed dashboard.
+  const pivot=new THREE.Group();pivot.name='driver-steering';
+  pivot.position.copy(steering.position);pivot.rotation.x=steering.rotation.x;
+  steering.position.set(0,0,0);steering.rotation.x=0;
+  const leather=mat(0x424952,{roughness:.5});
+  steering.material=leather;pivot.add(steering);
+  box(pivot,0,0,.01,.19,.15,.09,leather);
+  box(pivot,0,0,0,.59,.045,.045,leather);
+  box(pivot,0,-.15,0,.055,.3,.045,leather);
+  batch(pivot);interior.add(pivot);
+ }else interior.add(steering);
+ box(interior,0,1.48,.5,.3,.2,1.2,animated?rubber:paint);
 
  if(police){box(g,0,2.65,.3,2.5,.25,.6,mat(0x172236));g.userData.red=box(g,-.7,2.85,.3,1,.2,.6,mat(0xf53f52,{emissive:0xf53f52,emissiveIntensity:2}));g.userData.blue=box(g,.7,2.85,.3,1,.2,.6,mat(0x3e81ff,{emissive:0x3e81ff,emissiveIntensity:2}));}
  batch(interior);const signals=police?[g.userData.red,g.userData.blue]:[];for(const light of signals)g.remove(light);batch(g);for(const light of signals)g.add(light);return g;
