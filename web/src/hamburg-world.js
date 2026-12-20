@@ -1,4 +1,5 @@
 import {createTrafficWheels} from './traffic-wheels.js';
+import {createRearView} from './rear-view.js';
 import {createCockpit} from './cockpit.js';
 import {applyWheelPose,wheelMotion,wheelPose} from './vehicle-wheels.js';
 import {createCharacterSystem,detailedPedestrians} from './characters.js';
@@ -50,6 +51,7 @@ export function createHamburgWorld(canvas,{regional=false,onCharacterError=()=>{
  const rainGeo=new THREE.BufferGeometry(),rainArray=new Float32Array(600);for(let i=0;i<600;i++)rainArray[i]=(rand()-.5)*100;rainGeo.setAttribute('position',new THREE.BufferAttribute(rainArray,3));const rain=new THREE.Points(rainGeo,new THREE.PointsMaterial({color:0xc2dae9,size:.12,transparent:true,opacity:.6}));scene.add(rain);
  function resize(quality='auto'){if(quality==='4k'){renderer.setPixelRatio(1);renderer.setSize(3840,2160,false);camera.aspect=3840/2160;}else{renderer.setPixelRatio(quality==='low'?1:Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;}camera.updateProjectionMatrix();}
  const trafficWheels=createTrafficWheels(scene,traffic);
+ let rearView;
  const cockpit=createCockpit(scene,camera);
  const ray=new THREE.Raycaster(),look=new THREE.Vector3(),desired=new THREE.Vector3();
  function update(s,dt,attract=false,visualDt=dt){elapsed+=dt;interactionLeft=Math.max(0,interactionLeft-visualDt);if(selected!==s.car){scene.remove(player);const fresh=carMesh(CARS[s.car].color,false,true);player.clear();while(fresh.children.length)player.add(fresh.children[0]);scene.add(player);selected=s.car;}player.position.set(s.inCar?s.x:s.carX,.25,s.inCar?s.z:s.carZ);player.rotation.y=s.inCar?s.heading:s.carHeading;
@@ -70,9 +72,12 @@ export function createHamburgWorld(canvas,{regional=false,onCharacterError=()=>{
   trafficWheels.update(dt);
   const inside=mode==='cockpit'&&!attract;
   const leaving=!!cockpit.reading()&&!inside;
+  if(leaving){rearView?.dispose();rearView=null;}
   cockpit.update(player,s,inside);
   if(inside){
    person.visible=false;
+   rearView??=createRearView(scene);
+   rearView.render(renderer,player,camera.aspect,dt);
    look.set(0,0,-1).applyQuaternion(camera.quaternion).add(camera.position);
    renderer.render(scene,camera);
    return;
@@ -87,5 +92,5 @@ export function createHamburgWorld(canvas,{regional=false,onCharacterError=()=>{
    if(mode!=='vehicle'&&mode!=='cockpit')previousMode=mode;
    mode=view;
   }
- },setCamera(v){mode=v;},relocate(s){previousVehiclePose=null;wheelRoll=wheelSteer=0;life.focus(s,true);camera.position.set(s.x+Math.sin(s.heading)*24+4,16,s.z+Math.cos(s.heading)*24);camera.lookAt(s.x,2,s.z);},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',cameraMode:mode,instruments:cockpit.reading(),trafficWheels:trafficWheels.stats(),vehicleWheels:wheelPose(player),steeringAngle:player.getObjectByName('driver-steering')?.rotation.z,guidanceTarget:{x:ring.position.x,z:ring.position.z,visible:ring.visible},characters:{...characters.stats(),detailedPedestrianLimit:pedestrianDetailLimit,cameraDistance:camera.position.distanceTo(look),cameraHeight:camera.position.y},region:map.name+' OSM district',width:v.x,height:v.y,buildings:map.buildings.length,roadSegments:map.roads.length,parks:map.parks.length,streetFeatures:featureCounts,landmarkProfiles:(regional?[]:LANDMARKS).filter(l=>l.building).map(l=>l.id),storyCharacters:npcs.length,traffic:traffic.length,pedestrians:walkers.length,streetSigns,signalHeads:signalPositions.length,ambient:life.stats(),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
+ },setCamera(v){mode=v;},relocate(s){previousVehiclePose=null;wheelRoll=wheelSteer=0;life.focus(s,true);camera.position.set(s.x+Math.sin(s.heading)*24+4,16,s.z+Math.cos(s.heading)*24);camera.lookAt(s.x,2,s.z);},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',cameraMode:mode,instruments:cockpit.reading(),rearView:rearView?.stats()??null,trafficWheels:trafficWheels.stats(),vehicleWheels:wheelPose(player),steeringAngle:player.getObjectByName('driver-steering')?.rotation.z,guidanceTarget:{x:ring.position.x,z:ring.position.z,visible:ring.visible},characters:{...characters.stats(),detailedPedestrianLimit:pedestrianDetailLimit,cameraDistance:camera.position.distanceTo(look),cameraHeight:camera.position.y},region:map.name+' OSM district',width:v.x,height:v.y,buildings:map.buildings.length,roadSegments:map.roads.length,parks:map.parks.length,streetFeatures:featureCounts,landmarkProfiles:(regional?[]:LANDMARKS).filter(l=>l.building).map(l=>l.id),storyCharacters:npcs.length,traffic:traffic.length,pedestrians:walkers.length,streetSigns,signalHeads:signalPositions.length,ambient:life.stats(),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
 }

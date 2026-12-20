@@ -1,0 +1,108 @@
+{
+  "origin": "http://127.0.0.1:4217",
+  "scope": "Native spawn driving/turn/brake, visual wheel motion, pause and on-foot isolation; not a new physics model or completed mission",
+  "cases": [
+    {
+      "mobile": false,
+      "input": "Native keyboard",
+      "nativeDrivingAndFrontSteering": true,
+      "brakeAndPause": true,
+      "onFootDoesNotRollCar": true,
+      "cashUnchanged": true,
+      "noOverflow": true,
+      "instruments": {
+        "speed": 58,
+        "gear": "D",
+        "energy": 100,
+        "ev": false
+      },
+      "rearView": {
+        "frames": 9,
+        "position": [
+          397.6648566926444,
+          1.6150000000000002,
+          -78.1629473640632
+        ],
+        "width": 0.17250000000000001,
+        "height": 0.069,
+        "centerY": 0.5965
+      },
+      "steeringAngle": 4.793307005335477,
+      "wheelsWhileTurning": [
+        {
+          "front": true,
+          "steer": 0.47933070053354776,
+          "roll": -4.881388381268234
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -4.881388381268234
+        },
+        {
+          "front": true,
+          "steer": 0.47933070053354776,
+          "roll": -4.881388381268234
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -4.881388381268234
+        }
+      ],
+      "frameMs": 383.386666666766
+    },
+    {
+      "mobile": true,
+      "input": "Native CDP multi-touch acceleration/steering and brake/reverse control",
+      "nativeDrivingAndFrontSteering": true,
+      "brakeAndPause": true,
+      "onFootDoesNotRollCar": true,
+      "cashUnchanged": true,
+      "noOverflow": true,
+      "instruments": {
+        "speed": 75,
+        "gear": "D",
+        "energy": 100,
+        "ev": false
+      },
+      "rearView": {
+        "frames": 16,
+        "position": [
+          396.07472682269844,
+          1.6150000000000002,
+          -81.64080355225299
+        ],
+        "width": 0.5972923076923078,
+        "height": 0.069,
+        "centerY": 0.565
+      },
+      "steeringAngle": 2.927163222349802,
+      "wheelsWhileTurning": [
+        {
+          "front": true,
+          "steer": 0.2927163222349802,
+          "roll": -6.161492836860211
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -6.161492836860211
+        },
+        {
+          "front": true,
+          "steer": 0.2927163222349802,
+          "roll": -6.161492836860211
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -6.161492836860211
+        }
+      ],
+      "frameMs": 285.3151515151515
+    }
+  ],
+  "errors": [],
+  "checkedAt": "2026-12-20T09:39:45.506Z"
+}
