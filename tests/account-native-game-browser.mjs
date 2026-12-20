@@ -1,0 +1,59 @@
+// Actual original 3D game and native saves; identity transport is synthetic.
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createServer} from 'vite';
+import {chromium} from '@playwright/test';
+import {publicRevision} from '../scripts/public-revision.mjs';
+const repository=path.resolve(fileURLToPath(new URL('../',import.meta.url)));
+const server=await createServer({configFile:false,root:path.join(repository,'web'),publicDir:path.join(repository,'public'),define:{__PRODUCT_ACCOUNTS_ENABLED__:'true',__PUBLIC_REVISION__:JSON.stringify(publicRevision(path.join(repository,'public')))},server:{host:'127.0.0.1',port:0,fs:{allow:[repository]}}});
+await server.listen();
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||'/usr/bin/chromium',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+const context=await browser.newContext({viewport:{width:1280,height:800},serviceWorkers:'block'});
+context.setDefaultTimeout(15000);
+const A='11111111-1111-4111-8111-111111111111',B='22222222-2222-4222-8222-222222222222',challenge='33333333-3333-4333-8333-333333333333';
+let owner=A,nextOwner=A,epoch='44444444-4444-4444-8444-444444444444';
+const signed=()=>({step:'signed-in',userID:owner,identityEpoch:epoch,remainingMs:180000});
+await context.route('**/api/account',async route=>{
+ const body=route.request().postDataJSON();let result;
+ if(body.step==='sign-out'){owner=null;result={step:'signed-out',remoteRevocationConfirmed:true};}
+ else if(body.step==='begin')result={step:'verify',challengeID:challenge};
+ else if(body.step==='verify'){owner=nextOwner;epoch=crypto.randomUUID();result=signed();}
+ else result=owner?signed():{step:'guest',remainingMs:0,trialAvailable:false};
+ await route.fulfill({json:result});
+});
+let page;
+try{
+ page=await context.newPage();const host=page.locator('#product-account-controls');
+ const diagnostics=()=>page.evaluate(()=>window.__ADIGUN_DIAGNOSTICS__());
+ const ready=()=>page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__?.().render.region==='Hamburg OSM district'&&getComputedStyle(document.getElementById('game')).visibility!=='hidden',null,{timeout:60000});
+ await page.goto('http://127.0.0.1:'+server.httpServer.address().port);
+ await ready();await page.locator('#training').click();
+ await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().playing&&window.__ADIGUN_DIAGNOSTICS__().state.city==='legacy');
+ const initial=(await diagnostics()).state;
+ await page.keyboard.down('w');
+ await page.waitForFunction(start=>{const state=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(state.x-start.x,state.z-start.z)>3;},{x:initial.x,z:initial.z});
+ await page.keyboard.up('w');await host.locator('#open').click();
+ const paused=await diagnostics();assert.equal(paused.paused,true);assert.equal(paused.voice.paused,true);
+ await page.keyboard.down('w');await page.waitForTimeout(300);await page.keyboard.up('w');
+ const still=await diagnostics();assert.equal(still.state.x,paused.state.x);assert.equal(still.state.z,paused.state.z);assert.equal(still.state.elapsed,paused.state.elapsed);
+ await host.locator('#close').click();assert.equal((await diagnostics()).paused,true);
+ await page.locator('#save').click();
+ const storageKey='hb-adigungta2027-private-v1:'+A+':hb-adigungta2027-save-v1';
+ await page.waitForFunction(key=>localStorage.getItem(key)!==null,storageKey);
+ const saved=await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),storageKey);
+ assert.equal(saved.version,2);assert.equal(saved.city,'legacy');assert.equal(saved.x,paused.state.x);assert.equal(saved.z,paused.state.z);
+ async function logout(){if(await page.locator('#modal').isVisible())await page.locator('#modal #close').click();await host.locator('#open').click();await host.locator('#logout').click();assert.equal(await page.locator('#game').evaluate(node=>getComputedStyle(node).visibility),'hidden');}
+ async function signInAs(user){nextOwner=user;await host.locator('#email').fill('native-fixture@example.test');await host.locator('#password').fill('synthetic-fixture-password');await host.locator('#submit').click();await host.locator('#code').fill('123456');await host.locator('#submit').click();await host.locator('#status').filter({hasText:'Account changed'}).waitFor();await host.locator('#reload').click();await ready();}
+ await logout();await signInAs(B);
+ assert.equal(await page.locator('#continue').isVisible(),false);
+ assert.equal((await diagnostics()).playing,false);
+ assert.equal(await page.evaluate(async()=>{const {gameStorage}=await import('/src/accounts/private-storage.js');return gameStorage().getItem('hb-adigungta2027-save-v1');}),null);
+ await logout();await signInAs(A);
+ assert.equal(await page.locator('#continue').isVisible(),true);await page.locator('#continue').click();
+ await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().playing);
+ await host.locator('#open').click();const reopened=(await diagnostics()).state;
+ assert.equal(reopened.city,saved.city);assert.equal(reopened.x,saved.x);assert.equal(reopened.z,saved.z);assert.equal(reopened.cash,saved.cash);
+ assert.deepEqual(await page.evaluate(key=>JSON.parse(localStorage.getItem(key)),storageKey),saved);
+ console.log(JSON.stringify({original3DGame:true,actualKeyboardMovement:true,nativeSaveAndContinue:true,accountDialogPausesNativeClockAndInput:true,voicePaused:true,sameBrowserABA:true,returnToAOwnSave:true,identity:'synthetic transport; not hosted account certification'}));
+}catch(error){if(page){console.error('NATIVE ACCOUNT FAILURE',await page.evaluate(()=>({path:location.pathname,training:!!document.getElementById('training'),ready:document.readyState,account:document.getElementById('product-account-controls')?.shadowRoot?.getElementById('status')?.textContent,dialogOpen:document.getElementById('product-account-controls')?.shadowRoot?.querySelector('dialog')?.open,gameVisible:document.getElementById('game')?getComputedStyle(document.getElementById('game')).visibility:null,welcomeVisible:document.getElementById('welcome')?getComputedStyle(document.getElementById('welcome')).visibility:null})));await page.evaluate(()=>{const root=document.getElementById('product-account-controls')?.shadowRoot;for(const id of ['email','password','code']){const field=root?.getElementById(id);if(field)field.value='';}});await page.screenshot({path:'/workspace/account-rollout-previews/gta-native-account-failure.png'});}throw error;}finally{await context.close();await browser.close();await server.close();}

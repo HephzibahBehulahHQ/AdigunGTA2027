@@ -15,6 +15,9 @@ on:
       - supabase/**
       - scripts/account-entry.mjs
       - scripts/test-account-sql.py
+      - scripts/test-workspace-sql.py
+      - tests/account-workspace-*.sql
+      - tests/account-workspace-*.test.js
       - tests/account-schema.sql
       - tests/product-account-worker.test.js
       - .github/workflows/account-schema.yml
@@ -30,13 +33,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js tests/account-native-*.test.js
+      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js tests/account-native-*.test.js tests/account-workspace-worker.test.js
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: node tests/account-entry-browser.mjs
       - run: node tests/account-ui-browser.mjs
       - run: node tests/account-native-project-store-browser.mjs
+      - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-game-browser.mjs
       - run: python3 scripts/test-account-sql.py
+      - run: python3 scripts/test-workspace-sql.py
       - run: npm run build
       - uses: actions/upload-artifact@v4
         with:

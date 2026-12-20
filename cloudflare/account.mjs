@@ -362,3 +362,11 @@ async function checkedSession(request,env){
 export async function activeProductAccess(request,env){
  if(!env.ACCOUNT_SECRET)return null;const session=await checkedSession(request,env);if(session)return{kind:'session',expiresAt:session.expiresAt,userID:session.userID,identityEpoch:session.identityEpoch};const trial=await open(env,readCookie(request,guestCookieName));return trial?.kind==='guest'&&Number.isSafeInteger(trial.expiresAt)&&trial.expiresAt>Date.now()?{kind:'guest',expiresAt:trial.expiresAt}:null;
 }
+
+// Server-only bridge. Provider credentials remain inside this module and are never
+// returned to the browser. The SQL derives ownership from the verified JWT subject.
+export async function verifiedWorkspaceRequest(request,env,operation,input){
+ const session=await checkedSession(request,env);if(!session)return null;
+ const prefix=env.PRODUCT_ACCOUNT_PREFIX||'adigungta2027';
+ return provider(env,'/rest/v1/rpc/'+prefix+'_workspace_request',{operation,input},session.accessToken,'public');
+}
