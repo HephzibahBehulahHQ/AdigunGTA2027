@@ -2,6 +2,12 @@ name: Validate product-owned account proposal
 on:
   pull_request:
     paths:
+      - web/**
+      - vite.config.js
+      - tests/account-source-integration.test.js
+      - tests/account-controller.test.js
+      - tests/private-storage.test.js
+      - tests/account-ui-browser.mjs
       - cloudflare/**
       - supabase/**
       - scripts/test-account-sql.py
@@ -20,5 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node --test tests/product-account-worker.test.js
+      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/account-ui-browser.mjs
       - run: python3 scripts/test-account-sql.py

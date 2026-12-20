@@ -119,6 +119,8 @@ test("product registration and every sign-in require email OTP before releasing 
     const identity=await signedIn.json();assert.equal(identity.step,'signed-in');assert.equal(identity.userID,'11111111-1111-4111-8111-111111111111');assert.match(identity.identityEpoch,/^[a-f0-9-]{36}$/i);assert.ok(identity.remainingMs>0&&identity.remainingMs<=3600000);assert.equal(JSON.stringify(identity).includes('auth-access'),false);
     const sessionCookie = signedIn.headers.getSetCookie()[1].split(";")[0];
     assert.match(sessionCookie, /^__Host-adigungta2027-session=/);
+    assert.match(signedIn.headers.getSetCookie()[2], /^__Host-adigungta2027-local-signout=;.*Max-Age=0/);
+    const denied=await(await post({step:'guest',allowStart:false},sessionCookie+'; __Host-adigungta2027-local-signout=1')).json();assert.equal(denied.step,'guest');assert.equal(await activeProductAccess(new Request(origin,{headers:{Cookie:sessionCookie+'; __Host-adigungta2027-local-signout=1'}}),env),null);
     assert.equal((await (await post({ step: "guest" }, sessionCookie)).json()).step, "signed-in");
     const expiredTrial=cookieFrom(await post({step:'guest',allowStart:true}));
     const afterTrial=Date.now()+240001;

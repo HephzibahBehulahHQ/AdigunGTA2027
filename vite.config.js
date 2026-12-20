@@ -3,7 +3,7 @@ import {fileURLToPath} from 'node:url';
 import {publicRevision} from './scripts/public-revision.mjs';
 export default defineConfig({
   root: 'web',
-  define: {__PUBLIC_REVISION__: JSON.stringify(publicRevision(fileURLToPath(new URL('./public',import.meta.url))))},
+  define: {__PRODUCT_ACCOUNTS_ENABLED__: false,__PUBLIC_REVISION__: JSON.stringify(publicRevision(fileURLToPath(new URL('./public',import.meta.url))))},
   publicDir: '../public',
   build: {
     outDir: '../dist',

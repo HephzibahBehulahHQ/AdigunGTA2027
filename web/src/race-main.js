@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {newRace,startRace,tickRace,racePlace,loadRace,saveRace,RACE_KEY,TRACK,trackPoint} from './race-game.js';
 import {RACE_TEXT} from './race-text.js';import {createRaceWorld} from './race-world.js';
 const $=id=>document.getElementById(id);let language='en',state=null,world=null,keys={},last=performance.now(),saveClock=0,resultShown=false;

@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import{createBridgeWorld}from'./bridge-world.js';
 import{BRIDGE_SAVE,createBridgeState,startBridge,cancelBridge,tickBridge,bridgeRecord,restoreBridgeRecord,bridgePose}from'./bridge-simulation.js';
 import{BRIDGE_TEXT}from'./bridge-text.js';

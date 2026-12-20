@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import{createSalvageWorld}from'./salvage-world.js';
 import{SALVAGE_SAVE,createSalvageState,startSalvage,cancelSalvage,tickSalvage,salvageRecord,parseSalvageRecord,salvageTarget,diveDistance}from'./salvage-simulation.js';
 import{SALVAGE_TEXT}from'./salvage-text.js';

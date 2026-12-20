@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {world} from './bounce-world.js';
 import {SAVE,empty,parse,charts,keys,game,start,press,cue,advance} from './bounce-game.js';
 import {BOUNCE_TEXT} from './bounce-text.js';

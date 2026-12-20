@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {freshHeist,tickHeist,toggleHeistCar,saveHeist,loadHeist,HEIST_KEY,distance,CARGO,STASH} from './heist-game.js';
 import {characterDownloadMessage} from './characters.js';
 import {TOWER_TEXT} from './tower-text.js';

@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {game,start,parse,empty,advance,record,canBoard,SAVE,HANGAR,ZONE} from './freight-game.js';
 import {FREIGHT_TEXT} from './freight-text.js';
 import {freightWorld} from './freight-world.js';
