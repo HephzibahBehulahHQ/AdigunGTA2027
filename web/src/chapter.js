@@ -64,6 +64,12 @@ export function witnessRoute(s){
  const goal=hub(id),r=route.update(s,goal);
  return r.arrived?[goal]:r.points;
 }
+export function witnessTrace(s){
+ const id=witnessHub(s);
+ if(!id)return null;
+ if(!routes.has(s))routes.set(s,createFreeDriveRoute());
+ return routes.get(s).trace(s,hub(id));
+}
 export function witnessReady(s){
  const key=witnessHub(s);
  if(!key||s.inCar)return false;

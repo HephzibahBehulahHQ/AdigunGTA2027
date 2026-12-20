@@ -69,7 +69,7 @@ jobs:
           - group: race
             command: node tests/race-browser.mjs
           - group: berlin_guidance
-            command: node tests/berlin-guidance-browser.mjs
+            command: node tests/road-arrows-browser.mjs && node tests/berlin-guidance-browser.mjs
           - group: navigation
             command: node tests/regional-navigation-browser.mjs
           - group: vehicle_access

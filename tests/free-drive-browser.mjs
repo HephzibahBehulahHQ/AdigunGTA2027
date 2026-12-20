@@ -55,6 +55,8 @@ try{
     const g=window.__ADIGUN_REGION__().render.guidanceTarget;
     return g.visible&&Math.abs(g.x-x)<.01&&Math.abs(g.z-z)<.01;
    },hub.point);
+   const arrows=(await diag()).render.roadArrows;
+   assert.ok(arrows.count>0&&arrows.count<=10,city+' '+key+' arrow count '+arrows.count);
    const label=await cue.innerText();
    assert.match(label,/[↑↗→↘↓↙←↖]/u);
    assert.match(label,/\d+\s*m\b/i);
@@ -71,6 +73,7 @@ try{
   await closeMap();
   await page.waitForFunction(before=>window.__ADIGUN_REGION__().state.elapsed>before,paused);
   await cue.waitFor({state:'hidden'});
+  assert.equal((await diag()).render.roadArrows.count,0);
   await openMap('');
   await closeMap();
   const {state:end}=await diag();
