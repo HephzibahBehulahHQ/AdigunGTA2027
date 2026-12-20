@@ -121,3 +121,9 @@ The street network, Pfaffenteich water and castle footprint use attributed OpenS
 Brandenburg's bounded Potsdam pilot adds Jägertor, Nauener Tor and Brandenburger Tor. Follow the street route and leave the car to tune the fictional festival beacons at mapped pedestrian locations. Match pulse and phase, then hold sync. The first successful circuit awards $1,900. The connected profile and mission records persist independently of standalone games. Local verification covered full keyboard driving and reload, plus all four phone languages at a declared first-gate fixture. The phone fixture does not establish a full touch drive. Buildings and gate heights remain approximate.
 
 [Geography and source credits](geography/potsdam-preparation.md) · [Stock speech credits](../public/voices/potsdam-credits.json) · [Phone](previews/potsdam-en-phone.png)
+
+## Direct navigation in Schwerin and Potsdam
+
+The folded map button opens the existing street map and pauses the mission. M remains the keyboard shortcut. During a drive, the arrow points to the required checkpoint relative to vehicle heading. Metres measure straight-line distance to that point. This does not predict road turns or reroute around closures. Touch briefings cover driving, braking, leaving the car and each destination interaction in all four languages.
+
+Run node tests/route-hud-browser.mjs after building. Set ROUTE_ORIGIN for a deployed site. The test drives the UI through the opening photo in Schwerin, checks both routes, checks the map pause and resume, and checks for overlapping controls at three viewport sizes.

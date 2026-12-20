@@ -1,0 +1,17 @@
+#route-hud:not([hidden]){
+ position:fixed;left:16px;top:76px;display:flex;align-items:center;gap:6px;z-index:6;
+ pointer-events:none;font-variant-numeric:tabular-nums;
+}
+#studio #route-map,#route-cue{
+ background:rgba(8,24,39,.88);color:#affff2;border:1px solid #69e2d17a;
+ border-radius:12px;box-shadow:0 2px 8px #0003;backdrop-filter:blur(8px);
+}
+#studio #route-map{
+ display:grid;place-items:center;pointer-events:auto;
+ padding:0;width:40px;height:40px;touch-action:manipulation;
+}
+#studio #route-map:is(:hover,:focus-visible){color:#fff;border-color:#fff}
+#route-cue{padding:6px 10px;font:700 16px/1.2 system-ui;font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:600px){
+ #route-hud:not([hidden]){left:8px;top:60px}
+}

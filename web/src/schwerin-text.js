@@ -8,6 +8,12 @@ const rows={
  'Isaac, Schwerin photo team need three street pictures. Follow road, park near each mark and come down. Open camera, move gold mark reach middle, snap.'
  ],
  scope:['Mapped streets and approximate buildings. Your last three street photos stay on this device.','Kartierte Straßen und angenäherte Gebäude. Die letzten drei Straßenfotos bleiben auf diesem Gerät.','Àwọn ọ̀nà lórí máàpù àti àfarawé ilé. Àwọn fọ́tò mẹ́ta tó kẹ́yìn wà lórí ẹ̀rọ yìí.','Roads follow map, buildings na estimate. Last three photos stay for this device.'],
+ touchGuide:[
+  "Hold ↑ to drive, steer with ‹ › and brake with ■. Tap F to get out. Tap E for the camera, centre the gold circle with ‹ ›, then tap E again. Tap 🗺.",
+  "Halte ↑ zum Fahren, lenke mit ‹ › und bremse mit ■. Tippe auf F zum Aussteigen, dann auf E für die Kamera. Zentriere den goldenen Kreis mit ‹ › und tippe erneut auf E. Tippe auf 🗺.",
+  "Di ↑ mú láti wakọ̀, lo ‹ › láti darí ọkọ̀ àti ■ láti dúró. Tẹ F láti jáde. Tẹ E fún kámẹ́rà, lo ‹ › láti gbé òrùka wúrà sí àárín, tẹ E lẹ́ẹ̀kan sí i. Tẹ 🗺.",
+  "Hold ↑ drive, use ‹ › steer, press ■ brake. Tap F comot. Tap E open camera, use ‹ › put gold ring for middle, tap E again snap. Tap 🗺."
+],
  guide:['WASD / arrows to drive or walk, Space to brake, F to exit or enter. E opens the camera. Aim with ← →, then press E. M opens the map.','WASD / Pfeile zum Fahren oder Gehen, Leertaste zum Bremsen, F zum Ein- oder Aussteigen. E öffnet die Kamera. Mit ← → zielen, dann E drücken. M öffnet die Karte.','Lo WASD tàbí ọfà láti wakọ̀ tàbí rìn. Space fún bíríkì, F láti wọ ọkọ̀ tàbí jáde. E ṣí kámẹ́rà. Lo ← → kí o tẹ E. M ṣí máàpù.','Use WASD or arrow drive or waka. Space brake, F enter or come down. E open camera. Aim with ← → then press E. M open map.'],
  camera:['Camera','Kamera','Kámẹ́rà','Camera'],
  snap:['Shoot','Foto','Ya fọ́tò','Snap'],
@@ -29,4 +35,9 @@ const rows={
  free:['Free drive','Freie Fahrt','Ìrìn àjò ọ̀fẹ́','Free drive'],
  map:['Map','Karte','Máàpù','Map']
 };
-export const SCHWERIN_TEXT=Object.fromEntries(['en','de','yo','pcm'].map((l,i)=>[l,Object.fromEntries(Object.entries(rows).map(([k,v])=>[k,v[i]]))]));
+export const SCHWERIN_TEXT=Object.fromEntries(['en','de','yo','pcm'].map((lang,i)=>{
+ const labels=Object.fromEntries(Object.entries(rows).map(([key,values])=>[key,values[i]]));
+ return [lang,{...labels,get guide(){
+  return globalThis.matchMedia?.('(pointer:coarse)').matches?labels.touchGuide:labels.guide;
+ }}];
+}));
