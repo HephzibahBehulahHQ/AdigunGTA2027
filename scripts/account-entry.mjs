@@ -5,4 +5,4 @@ export function transformAccountEntry(html,enabled=productAccountsEnabled){
  // Keep the original module graph/DOMContentLoaded contract while accounts are OFF.
  return enabled?html:html.replace(wrapper,'<script type="module" src="$1"></script>');
 }
-export function accountEntryPlugin(){return{name:'product-account-entry-contract',transformIndexHtml(html){return transformAccountEntry(html);}};}
+export function accountEntryPlugin(){return{name:'product-account-entry-contract',transformIndexHtml:{order:'pre',handler(html){return transformAccountEntry(html);}}};}
