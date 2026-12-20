@@ -99,3 +99,9 @@ The shared six-city player sedan now turns its three-spoke steering wheel at ten
 While in a car, open Pause / Menu and choose Cockpit. Choose Restore previous camera to leave. Exiting on foot automatically leaves the cockpit. The shared renderer places a camera at the left driving position with a live km/h, D/R and fuel or battery display. The driver's body is hidden for this view to avoid clipping. The external inspection view remains available. No save format, vehicle handling or collision changes. No animated hands, passenger changes, working mirrors or real-device performance certification.
 
 Local Chrome checks cover Hamburg keyboard and simulated touch driving, camera restoration, braking and on-foot unavailability. Captures are from Hamburg at rest.
+
+## Civilian traffic wheels
+
+All six mapped city pilots use shared instanced tires and rims on civilian cars. The wheel phase follows each actor's accumulated lane travel. Turning uses a short front-wheel deflection from observed heading changes. Junction position snaps and traffic redistribution add no roll. This visual change leaves civilian controls, right-of-way, physics, police and race rivals unchanged. Two shared draw batches cover the civilian wheels. No frame rate claim follows.
+
+Local Hamburg keyboard and Bremen simulated touch checks verified motion, braking, paused wheel state and viewport bounds. See the [measurements](previews/traffic-wheels-local.json) and [Bremen capture](previews/traffic-wheels-phone.png).

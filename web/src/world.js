@@ -12,11 +12,16 @@ import { GRID, CARS, random, nearestGrid } from './simulation.js';
 const mat=(color,extra={})=>new THREE.MeshStandardMaterial({color,roughness:.72,...extra});
 const unit=new THREE.BoxGeometry(1,1,1);
 function box(parent,x,y,z,w,h,d,material){const m=new THREE.Mesh(unit,material);m.position.set(x,y,z);m.scale.set(w,h,d);parent.add(m);return m;}
-export function carMesh(color=0xd4af37,police=false,animated=false){
+export function trafficWheelTemplate(){
+ const g=new THREE.Group();
+ addVehicleWheels(g,{rubber:mat(0x11151c),chrome:mat(0xabb7bf,{metalness:.55,roughness:.3}),animated:true,batch});
+ return g.children[0].children.find(w=>w.position.x>0).children[0];
+}
+export function carMesh(color=0xd4af37,police=false,animated=false,{sharedWheels=false}={}){
  const g=new THREE.Group(),paint=mat(color,{metalness:.62,roughness:.27}),glass=mat(0x718b98,{metalness:.1,roughness:.1,transparent:true,opacity:.22,depthWrite:false}),rubber=mat(0x11151c),chrome=mat(0xabb7bf,{metalness:.55,roughness:.3});
  addOriginalCarShell(g,{paint,glass,rubber,chrome});
  box(g,0,1.42,3.4,3.5,.15,.65,rubber);box(g,0,.7,-3.9,3.5,.36,.15,rubber);
- addVehicleWheels(g,{rubber,chrome,animated,batch});
+ if(!sharedWheels)addVehicleWheels(g,{rubber,chrome,animated,batch});
  const front=mat(0xffe6ba,{emissive:0xffe6ba,emissiveIntensity:2}),rear=mat(0xff3048,{emissive:0xff1232,emissiveIntensity:1.8});
  for(const x of [-1.25,1.25]){box(g,x,1.2,-3.96,.85,.25,.07,front);box(g,x,1.25,3.94,.85,.2,.08,rear);}
  // Original left-hand-drive interior, contained inside the existing collision envelope.
