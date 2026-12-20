@@ -15,3 +15,18 @@
 @media(max-width:600px){
  #route-hud:not([hidden]){left:8px;top:60px}
 }
+
+#ride-status:not([hidden]){
+ display:block;white-space:nowrap;color:#ffe29e;background:#081e2eee;
+ border:1px solid #ffc86788;border-radius:20px;padding:7px 10px;
+ font:700 13px/1.2 system-ui;font-variant-numeric:tabular-nums;
+}
+#ride-options{display:flex;align-items:center;gap:12px;margin:10px 0}
+#ride-options small{color:#c4e6f4;line-height:1.35}
+#ride-options button{flex-shrink:0;max-width:45%;border-color:#67e7cc88}
+#ride-options button[hidden],#ride-status[hidden]{display:none}
+@media(max-width:540px){
+ #ride-options{gap:7px;flex-wrap:wrap}
+ #ride-options button{max-width:100%;padding:8px}
+ #ride-status:not([hidden]){font-size:11px;padding:6px}
+}
