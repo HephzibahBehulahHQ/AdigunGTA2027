@@ -5,6 +5,8 @@ import assert from 'node:assert/strict';
 
 const origin=process.env.ROUTE_ORIGIN||'http://127.0.0.1:4298';
 const server=process.env.ROUTE_ORIGIN?null:await preview({preview:{host:'127.0.0.1',port:4298,strictPort:true}});
+// The route available after a normal mission start (after the opening photo in Schwerin).
+const firstDrive={schwerin:'lake',potsdam:'hunter',bremen:'ostertor',hannover:'schiffgraben',lubeck:'wahm',frankfurt:'hauptwache'};
 let browser;
 
 async function startRoute(page,city,touch){
@@ -13,6 +15,7 @@ async function startRoute(page,city,touch){
  await activate('enter');
  await page.locator('#language').selectOption(touch?'de':'en');
  await activate('begin');
+ assert.equal(await page.evaluate(()=>window.__ADIGUN_REGION__().region),city);
  if(city==='schwerin'){
   await page.waitForFunction(()=>window.__ADIGUN_REGION__().state.expedition.phase==='photo');
   await activate('interact');
@@ -74,7 +77,9 @@ async function checkView(page,city,width,height,touch){
  await canvas.waitFor({state:'visible'});
  await cue.waitFor({state:'hidden'});
  assert.ok(await canvas.evaluate(c=>c.width>0&&c.height>0&&!!c.getAttribute('aria-label')));
- assert.ok(await page.locator('#navigation-destination').isDisabled());
+ const destination=page.locator('#navigation-destination');
+ assert.ok(await destination.isDisabled());
+ assert.equal(await destination.inputValue(),firstDrive[city],city+' mission destination');
  const remaining=()=>page.evaluate(()=>window.__ADIGUN_REGION__().state.expedition.remaining);
  const paused=await remaining();
  await page.screenshot({path:file+'-map.png'});
@@ -89,7 +94,7 @@ async function checkView(page,city,width,height,touch){
 
 try{
  browser=await chromium.launch({executablePath:process.env.BROWSER_EXECUTABLE_PATH||'/usr/bin/google-chrome',args:['--use-angle=swiftshader','--enable-unsafe-swiftshader']});
- for(const city of ['schwerin','potsdam'])for(const touch of [true,false]){
+ for(const city of Object.keys(firstDrive))for(const touch of [true,false]){
   const errors=[];
   const page=await browser.newPage({viewport:touch?{width:390,height:844}:{width:1280,height:800},isMobile:touch,hasTouch:touch});
   page.setDefaultTimeout(75000);

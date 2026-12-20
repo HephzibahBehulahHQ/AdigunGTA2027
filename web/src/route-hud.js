@@ -13,19 +13,31 @@ export function mountRouteHud(navigation){
  const [map,cue]=dock.children;
  map.onclick=()=>navigation.open();
  document.getElementById('studio').append(dock);
+ // Keep touch controls above the localized mission footer, including after rotation.
+ const footer=document.querySelector('.region-foot');
+ const controls=document.querySelector('.region-touch');
+ const observer=new ResizeObserver(()=>{
+  if(!footer||!controls)return;
+  const bottom=Math.ceil(innerHeight-footer.getBoundingClientRect().top)+8;
+  controls.style.bottom=bottom+'px';
+ });
+ if(footer)observer.observe(footer);
  let language,last;
- return (s,hidden)=>{
+ function update(s,hidden){
   if(dock.hidden!==hidden)dock.hidden=hidden;
   if(hidden)return;
   if(language!==s.language){
    language=s.language;
    map.title=map.ariaLabel=(mapNames[language]||mapNames.en)+' (M)';
   }
-  const next=routeBearing(s);
-  const text=next?next.arrow+' '+next.meters+' m':'';
+  const free=s.inCar?navigation.guidance(s):null;
+  const next=routeBearing(s,free?.points);
+  const text=next?next.arrow+' '+next.meters+' m':free?.arrived?'✓':free?.issue?'⚠':'';
   if(text!==last){
-   cue.hidden=!next;
+   cue.hidden=!text;
    cue.textContent=last=text;
   }
- };
+ }
+ update.dispose=()=>{observer.disconnect();dock.remove();};
+ return update;
 }
