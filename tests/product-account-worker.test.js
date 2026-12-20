@@ -8,8 +8,8 @@ const password = "A GTA2027-only password";
 const env = {
   SUPABASE_URL: "https://example.supabase.co",
   SUPABASE_PUBLISHABLE_KEY: "test-key",
-  ACCOUNT_SECRET: "test-encryption-key",
-  ACCOUNT_RPC_PROOF: "test-rpc-proof",
+  ACCOUNT_SECRET: "test-only-seal-key-with-at-least-thirty-two-characters",
+  ACCOUNT_RPC_PROOF: 'p'.repeat(72),
   ACCOUNT_LIMITER: { limit: async () => ({ success: true }) },
 };
 
@@ -196,3 +196,6 @@ test('provider JWT cookie budget fails closed rather than minting an oversized s
 test('cross-tab or missing challenge identifiers are rejected before provider verification',async()=>{let verified=0;const provider=mock.method(globalThis,'fetch',async url=>{if(url.pathname==='/auth/v1/verify')verified++;return Response.json({})});try{const first=await begin('register');const second=await begin('register');const firstID=attempts.get(cookieFrom(first)),secondCookie=cookieFrom(second);assert.notEqual(firstID,attempts.get(secondCookie));assert.equal((await verify(secondCookie,'123456',firstID)).status,400);assert.equal((await post({step:'verify',code:'123456'},secondCookie)).status,400);assert.equal(verified,0);const resumed=await(await post({step:'guest'},secondCookie)).json();assert.equal(resumed.challengeID,attempts.get(secondCookie));assert.equal(resumed.challengePending,true);assert.equal(JSON.stringify(resumed).includes(email),false)}finally{provider.mock.restore()}});
 
 test('credible provider Retry-After is forwarded for request and verify without an invented countdown',async()=>{let limited=true,header='90';const provider=mock.method(globalThis,'fetch',async url=>url.pathname==='/auth/v1/otp'?limited?Response.json({},{status:429,headers:{'Retry-After':header}}):Response.json({}):Response.json({},{status:429,headers:{'Retry-After':header}}));try{let result=await begin('register');assert.equal(result.status,429);assert.equal(result.headers.get('Retry-After'),'90');header='not-a-delay';result=await begin('register');assert.equal(result.headers.has('Retry-After'),false);limited=false;const start=await begin('register');header=new Date(Date.now()+120000).toUTCString();result=await verify(cookieFrom(start));assert.equal(result.status,429);assert.equal(result.headers.get('Retry-After'),header)}finally{provider.mock.restore()}});
+
+
+test('incomplete or insecure provider configuration cannot send a verification email',async()=>{let calls=0;const provider=mock.method(globalThis,'fetch',async()=>{calls++;throw Error('provider must not be called')});try{for(const bad of [{ACCOUNT_SECRET:'short'},{ACCOUNT_RPC_PROOF:'p'.repeat(71)},{SUPABASE_URL:'http://example.supabase.co'}]){const result=await worker.fetch(new Request(origin+'/api/account',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:JSON.stringify({step:'begin',mode:'register',email,password})}),{...env,...bad});assert.equal(result.status,503);assert.equal(result.headers.has('Set-Cookie'),false)}assert.equal(calls,0)}finally{provider.mock.restore()}});
