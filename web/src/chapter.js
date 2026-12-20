@@ -1,3 +1,4 @@
+import {createFreeDriveRoute} from './free-drive-route.js';
 import {hub,routeBetween,routeLength} from './geography.js';
 export const LANGUAGE_NAMES={en:'English',de:'Deutsch',yo:'Yorùbá',pcm:'Nigerian Pidgin'};
 export const CHAPTER=[
@@ -13,11 +14,74 @@ export function workshop(){const p=hub('hafencity');return {x:p.x,z:p.z};}
 export function safehouse(){const p=hub('hafencity');return {x:p.x,z:p.z};}
 export function chapterRoute(step){const a=step===2?'jungfernstieg':step===3?'berliner-tor':'hafencity',b=step===2?'berliner-tor':step===3?'hafencity':'jungfernstieg';return routeBetween(hub(a),hub(b));}
 export function chapterSpec(step){const row=CHAPTER[step],points=chapterRoute(step),length=routeLength(points);return {id:10001+step,storyStep:step,title:row.title.en,type:step===2?'race':step===3?'getaway':'delivery',points,seconds:Math.ceil(length/8)+90,reward:row.reward,hold:0,stars:step===3?2:0};}
-export function storyTarget(s){if(s.city!=='hamburg'||!s.story.active)return null;if([1,4].includes(s.story.step))return s.navigation?.[s.navIndex||0]||(s.story.step===1?workshop():safehouse());return s.mission?.points[s.mission.index]||null;}
+export function storyTarget(s){if(s.city!=='hamburg')return null;if(!s.story.active)return witnessRoute(s)[0]||null;if([1,4].includes(s.story.step))return s.navigation?.[s.navIndex||0]||(s.story.step===1?workshop():safehouse());return s.mission?.points[s.mission.index]||null;}
 export function characterFor(s){return CHAPTER[Math.min(s.story.step,4)].speaker;}
 export function cityOperatorSpec(level,from){
  const keys=['hafencity','jungfernstieg','berliner-tor'],start=keys[(level-1)%3];let end=keys[level%3];
  if(from&&Math.hypot(from.x-hub(end).x,from.z-hub(end).z)<100)end=keys[(level+1)%3];
  const points=routeBetween(from||hub(start),hub(end));
  return {id:level,type:level%3===0?'getaway':level%3===2?'race':'delivery',title:'City Operator',points,seconds:Math.ceil(routeLength(points)/9)+90,reward:1700+level*80,hold:0,stars:level%3===0?2:0};
+}
+
+// Fictional Hamburg side story. Do not mix trust with chapter reputation,
+// which is derived from completed main missions when restoring a save.
+const outcomes=['cleared','caught','escaped'],kinds=['pedestrian','traffic','building'];
+const states=['choice','direct','verify','return','filed'];
+const routes=new WeakMap();
+const trust=n=>Math.max(-10,Math.min(10,n));
+export function restoreWitness(savedStory,freshStory){
+ const w=savedStory.witness;
+ if(w===undefined)return true;
+ if(!w||!outcomes.includes(w.outcome)||!kinds.includes(w.kind)||!states.includes(w.phase)||
+  !Number.isInteger(w.trust)||trust(w.trust)!==w.trust)return false;
+ freshStory.witness={phase:w.phase,outcome:w.outcome,kind:w.kind,trust:w.trust};
+ return true;
+}
+export function noticeWitness(s){
+ const i=s.incident;
+ if(s.city!=='hamburg'||s.expedition||!i||i.storyHandled||!outcomes.includes(i.phase)||!kinds.includes(i.kind))return false;
+ i.storyHandled=true;
+ const previous=s.story.witness;
+ const score=trust((previous?.trust??0)+({cleared:1,caught:-1,escaped:-2})[i.phase]);
+ // A second incident affects trust but cannot silently discard a promised handoff.
+ if(previous&&previous.phase!=='filed'&&previous.phase!=='choice')previous.trust=score;
+ else s.story.witness={kind:i.kind,outcome:i.phase,phase:'choice',trust:score};
+ return true;
+}
+export function witnessActive(s){
+ return s.city==='hamburg'&&!s.expedition&&!s.story.active&&!s.mission&&!s.exploration&&!s.incident&&
+  !!s.story.witness&&s.story.witness.phase!=='filed';
+}
+export function witnessHub(s){
+ if(!witnessActive(s)||s.story.witness.phase==='choice')return null;
+ return s.story.witness.phase==='verify'?'jungfernstieg':s.story.step===3?'berliner-tor':'hafencity';
+}
+export function witnessRoute(s){
+ const id=witnessHub(s);
+ if(!id)return [];
+ let route=routes.get(s);
+ if(!route){route=createFreeDriveRoute();routes.set(s,route);}
+ const goal=hub(id),r=route.update(s,goal);
+ return r.arrived?[goal]:r.points;
+}
+export function witnessReady(s){
+ const key=witnessHub(s);
+ if(!key||s.inCar)return false;
+ const goal=hub(key);
+ return Math.hypot(s.x-goal.x,s.z-goal.z)<=7;
+}
+export function witnessDecide(s,choice){
+ if(!witnessActive(s)||s.story.witness.phase!=='choice'||!['direct','verify'].includes(choice))return false;
+ s.story.witness.phase=choice;
+ return true;
+}
+export function witnessHandoff(s){
+ if(!witnessReady(s))return false;
+ const w=s.story.witness;
+ if(w.phase==='verify')w.phase='return';
+ else{
+  w.trust=trust(w.trust+(w.phase==='return'?2:1));
+  w.phase='filed';
+ }
+ return true;
 }

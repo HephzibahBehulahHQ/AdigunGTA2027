@@ -23,14 +23,18 @@ try{
   const ready=()=>page.waitForFunction(()=>window.__WATCH__?.().render.state==='ready');
   const unrelated=()=>page.evaluate(key=>Object.entries(localStorage).filter(([k])=>k!==key).sort(),SAVE);
   const cdp=mobile?await context.newCDPSession(page):null;
+  let fingerDown=false;
   async function hold(id,key,offset=0){
    if(!mobile)return page.keyboard.down(key);
    const {x,y,width,height}=await page.locator('#'+id).boundingBox();
    await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:x+width/2,y:y+height/2+offset,id:1}]});
+   fingerDown=true;
   }
   async function release(key){
    if(!mobile)return page.keyboard.up(key);
+   if(!fingerDown)return;
    await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+   fingerDown=false;
   }
   await page.goto(origin+'/scenarios.html?lang=en');
   await page.evaluate(()=>{
@@ -92,8 +96,13 @@ try{
    if(s.phase!=='running')break;
    if((!p.ammo&&!p.reload&&p.reserve)||(p.kits&&p.health<=55)){
     await release('Space');
+    // A final shot can end a wave between sampling ammo and lifting the finger.
+    if((await diag()).state.phase!=='running')break;
     if(!p.ammo&&!p.reload&&p.reserve){
-     if(mobile)await click('reload');else await page.keyboard.press('r');
+     if(mobile){
+      try{await page.locator('#reload').tap({timeout:4000});}
+      catch(error){if((await diag()).state.phase==='won')break;throw error;}
+     }else await page.keyboard.press('r');
      reloads++;
     }
     if(p.kits&&p.health<=55){

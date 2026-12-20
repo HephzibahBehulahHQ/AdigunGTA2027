@@ -25,13 +25,17 @@ jobs:
     name: browser (${{ matrix.group }})
     needs: build_check
     runs-on: ubuntu-latest
-    timeout-minutes: ${{ (matrix.group == 'hannover' || matrix.group == 'schwerin' || matrix.group == 'potsdam') && 35 || 15 }}
+    timeout-minutes: ${{ (matrix.group == 'bremen' || matrix.group == 'hannover' || matrix.group == 'schwerin' || matrix.group == 'potsdam') && 35 || 15 }}
     strategy:
       fail-fast: false
       matrix:
         include:
           - group: standalone
             command: node tests/heist-browser.mjs && node tests/landing-browser.mjs
+          - group: incident_response
+            command: node tests/incident-browser.mjs
+          - group: street_fronts
+            command: node tests/street-front-browser.mjs
           - group: passenger_rides
             command: node tests/ride-browser.mjs
           - group: route_hud
