@@ -41,6 +41,12 @@ Staged genuine generated HTML/JS/CSS from hosted account workflow `50644967029`,
 
 Artifact provenance: workflow head `1e895c5`, actual GitHub synthetic merge `e62ae58312537dec6fb4bca7bf7f290d26117c70`, with parents external-main `6ffbc8b25074b110e9bda36b45804167192fe7e3` and account-source `1e895c5686d30b3231c63f66d25d1d0fdc2d5e1b`. ZIP SHA256 `d6717efea1983c61e22901710f48110fdafd164f6b46b80333de2be024a41e57`. Latest external street-visibility source was then merged normally. Generated-only merge conflicts were resolved using that genuine combined build artifact; no gameplay source was selected away. Exact-current-source gates must still pass.
 
+## Next native lifecycle slice — not activated
+
+Finite guest leases now have document-owned memory storage only. They never touch persistent private/unowned native keys, cannot resume another document's guest memory, and cannot silently become an account save or acquire prior owner data. Foreground responses can shorten but never extend the original document deadline; invalid, expired or overlong replies deny play. The controller starts a guest lease only through its explicit start method; restore still sends allowStart:false. This groundwork is not yet a complete guest UI/import/cloud implementation.
+
+Account opening/suspension delegates to each scene's existing pause/menu button, preserving its own simulation/clock rather than monkeypatching RAF or gameplay. Static audit covers all 19 source entries; actual per-scene pause and input/audio-state acceptance remains required. These source changes are separate from the frozen bounded release candidate and do not activate accounts, routes or provider mail.
+
 
 ### Native entry timing correction
 
@@ -53,6 +59,25 @@ The timing-fix outputs were compiled using the actual locked Vite toolchain from
 The entry timing regression now runs through an actual Vite dev-server HTML pipeline and delayed network module, rather than only testing string replacement. The transform is explicitly a pre-HTML hook, before Vite builds its module graph. Actual production output is also checked locally for the original static main entry and absence of an OFF-mode bootstrap chunk.
 
 
+### Typed native training project groundwork (UI not yet wired)
+
+The next source slice uses the ORIGINAL training-game version2 snapshot/validateSave functions, with a strict typed internal envelope. Device files contain the original native save JSON, so the existing game importer can reopen them; no invented generic document is substituted. Picker invocation is synchronous from the caller gesture; cancel does not trigger a download/browser write, and stale-owner checks abort a pending file before commit. Titles are required and filenames handle Windows reserved names and UTF-8 byte limits. Four locales cover the native file chooser description.
+
+The one read-only main integration import and registerNativeProjectSource(()=>snapshot(state)) call make current unsaved native state available to account-owned saves. They do not change simulation, render, controls, geography or game state. Captures bind the verified owner/epoch/guest continuity; suspension invalidates pending operations, while a fresh same-owner verification can capture again. This remains groundwork: named browser storage/UI, cloud/profile, actual native OS chooser focus/revalidation and the other scene adapters are not yet certified or activated.
+
+Native pause is requested before storage suspension so existing menus can read their own data; a pause/UI failure must still suspend access and attempt remote logout. Signout copy distinguishes confirmed remote revocation, unconfirmed revocation and unavailable local lock storage without retaining a signed-in status. Forty-one focused Node tests currently pass for this separate source slice; real hosted two-account authorization and all scene-specific acceptance remain pending.
+
+The proposed extra main snapshot registration was subsequently removed: account code now consumes the game’s EXISTING read-only __ADIGUN_DIAGNOSTICS__().state contract after native load. Thus every native game consumer again differs only by its original storage-adapter import; no new game hook or gameplay/test change is required.
+
+
+### Frozen next-slice inventory (review required)
+
+Forty-four focused Node tests and a real IndexedDB browser fixture pass for these account-only modules. The browser test verifies stable rename IDs/new copy IDs, stale-delete rejection, A/logout/B/A namespace isolation, transaction abortion on suspension, truthful storage denial and retained/unread unknown legacy data. Named records use the original native training schema; writes acknowledge only transaction completion. This is local browser storage, never a computer file or cloud claim.
+
+Known current-document guest drafts can be exported read-only after expiry via a non-serialised continuity capability; this grants no play, cloud access or account authority and is invalidated on account transition. Guest UI/navigation/adoption remains BLOCKED for policy review: per-document RAM intentionally quarantines reload/duplicate, but existing connected-region page transfers require a deliberate preservation design. No game function is disabled or silently changed.
+
+The coordinating Root reviewer became unavailable. No replacement approval/signature is assumed, no migration/provider changes are made, and this follow-up is not merged or activated. The separate PR55 candidate remains frozen at 998a35b, with normal game validation blocked by the unchanged mobile vehicle-motion cash assertion on attempts1 and2. Existing gameplay/tests remain untouched; no further blind reruns.
+
 ### Upstream integration after the exact failed retry
 
 Normal run50648145665 on account head998a35b failed its unchanged mobile vehicle-motion cash assertion on attempts1 and2; every other26 job passed. No further retries or account-authored gameplay/test changes were made.
@@ -61,6 +86,14 @@ The independent game owner subsequently published road-guidance PR61/main9240ca5
 
 Coordinating Root review is currently unavailable. No Root approval is assumed and no merge/deployment/provider activation is performed on that basis.
 
+### Coordinated native/UI continuation
+
+The owner re-authorised supporting-agent completion and coordinating Root review resumed. The canonical activation flag remains OFF and no route, secret, migration or provider email is changed by this continuation. PR55 head `44dd6e6a3a8b85f6ca3f35a70f600f1fa10d5ada` passed full native workflow `50655807794` and focused account workflow `50655807731`; these receipts apply only to that head. Later independently published driver/witness main must be preserved through normal integration and newly tested.
+
+The follow-up account form now uses explicit Sign in, Create account, Forgot password and Back actions, a compact navy/gold frame, visible Close, and four-locale password visibility. Signed-out Close/Escape dismisses the dialog while private native surfaces remain concealed; reopening does not itself send mail. Closing clears typed password/code without discarding the server challenge. No corporate banner or additional gameplay hook is introduced. Actual Chromium DOM/storage testing passed the explicit navigation, close/escape and password-visibility behavior; expanded small/short viewport coverage is recorded separately when completed.
+
+The existing native follow-up passed 44 focused Node checks plus its actual browser IndexedDB fixture (stable rename IDs, independent copy IDs, stale delete/write rejection, A/B/A and retained unread legacy bytes). The normal locked build and unchanged `check:pages` also pass with activation OFF. These synthetic authority fixtures do not certify hosted identity, cloud privacy, actual OS folder persistence, connected guest transfer or all-scene input/audio suspension. The UI for named browser/device projects and profile/cloud still requires implementation and genuine hosted acceptance before activation.
+
 ### Coordinated current-main integration and compact account form
 
 Root coordination resumed under the owner's renewed direction. Normal merge `ad756363f9b486a76c731ff342ddbc88d63cefb3` preserves published driver/witness main `0eb813c2cc0a5dd7edbd595887ae2a058c7372a2`. Every direct native game JavaScript module was compared byte-for-byte against that main: 21 have only the existing single storage-adapter import prepended; all other native source is identical. Generated-only conflicts were first resolved from published upstream outputs, then regenerated with the unmodified locked Vite build and original stage:pages/check:pages scripts. The canonical flag remains OFF; provider configuration, routes and installed migration are untouched.
@@ -68,3 +101,13 @@ Root coordination resumed under the owner's renewed direction. Normal merge `ad7
 The account-only form now follows current account-and-saving standard v2 and the owner-approved compact navy/gold reference: explicit Sign in/Create account/Forgot password, Back, visible Close, four-language password visibility, and product identity without a corporate hero. Signed-out Close/Escape dismisses the modal while private surfaces remain concealed; closing clears typed password/code while preserving the pending server challenge. The typed guest/project/pause groundwork remains on the separate follow-up branch and is not included in this foundation.
 
 The separate follow-up's real Chromium fixture passed all four locales, inherited light/dark themes, 320px and short-landscape reachability, explicit account navigation, close/Escape/password visibility, actual browser localStorage A/B isolation and late-engine concealment; account authority was synthetic. Its pre-driver native source also passed all 301 normal Node tests, the locked build and unchanged Pages check. These receipts are not substituted for new exact-head hosted validation of this integrated foundation. Real provider/two-account hosted privacy, all-scene guest/input/audio suspension, named native project destinations and profile/cloud still block activation.
+
+### Native acceptance and additive private workspace proposal (not applied)
+
+The original 3D game now has a durable Vite/Chromium fixture proving actual keyboard movement, native Save and Continue, A/logout/B/logout/A reopening A's own original save, and native pause/input/clock/voice suspension when opening the account form. It waits for the original asynchronous Hamburg map-ready diagnostic before native controls, and closes the original native pause menu before reopening the account control. No forced click, native gameplay modification, existing test relaxation or timeout inflation is used. Authority transport is synthetic and is not real hosted account/privacy certification.
+
+The separate proposal `20261220221046_adigungta2027_private_workspace.sql` was generated by the Supabase CLI and is UNAPPLIED. It adds only GTA production/preview native project and private profile/avatar tables. RLS is enabled, direct anonymous/member table grants are absent, privileged implementation functions are private, public wrappers are invokers with authenticated-only execution, and every operation derives auth.uid() plus the existing verified product/provider session. No caller-supplied owner or mutable email grants authority. Owner-indexed lists exclude native content; direct IDs are owner-scoped; revisions protect rename/update/delete; atomic per-owner creation has a 200-project quota. Profile/avatar writes require revisions and bounded passive PNG/JPEG/WebP bytes. Avatar bytes live privately in the existing product schema, with no new provider or public object bucket.
+
+The proposed unrouted `/api/workspace` Worker uses the existing checked provider session and actual original native snapshot/validator. Streamed bodies are bounded/cancelled, project-owner claims are rejected, private responses are no-store, and provider credentials remain server-only. Two new Worker/native-codec tests pass, including mismatched/revoked provider identity, optimistic conflicts, malformed native data, passive avatar restrictions and actual streamed cancellation. The new PostgreSQL fixture covers grants, A/B direct-ID list/read/update/delete denial, rename preservation, private profile/avatar separation, preview membership and post-revocation denial. Local SQL execution did NOT start: the pinned Docker VFS copy exhausted disk. Only own generated build caches and the exact newly downloaded unused image were removed without force; no other repository/agent work or shared containers were deleted. Hosted isolated SQL CI must pass before review/apply; no SQL result is invented and no installed migration is replayed.
+
+Profile/cloud UI, named native project destinations/reopen, real provider/two-account hosted acceptance and remaining scenes still require completion. The account flag, Worker route policy and provider configuration remain OFF/unrouted/unmodified. This proposal is separate from Root-reviewed foundation `04ca6464f32d72b49229872abb3135945bc4a2e3`.
