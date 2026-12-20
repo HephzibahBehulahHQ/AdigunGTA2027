@@ -64,14 +64,14 @@ test('Older four-city journeys can enter Bremen without losing existing slots or
 
 
 test('Bremen keyboard policy completes all three inspections with live traffic and collision enabled',async()=>{
- const {createCityLife}=await import('../web/src/city-life.js'),{routeKeys}=await import('./bremen-driver.mjs');
- const s=createRegionState(),life=createCityLife(map,colliders),physical=[...colliders,{hit:(p,r)=>life.trafficHit(p,r)}];
+ const {createCityLife}=await import('../web/src/city-life.js'),{routeKeys}=await import('./hannover-driver.mjs'),{roadContact}=await import('../web/src/road-contact.js');
+ const s=createRegionState(),life=createCityLife(map,colliders),physical=[...colliders,{contact:(s,old,dt)=>roadContact(life,s,old,dt),hit:(p,r,old)=>life.trafficHit(p,r,old)}];
  const step=input=>{for(let i=0;i<4;i++)tickRegion(s,input,.025,physical);life.update(.1,s);};
  life.focus(s,true);startRegionMission(s);const legs=[];
  for(let stage=0;stage<3;stage++){
-  const end=s.mission.points.at(-1),angle=Math.atan2(-(end.x-s.x),-(end.z-s.z)),reverse=Math.abs(Math.atan2(Math.sin(angle-s.heading),Math.cos(angle-s.heading)))>1.8,memory={stopped:0,escape:0};
-  for(let i=0;i<6000&&s.expedition.active&&s.expedition.phase==='route';i++){const keys=routeKeys(s,life.cars,reverse,memory);step({up:keys.includes('w'),down:keys.includes('s'),left:keys.includes('a'),right:keys.includes('d'),brake:keys.includes(' ')});}
-  assert.equal(s.expedition.phase,'inspect');for(let i=0;i<25;i++)step({brake:true});toggleVehicle(s);for(let i=0;i<32;i++)step({inspect:true});legs.push(s.vehicle);if(stage<2)toggleVehicle(s);
+  const memory={life,clear:p=>!colliders.some(c=>c.hit(p,1.25))};
+  for(let i=0;i<6000&&s.expedition.active&&s.expedition.phase==='route';i++){const keys=routeKeys(s,life.cars,memory);step({up:keys.includes('w'),down:keys.includes('s'),left:keys.includes('a'),right:keys.includes('d'),brake:keys.includes(' ')});}
+  assert.equal(s.expedition.phase,'inspect');for(let i=0;i<25;i++)step({brake:true});toggleVehicle(s);for(let i=0;i<32;i++)step({inspect:true});assert.equal(s.vehicle,100);legs.push(s.vehicle);if(stage<2)toggleVehicle(s);
  }
  assert.equal(s.result.won,true);assert.equal(s.result.reward,1600);assert.equal(s.cash,3100);assert.ok(legs.every(health=>health>0));assert.ok(life.stats().seconds>200);
 });

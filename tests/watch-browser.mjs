@@ -92,8 +92,13 @@ try{
    if(s.phase!=='running')break;
    if((!p.ammo&&!p.reload&&p.reserve)||(p.kits&&p.health<=55)){
     await release('Space');
+    // A final shot can end a wave between sampling ammo and lifting the finger.
+    if((await diag()).state.phase!=='running')break;
     if(!p.ammo&&!p.reload&&p.reserve){
-     if(mobile)await click('reload');else await page.keyboard.press('r');
+     if(mobile){
+      try{await page.locator('#reload').tap({timeout:4000});}
+      catch(error){if((await diag()).state.phase==='won')break;throw error;}
+     }else await page.keyboard.press('r');
      reloads++;
     }
     if(p.kits&&p.health<=55){
