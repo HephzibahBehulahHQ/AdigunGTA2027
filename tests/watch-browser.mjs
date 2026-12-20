@@ -23,14 +23,18 @@ try{
   const ready=()=>page.waitForFunction(()=>window.__WATCH__?.().render.state==='ready');
   const unrelated=()=>page.evaluate(key=>Object.entries(localStorage).filter(([k])=>k!==key).sort(),SAVE);
   const cdp=mobile?await context.newCDPSession(page):null;
+  let fingerDown=false;
   async function hold(id,key,offset=0){
    if(!mobile)return page.keyboard.down(key);
    const {x,y,width,height}=await page.locator('#'+id).boundingBox();
    await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:x+width/2,y:y+height/2+offset,id:1}]});
+   fingerDown=true;
   }
   async function release(key){
    if(!mobile)return page.keyboard.up(key);
+   if(!fingerDown)return;
    await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+   fingerDown=false;
   }
   await page.goto(origin+'/scenarios.html?lang=en');
   await page.evaluate(()=>{
