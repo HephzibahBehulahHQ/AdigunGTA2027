@@ -8,6 +8,7 @@ on:
       - tests/account-native-*.mjs
       - tests/account-source-integration.test.js
       - tests/account-controller.test.js
+      - tests/account-retry-copy.test.js
       - tests/private-storage.test.js
       - tests/account-entry-browser.mjs
       - tests/account-ui-browser.mjs
@@ -33,7 +34,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
-      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js tests/account-native-*.test.js tests/account-workspace-*.test.js
+      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js tests/account-native-*.test.js tests/account-workspace-*.test.js tests/account-retry-copy.test.js
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: node tests/account-entry-browser.mjs

@@ -121,3 +121,7 @@ Hosted proposal run `50687685660` actually created the additive production/previ
 ### Native file limits preserve the original importer
 
 The proposed training-file adapter now uses the original native importer’s 65,536-byte file limit for both validation and exportable snapshots. Oversized files are rejected before parsing/adoption. Unicode filenames that exceed the supported byte bound are rejected before opening a picker; names are no longer silently shortened. A meaningful regression checks an otherwise valid native JSON payload exceeding the original byte limit and verifies overlong-name cancellation produces no picker/write. Seventeen focused native-codec/client/Worker checks pass for this continuation; genuine OS-folder acceptance remains pending.
+
+### Truthful email retry guidance
+
+The account form now displays the actual credible Retry-After seconds or UTC date supplied by the existing backend, translated in all four locales. Missing/invalid headers produce no invented delay or countdown. The Worker abuse controls remain unchanged. The new parser checks all four locales and the real Chromium DOM fixture passed a genuine HTTP429 fixture with a one-second server header, displayed that exact value, waited the actual interval and continued the separate verification flow. All existing localStorage/owner/close/theme/small-screen assertions remain intact. Authority transport remains synthetic and does not certify real email or hosted throttling.
