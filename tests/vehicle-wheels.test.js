@@ -29,3 +29,16 @@ test('original vehicle surfaces are finite and fit the former neutral exterior b
 test('police roof lights remain separately attached and toggle independently after batching',()=>{
  const car=carMesh(0xffffff,true);assert.equal(car.userData.red.parent,car);assert.equal(car.userData.blue.parent,car);car.userData.red.visible=false;assert.equal(car.userData.blue.visible,true);assert.equal(car.children.filter(m=>m.visible).length,car.children.length-1);
 });
+
+test('player column tracks steering on its own tilted axis and centres without drift',()=>{
+ const car=carMesh(0xd4af37,false,true),column=car.getObjectByName('driver-steering');
+ const centre=column.position.clone();
+ for(const angle of [.4,-.3,0]){
+  applyWheelPose(car,2,angle);
+  assert.equal(column.rotation.z,angle*10);
+  assert.equal(column.rotation.x,-.45);
+  assert.deepEqual(column.position,centre);
+ }
+ assert.equal(column.children.length,1);
+ assert.equal(carMesh().getObjectByName('driver-steering'),undefined);
+});

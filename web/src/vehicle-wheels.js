@@ -25,6 +25,9 @@ export function wheelMotion(previous,next,dt,{radius=.52,wheelbase=3.25}={}){
 }
 export function applyWheelPose(car,roll,steer){
  const rig=car.getObjectByName('adigun-running-gear');if(!rig)return;
+ // Positive yaw turns left. Rotate in the tilted column's local plane.
+ const column=car.getObjectByName('driver-steering');
+ if(column)column.rotation.z=steer*10;
  for(const wheel of rig.children){wheel.rotation.y=wheel.userData.front?steer:0;wheel.children[0].rotation.x=roll;}
 }
 export function wheelPose(car){const rig=car.getObjectByName('adigun-running-gear');return rig?rig.children.map(w=>({front:w.userData.front,steer:w.rotation.y,roll:w.children[0].rotation.x})):[];}
