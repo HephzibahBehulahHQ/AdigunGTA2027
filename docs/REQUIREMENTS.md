@@ -7,7 +7,7 @@ The attachments are source requirements/reference code. Their installation comma
 | README.md / README1.md | Third-person/on-foot camera and movement | Working high/chase view; walking/sprint; orbit, jump and camera wall avoidance still pending |
 | README.md | WheelCollider driving and carjacking | Working browser arcade physics, handling/damage, six cars, parked-car entry/exit; Unity WheelColliders and hijacking arbitrary traffic pending |
 | README.md / README1.md | Police dispatch, five stars and wanted decay | Working grid-routed police, contact damage and heat decay; firearms/NavMesh not implemented |
-| README.md | Weapons, inventory, armor and shooting | Not implemented; stored armor is a recovery stat, not a verified combat system |
+| README.md | Weapons, inventory, armor and shooting | Breakwater Watch has independent ammunition, healing, reloading, incoming fire and armored opponents. City armor remains a recovery stat. |
 | README.md / README1.md | Timed mission, HUD and minimap | Working ordered contracts, deadlines, real rewards/failure/retry and live maps |
 | README2.md | Save/load and expansion HUD | Working validated browser save/load and JSON import/export; not a Unity persistentDataPath save |
 | README2.md | Day/night/weather and procedural vehicle radio | Working time/light changes, rain, synthesized engine/radio; full environmental realism pending |
