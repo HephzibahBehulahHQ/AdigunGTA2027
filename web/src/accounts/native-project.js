@@ -20,8 +20,8 @@ export function importNativeProjectFile(text){if(typeof text!=='string'||new Tex
 export function projectTitle(value){if(typeof value!=='string'||!value.trim()||value.trim().length>120||/[\u0000-\u001f]/.test(value))throw Error('invalid-project-title');return value.trim();}
 export function nativeFilename(title){let base=projectTitle(title).replace(/[<>:"/\\|?*]/g,'-');if(/^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])(?:\.|$)/i.test(base))base='Project-'+base;while(new TextEncoder().encode(base).length>200)base=Array.from(base).slice(0,-1).join('');return base+'.json';}
 // Invoke directly from a click handler. Cancellation never writes or falls back.
-export async function saveNativeProjectFile(title,document,{picker,download,assertCurrent=()=>{},locale='en'}={}){
- const name=nativeFilename(title),data=exportNativeProjectFile(document);assertCurrent();
+export async function saveNativeProjectFile(title,document,{picker,download,assertCurrent,locale='en'}={}){
+ if(typeof assertCurrent!=='function')throw Error('native-owner-check-required');const name=nativeFilename(title),data=exportNativeProjectFile(document);assertCurrent();
  if(typeof picker!=='function'){if(typeof download!=='function')throw Error('file-download-unavailable');await download(new Blob([data],{type:'application/json'}),name);assertCurrent();return{destination:'download',name};}
  const selected=picker({suggestedName:name,types:[{description:accountCopy(locale,'nativefiletype'),accept:{'application/json':['.json']}}]});
  const handle=await selected;assertCurrent();const writable=await handle.createWritable();
