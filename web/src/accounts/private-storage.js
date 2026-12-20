@@ -28,11 +28,14 @@ export function createPrivateStorage(raw,{now=Date.now}={}){
 }
 const enabled=typeof __PRODUCT_ACCOUNTS_ENABLED__!=='undefined'&&__PRODUCT_ACCOUNTS_ENABLED__===true;
 let lease;
+const rawStorage=new Proxy({}, {get(_target,key){const storage=globalThis.localStorage;const value=Reflect.get(storage,key,storage);return typeof value==='function'?value.bind(storage):value;}});
 export function gameStorage(){
  if(!enabled)return globalThis.localStorage;
- lease??=createPrivateStorage(globalThis.localStorage);
+ lease??=createPrivateStorage(rawStorage);
  return lease.storage;
 }
-export function privateStorageLease(){if(!enabled)throw Error('Product accounts are not activated');lease??=createPrivateStorage(globalThis.localStorage);return lease;}
+export function privateStorageLease(){if(!enabled)throw Error('Product accounts are not activated');lease??=createPrivateStorage(rawStorage);return lease;}
 // Resolve lazily so disabled/denied browser storage keeps native exception semantics.
 export const nativeStorage=new Proxy({}, {get(_target,key){const storage=gameStorage();const value=Reflect.get(storage,key,storage);return typeof value==='function'?value.bind(storage):value;}});
+
+export const accountBrowserStorage=rawStorage;

@@ -31,3 +31,13 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: node tests/account-ui-browser.mjs
       - run: python3 scripts/test-account-sql.py
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: account-reviewed-generated-pages
+          path: |
+            dist/*.html
+            dist/assets/
+            dist/release.json
+          if-no-files-found: error
+          retention-days: 1
