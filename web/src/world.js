@@ -20,7 +20,7 @@ export function trafficWheelTemplate(){
 }
 export function carMesh(color=0xd4af37,police=false,animated=false,{sharedWheels=false}={}){
  const g=new THREE.Group(),paint=mat(color,{metalness:.62,roughness:.27}),glass=mat(0x718b98,{metalness:.1,roughness:.1,transparent:true,opacity:.22,depthWrite:false}),rubber=mat(0x11151c),chrome=mat(0xabb7bf,{metalness:.55,roughness:.3});
- addOriginalCarShell(g,{paint,glass,rubber,chrome});
+ addOriginalCarShell(g,{paint,glass,rubber,chrome,openCabin:animated});
  box(g,0,1.42,3.4,3.5,.15,.65,rubber);box(g,0,.7,-3.9,3.5,.36,.15,rubber);
  if(!sharedWheels)addVehicleWheels(g,{rubber,chrome,animated,batch});
  const front=mat(0xffe6ba,{emissive:0xffe6ba,emissiveIntensity:2}),rear=mat(0xff3048,{emissive:0xff1232,emissiveIntensity:1.8});
@@ -29,8 +29,9 @@ export function carMesh(color=0xd4af37,police=false,animated=false,{sharedWheels
  const interior=new THREE.Group();interior.name='vehicle-interior';g.add(interior);
  for(const x of [-.8,.8]){box(interior,x,1.53,.2,.85,.18,1.1,rubber);box(interior,x,1.88,.65,.85,.78,.18,rubber);}
  box(interior,0,1.75,-1.35,3.05,.32,.45,rubber);
- const steering=new THREE.Mesh(new THREE.TorusGeometry(.3,.045,6,16),rubber);steering.name='steering-wheel';steering.position.set(-.8,1.95,-.85);steering.rotation.x=-.45;
+ const steering=new THREE.Mesh(new THREE.TorusGeometry(.3,.045,6,16),rubber);steering.name='steering-wheel';steering.position.set(-.8,animated?1.91:1.95,animated?-.58:-.85);steering.rotation.x=-.45;
  if(animated){
+  box(interior,0,.81,.05,3.55,.09,3.75,rubber);
   // Batch rim, hub and spokes separately from the fixed dashboard.
   const pivot=new THREE.Group();pivot.name='driver-steering';
   pivot.position.copy(steering.position);pivot.rotation.x=steering.rotation.x;

@@ -163,3 +163,15 @@ Local Chrome captures show [Hamburg roads](previews/streets-hamburg.png) and [Ha
 Select a destination from the regional map with M or the map button, or start a mission. Follow the cyan chevrons. They use the road geometry already chosen for the mission or map, with a maximum of ten marks over the next 75 m. They clear on foot and at handoffs. Unavailable routes have no trail. Berlin retains its directed one-way network. The other routes retain their existing restrictions and limitations. The trail does not establish a safe lane, traffic clearance or right of way. It changes no mission checkpoints, saved progress or language settings.
 
 [Berlin selection](previews/road-arrows-berlin.png) and [Bremen phone view](previews/road-arrows-bremen.png) are local Chrome captures. The Berlin browser test switches from Gendarmenmarkt to the Friedrichstraße courier job, checks the first marker against a mapped segment and drives forward. Regional touch checks select two destinations, clear them and drive. Hamburg's collision check confirms guidance after choosing Nia's witness recording.
+
+## Isaac at the wheel
+
+Pause and select Cockpit to see the wheel, hands, live dashboard and rear camera. Choose Restore previous camera or step outside to leave it. This supersedes the earlier hidden-driver cockpit. The car keeps its collision envelope. The first-person windscreen has extra headroom for visibility. Detailed cabin trim appears only inside.
+
+The same licensed Isaac skeleton supplies both hands in both views. [View driver](previews/driver-side-phone.png) shows Isaac through the side window. The elbow solver uses animated shoulder positions and measured bone lengths. Grip points travel along the rim with steering input and slide at high lock to keep arms from crossing. The hand pose uses the existing curled finger bones. Individual finger contact and hand-over-hand regripping remain approximations.
+
+The rig tests load both character files and check wrist placement through steering, yaw and camera changes. The street browser check enters and exits the cockpit in all eight districts. The motion check drives in Hamburg with keyboard and simulated touch, checks the wheel and both grips, stops, pauses and exits. Mobile pedal durations use a controlled clock. This is not a physical phone performance measurement. [Desktop capture](previews/driver-grip-desktop.png) and [phone-sized capture](previews/driver-grip-phone.png) show the local Chrome view at rest.
+
+### Driver handover
+
+Eight mapped districts share a saved choice of Isaac or Hephzibah. The pause control requires a stationary, serviceable car and no pending police or witness case. Older saves start with Isaac. Switching uses the two existing licensed character rigs and preserves game state. Hamburg's witness choice has separate written responses in all four languages. No new spoken recordings. Browser coverage in tests/driver-change-browser.mjs includes desktop and touch emulation with a real Hamburg route reload. Physical devices and 16K performance remain unverified.

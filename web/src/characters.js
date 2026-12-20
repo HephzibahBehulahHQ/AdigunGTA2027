@@ -15,7 +15,7 @@ export function createCharacterSystem(lowHuman,onError=()=>{}){
  }
  function release(a){if(!a.rig)return;a.group.remove(a.rig.root);a.rig.mixer.stopAllAction();a.rig.current=null;pools[a.sex].push(a.rig);a.rig=null;active--;}
  function create(color,role='',sex=0){const group=new THREE.Group(),low=lowHuman(color,role),a={group,low,color,sex,rig:null,role};group.add(low);group.userData.character=a;actors.push(a);return group;}
- function animate(group,{near=false,dt=0,speed=0,phase=0,mode='idle'}={}){const a=group.userData.character;if(!a)return;
+ function animate(group,{near=false,dt=0,speed=0,phase=0,mode='idle',steering=false}={}){const a=group.userData.character;if(!a)return;
   if(!near||status!=='ready'){release(a);a.low.visible=true;const limbs=a.low.userData.limbs||[];limbs.forEach((v,i)=>v.rotation.x=speed>0?Math.sin(phase)*(i===0||i===3?1:-1)*.5:0);return;}
   if(!a.rig){a.rig=rig(a.sex);a.group.add(a.rig.root);a.rig.shirt?.color.set(a.color);active++;}a.low.visible=false;
   const r=a.rig,name=speed>.1?(speed>3?'Jog_Fwd_Loop':'Walk_Loop'):mode==='talk'?'Idle_Talking_Loop':mode==='interact'?'Interact':'Idle_Loop',action=r.actions[name];
@@ -36,6 +36,7 @@ export function createCharacterSystem(lowHuman,onError=()=>{}){
     const sign=side==='l'?-1:1;
     aim('thigh_'+side,'calf_'+side,[sign*.13,.86,-.4]);
     aim('calf_'+side,'foot_'+side,[sign*.13,.43,-.44]);
+    if(steering)continue;
     aim('upperarm_'+side,'lowerarm_'+side,[sign*.28,1.08,-.24]);
     aim('lowerarm_'+side,'hand_'+side,[sign*.17,1.3,-.56]);
    }
