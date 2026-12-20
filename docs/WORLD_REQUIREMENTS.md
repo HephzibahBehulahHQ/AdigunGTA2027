@@ -141,3 +141,11 @@ Run node --test tests/ride-game.test.js for timings and outcomes. Run node tests
 The 39,086 loaded building records retain their sourced footprints and original height handling. Wall rendering uses four original 640 × 832 texture sheets and a plain finish for utility structures and thin roof plates. Ground bays have separate doors, and elevated parts start on an upper storey. The renderer repeats only upper floors above the retail or entrance level. The mesh remains one quad per source wall segment.
 
 The Hamburg museum and Ericusspitze glass profiles take visual cues from public/photos/museum.jpg and public/photos/spiegel.jpg, credited in public/photos/credits.json. All finishes are procedural illustrations. The map files do not establish window counts, exact cladding or door locations. No new signs or addresses are asserted. The eight-city test compares the number of classified buildings to each public map, checks browser and shader errors, and captures the playfield. It does not certify street accuracy, phone hardware performance or photorealism.
+
+## On the record
+
+In Hamburg free drive, serious impacts summon a patrol. Hold Space to brake, then stay still for four seconds. The game fines Isaac $120 for a building collision, $200 for traffic or $450 for a pedestrian, up to available cash. Leaving the scene starts pursuit and doubles the fine on capture. Twelve uninterrupted seconds out of sight ends pursuit. These are fictional gameplay rules.
+
+Nia remembers whether Isaac stayed, was caught or escaped. Deliver the account directly or collect a witness recording at Jungfernstieg first. Follow the route, stop, exit with F and use E on foot at each marker. Trust and the chosen route persist in Hamburg saves. Other mapped cities share the driving response. Nia's story is set in Hamburg.
+
+Local Chrome captures show the [patrol](previews/incident-patrol.png), [choice](previews/incident-witness.png) and [recording route](previews/incident-verify.png).

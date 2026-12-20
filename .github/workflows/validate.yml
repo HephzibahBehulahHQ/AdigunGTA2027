@@ -32,6 +32,8 @@ jobs:
         include:
           - group: standalone
             command: node tests/heist-browser.mjs && node tests/landing-browser.mjs
+          - group: incident_response
+            command: node tests/incident-browser.mjs
           - group: street_fronts
             command: node tests/street-front-browser.mjs
           - group: passenger_rides

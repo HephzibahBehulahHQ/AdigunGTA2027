@@ -1,6 +1,8 @@
+import {roadContact} from '../web/src/road-contact.js';
 // Input-only driver. Follow the actual centre checkpoint on close/tight streets;
 // a fixed lane offset can leave a strict 3.5m checkpoint outside a turn's orbit.
 export function routeKeys(s,cars,memory){
+ if(memory.life)return trafficKeys(s,memory);
  if(!memory.initialized){const end=s.mission.points.at(-1),angle=Math.atan2(-(end.x-s.x),-(end.z-s.z));memory.reverse=Math.abs(Math.atan2(Math.sin(angle-s.heading),Math.cos(angle-s.heading)))>1.8;memory.initialized=true;}
  const elapsed=memory.remaining===undefined?0:Math.max(0,memory.remaining-s.expedition.remaining);memory.remaining=s.expedition.remaining;memory.stopped=Math.abs(s.speed)<.5?(memory.stopped||0)+elapsed:0;
  memory.trail||=[];const previous=memory.trail.at(-1);if(!previous||Math.hypot(s.x-previous.x,s.z-previous.z)>2){memory.trail.push({x:s.x,z:s.z});if(memory.trail.length>40)memory.trail.shift();}
@@ -23,4 +25,50 @@ export function routeKeys(s,cars,memory){
 
  for(const c of cars){const x=c.x-s.x,z=c.z-s.z,ahead=x*fx+z*fz,lateral=Math.abs(-x*fz+z*fx);if(!avoiding&&ahead>0&&ahead<Math.max(10,Math.abs(s.speed)*2)&&lateral<2.8)speed=Math.min(speed,Math.max(0,(ahead-5)*.8));}
  const keys=[];if(reverse?s.speed>-speed+1:s.speed<speed-1)keys.push(reverse?'s':'w');if(reverse?s.speed<-speed-1:s.speed>speed+1)keys.push(' ');if(reverse?error<-.04:error>.04)keys.push('a');if(reverse?error>.04:error<-.04)keys.push('d');if(Math.abs(error)>.3&&!keys.includes(' '))keys.push(' ');return keys;
+}
+
+// Short vehicle arcs in both gears let the driver back out of a blocked lane.
+// Each arc is checked against the same swept footprints as the renderer.
+function trafficKeys(s,m){
+ const target=s.mission.points[s.mission.index];
+ const distance=p=>Math.hypot(target.x-p.x,target.z-p.z);
+ const near=a=>Math.hypot(s.x-a.x,s.z-a.z)<26;
+ const scene={cars:m.life.cars.filter(near),people:m.life.people.filter(near)};
+ const pathReady=p=>distance(p)<2.6;
+ const hit=(p,before)=>!m.clear(p)||roadContact(scene,p,before,.025);
+ const root={x:s.x,z:s.z,heading:s.heading,cost:0,depth:0,gear:Math.sign(s.speed)};
+ const queue=[root],seen=new Set();
+ let best=null,least=Infinity;
+ for(let iteration=0;iteration<220&&queue.length;iteration++){
+  const p=queue.pop();
+  if(p.depth>0&&(pathReady(p)||p.depth>=8)){best=p;break;}
+  for(const gear of [1,-1])for(const turn of [0,1,-1]){
+   let q=p;
+   for(let j=0;j<4;j++){
+    const heading=q.heading+.4*gear*turn*2.6/12;
+    const next={x:q.x-Math.sin(heading)*.4*gear,z:q.z-Math.cos(heading)*.4*gear,heading,inCar:true};
+    if(hit(next,q)){q=null;break;}
+    q=next;
+   }
+   if(!q)continue;
+   const cell=[Math.round(q.x),Math.round(q.z),Math.round(Math.sin(q.heading)*4),Math.round(Math.cos(q.heading)*4),gear].join(',');
+   if(seen.has(cell))continue;
+   seen.add(cell);
+   q.gear=gear;q.depth=p.depth+1;q.first=p.first||{gear,turn};
+   q.cost=p.cost+1.6+(p.gear&&gear!==p.gear?1.7:0)+Math.abs(turn)*.05;
+   const angle=Math.atan2(q.x-target.x,q.z-target.z)-q.heading;
+   q.rank=q.cost+distance(q)*1.6+(1-gear*Math.cos(angle))*1.6;
+   if(distance(q)<least){least=distance(q);best=q;}
+   let index=queue.length;
+   while(index&&queue[index-1].rank<q.rank)index--;
+   queue.splice(index,0,q);
+  }
+ }
+ if(!best)return [' '];
+ const {gear,turn}=best.first;
+ const keys=turn?[turn>0?'a':'d']:[];
+ const speed=s.speed*gear;
+ if(speed<5)keys.push(gear>0?'w':'s');
+ else if(speed>7)keys.push(' ');
+ return keys;
 }
