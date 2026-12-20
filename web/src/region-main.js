@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {berlinRoadRoute,berlinGoal} from './berlin-route.js';
 import {berlinGuidance,berlinGuidanceTarget,BERLIN_GUIDANCE_TEXT} from './berlin-guidance.js';
 import {createBerlinGuidanceUI} from './berlin-guidance-ui.js';

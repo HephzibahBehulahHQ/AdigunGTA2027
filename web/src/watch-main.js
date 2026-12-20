@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {game,start,parse,empty,advance,record,SAVE} from './watch-game.js';
 import {WATCH_TEXT} from './watch-text.js';
 import {watchWorld} from './watch-world.js';

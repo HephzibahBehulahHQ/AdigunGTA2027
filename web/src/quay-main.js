@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {createQuayWorld} from './quay-world.js';
 import {QUAY_SAVE,fresh,start,cancel,tick,stage,target,record,parse,walls,islands} from './quay-game.js';
 import {QUAY_TEXT} from './quay-text.js';

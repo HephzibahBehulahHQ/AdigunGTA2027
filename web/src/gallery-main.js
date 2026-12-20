@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {newCatering,startCatering,tickCatering,cancelCatering,cateringView,cateringTalk,cateringChoice,loadCatering,saveCatering,CATERING_KEY} from './gallery-catering.js';
 import {CATERING_TEXT} from './gallery-catering-text.js';
 import {newGallery,startGallery,tickGallery,cancelGallery,galleryObjective,loadGallery,saveGallery,GALLERY_KEY} from './gallery-game.js';

@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {addVehicleViewControl} from './vehicle-view-control.js';
 import {setupLandingMenu} from './landing-menu.js';
 import {ISAAC_INTRO} from './isaac-intro.js';

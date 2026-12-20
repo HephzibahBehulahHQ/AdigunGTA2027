@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {mountRouteHud} from './route-hud.js';
 import {createRegionNavigation} from './region-navigation.js';
 import {addVehicleViewControl} from './vehicle-view-control.js';

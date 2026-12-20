@@ -1,0 +1,46 @@
+name: Validate product-owned account proposal
+on:
+  pull_request:
+    paths:
+      - web/**
+      - vite.config.js
+      - tests/account-source-integration.test.js
+      - tests/account-controller.test.js
+      - tests/private-storage.test.js
+      - tests/account-entry-browser.mjs
+      - tests/account-ui-browser.mjs
+      - cloudflare/**
+      - supabase/**
+      - scripts/account-entry.mjs
+      - scripts/test-account-sql.py
+      - tests/account-schema.sql
+      - tests/product-account-worker.test.js
+      - .github/workflows/account-schema.yml
+      - wrangler.accounts.toml
+permissions:
+  contents: read
+jobs:
+  account:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tests/product-account-worker.test.js tests/account-controller.test.js tests/private-storage.test.js tests/account-source-integration.test.js
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/account-entry-browser.mjs
+      - run: node tests/account-ui-browser.mjs
+      - run: python3 scripts/test-account-sql.py
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: account-reviewed-generated-pages
+          path: |
+            dist/*.html
+            dist/assets/
+            dist/release.json
+          if-no-files-found: error
+          retention-days: 1

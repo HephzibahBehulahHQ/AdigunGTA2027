@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {createRelayWorld} from './relay-world.js';
 import {RELAY_SAVE,RELAY,RELAY_SOLIDS,createRelayState,startRelay,cancelRelay,tickRelay,relayTarget,relayStage,relayRecord,parseRelayRecord} from './relay-simulation.js';
 import {RELAY_TEXT} from './relay-text.js';

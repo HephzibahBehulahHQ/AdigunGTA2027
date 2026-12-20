@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {createRide,advanceRide,SAVE,empty,parse,record,RADIUS} from './ride-game.js';
 import {routeBetween,routeLength} from './geography.js';
 import {rideText} from './ride-text.js';

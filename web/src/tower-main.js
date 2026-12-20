@@ -1,3 +1,4 @@
+import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {createTowerWorld} from './tower-world.js';
 import {TOWER_SAVE,TOWER,createTowerState,startTower,cancelTower,tickTower,towerTool,towerTarget,towerRecord,parseTowerRecord} from './tower-simulation.js';
 import {TOWER_TEXT} from './tower-text.js';
