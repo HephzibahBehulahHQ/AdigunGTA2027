@@ -51,3 +51,12 @@ For enabled account mode, native UI remains concealed until the actual engine mo
 The timing-fix outputs were compiled using the actual locked Vite toolchain from source `0b0640f101445f2c07dc7dae6c985fca20775813`. To fit the local workspace, the temporary build skipped copying unchanged large public assets and reused their independently verified `88c4521fe9f122cade55` revision after checking the public Git tree was unchanged. This temporary config is not committed; normal hosted Vite/full public hashing and unchanged exact Pages check must independently reproduce all outputs before release.
 
 The entry timing regression now runs through an actual Vite dev-server HTML pipeline and delayed network module, rather than only testing string replacement. The transform is explicitly a pre-HTML hook, before Vite builds its module graph. Actual production output is also checked locally for the original static main entry and absence of an OFF-mode bootstrap chunk.
+
+
+### Upstream integration after the exact failed retry
+
+Normal run50648145665 on account head998a35b failed its unchanged mobile vehicle-motion cash assertion on attempts1 and2; every other26 job passed. No further retries or account-authored gameplay/test changes were made.
+
+The independent game owner subsequently published road-guidance PR61/main9240ca570d58c1180b0f03301b5a301f2dfcd060. That upstream change includes a bounded mobile pedal-duration fixture, retains the cash assertion and adds vehicle/wanted assertions. It is preserved by a normal upstream merge, not a local test relaxation. New full validation is required for the integrated account source; old successes are not relabelled. Game source consumers differ only by their storage-adapter import, and the vehicle test/simulation/incident code match published upstream exactly. Generated-only merge conflicts were resolved with published upstream outputs before regeneration from the combined source.
+
+Coordinating Root review is currently unavailable. No Root approval is assumed and no merge/deployment/provider activation is performed on that basis.
