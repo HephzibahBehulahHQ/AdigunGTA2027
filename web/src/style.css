@@ -34,3 +34,20 @@ header img.brand-mark{height:auto;aspect-ratio:1280/460;object-fit:contain;objec
 #console-panel.arriving .console-choice{animation-fill-mode:backwards}#console-panel .primary{background:linear-gradient(100deg,#d4af37,#e0c65c);color:#0a1422}#console-panel a{font-weight:600}#welcome #landing-sound{font-family:Arial,sans-serif}
 
 @media(max-height:550px) and (min-width:601px){#console-panel{left:auto;top:18%;right:7%;width:40%}#welcome header img.brand-mark{width:110px}#welcome .hero{max-width:40%;top:24%}}
+
+/* Keep every city reachable without scrolling on short displays. */
+@media(max-height:820px),(max-width:760px){
+ #console-cities:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ #console-cities .console-choice{min-height:44px;margin:0;padding:8px 10px;font-size:13px;gap:4px;line-height:1.15}
+ #console-cities .console-choice:is(:focus-visible,:hover,.selected){transform:none}
+ #console-panel:has(#console-cities:not([hidden])){width:min(42vw,400px)}
+}
+@media(max-width:600px) and (orientation:portrait){
+ #console-panel:has(#console-cities:not([hidden])){width:88%;left:6%}
+}
+@media(max-height:420px) and (orientation:landscape){
+ #console-panel:has(#console-cities:not([hidden])){top:22%;right:4%;width:48vw}
+ #console-panel:has(#console-cities:not([hidden])) :is(.console-hint,.console-caption){display:none}
+}
+
+#console-panel #start:not(.selected):not(:focus-visible):not(:hover){background:linear-gradient(100deg,#0b1725e8,#14283bb8);color:#eaf1f7}

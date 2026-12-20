@@ -1,5 +1,12 @@
-# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck, Bremen and Hannover pilots
+# AdigunGTA2027 · Hamburg, Berlin, Frankfurt, Lübeck, Bremen, Hannover and Schwerin pilots
 
+
+
+## Schwerin street survey
+
+The first Mecklenburg-Vorpommern pilot covers part of Schwerin. From Grunthalplatz, photograph three public street views at the station, lake and palace road accesses. Park, step out and centre the target in the viewfinder. The camera captures rendered street images, not real photographs. Completing the timed job pays $1,750 once. Camera progress uses the separate Schwerin save and connected travel keeps the same shared wallet.
+
+The street network, Pfaffenteich water and castle footprint use attributed OpenStreetMap extracts. Facades and building heights are approximate. See [source and route checks](docs/geography/schwerin.md). English and German spoken briefings use the same licensed Piper models as Hannover. [Voice provenance](public/voices/schwerin-credits.json). Text also supports Yorùbá and Nigerian Pidgin. Playback and duration checks do not certify natural pronunciation.
 
 ## Adigun · Quay Vault
 
@@ -200,7 +207,7 @@ Play [the independent salvage trial](https://adigungta2027.hephzibahbehulah.com/
 
 ## Hannover Mitte / Lower Saxony
 
-Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Six bounded city pilots and eight standalone games are included; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
+Open [Hannover](https://adigungta2027.hephzibahbehulah.com/hannover.html) for **Leine toolkit return**: drive, park, exit and hold the real contact interaction at three ordered stops. The fifteen-minute mission has a first-only $1,800 reward, toolkit custody, failure/recovery, isolated/connected saves, four written languages and EN/DE synthetic briefings. Actual public keyboard completion, four-language touch controls/pickup and connected travel are verified. Seven bounded city pilots and eight standalone games are included; this does not complete the wider world or certify a full phone-driven city mission. [Scope and proof](docs/HANNOVER_PILOT.md).
 
 
 ## Checked car exits

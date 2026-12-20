@@ -1,0 +1,9 @@
+{
+  "id":"schwerin","name":"Schwerin Altstadt","state":"Mecklenburg-Vorpommern",
+  "origin":[11.413,53.630],"bounds":[11.401,53.622,11.425,53.638],
+  "hubs":[
+    {"id":"station","name":"Grunthalplatz","lon":11.40832,"lat":53.63453,"streets":["Grunthalplatz"]},
+    {"id":"lake","name":"Alexandrinenstraße","lon":11.41096,"lat":53.6314,"streets":["Alexandrinenstraße"]},
+    {"id":"palace","name":"Lennéstraße","lon":11.41715,"lat":53.62555,"streets":["Lennéstraße"]}
+  ]
+}
