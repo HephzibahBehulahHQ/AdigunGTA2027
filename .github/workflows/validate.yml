@@ -32,6 +32,8 @@ jobs:
         include:
           - group: standalone
             command: node tests/heist-browser.mjs && node tests/landing-browser.mjs
+          - group: bounce
+            command: node tests/bounce-browser.mjs
           - group: quay
             command: node tests/quay-browser.mjs
           - group: relay

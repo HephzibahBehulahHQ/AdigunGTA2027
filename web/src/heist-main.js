@@ -1,6 +1,7 @@
 import {freshHeist,tickHeist,toggleHeistCar,saveHeist,loadHeist,HEIST_KEY,distance,CARGO,STASH} from './heist-game.js';
 import {characterDownloadMessage} from './characters.js';
 import {TOWER_TEXT} from './tower-text.js';
+import {BOUNCE_TEXT} from './bounce-text.js';
 import {QUAY_TEXT} from './quay-text.js';
 import {RELAY_TEXT} from './relay-text.js';
 import {SALVAGE_TEXT} from './salvage-text.js';
@@ -14,6 +15,11 @@ try{language=loadHeist(storage())?.language||new URLSearchParams(location.search
 function storage(){try{return localStorage;}catch{return null;}}
 const t=k=>HEIST_TEXT[language][k];
 function localize(){document.documentElement.lang=language;for(const e of document.querySelectorAll('[data-text]'))e.textContent=t(e.dataset.text);$('language').value=language;for(const k of ['type','title','setting'])$('race-'+k).textContent=RACE_TEXT[language][k];$('race-link').textContent=t('start');$('race-link').href='./race.html?lang='+language;for(const k of ['type','title','setting'])$('gallery-'+k).textContent=GALLERY_TEXT[language][k];$('gallery-link').textContent=t('start');$('gallery-link').href='./gallery.html?lang='+language;for(const k of ['type','title','scope'])$('bridge-'+k).textContent=BRIDGE_TEXT[language][k];$('bridge-link').textContent=t('start');$('bridge-link').href='./bridge.html?lang='+language;for(const k of ['type','title','scope'])$('salvage-'+k).textContent=SALVAGE_TEXT[language][k];$('salvage-link').textContent=SALVAGE_TEXT[language].start;$('salvage-link').setAttribute('aria-label',SALVAGE_TEXT[language].title+' · '+SALVAGE_TEXT[language].start);$('salvage-link').href='./salvage.html?lang='+language;for(const k of ['type','title','scope'])$('tower-'+k).textContent=TOWER_TEXT[language][k];$('tower-link').textContent=TOWER_TEXT[language].start;$('tower-link').setAttribute('aria-label',TOWER_TEXT[language].title+' · '+TOWER_TEXT[language].start);$('tower-link').href='./tower.html?lang='+language;for(const k of ['type','title','scope'])$('relay-'+k).textContent=RELAY_TEXT[language][k];$('relay-link').textContent=RELAY_TEXT[language].start;$('relay-link').setAttribute('aria-label',RELAY_TEXT[language].title+' · '+RELAY_TEXT[language].start);$('relay-link').href='./relay.html?lang='+language;
+ const pulse=BOUNCE_TEXT[language];
+ for(const key of ['type','title','scope'])$('bounce-'+key).textContent=pulse[key];
+ $('bounce-link').href='./bounce.html?lang='+language;
+ $('bounce-link').textContent=pulse.start;
+ $('bounce-link').setAttribute('aria-label',pulse.title+' · '+pulse.start);
  const quay=QUAY_TEXT[language];
  for(const key of ['type','title','scope'])$('quay-'+key).textContent=quay[key];
  $('quay-link').href='./quay.html?lang='+language;
