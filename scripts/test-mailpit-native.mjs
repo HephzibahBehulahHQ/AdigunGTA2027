@@ -8,7 +8,7 @@ import {createServer} from 'vite';
 import {chromium} from '@playwright/test';
 import worker from '../cloudflare/index.mjs';
 import {publicRevision} from './public-revision.mjs';
-import {isolatedOrigin,createMailpit} from '../tests/mailpit/helpers.mjs';
+import {isolatedOrigin,createMailpit,nativeRequestHeaders} from '../tests/mailpit/helpers.mjs';
 let stage='prerequisites',lastAPIStatus=null,lastProvider=null;
 const check=(condition,label)=>{if(!condition)throw Error(label);};
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
@@ -33,7 +33,7 @@ async function main(){
  const api={name:'gta-isolated-product-worker',configureServer(server){server.middlewares.use(async(request,response,next)=>{
   if(!['/api/account','/api/workspace'].includes(request.url))return next();
   try{const chunks=[];let size=0;for await(const chunk of request){size+=chunk.length;if(size>1048576){response.writeHead(413);response.end();return;}chunks.push(chunk);}
-   const headers=new Headers();for(const [key,value]of Object.entries(request.headers))if(value!==undefined)headers.set(key,Array.isArray(value)?value.join(','):value);headers.set('CF-Connecting-IP','127.0.0.1');
+   const headers=nativeRequestHeaders(request.headers);
    const result=await worker.fetch(new Request(origin+request.url,{method:request.method,headers,body:Buffer.concat(chunks)}),env);
    response.statusCode=result.status;for(const [key,value]of result.headers)if(key!=='set-cookie')response.setHeader(key,value);const cookies=result.headers.getSetCookie();if(cookies.length)response.setHeader('Set-Cookie',cookies);response.end(Buffer.from(await result.arrayBuffer()));
   }catch{response.writeHead(503);response.end();}

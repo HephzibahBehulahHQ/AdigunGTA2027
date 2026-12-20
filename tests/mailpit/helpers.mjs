@@ -26,3 +26,13 @@ export function createMailpit(url,{fetcher=fetch}={}){
   throw Error('Isolated email delivery deadline exceeded');
  }});
 }
+
+// Node HTTP/2 compatibility requests contain pseudoheaders; Fetch Headers must not.
+export function nativeRequestHeaders(values){
+ const result=new Headers();
+ for(const [name,value]of Object.entries(values)){
+  if(name.startsWith(':')||value===undefined)continue;
+  result.set(name,Array.isArray(value)?value.join(name.toLowerCase()==='cookie'?'; ':','):value);
+ }
+ result.set('CF-Connecting-IP','127.0.0.1');return result;
+}
