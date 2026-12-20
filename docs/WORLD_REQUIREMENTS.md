@@ -109,3 +109,9 @@ Local Hamburg keyboard and Bremen simulated touch checks verified motion, brakin
 ## Live rear-view monitor
 
 The six city cockpit cameras now include a horizontally mirrored rear feed over the hood. A separate 384 × 96 render target shows the road behind the car, with a maximum update rate of 15 frames per simulation second. The target is released when returning to an exterior view. This is a central rear camera, with no side mirrors or real-device performance certification. Hamburg keyboard and simulated touch checks verified motion, pause and camera restoration. [Phone](previews/rear-view-phone.png) · [Desktop](previews/rear-view-desktop.png) · [Measurements](previews/rear-view-local.json)
+
+## Schwerin street survey
+
+The first Mecklenburg-Vorpommern pilot covers part of Schwerin. From Grunthalplatz, photograph three public street views at the station, lake and palace road accesses. Park, step out and centre the target in the viewfinder. The camera captures rendered street images, not real photographs. Completing the timed job pays $1,750 once. Camera progress uses the separate Schwerin save and connected travel keeps the same shared wallet.
+
+The street network, Pfaffenteich water and castle footprint use attributed OpenStreetMap extracts. Facades and building heights are approximate. See [source and route checks](geography/schwerin.md). English and German spoken briefings use the same licensed Piper models as Hannover. [Voice provenance](../public/voices/schwerin-credits.json). Text also supports Yorùbá and Nigerian Pidgin. Playback and duration checks do not certify natural pronunciation.

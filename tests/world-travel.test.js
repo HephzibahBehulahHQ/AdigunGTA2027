@@ -15,3 +15,21 @@ test('legacy five-region journey expands to Hannover without summing balances or
  assert.ok(validateWorld(previous));assert.equal(beginTravel(storage,'berlin','hannover',previous.epoch,s,berlin).reason,'ok');const arrived=readWorld(storage);assert.equal(arrived.current,'hannover');assert.equal(arrived.player.cash,7654);assert.deepEqual(arrived.slots.hamburg,oldHamburg);assert.deepEqual(arrived.slots.berlin,berlin);assert.equal(REGIONS.hannover.key,'hephzibah-behulah-adigun-hannover-v1');assert.equal(REGIONS.hannover.url,'./hannover.html');const claim=claimCurrent(storage,'hannover');assert.equal(saveConnected(storage,'hannover',arrived.epoch,s,{}),'stale');assert.equal(saveConnected(storage,'hannover',claim.epoch,s,{version:1,region:'hannover',expedition:{active:false}}),'ok');assert.equal(readWorld(storage).player.cash,7654);
  const bytes=storage.getItem(WORLD_KEY);s.expedition={active:true};assert.equal(beginTravel(storage,'hannover','hamburg',claim.epoch,s,{}).reason,'objective');assert.equal(storage.getItem(WORLD_KEY),bytes);
 });
+
+test('six-city save transfers to Schwerin with one shared balance and guards an active survey',()=>{
+ const storage=memory(),s=state();s.cash=4200;
+ beginTravel(storage,'hamburg','berlin',0,s,snapshot(s));
+ const old=readWorld(storage);
+ delete old.slots.schwerin;
+ storage.setItem(WORLD_KEY,JSON.stringify(old));
+ const berlin={version:1,region:'berlin',expedition:{active:false}};
+ assert.equal(beginTravel(storage,'berlin','schwerin',old.epoch,s,berlin).url,'./schwerin.html');
+ const arrival=readWorld(storage);
+ assert.deepEqual(arrival.slots.hamburg,old.slots.hamburg);
+ assert.deepEqual(arrival.slots.berlin,berlin);
+ assert.equal(arrival.player.cash,4200);
+ const bytes=storage.getItem(WORLD_KEY);
+ s.expedition={active:true};
+ assert.equal(beginTravel(storage,'schwerin','hamburg',arrival.epoch,s,{}).reason,'objective');
+ assert.equal(storage.getItem(WORLD_KEY),bytes);
+});

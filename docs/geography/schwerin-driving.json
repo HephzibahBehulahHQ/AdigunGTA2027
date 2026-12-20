@@ -1,0 +1,63 @@
+{
+  "status": "Input-driven source driving feasibility only; not a playable mission or published destination",
+  "legs": [
+    {
+      "to": "lake",
+      "frames": 1016,
+      "footDistance": 4.9306312344478185,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "palace",
+      "frames": 1804,
+      "footDistance": 0.9860192565433481,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    },
+    {
+      "to": "station",
+      "frames": 3653,
+      "footDistance": 5.068626475542651,
+      "exitInsideCollider": false,
+      "vehicle": 100
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "station",
+      "name": "Grunthalplatz",
+      "nearestVertexMetres": 11,
+      "vertices": 65
+    },
+    {
+      "id": "lake",
+      "name": "Alexandrinenstraße",
+      "nearestVertexMetres": 17,
+      "vertices": 46
+    },
+    {
+      "id": "palace",
+      "name": "Lennéstraße",
+      "nearestVertexMetres": 104,
+      "vertices": 145
+    }
+  ],
+  "route": [
+    {
+      "goal": "lake",
+      "points": 27,
+      "metres": 548
+    },
+    {
+      "goal": "palace",
+      "points": 33,
+      "metres": 865
+    },
+    {
+      "goal": "station",
+      "points": 64,
+      "metres": 1319
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "importedAt": "2026-12-20T09:44:41.440908+00:00",
+  "region": "schwerin",
+  "tileSource": "https://api.openstreetmap.org/api/0.6/map",
+  "counts": {
+    "roads": 2514,
+    "nodes": 2348,
+    "buildings": 3859,
+    "water": 5,
+    "parks": 15,
+    "features": 2520,
+    "walkways": 3746,
+    "trafficControls": 24
+  },
+  "hubs": {
+    "station": {
+      "name": "Grunthalplatz",
+      "lon": 11.4083066,
+      "lat": 53.6344979,
+      "node": "832459305",
+      "point": [
+        -309.82,
+        -388.71
+      ],
+      "sourceStreet": "Grunthalplatz",
+      "distanceToRequestedReference": 3.7
+    },
+    "lake": {
+      "name": "Alexandrinenstra\u00dfe",
+      "lon": 11.4110589,
+      "lat": 53.6310684,
+      "node": "332503084",
+      "point": [
+        -128.14,
+        -6.93
+      ],
+      "sourceStreet": "Alexandrinenstra\u00dfe",
+      "distanceToRequestedReference": 37.5
+    },
+    "palace": {
+      "name": "Lenn\u00e9stra\u00dfe",
+      "lon": 11.4171501,
+      "lat": 53.6255406,
+      "node": "12570852246",
+      "point": [
+        273.96,
+        608.42
+      ],
+      "sourceStreet": "Lenn\u00e9stra\u00dfe",
+      "distanceToRequestedReference": 1.1
+    }
+  },
+  "tileHashes": {
+    "0.osm": "f4430d8d95755d2462079eae075879de410c9cf811414565e49abe6dd6d8ca95",
+    "1.osm": "0fee4bbe1e561a45f3f7dc5b7fe2065c407d9793b9a87fef391565c8613cba03",
+    "2.osm": "42449f07a87f3ced9a343fd9e98bb883fb8defc7c55e2d26bbc2a0efff50a409",
+    "3.osm": "d6b6d3df06f64a25cea75130cd7038c8396765b2027e99e5af47834bf0380507"
+  },
+  "bounds": [
+    11.401,
+    53.622,
+    11.425,
+    53.638
+  ],
+  "license": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "https://www.openstreetmap.org/copyright",
+  "limits": "Bounded district, not the whole city. Heights estimated at 13m when source tags absent. Game rules are fictional and not road-navigation advice.",
+  "castle": {
+    "relation": "20744",
+    "outer": "209603830",
+    "height": "17",
+    "limit": "Outer building polygon only. Courtyard, towers and facade details omitted."
+  },
+  "tiles": {
+    "0.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=11.4010000,53.6220000,11.4130000,53.6300000",
+      "fileTimeUTC": "2026-12-20T09:41:35.288452+00:00"
+    },
+    "1.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=11.4130000,53.6220000,11.4250000,53.6300000",
+      "fileTimeUTC": "2026-12-20T09:41:51.678558+00:00"
+    },
+    "2.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=11.4010000,53.6300000,11.4130000,53.6380000",
+      "fileTimeUTC": "2026-12-20T09:41:53.326480+00:00"
+    },
+    "3.osm": {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=11.4130000,53.6300000,11.4250000,53.6380000",
+      "fileTimeUTC": "2026-12-20T09:41:54.571652+00:00"
+    }
+  },
+  "mapSha256": "3210d15a8e38b2cabd370d15226263557c6d850a3bee725a15dcb180e98d8349"
+}
