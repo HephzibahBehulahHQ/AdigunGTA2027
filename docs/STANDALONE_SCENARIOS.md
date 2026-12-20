@@ -60,3 +60,11 @@ Local Chrome passed full keyboard and simulated phone playthroughs on opposite r
 The ninth Scenario Library game adapts Lua 20 as a solo hydraulic rhythm challenge. Use D, F, J and K or the four touch pads to lift individual suspension corners on the beat. Three charts run at 60, 88 and 115 BPM. Personal scores and wins stay separate from the city wallet. This is a fictional dockside meet with original rhythm audio and no multiplayer synchronization.
 
 Local Chrome checks launched the game from the library, completed all eight opening beats via keyboard and simulated touch, and tested failure, pause, replay and record recovery.
+
+## Adigun · Sky Freight
+
+The tenth independent game adapts Lua 15 as a solo aerial delivery. Enter through the Scenario Library or freight.html. Use ↓ or S to walk to the truck, E to board, E to open the cargo ramp, then E when the release cue turns gold. Deploy with E as soon as the truck clears the ramp. Arrow keys or WASD steer the canopy. Keep the amber dot centred on the landing circle. Hold Space or ■ below eight metres to flare. Drive between the containers to the hangar and brake inside the pad for one second.
+
+Three levels vary horizontal wind and mission time. The truck inherits aircraft velocity at ramp exit. A fixed substep integrates gravity, drag, wind and limited flare. The fictional airfield uses an original vehicle, plane, ramp and canopy with the project's licensed animated driver. The plane follows a controlled approach. The player controls cargo deployment and recovery, not the aircraft. Audio consists of action cues. Best scores live in adigun.sky-freight.v1, separate from city saves.
+
+Run node --test tests/freight-game.test.js for physics, losses and persistence. After building, run node tests/freight-browser.mjs for the library, keyboard, simulated touch, missed drop, delivery, pause and reload. Run node tests/freight-wind-browser.mjs for keyboard flights in crosswind and strong wind. Set FREIGHT_ORIGIN for deployed checks. The source inventory records the supplied systems. The release manifest identifies playable adaptations.
