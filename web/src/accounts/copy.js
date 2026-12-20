@@ -1,4 +1,6 @@
 const rows={
+ create:['Create account','Konto erstellen','Dá àkọọ́lẹ̀','Create account'],forgot:['Forgot password?','Passwort vergessen?','Ṣé o gbàgbé ọ̀rọ̀ aṣínà?','You forget password?'],back:['Back','Zurück','Padà','Back'],
+ showpassword:['Show password','Passwort anzeigen','Fi ọ̀rọ̀ aṣínà hàn','Show password'],
  nativefiletype:['AdigunGTA2027 native game save','Nativer AdigunGTA2027-Spielstand','Ìfipamọ́ eré AdigunGTA2027 gidi','AdigunGTA2027 native game save'],
  signedout:['Signed out. Sign in with a fresh email code to reopen your own saves.','Abgemeldet. Mit einem neuen E-Mail-Code anmelden, um eigene Spielstände zu öffnen.','O ti jáde. Wọlé pẹ̀lú kóòdù ímeèlì tuntun láti ṣí àwọn ìfipamọ́ tirẹ.','You don sign out. Use fresh email code to open your own saves.'],
  'signedout-storage':['The server confirmed sign-out. Browser lock storage is unavailable; close this page before another account uses it.','Der Server hat die Abmeldung bestätigt. Die Browsersperre konnte nicht gespeichert werden; diese Seite vor einem anderen Konto schließen.','Olupèsè ti jẹ́rìí ìjáde. A kò lè fi ìdènà aṣàwákiri pamọ́; ti ojúewé yìí kí àkọọ́lẹ̀ mìíràn tó lò ó.','Server confirm sign out. Browser lock no save; close this page before another account use am.'],
