@@ -22,9 +22,15 @@ try{
   assert.equal(cabin.instruments.energy,Math.ceil(start.energy[start.car]));
   await page.screenshot({path:'test-results/cockpit-'+(mobile?'phone':'desktop')+'.png'});
   async function point(key,id){const box=await page.locator('#touch [data-key="'+key+'"]').boundingBox();assert.ok(box);return {x:box.x+box.width/2,y:box.y+box.height/2,id};}
-  const up=mobile?await point('up',1):null,left=mobile?await point('left',2):null;
-  if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up]});else await page.keyboard.down('w');await page.waitForFunction(({x,z})=>{const s=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(s.x-x,s.z-z)>3;},{x:start.x,z:start.z});if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up,left]});else await page.keyboard.down('a');
-  await page.waitForFunction(()=>{const w=window.__ADIGUN_DIAGNOSTICS__().render.vehicleWheels;return w.some(x=>x.front&&Math.abs(x.steer)>.03)&&w.every(x=>Math.abs(x.roll)>.1);});
+  const up=mobile?await point('up',1):null,right=mobile?await point('right',2):null,down=mobile?await point('down',3):null;
+  if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up]});else await page.keyboard.down('w');await page.waitForFunction(({x,z})=>{const s=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(s.x-x,s.z-z)>1.2;},{x:start.x,z:start.z});if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up,right]});else await page.keyboard.down('a');
+  await page.waitForFunction(({x,z})=>{
+   const {state:s,render:{vehicleWheels:w}}=window.__ADIGUN_DIAGNOSTICS__();
+   return Math.hypot(s.x-x,s.z-z)>3&&w.some(x=>x.front&&Math.abs(x.steer)>.03)&&w.every(x=>Math.abs(x.roll)>.1);
+  },{x:start.x,z:start.z});
+  // Release the pedal as soon as the front wheels turn. Waiting for several
+  // protocol round trips under power can drive into the HafenCity frontage.
+  if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   const turning=await diag();
   assert.equal(turning.render.instruments.gear,'D');
   assert.equal(turning.render.instruments.speed,Math.round(Math.abs(turning.state.speed)*3.6));
@@ -33,7 +39,7 @@ try{
   const front=turning.render.vehicleWheels.find(w=>w.front);
   assert.ok(Math.abs(front.steer)>.03);
   assert.equal(turning.render.steeringAngle,front.steer*10);
-  assert.ok(turning.render.vehicleWheels.filter(w=>!w.front).every(w=>w.steer===0));if(mobile){await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});const down=await point('down',3);await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[down]});await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().state.speed<=.2);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await page.waitForFunction(()=>Math.abs(window.__ADIGUN_DIAGNOSTICS__().state.speed)<.1);}else{await page.keyboard.up('a');await page.keyboard.up('w');await page.keyboard.down('Space');await page.waitForFunction(()=>Math.abs(window.__ADIGUN_DIAGNOSTICS__().state.speed)<.1);await page.keyboard.up('Space');}
+  assert.ok(turning.render.vehicleWheels.filter(w=>!w.front).every(w=>w.steer===0));if(mobile){await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[down]});await page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__().state.speed<=.2);await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});await page.waitForFunction(()=>Math.abs(window.__ADIGUN_DIAGNOSTICS__().state.speed)<.1);}else{await page.keyboard.up('a');await page.keyboard.up('w');await page.keyboard.down('Space');await page.waitForFunction(()=>Math.abs(window.__ADIGUN_DIAGNOSTICS__().state.speed)<.1);await page.keyboard.up('Space');}
   await page.locator('#pause').click();const paused=await diag();await page.waitForTimeout(300);assert.deepEqual((await diag()).render.vehicleWheels,paused.render.vehicleWheels);assert.equal((await diag()).state.elapsed,paused.state.elapsed);assert.deepEqual((await diag()).render.rearView,paused.render.rearView);await page.locator('#cockpit-view').click();
   await page.waitForFunction(()=>{
    const {cameraMode,instruments}=window.__ADIGUN_DIAGNOSTICS__().render;
@@ -45,7 +51,7 @@ try{
   if(mobile){await page.locator('#pause').tap();await page.locator('#menu-vehicle').tap();}else await page.keyboard.press('f');await page.waitForFunction(()=>!window.__ADIGUN_DIAGNOSTICS__().state.inCar);const onFoot=await diag();if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[up]});else await page.keyboard.down('w');await page.waitForFunction(({x,z})=>{const s=window.__ADIGUN_DIAGNOSTICS__().state;return Math.hypot(s.x-x,s.z-z)>.7;},{x:onFoot.state.x,z:onFoot.state.z});if(mobile)await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});else await page.keyboard.up('w');const afterFoot=await diag();
   await page.locator('#pause').click();
   assert.ok(await page.locator('#cockpit-view').isDisabled());
-  assert.deepEqual(afterFoot.render.vehicleWheels.map(w=>w.roll),onFoot.render.vehicleWheels.map(w=>w.roll));assert.equal(afterFoot.state.carX,onFoot.state.carX);assert.equal(afterFoot.state.carZ,onFoot.state.carZ);assert.equal(afterFoot.state.cash,start.cash);
+  assert.deepEqual(afterFoot.render.vehicleWheels.map(w=>w.roll),onFoot.render.vehicleWheels.map(w=>w.roll));assert.equal(afterFoot.state.carX,onFoot.state.carX);assert.equal(afterFoot.state.carZ,onFoot.state.carZ);assert.equal(afterFoot.state.cash,start.cash);assert.equal(afterFoot.state.vehicle,start.vehicle);assert.equal(afterFoot.state.wanted,0);
   assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1&&document.documentElement.scrollHeight<=innerHeight+1),true);
   receipt.cases.push({mobile,input:mobile?'Native CDP multi-touch acceleration/steering and brake/reverse control':'Native keyboard',nativeDrivingAndFrontSteering:true,brakeAndPause:true,onFootDoesNotRollCar:true,cashUnchanged:true,noOverflow:true,instruments:turning.render.instruments,rearView:turning.render.rearView,steeringAngle:turning.render.steeringAngle,wheelsWhileTurning:turning.render.vehicleWheels,frameMs:turning.frameMs});await context.close();console.log('Native vehicle motion passed',mobile?'phone':'desktop');
  }
