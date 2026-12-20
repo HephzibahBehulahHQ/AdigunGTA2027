@@ -12,6 +12,7 @@ import {streetMaterials,frontCounts,prepareFront} from './street-front.js';
 import {facadeGeometry} from './facades.js';
 import {LANDMARKS,explorationTarget} from './landmarks.js';
 import {createRoadSurfaces} from './road-surfaces.js';
+import {activeTrace,createRoadArrows} from './road-arrows.js';
 import {streetShadows} from './street-shadows.js';
 import {streetRibbons} from './street-ribbons.js';
 import {createTreeClearance} from './tree-clearance.js';
@@ -28,7 +29,7 @@ const unit=new THREE.BoxGeometry(1,1,1);
 
 import {roadContact} from './road-contact.js';
 import {createIncidentHud} from './incident-hud.js';
-export function createHamburgWorld(canvas,{incidentAudio,regional=false,onCharacterError=()=>{},targetForState=()=>null}={}){
+export function createHamburgWorld(canvas,{incidentAudio,routeForState,regional=false,onCharacterError=()=>{},targetForState=()=>null}={}){
  const map=hamburg(),rand=random(2027),renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight);renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.35;
  const scene=new THREE.Scene();scene.background=new THREE.Color(0x99acb5);scene.fog=new THREE.Fog(0x99acb5,180,750);const camera=new THREE.PerspectiveCamera(58,innerWidth/innerHeight,.1,3000);scene.add(new THREE.HemisphereLight(0xc9e3f2,0x645344,2.4));const sun=new THREE.DirectionalLight(0xffdfb8,2.6);sun.position.set(-450,800,400);scene.add(sun);
  const surfaces=createRoadSurfaces(),waterMat=new THREE.MeshStandardMaterial({color:0x376976,roughness:.26,metalness:.4});
@@ -63,6 +64,7 @@ export function createHamburgWorld(canvas,{incidentAudio,regional=false,onCharac
  const cops=[],rivals=[],emergency=createEmergencyDisplay();const gold=new THREE.MeshBasicMaterial({color:0xd4af37}),ring=new THREE.Mesh(new THREE.TorusGeometry(6,.12,8,48),gold);ring.rotation.x=Math.PI/2;scene.add(ring);const beacon=new THREE.Mesh(new THREE.OctahedronGeometry(1.3),gold);scene.add(beacon);
  const rainGeo=new THREE.BufferGeometry(),rainArray=new Float32Array(600);for(let i=0;i<600;i++)rainArray[i]=(rand()-.5)*100;rainGeo.setAttribute('position',new THREE.BufferAttribute(rainArray,3));const rain=new THREE.Points(rainGeo,new THREE.PointsMaterial({color:0xc2dae9,size:.12,transparent:true,opacity:.6}));scene.add(rain);
  function resize(quality='auto'){if(quality==='4k'){renderer.setPixelRatio(1);renderer.setSize(3840,2160,false);camera.aspect=3840/2160;}else{renderer.setPixelRatio(quality==='low'?1:Math.min(devicePixelRatio,1.5));renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;}camera.updateProjectionMatrix();}
+ const roadArrows=createRoadArrows(scene);
  const shadows=streetShadows(scene,traffic.length+walkers.length+npcs.length+16);
  const trafficWheels=createTrafficWheels(scene,traffic);
  let rearView;
@@ -83,6 +85,7 @@ export function createHamburgWorld(canvas,{incidentAudio,regional=false,onCharac
 
   for(const [list,source,police] of [[cops,s.police,true],[rivals,s.rivals,false]]){for(let i=0;i<source.length;i++){if(!list[i]){list[i]=carMesh(police?0xf8fafc:[0xc25e52,0xa78bfa,0x2b9095][i],police);list[i].scale.setScalar(.65);scene.add(list[i]);}list[i].visible=true;list[i].position.set(source[i].x,.25,source[i].z);list[i].rotation.y=source[i].heading||0;}for(let i=source.length;i<list.length;i++)list[i].visible=false;}
   emergency.update(cops,dt);
+  roadArrows.update(s,attract?null:activeTrace(s,routeForState));
   shadows.update(player,person,s.inCar,traffic,walkers,npcs,cops,rivals);
   const target=targetForState(s)||storyTarget(s)||s.mission?.points[s.mission.index]||(s.mission?.harborMission?harborDestination(s.mission.stage):null)||explorationTarget(s)||(regional?{x:map.spawn[0],z:map.spawn[1]}:hub('hafencity'));ring.visible=beacon.visible=!s.mission||s.mission.phase==='route'||s.mission.phase==='handoff';ring.position.set(target.x,.5,target.z);beacon.position.set(target.x,9+Math.sin(elapsed*2),target.z);beacon.rotation.y=elapsed;
   const night=s.clock>19.5||s.clock<6;sun.intensity=night?.45:2.6;scene.background.set(night?0x182b3b:s.weather==='rain'?0x738a98:0x99acb5);scene.fog.color.copy(scene.background);rain.visible=s.weather==='rain';if(rain.visible){rain.position.set(s.x,20,s.z);for(let i=1;i<600;i+=3){rainArray[i]-=dt*30;if(rainArray[i]<-20)rainArray[i]=40;}rainGeo.attributes.position.needsUpdate=true;}
@@ -118,5 +121,5 @@ export function createHamburgWorld(canvas,{incidentAudio,regional=false,onCharac
    if(mode!=='vehicle'&&mode!=='cockpit')previousMode=mode;
    mode=view;
   }
- },setCamera(v){mode=v;},relocate(s){previousVehiclePose=null;wheelRoll=wheelSteer=0;life.focus(s,true);camera.position.set(s.x+Math.sin(s.heading)*24+4,16,s.z+Math.cos(s.heading)*24);camera.lookAt(s.x,2,s.z);},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',emergency:emergency.stats(),cameraMode:mode,contactShadows:shadows.count(),ribbons,clearance:clearance.stats(),frontages,passenger:passenger?.stats()??null,instruments:cockpit.reading(),rearView:rearView?.stats()??null,trafficWheels:trafficWheels.stats(),vehicleWheels:wheelPose(player),steeringAngle:player.getObjectByName('driver-steering')?.rotation.z,guidanceTarget:{x:ring.position.x,z:ring.position.z,visible:ring.visible},characters:{...characters.stats(),detailedPedestrianLimit:pedestrianDetailLimit,cameraDistance:camera.position.distanceTo(look),cameraHeight:camera.position.y},region:map.name+' OSM district',width:v.x,height:v.y,buildings:map.buildings.length,roadSegments:map.roads.length,parks:map.parks.length,streetFeatures:featureCounts,landmarkProfiles:(regional?[]:LANDMARKS).filter(l=>l.building).map(l=>l.id),storyCharacters:npcs.length,traffic:traffic.length,pedestrians:walkers.length,streetSigns,signalHeads:signalPositions.length,ambient:life.stats(),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
+ },setCamera(v){mode=v;},relocate(s){previousVehiclePose=null;wheelRoll=wheelSteer=0;life.focus(s,true);camera.position.set(s.x+Math.sin(s.heading)*24+4,16,s.z+Math.cos(s.heading)*24);camera.lookAt(s.x,2,s.z);},stats(){const v=new THREE.Vector2();renderer.getDrawingBufferSize(v);return {renderer:'Three.js WebGLRenderer',emergency:emergency.stats(),cameraMode:mode,roadArrows:roadArrows.stats(),contactShadows:shadows.count(),ribbons,clearance:clearance.stats(),frontages,passenger:passenger?.stats()??null,instruments:cockpit.reading(),rearView:rearView?.stats()??null,trafficWheels:trafficWheels.stats(),vehicleWheels:wheelPose(player),steeringAngle:player.getObjectByName('driver-steering')?.rotation.z,guidanceTarget:{x:ring.position.x,z:ring.position.z,visible:ring.visible},characters:{...characters.stats(),detailedPedestrianLimit:pedestrianDetailLimit,cameraDistance:camera.position.distanceTo(look),cameraHeight:camera.position.y},region:map.name+' OSM district',width:v.x,height:v.y,buildings:map.buildings.length,roadSegments:map.roads.length,parks:map.parks.length,streetFeatures:featureCounts,landmarkProfiles:(regional?[]:LANDMARKS).filter(l=>l.building).map(l=>l.id),storyCharacters:npcs.length,traffic:traffic.length,pedestrians:walkers.length,streetSigns,signalHeads:signalPositions.length,ambient:life.stats(),drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles};}};
 }
