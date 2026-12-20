@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Adigun · Sky Freight</title><link rel="icon" href="./brand/hephzibah-behulah-banner.jpg"><link rel="stylesheet" href="/src/freight.css"></head>
+<body><main id="studio">
+<canvas id="game" tabindex="0" aria-label="Sky Freight"></canvas>
+<section id="hud" hidden>
+ <aside><b id="timer"></b><b id="height"></b><b id="range"></b><b id="wind"></b></aside>
+ <nav><button id="help">?</button><button id="audio">♫</button><button id="pause">Ⅱ</button></nav>
+ <div id="radar" hidden><i></i><span>✦</span></div>
+ <div id="keys"><button data-key="left">←</button><button data-key="right">→</button><button data-key="down">↓</button><button data-key="up">↑</button><button data-key="brake">■</button></div>
+ <button id="action"></button>
+</section>
+<dialog id="panel" aria-labelledby="title">
+ <header><img src="./brand/hephzibah-behulah-banner.jpg" alt="Hephzibah Behulah"><select aria-label="Language" id="language"><option value="en">English</option><option value="de">Deutsch</option><option value="yo">Yorùbá</option><option value="pcm">Pidgin</option></select></header>
+ <small id="type"></small><h1 id="title"></h1><p id="guide"></p>
+ <div class="row"><select id="level" aria-label="Level"></select><output id="record"></output></div>
+ <footer><button id="begin" disabled>…</button><a id="library" href="./scenarios.html"></a></footer>
+</dialog></main><script type="module" src="/src/freight-main.js"></script></body></html>
