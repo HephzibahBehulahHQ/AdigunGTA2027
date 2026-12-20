@@ -33,7 +33,7 @@ jobs:
           - group: standalone
             command: node tests/heist-browser.mjs && node tests/landing-browser.mjs
           - group: route_hud
-            command: node tests/route-hud-browser.mjs
+            command: node tests/route-hud-browser.mjs && node tests/free-drive-browser.mjs
           - group: freight
             command: node tests/freight-browser.mjs
           - group: bounce
