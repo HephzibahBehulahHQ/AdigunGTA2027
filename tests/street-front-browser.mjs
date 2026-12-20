@@ -48,6 +48,11 @@ async function check(city){
   },hamburg);
   const render=await page.evaluate(isHamburg=>(isHamburg?window.__ADIGUN_DIAGNOSTICS__():window.__ADIGUN_REGION__()).render,hamburg);
   const stats=render.frontages;
+  assert.ok(render.ribbons.segments>0&&render.ribbons.markings>0&&render.ribbons.junctions>0);
+  assert.equal(render.clearance.registered,render.streetFeatures.tree*2);
+  assert.ok(render.clearance.registered>0);
+  assert.ok(render.contactShadows>=1);
+  console.log(city,render.ribbons,render.clearance);
   assert.equal(render.region,map.name+' OSM district');
   assert.equal(stats.total,expected);
   assert.equal(stats.atlasWidth,640);

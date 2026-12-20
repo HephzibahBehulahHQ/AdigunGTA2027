@@ -149,3 +149,11 @@ In Hamburg free drive, serious impacts summon a patrol. Hold Space to brake, the
 Nia remembers whether Isaac stayed, was caught or escaped. Deliver the account directly or collect a witness recording at Jungfernstieg first. Follow the route, stop, exit with F and use E on foot at each marker. Trust and the chosen route persist in Hamburg saves. Other mapped cities share the driving response. Nia's story is set in Hamburg.
 
 Local Chrome captures show the [patrol](previews/incident-patrol.png), [choice](previews/incident-witness.png) and [recording route](previews/incident-verify.png).
+
+## Street visibility and road surfaces
+
+The eight mapped districts share deterministic asphalt, staggered paving and worn paint. The road builder carries the stripe interval through adjoining links of the same way, leaves junction entrances clear, closes exterior bends and skips centre lines on narrow or one-way links. The markings are visual guidance inferred from the map, not surveyed lane data. No changes to routes, physics, save fields or controls.
+
+Each source tree uses a tapered trunk and branching canopy. An external camera hides only instances intersecting its view of the player. Cockpit and rear camera views restore the trees. A single instanced layer places soft footprints under moving vehicles and people. These are approximate contact shadows. The game still lacks full directional shadows.
+
+Local Chrome captures show [Hamburg roads](previews/streets-hamburg.png) and [Hannover at phone dimensions](previews/streets-hannover.png). The street browser test enters all eight districts, checks active renderer statistics, visible playfield detail and browser errors. Unit tests cover bend geometry, paint spacing, contact transforms, selective occlusion and exact restoration.
