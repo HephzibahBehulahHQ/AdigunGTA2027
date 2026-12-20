@@ -1,3 +1,4 @@
+import{registerNativeProjectSource}from'./accounts/native-project-source.js';
 import {nativeStorage as localStorage} from './accounts/private-storage.js';
 import {addVehicleViewControl} from './vehicle-view-control.js';
 import {setupLandingMenu} from './landing-menu.js';
@@ -62,6 +63,7 @@ mapReady=fetch(publicAsset('./maps/hamburg.json')).then(r=>{if(!r.ok)throw Error
 try{world=createWorld($('game'));$('loading').hidden=true;mapReady.catch(error=>{toast('Hamburg map could not load. The training city remains available.');console.error(error);});$('continue').hidden=!readSave();window.addEventListener('resize',()=>world.resize(quality));
  // Read-only diagnostics support reproducible rendering/performance inspection, not gameplay mutation.
  Object.defineProperty(window,'__ADIGUN_DIAGNOSTICS__',{value:()=>({playing,paused:modal.open,state:structuredClone({...state}),render:world.stats(),voice:{state:voiceState,volume:voice.volume,currentTime:voice.currentTime,paused:voice.paused,duration:Number.isFinite(voice.duration)?voice.duration:0,language:voiceClipLanguage||state.voiceLanguage},frameMs:frameTimes.length?frameTimes.reduce((a,b)=>a+b)/frameTimes.length:0}),writable:false});
+ registerNativeProjectSource(()=>snapshot(state));
  function frame(now){const frameMs=now-last;const raw=Math.min(.2,frameMs/1000);last=now;frameTimes.push(frameMs);if(frameTimes.length>120)frameTimes.shift();if(playing&&!modal.open){autosave+=raw;if(state.city==='hamburg'&&(state.story.active||state.mission?.harborMission)&&autosave>5){autosave=0;quietSave();}let left=raw;while(left>0){const dt=Math.min(.025,left);tick(state,keys,dt,world.colliders);left-=dt;}if(state.discoveryNotice){toast(text('Landmark discovered')+' · '+landmark(state.discoveryNotice).name+' · +$250');state.discoveryNotice=null;quietSave();}if(state.result&&!showedResult){showedResult=true;resultMenu();}if(!modal.open)witnessFrame(state,witnessUI);}const dt=modal.open?0:raw;if(!document.hidden&&(!modal.open||world.hasPresentation?.()))world.update(state,dt,!playing&&!reduced,raw);if(playing&&!modal.open)audio.update(state.speed,state.inCar,state.elapsed);hudTimer+=raw;if(hudTimer>.1){hudTimer=0;if(playing)hud();}requestAnimationFrame(frame);}requestAnimationFrame(frame);
 }catch(error){$('loading').innerHTML='<span class="error">This browser could not start WebGL.</span><span>Try a current Chrome, Firefox, Edge or Safari with hardware acceleration enabled.</span>';console.error(error);}
 function quietSave(){persist();}

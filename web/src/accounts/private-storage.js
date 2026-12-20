@@ -2,7 +2,7 @@
 export const PRIVATE_PREFIX='hb-adigungta2027-private-v1:';
 const uuid=/^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$/i;
 export function createPrivateStorage(raw,{now=Date.now}={}){
- let owner=null,epoch=null,expiresAt=0,suspended=true,retired=false,kind=null;
+ let owner=null,epoch=null,expiresAt=0,suspended=true,retired=false,kind=null,generation=0;
  const guestValues=new Map();
  function active(){if(suspended||retired||now()>=expiresAt)throw new DOMException('Verified game access required','SecurityError');return kind;}
  function prefix(){active();if(kind!=='account')throw new DOMException('Verified game owner required','SecurityError');return PRIVATE_PREFIX+owner+':';}
@@ -31,10 +31,12 @@ export function createPrivateStorage(raw,{now=Date.now}={}){
    if(expiresAt<=now()){retired=true;suspended=true;return false;}
    kind='guest';suspended=false;return true;
   },
-  suspend(){suspended=true;},
-  retire(){retired=true;suspended=true;},
+  suspend(){generation++;suspended=true;},
+  retire(){generation++;retired=true;suspended=true;},
   get remainingMs(){return suspended||retired?0:Math.max(0,expiresAt-now());},
-  get owner(){return suspended||retired||kind!=='account'?null:owner;},
+  get generation(){return generation;},
+  get identityEpoch(){return suspended||retired||now()>=expiresAt||kind!=='account'?null:epoch;},
+  get owner(){return suspended||retired||now()>=expiresAt||kind!=='account'?null:owner;},
   get isGuest(){return !suspended&&!retired&&kind==='guest'&&now()<expiresAt;}
  });
 }
