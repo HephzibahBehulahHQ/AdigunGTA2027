@@ -9,7 +9,7 @@ import {chromium} from '@playwright/test';
 import worker from '../cloudflare/index.mjs';
 import {publicRevision} from './public-revision.mjs';
 import {isolatedOrigin,createMailpit} from '../tests/mailpit/helpers.mjs';
-let stage='prerequisites';
+let stage='prerequisites',lastAPIStatus=null,lastProvider=null;
 const check=(condition,label)=>{if(!condition)throw Error(label);};
 const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 async function main(){
@@ -26,7 +26,7 @@ async function main(){
  const env={SUPABASE_URL:provider,SUPABASE_PUBLISHABLE_KEY:process.env.GTA_TEST_PUBLISHABLE_KEY,ACCOUNT_SECRET:process.env.GTA_TEST_ACCOUNT_SECRET,ACCOUNT_RPC_PROOF:process.env.GTA_TEST_RPC_PROOF,PRODUCT_ACCOUNT_PREFIX:'adigungta2027',ACCOUNT_LIMITER:limiter};
  const proxy=https.createServer(tls,(request,response)=>{
   const target=new URL(request.url,'http://127.0.0.1:54321');if(target.origin!=='http://127.0.0.1:54321'){response.writeHead(400);response.end();return;}
-  const upstream=http.request(target,{method:request.method,headers:{...request.headers,host:'127.0.0.1:54321'}},incoming=>{response.writeHead(incoming.statusCode,incoming.headers);incoming.pipe(response);});
+  const upstream=http.request(target,{method:request.method,headers:{...request.headers,host:'127.0.0.1:54321'}},incoming=>{if(/^\/auth\/v1\/(otp|verify|user)$/.test(target.pathname)||/^\/rest\/v1\/rpc\/adigungta2027_[a-z_]+$/.test(target.pathname))lastProvider={status:incoming.statusCode,path:target.pathname};response.writeHead(incoming.statusCode,incoming.headers);incoming.pipe(response);});
   upstream.on('error',()=>{response.writeHead(503);response.end();});request.pipe(upstream);
  });
  await new Promise(resolve=>proxy.listen(5444,'127.0.0.1',resolve));
@@ -41,14 +41,14 @@ async function main(){
  const vite=await createServer({configFile:false,root:'web',publicDir:'../public',plugins:[api],define:{__PRODUCT_ACCOUNTS_ENABLED__:'true',__PUBLIC_REVISION__:JSON.stringify(publicRevision(fileURLToPath(new URL('../public/',import.meta.url))))},server:{host:'127.0.0.1',port:5443,strictPort:true,https:tls}});
  let browser;
  try{
-  await vite.listen();stage='TLS verification';const settings=await fetch(provider+'/auth/v1/settings',{headers:{apikey:env.SUPABASE_PUBLISHABLE_KEY}});check(settings.ok,'Verified loopback provider unavailable');
-  browser=await chromium.launch({executablePath:process.env.GTA_TEST_CHROMIUM||'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
+  await vite.listen();stage='provider TLS verification';const settings=await fetch(provider+'/auth/v1/settings',{headers:{apikey:env.SUPABASE_PUBLISHABLE_KEY}});check(settings.ok,'Verified loopback provider unavailable');
+  stage='native browser startup';browser=await chromium.launch({executablePath:process.env.GTA_TEST_CHROMIUM||'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--use-angle=swiftshader','--enable-unsafe-swiftshader']});
   const context=await browser.newContext({viewport:{width:1280,height:800},serviceWorkers:'block'});context.setDefaultTimeout(15000);
   const page=await context.newPage(),host=page.locator('#product-account-controls'),nonce=randomUUID(),emailA='gta-a-'+nonce+'@gta-native.invalid',emailB='gta-b-'+nonce+'@gta-native.invalid',passwordA='Test-'+randomUUID(),passwordB='Test-'+randomUUID(),passwordA2='Recovery-'+randomUUID();
-  await page.goto(origin);
+  page.on('response',response=>{const url=new URL(response.url());if(url.origin===origin&&['/api/account','/api/workspace'].includes(url.pathname))lastAPIStatus=response.status();});stage='browser TLS navigation';await page.goto(origin);
   const ready=()=>page.waitForFunction(()=>window.__ADIGUN_DIAGNOSTICS__?.().render.region==='Hamburg OSM district'&&getComputedStyle(document.getElementById('game')).visibility!=='hidden',null,{timeout:60000});
-  async function begin(mode,email,password){await authBudget();if(mode==='register')await host.locator('#create').click();if(mode==='reset-password')await host.locator('#forgot').click();const before=await mailpit.ids(email);await host.locator('#email').fill(email);await host.locator('#password').fill(password);await host.locator('#submit').click();await host.locator('#code').waitFor({state:'visible'});return{before,delivery:await mailpit.code(email,before)};}
-  async function verify(delivery){await host.locator('#code').fill(delivery.code);await host.locator('#submit').click();}
+  async function begin(mode,email,password){const label={register:'registration','sign-in':'sign-in','reset-password':'recovery'}[mode];if(!label)throw Error('Unsupported test flow');stage=label+' screen';await authBudget();if(mode==='register')await host.locator('#create').click();if(mode==='reset-password')await host.locator('#forgot').click();const before=await mailpit.ids(email);await host.locator('#email').fill(email);await host.locator('#password').fill(password);stage=label+' email request';await host.locator('#submit').click();await host.locator('#code').waitFor({state:'visible'});stage=label+' Mailpit delivery';return{before,delivery:await mailpit.code(email,before)};}
+  async function verify(delivery){stage='email code verification';await host.locator('#code').fill(delivery.code);await host.locator('#submit').click();}
   stage='registration and challenge restore';const registration=await begin('register',emailA,passwordA);
   await host.locator('#close').click();await host.locator('#open').click();await page.reload();await host.locator('#code').waitFor({state:'visible'});await wait(1100);
   check((await mailpit.ids(emailA)).size===registration.before.size+1,'Challenge restore resent email');
@@ -74,4 +74,4 @@ async function main(){
   await context.close();console.log(JSON.stringify({provider:'isolated Supabase Auth',mail:'disposable Mailpit only',registration:true,challengeCloseReloadNoResend:true,separateFreshCodeSignIn:true,sessionRestoreNoResend:true,staleCookieWriteDenied:true,recoveryRequiresNewSignIn:true,logout:true,original3DNativeSaveContinue:true,sameBrowserABA:true,stableProviderUID:true,actualPrivateProjectRPC:true,browserRecords:true,directIDDenied:true,profileIsolated:true,productionOrPersonalMail:false}));
  }finally{await browser?.close();await vite.close();await new Promise(resolve=>proxy.close(resolve));}
 }
-main().catch(()=>{console.error('FAIL isolated GTA acceptance at stage: '+stage);process.exitCode=1;});
+main().catch(()=>{console.error('FAIL isolated GTA acceptance at stage: '+stage);if(Number.isInteger(lastAPIStatus))console.error('FAIL isolated native API status: '+lastAPIStatus);if(lastProvider)console.error('FAIL isolated provider HTTP status: '+lastProvider.status+' path: '+lastProvider.path);process.exitCode=1;});
