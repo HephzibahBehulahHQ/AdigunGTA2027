@@ -10,7 +10,7 @@ import {applyWheelPose} from '../web/src/vehicle-wheels.js';
 // Exercise both shipped skeletons. Omit only the image decode in Node.
 globalThis.self=globalThis;
 globalThis.createImageBitmap=async()=>({width:1,height:1});
-for(const file of ['adigun-man','adigun-man-mobile'])test(file+' keeps both grips on the rim through turns and restores the full figure',async()=>{
+for(const file of ['adigun-man','adigun-man-mobile','behulah-woman','behulah-woman-mobile'])test(file+' keeps both grips on the rim through turns and restores the full figure',async()=>{
  const bytes=await fs.readFile(new URL('../public/characters/'+file+'.glb',import.meta.url));
  const gltf=await new GLTFLoader().parseAsync(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength),'');
  const root=gltf.scene,actor=new T.Group();
@@ -40,7 +40,8 @@ for(const file of ['adigun-man','adigun-man-mobile'])test(file+' keeps both grip
    }
   }
  }
- const skin=originals.find(([m])=>m.material.name==='MI_Superhero_Male');
+ const material=file.startsWith('behulah-')?'MI_Superhero_Female':'MI_Superhero_Male';
+ const skin=originals.find(([m])=>m.material.name===material);
  assert.ok(skin[0].visible&&skin[0].geometry.index.count>0);
  assert.ok(skin[0].geometry.index.count<skin[1].index.count);
  driver.restore();

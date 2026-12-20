@@ -1,5 +1,13 @@
 # AdigunGTA2027 — current production state
 
+## Driver handover and the Hamburg witness call
+
+Park in the car, open Pause and choose **Drive as · Hephzibah**. Use the same control to return to Isaac. Both drivers can walk, drive and use the cockpit. The shared car, damage, money, route and progress stay with the player. A police response or unfinished witness report locks the handover.
+
+In Hamburg, brake with Space and stay stopped for four seconds after a reported crash. When Nia calls, give your own account or collect the witness recording at Jungfernstieg first. Follow the road arrows and leave the car with F to interact with E. The driver changes the written conversation. The chapter and existing voice recordings remain Isaac's story.
+
+[Hamburg cockpit](docs/previews/partner-hamburg.png) · [Nia's call](docs/previews/partner-witness.png)
+
 ## Eight mapped districts
 
 Hamburg, Berlin, Hannover, Bremen, Frankfurt, Lübeck, Schwerin and Potsdam share cockpit controls, a rear camera and a collision response. Hamburg has the five-step chapter and Nia’s branching witness route. The six other districts outside Hamburg and Berlin also offer passenger rides. PR #59 brought the police and witness story to production. Earlier numbered milestones below describe smaller map sets at the time of those releases.
