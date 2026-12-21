@@ -24,15 +24,15 @@ try {
  assert.equal(await p.locator('#spoken-language option').count(),2);
  await p.selectOption('#language','en');await p.locator('#begin').click();console.log('Starting drive under paused clock');
  let held=new Set();async function input(keys,ms=100){const next=new Set(keys);for(const k of held)if(!next.has(k))await p.keyboard.up(k);for(const k of next)if(!held.has(k))await p.keyboard.down(k);held=next;await p.clock.fastForward(ms);}
- const start=Date.now();receipt.drivingViewport={width:720,height:450};receipt.legs=[];
+ const routeCadence=Number(process.env.BREMEN_TEST_DRIVE_MS||150);assert.ok([100,150].includes(routeCadence),'Unsupported native driver cadence');const start=Date.now();receipt.drivingViewport={width:720,height:450};receipt.legs=[];receipt.routeCadenceMs=routeCadence;
  for(let stage=0;stage<3;stage++) {
   let observation=await diag(p),s=observation.state;const memory={clear:p=>!staticColliders.some(c=>c.hit(p,1.25))};
   for(let i=0;s.expedition.phase==='route';i++){
-   if(i%20===0)console.log('DRIVE',stage,i,JSON.stringify({x:s.x,z:s.z,speed:s.speed,vehicle:s.vehicle,heading:s.heading,remaining:s.expedition.remaining,index:s.mission?.index,target:s.mission?.points[s.mission.index]}));assert.ok(i<4200&&Date.now()-start<1800000,'Browser route driver exceeded allowance');
+   if(i%20===0)console.log('DRIVE',stage,i,JSON.stringify({x:s.x,z:s.z,speed:s.speed,vehicle:s.vehicle,heading:s.heading,remaining:s.expedition.remaining,index:s.mission?.index,target:s.mission?.points[s.mission.index]}));assert.ok(i<4200&&i*routeCadence<420000&&Date.now()-start<1800000,'Browser route driver exceeded allowance');
    assert.equal(s.expedition.active,true);assert.ok(!s.result||s.result.won);
    memory.life={cars:observation.render.ambient.carsSample,people:observation.render.ambient.peopleSample};
    const keys=routeKeys(s,memory.life.cars,memory);
-   await input(keys);observation=await diag(p);s=observation.state;
+   await input(keys,routeCadence);observation=await diag(p);s=observation.state;
   }
   await input([],0);assert.equal(s.expedition.phase,'inspect');
   for(let i=0;i<25;i++)await input([' ']);await input([],0);await p.keyboard.press('f');assert.equal((await diag(p)).state.inCar,false);
