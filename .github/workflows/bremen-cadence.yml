@@ -1,0 +1,39 @@
+name: Diagnose native Bremen supported route cadences
+on:
+  push:
+    branches: ['test/gta-bremen-cadence']
+permissions:
+  contents: read
+concurrency:
+  group: native-bremen-cadence-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  native_route:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        cadence: [100, 150]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check:pages
+      - run: node tests/bremen-browser.mjs
+        env:
+          BREMEN_TEST_DRIVE_MS: ${{ matrix.cadence }}
+          BROWSER_EXECUTABLE_PATH: /usr/bin/google-chrome
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-bremen-cadence-${{ matrix.cadence }}
+          path: test-results/
+          if-no-files-found: warn
+          retention-days: 1
