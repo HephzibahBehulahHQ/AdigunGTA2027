@@ -11,11 +11,11 @@ try:
   if subprocess.run(base+['exec',name,'pg_isready','-h','127.0.0.1','-U','postgres'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL).returncode==0:break
   time.sleep(0.5)
  else:raise RuntimeError('PostgreSQL readiness timeout')
- paths=['supabase/migrations/20261220120500_adigungta2027_product_accounts.sql','supabase/migrations/20261220221046_adigungta2027_private_workspace.sql','tests/account-schema.sql','tests/account-workspace-schema.sql']
+ paths=['supabase/migrations/20261220120500_adigungta2027_product_accounts.sql','supabase/migrations/20261220221046_adigungta2027_private_workspace.sql','tests/account-schema.sql','tests/account-workspace-schema.sql','supabase/migrations/20261221001148_adigungta2027_named_native_projects.sql','tests/account-workspace-container.sql']
  for folder in ['supabase/migrations','tests']:run(['exec',name,'mkdir','-p','/work/'+folder])
  for filename in paths:run(['cp',str(root/filename),name+':/work/'+filename])
  node="import{createState,snapshot}from'./web/src/simulation.js';import{nativeProjectDocument}from'./web/src/accounts/native-project.js';console.log(JSON.stringify(nativeProjectDocument(snapshot(createState()))));"
  document=subprocess.check_output(['node','--input-type=module','-e',node],cwd=root,text=True).strip()
- for filename in ['tests/account-schema.sql',paths[1],'tests/account-workspace-schema.sql']:
+ for filename in ['tests/account-schema.sql',paths[1],'supabase/migrations/20261221001148_adigungta2027_named_native_projects.sql','tests/account-workspace-schema.sql','tests/account-workspace-container.sql']:
   run(['exec',name,'psql','-h','127.0.0.1','-U','postgres','-v','ON_ERROR_STOP=1','-v','native_document='+document,'-f','/work/'+filename])
 finally:run(['stop',name],stdout=subprocess.DEVNULL)

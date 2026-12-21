@@ -1,3 +1,4 @@
+import{validateProjectContainer}from'../web/src/accounts/project-container.js';
 // Product-local private workspace proposal. The existing account Worker is unrouted.
 import {verifiedWorkspaceRequest} from './account.mjs';
 import {validateNativeProject,projectTitle} from '../web/src/accounts/native-project.js';
@@ -11,7 +12,7 @@ export function validateWorkspaceInput(operation,input){
  if(['project-read','project-rename','project-delete'].includes(operation)&&!uuid.test(value.id||''))throw Error('invalid-project-id');
  if(['project-save','project-rename'].includes(operation))value.title=projectTitle(value.title);
  if(operation==='project-save'){
-  const document=validateNativeProject(value.document);if(!document)throw Error('invalid-native-project');value.document=document;
+  const named=validateProjectContainer(value.document),document=named||validateNativeProject(value.document);if(named&&(named.title!==value.title||value.id&&named.id!==value.id))throw Error('native-project-metadata-mismatch');if(!document)throw Error('invalid-native-project');value.document=document;
   if(value.id!==null&&value.id!==undefined&&!uuid.test(value.id))throw Error('invalid-project-id');
  }
  if(['project-rename','project-delete'].includes(operation)||operation==='project-save'&&value.id){if(!Number.isSafeInteger(value.expectedRevision)||value.expectedRevision<1)throw Error('project-revision-required');}

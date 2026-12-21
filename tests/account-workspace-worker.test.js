@@ -47,3 +47,5 @@ test('profile revisions, bounded passive avatar bytes and streamed request limit
  const response=await worker.fetch(new Request(origin+'/api/workspace',{method:'POST',headers:{Origin:origin,'Content-Type':'application/json'},body:stream,duplex:'half'}),env);
  assert.equal(response.status,413);assert.equal(cancelled,true);
 });
+
+test('named container authority stays server-derived and row/native metadata cannot disagree',async()=>{const{createProjectContainer}=await import('../web/src/accounts/project-container.js');const document=createProjectContainer(snapshot(createState()),{id:A,title:'Named training'});assert.deepEqual(validateWorkspaceInput('project-save',{title:document.title,document}).document,document);assert.throws(()=>validateWorkspaceInput('project-save',{title:'Different row title',document}));assert.throws(()=>validateWorkspaceInput('project-save',{id:B,expectedRevision:1,title:document.title,document}));assert.throws(()=>validateWorkspaceInput('project-save',{title:document.title,document:{...document,owner:B}}));});

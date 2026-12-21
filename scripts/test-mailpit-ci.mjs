@@ -21,7 +21,7 @@ async function main(){
  await mkdir(path.join(stack,'supabase','migrations'),{recursive:true});
  const config=JSON.parse(await readFile(path.join(repository,'tests/mailpit/config.json'),'utf8'));config.project_id=project;config.auth.site_url='https://127.0.0.1:5443';
  await writeFile(path.join(stack,'supabase','config.json'),JSON.stringify(config));await copyFile(path.join(repository,'tests/mailpit/otp.html'),path.join(stack,'supabase/otp.html'));await chmod(path.join(stack,'supabase/otp.html'),0o644);
- for(const name of ['20261220120500_adigungta2027_product_accounts.sql','20261220221046_adigungta2027_private_workspace.sql'])await copyFile(path.join(repository,'supabase/migrations',name),path.join(stack,'supabase/migrations',name));
+ for(const name of ['20261220120500_adigungta2027_product_accounts.sql','20261220221046_adigungta2027_private_workspace.sql','20261221001148_adigungta2027_named_native_projects.sql'])await copyFile(path.join(repository,'supabase/migrations',name),path.join(stack,'supabase/migrations',name));
  stage='loopback network';execute('docker',['network','create','--driver','bridge','--opt','com.docker.network.bridge.host_binding_ipv4=127.0.0.1',network]);
  stage='isolated Supabase startup';attemptedStart=true;cli(['start','--exclude','realtime,storage-api,imgproxy,postgres-meta,studio,edge-runtime,logflare,vector,supavisor']);
  stage='disposable schema reset';cli(['db','reset','--no-seed']);

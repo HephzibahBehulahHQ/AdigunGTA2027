@@ -9,7 +9,9 @@ do $$declare result jsonb; renamed jsonb; doc jsonb:=current_setting('fixture.na
  assert result->>'revision'='1';
  renamed:=public.adigungta2027_workspace_request('project-rename',jsonb_build_object('id',result->>'id','title','Renamed A','expectedRevision',1));
  assert renamed->>'id'=result->>'id' and renamed->>'revision'='2';
- assert (public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',result->>'id'))->'document')=doc;
+ assert (public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',result->>'id'))->'document'->'snapshot')=doc->'snapshot';
+ assert (public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',result->>'id'))->'document'->>'id')=result->>'id';
+ assert (public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',result->>'id'))->'document'->>'title')='Renamed A';
  assert (public.adigungta2027_workspace_request('project-list','{}')->0->>'title')='Renamed A';
  assert not (public.adigungta2027_workspace_request('project-list','{}')->0 ? 'document');
  begin perform public.adigungta2027_workspace_request('project-delete',jsonb_build_object('id',result->>'id','expectedRevision',1));raise exception 'stale delete accepted';exception when serialization_failure then null;end;
