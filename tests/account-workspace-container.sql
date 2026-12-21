@@ -1,4 +1,5 @@
 -- Disposable PostgreSQL after account/workspace fixtures. Never a provider project.
+select set_config('fixture.native_document',:'native_document',false);
 select set_config('request.jwt.claims',jsonb_build_object('sub','11111111-1111-4111-8111-111111111111','email','a@example.test','session_id','33333333-3333-4333-8333-333333333333','exp',extract(epoch from now())+3600,'amr',jsonb_build_array(jsonb_build_object('method','otp','timestamp',extract(epoch from now()))))::text,false);
 set role authenticated;
 do $$declare result jsonb; saved jsonb; before jsonb; copied jsonb; invalid jsonb;
