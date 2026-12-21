@@ -51,6 +51,10 @@ function resultMenu(){const r=state.result;if(r.harbor){harborResult();return;}i
 function exportSave(){const data=new Blob([JSON.stringify(snapshot(state),null,2)],{type:'application/json'}),url=URL.createObjectURL(data),a=document.createElement('a');a.href=url;a.download='adigungta2027-save.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);toast('Save file exported.');}
 // Account project reopen uses this original native validator, world and save path.
 // The production OFF module entry does not expose an active account importer.
+export async function saveAccountNativeDraft(assertCurrent){
+ if(typeof __PRODUCT_ACCOUNTS_ENABLED__==='undefined'||__PRODUCT_ACCOUNTS_ENABLED__!==true||typeof assertCurrent!=='function')throw Error('account-project-unavailable');
+ assertCurrent();if(!modal.open||state.city!=='legacy')throw Error('native-project-pause-required');if(!await save())throw Error('native-project-write-failed');assertCurrent();
+}
 export async function reopenAccountNativeProject(value,assertCurrent){
  if(typeof __PRODUCT_ACCOUNTS_ENABLED__==='undefined'||__PRODUCT_ACCOUNTS_ENABLED__!==true)throw Error('account-project-unavailable');
  const candidate=validateSave(value);if(!candidate||candidate.city!=='legacy'||typeof assertCurrent!=='function')throw Error('invalid-native-project');

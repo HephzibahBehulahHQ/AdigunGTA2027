@@ -11,6 +11,8 @@ on:
       - tests/account-retry-copy.test.js
       - tests/account-profile-browser.mjs
       - tests/account-project-container.test.js
+      - tests/account-project-ui-browser.mjs
+      - tests/account-layout-browser.mjs
       - tests/private-storage.test.js
       - tests/account-entry-browser.mjs
       - tests/account-ui-browser.mjs
@@ -42,6 +44,8 @@ jobs:
       - run: node tests/account-entry-browser.mjs
       - run: node tests/account-ui-browser.mjs
       - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-profile-browser.mjs
+      - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-project-ui-browser.mjs
+      - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-layout-browser.mjs
       - run: node tests/account-native-project-store-browser.mjs
       - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-dialog-browser.mjs
       - run: CHROMIUM_PATH=/usr/bin/google-chrome node tests/account-native-game-browser.mjs

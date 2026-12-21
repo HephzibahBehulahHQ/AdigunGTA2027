@@ -25,3 +25,11 @@ export function importProjectContainer(text,legacyMetadata){
  if(value?.format===PROJECT_CONTAINER_FORMAT)throw Error('invalid-project-container');
  return upgradeLegacyProject(value,legacyMetadata);
 }
+// Call from the confirmation gesture. No handles survive this operation.
+export async function saveProjectContainerFile(value,{picker,download,assertCurrent,description}={}){
+ if(typeof assertCurrent!=='function')throw Error('native-owner-check-required');const document=validateProjectContainer(value);if(!document)throw Error('invalid-project-container');const name=projectContainerFilename(document.title);assertCurrent();
+ if(typeof picker!=='function'){if(typeof download!=='function')throw Error('file-download-unavailable');await download(new Blob([exportProjectContainer(document)],{type:'application/json'}),name);assertCurrent();return{destination:'download',name,document};}
+ const selected=picker({suggestedName:name,types:[{description,accept:{'application/json':['.json']}}]});
+ const handle=await selected;assertCurrent();const title=projectTitle(handle.name.replace(/(?:\.gta-project)?\.json$/i,'')),named=renameProjectContainer(document,title),writable=await handle.createWritable();
+ try{assertCurrent();await writable.write(exportProjectContainer(named));assertCurrent();await writable.close();assertCurrent();return{destination:'file',name:handle.name,document:named};}catch(error){try{await writable.abort();}catch{}throw error;}
+}

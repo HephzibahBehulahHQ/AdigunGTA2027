@@ -46,7 +46,10 @@ select set_config('request.jwt.claims',jsonb_build_object('sub','11111111-1111-4
 set role authenticated;
 do $$declare result jsonb;begin
  result:=public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',current_setting('fixture.a_project')));
- assert result->>'title'='Renamed A' and result->>'revision'='2' and result->'document'=current_setting('fixture.native_document')::jsonb;
+ assert result->>'title'='Renamed A' and result->>'revision'='2';
+ assert result->'document'->>'format'='AdigunGTA2027/native-project' and result->'document'->>'version'='1';
+ assert result->'document'->>'id'=result->>'id' and result->'document'->>'title'=result->>'title';
+ assert result->'document'->'snapshot'=current_setting('fixture.native_document')::jsonb->'snapshot';
  assert jsonb_array_length(public.adigungta2027_workspace_request('project-list','{}'))=1;
  assert public.adigungta2027_workspace_request('profile-read','{}')->>'displayName'='Profile A';
  begin perform public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',current_setting('fixture.b_project')));raise exception 'A read B';exception when no_data_found then null;end;
