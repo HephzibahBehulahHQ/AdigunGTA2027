@@ -34,6 +34,8 @@ reset role;
 select set_config('request.jwt.claims',jsonb_build_object('sub','22222222-2222-4222-8222-222222222222','email','b@example.test','session_id','44444444-4444-4444-8444-444444444444','exp',extract(epoch from now())+3600,'amr',jsonb_build_array(jsonb_build_object('method','otp','timestamp',extract(epoch from now()))))::text,false);
 set role authenticated;
 do $$declare doc jsonb:=jsonb_build_object('format','AdigunGTA2027/native-project','version',1,'workspace','training','id','eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee','title','Foreign attempt','snapshot',current_setting('fixture.native_document')::jsonb->'snapshot');begin
+ -- B remains bound from the preceding fixture; fresh verification inserts a new binding.
+ assert public.adigungta2027_revoke_product_session();
  assert public.adigungta2027_verify_product_session(repeat('p',72),'b@example.test',repeat('b',64));
  begin perform public.adigungta2027_workspace_request('project-read',jsonb_build_object('id',doc->>'id'));raise exception 'B read A container';exception when no_data_found then null;end;
  begin perform public.adigungta2027_workspace_request('project-rename',jsonb_build_object('id',doc->>'id','title','Foreign attempt','expectedRevision',2));raise exception 'B renamed A container';exception when no_data_found then null;end;
