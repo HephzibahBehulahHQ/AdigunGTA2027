@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-12-18T04:35:25.439232+00:00",
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "merge": "547268b11464369fdf7cce0fdbcb4610949fac9c",
+  "scope": "Independent curl normal-CA public Berlin HTML and every directly referenced compiled asset; full-public/native checks delegated separately. Python urllib default request returned403, ordinary curl succeeded; no TLS bypass.",
+  "files": [
+    {
+      "path": "berlin.html",
+      "bytes": 4222,
+      "sha256": "9db2600512dcc338ea70ecbc8315c93a3e3d9a1adbc0b3ff045e300e71dcf764",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/berlin-BZ9D_VcA.js",
+      "bytes": 41607,
+      "sha256": "6cb57585a6f27f1e06abe3e6b5f9bee21d92c9e7be73e1c97876d238c57200c9",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+      "bytes": 711,
+      "sha256": "d2a32840421496e872ade591618d2fa5c33797605d1aec04301717e5a90757d0",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/three-5Salmazq.js",
+      "bytes": 603473,
+      "sha256": "072ac4adae40c03eae36795e75105ac78e869645cf4f54f54daf2895bf0fca50",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/characters-BGuDqC3v.js",
+      "bytes": 53900,
+      "sha256": "857927c25264f56a910f5d29566785d76646c9040a42bc026a0f1d90f2fe6188",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/world-AZDg8pJG.js",
+      "bytes": 53538,
+      "sha256": "6dc538dd17233438004207cc3051cb7a7007693a5dc61433ce7d69924a7f8d37",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/hamburg-world-DJBYZXK_.js",
+      "bytes": 68206,
+      "sha256": "fa336f17eb649b9d84776d09d08388e32f4a1d3a13f26daeb4af9e35de2f47d3",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/region-navigation-D8MfCAx-.js",
+      "bytes": 7496,
+      "sha256": "e3b63e9f77c6c85035e3a561b4e960b861a9f1fd619c4942bb525bc5bc8fb258",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/region-text-nOjxiAoD.js",
+      "bytes": 7320,
+      "sha256": "32fbacfefe74c7613f017abdc7b7e234e3b40f5f544717545e5f90c7d5abe341",
+      "matchesTestedSource": true
+    },
+    {
+      "path": "assets/hamburg-world-BgeoM9o1.css",
+      "bytes": 19088,
+      "sha256": "70abea3ed697c68b9d8028067c8c862125a2b04793951a883661e05c1158b04d",
+      "matchesTestedSource": true
+    }
+  ],
+  "passed": true
+}

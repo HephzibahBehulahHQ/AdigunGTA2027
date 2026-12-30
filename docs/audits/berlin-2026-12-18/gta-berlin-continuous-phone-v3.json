@@ -1,0 +1,6249 @@
+{
+  "origin": "https://adigungta2027.hephzibahbehulah.com",
+  "scope": "Fresh actual public CDP multi-touch whole journey attempt; no pose/save/clock injection; explicitly FAILED/STALLED diagnostic, no full phone journey pass",
+  "streets": [
+    {
+      "stage": 0,
+      "street": "Ebertstraße",
+      "x": -680.53,
+      "z": 44.36,
+      "vehicle": 100,
+      "remaining": 899.8500000000001
+    },
+    {
+      "stage": 0,
+      "street": "Straße des 17. Juni",
+      "x": -687.4558387231538,
+      "z": 26.24745814381231,
+      "vehicle": 91.71318685643729,
+      "remaining": 886.8339000000115
+    },
+    {
+      "stage": 0,
+      "street": "Ebertstraße",
+      "x": -689.0073632603187,
+      "z": 18.0511536396995,
+      "vehicle": 91.71318685643729,
+      "remaining": 885.8007000000124
+    },
+    {
+      "stage": 0,
+      "street": "Dorotheenstraße",
+      "x": -660.1098535142299,
+      "z": -137.81069834937318,
+      "vehicle": 91.71318685643729,
+      "remaining": 824.8355000000647
+    },
+    {
+      "stage": 0,
+      "street": "Ebertstraße",
+      "x": -672.815816999054,
+      "z": -127.5917574063136,
+      "vehicle": 91.71318685643729,
+      "remaining": 821.7692000000674
+    },
+    {
+      "stage": 0,
+      "street": "Dorotheenstraße",
+      "x": -664.2094392803488,
+      "z": -134.3011213989721,
+      "vehicle": 91.71318685643729,
+      "remaining": 812.6696000000755
+    }
+  ],
+  "stops": [],
+  "errors": [],
+  "status": "stopped-stalled",
+  "hamburgBefore": null,
+  "nativePointerEvents": [
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 2,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 2,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 3,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 4,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 3,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 4,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 5,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 5,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 6,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 7,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 6,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 7,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 8,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 8,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 9,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 10,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 9,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 10,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 11,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 11,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 12,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 13,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 12,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 13,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 14,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 14,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 15,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 16,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 15,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 16,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 17,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 17,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 18,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 19,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 18,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 19,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 20,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 20,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 21,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 22,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 21,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 22,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 23,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 23,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 24,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 25,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 24,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 25,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 26,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 26,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 27,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 27,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 28,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 29,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 28,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 29,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 30,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 30,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 31,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 32,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 31,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 32,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 33,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 33,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 34,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 35,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 34,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 35,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 36,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 36,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 37,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 38,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 37,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 38,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 39,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 39,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 40,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 41,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 40,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 41,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 42,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 42,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 43,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 44,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 43,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 44,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 45,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 45,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 46,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 46,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 47,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 47,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 48,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 49,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 48,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 49,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 50,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 50,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 51,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 52,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 51,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 52,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 53,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 53,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 54,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 55,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 54,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 55,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 56,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 56,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 57,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 58,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 57,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 58,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 59,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 59,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 60,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 61,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 60,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 61,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 62,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 62,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 63,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 64,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 63,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 64,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 65,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 65,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 66,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 67,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 66,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 67,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 68,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 68,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 69,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 70,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 69,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 70,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 71,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 71,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 72,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 72,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 73,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 74,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 73,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 74,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 75,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 75,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 76,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 77,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 76,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 77,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 78,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 78,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 79,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 80,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 79,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 80,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 81,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 81,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 82,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 83,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 82,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 83,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 84,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 84,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 85,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 86,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 85,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 86,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 87,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 87,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 88,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 89,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 88,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 89,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 90,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 90,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 91,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 92,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 91,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 92,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 93,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 93,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 94,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 95,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 94,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 95,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 96,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 96,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 97,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 98,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 97,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 98,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 99,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 99,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 100,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 101,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 100,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 101,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 102,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 102,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 103,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 104,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 103,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 104,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 105,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 105,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 106,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 106,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 107,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 108,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 107,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 108,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 109,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 109,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 110,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 111,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 110,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 111,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 112,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 112,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 113,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 114,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 113,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 114,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 115,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 115,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 116,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 117,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 116,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 117,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 118,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 118,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 119,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 120,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 119,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 120,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 121,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 121,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 122,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 123,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 122,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 123,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 124,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 124,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 125,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 126,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 125,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 126,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 127,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 127,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 128,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 129,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 128,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 129,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 130,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 130,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 131,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 132,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 131,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 132,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 133,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 133,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 134,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 135,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 134,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 135,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 136,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 136,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 137,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 138,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 137,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 138,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 139,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 139,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 140,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 141,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 140,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 141,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 142,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 142,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 143,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 144,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 143,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 144,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 145,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 145,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 146,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 147,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 146,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 147,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 148,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 148,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 149,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 150,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 149,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 150,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 151,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 151,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 152,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 153,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 152,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 153,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 154,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 154,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 155,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 156,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 155,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 156,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 157,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 157,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 158,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 159,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 158,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 159,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 160,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 160,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 161,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 161,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 162,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 162,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 163,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 164,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 163,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 164,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 165,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 165,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 166,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 167,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 166,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 167,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 168,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 168,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 169,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 170,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 169,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 170,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 171,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 171,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 172,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 173,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 172,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 173,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 174,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 174,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 175,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 176,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 175,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 176,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 177,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 177,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 178,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 179,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 178,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 179,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 180,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 180,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 181,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 181,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 182,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "brake",
+      "id": 183,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 182,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "brake",
+      "id": 183,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 184,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 184,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 185,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "right",
+      "id": 186,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 185,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "right",
+      "id": 186,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 187,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 187,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 188,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "left",
+      "id": 189,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "up",
+      "id": 188,
+      "trusted": true
+    },
+    {
+      "type": "pointerup",
+      "key": "left",
+      "id": 189,
+      "trusted": true
+    },
+    {
+      "type": "pointerdown",
+      "key": "up",
+      "id": 190,
+      "trusted": true
+    }
+  ],
+  "initial": {
+    "x": -680.53,
+    "z": 44.36,
+    "heading": 0.36245596042858286,
+    "speed": 0,
+    "inCar": true,
+    "car": 0,
+    "carX": -680.53,
+    "carZ": 44.36,
+    "carHeading": 0.36245596042858286,
+    "health": 100,
+    "vehicle": 100,
+    "cash": 1500,
+    "armor": 0,
+    "wanted": 0,
+    "heat": 0,
+    "level": 1,
+    "completed": 0,
+    "bestTime": null,
+    "owned": [
+      0
+    ],
+    "energy": [
+      100,
+      100,
+      100,
+      100,
+      100,
+      100
+    ],
+    "tuning": 0,
+    "property": false,
+    "elapsed": 0,
+    "clock": 17.65,
+    "weather": "clear",
+    "city": "hamburg",
+    "language": "en",
+    "voiceLanguage": "en",
+    "story": {
+      "step": 5,
+      "active": false,
+      "repaired": false,
+      "upgraded": false,
+      "reputation": 0,
+      "completed": true
+    },
+    "harbor": {
+      "completed": false,
+      "bestTime": null
+    },
+    "discoveries": [],
+    "exploration": null,
+    "discoveryNotice": null,
+    "mission": {
+      "id": 1,
+      "title": "Mitte exhibition courier",
+      "type": "delivery",
+      "points": [
+        {
+          "x": -680.53,
+          "z": 44.36
+        },
+        {
+          "x": -683.12,
+          "z": 37.53
+        },
+        {
+          "x": -684.2,
+          "z": 31.52
+        },
+        {
+          "x": -684.72,
+          "z": 25.65
+        },
+        {
+          "x": -683.94,
+          "z": 19.1
+        },
+        {
+          "x": -681.91,
+          "z": 11.89
+        },
+        {
+          "x": -679.98,
+          "z": 7.31
+        },
+        {
+          "x": -677.76,
+          "z": 3.52
+        },
+        {
+          "x": -673.99,
+          "z": -1.54
+        },
+        {
+          "x": -668.91,
+          "z": -6.57
+        },
+        {
+          "x": -663.32,
+          "z": -11.81
+        },
+        {
+          "x": -659.1,
+          "z": -17.51
+        },
+        {
+          "x": -655.4,
+          "z": -24.8
+        },
+        {
+          "x": -654.01,
+          "z": -31.81
+        },
+        {
+          "x": -653.34,
+          "z": -36.47
+        },
+        {
+          "x": -652.8,
+          "z": -40.22
+        },
+        {
+          "x": -653.15,
+          "z": -47.37
+        },
+        {
+          "x": -653.65,
+          "z": -50.98
+        },
+        {
+          "x": -654.12,
+          "z": -54.37
+        },
+        {
+          "x": -659.6,
+          "z": -77.86
+        },
+        {
+          "x": -663.95,
+          "z": -91.97
+        },
+        {
+          "x": -666.87,
+          "z": -102.05
+        },
+        {
+          "x": -672.25,
+          "z": -118.02
+        },
+        {
+          "x": -674.76,
+          "z": -126.95
+        },
+        {
+          "x": -676,
+          "z": -130.96
+        },
+        {
+          "x": -679.45,
+          "z": -142.02
+        },
+        {
+          "x": -670.02,
+          "z": -145.04
+        },
+        {
+          "x": -663.72,
+          "z": -147.82
+        },
+        {
+          "x": -650.14,
+          "z": -151.75
+        },
+        {
+          "x": -647.15,
+          "z": -152.21
+        },
+        {
+          "x": -588.3,
+          "z": -158.77
+        },
+        {
+          "x": -462.09,
+          "z": -172.86
+        },
+        {
+          "x": -455.95,
+          "z": -172.97
+        },
+        {
+          "x": -453.22,
+          "z": -173.29
+        },
+        {
+          "x": -443.82,
+          "z": -174.2
+        },
+        {
+          "x": -443.04,
+          "z": -167.2
+        },
+        {
+          "x": -442.8,
+          "z": -164.85
+        },
+        {
+          "x": -438.02,
+          "z": -124.57
+        },
+        {
+          "x": -434.93,
+          "z": -97.97
+        },
+        {
+          "x": -431.86,
+          "z": -71.64
+        },
+        {
+          "x": -431.55,
+          "z": -68.98
+        },
+        {
+          "x": -431.02,
+          "z": -64.42
+        },
+        {
+          "x": -427.05,
+          "z": -29.6
+        },
+        {
+          "x": -426.09,
+          "z": -22.25
+        },
+        {
+          "x": -424.4,
+          "z": -12.57
+        },
+        {
+          "x": -421.51,
+          "z": -2.05
+        },
+        {
+          "x": -420.38,
+          "z": 2.06
+        },
+        {
+          "x": -416.05,
+          "z": 17.88
+        },
+        {
+          "x": -402.73,
+          "z": 16.63
+        },
+        {
+          "x": -365.96,
+          "z": 12.6
+        },
+        {
+          "x": -344.47,
+          "z": 10.25
+        },
+        {
+          "x": -310.52,
+          "z": 6.52
+        },
+        {
+          "x": -275.02,
+          "z": 2.64
+        },
+        {
+          "x": -266.3,
+          "z": 1.68
+        },
+        {
+          "x": -241.12,
+          "z": -1.08
+        },
+        {
+          "x": -231.15,
+          "z": -2.17
+        },
+        {
+          "x": -227.19,
+          "z": -2.6
+        },
+        {
+          "x": -214.01,
+          "z": -4.04
+        },
+        {
+          "x": -211.77,
+          "z": -4.28
+        },
+        {
+          "x": -204.05,
+          "z": -5.12
+        },
+        {
+          "x": -195.82,
+          "z": -6
+        },
+        {
+          "x": -194.02,
+          "z": -6.19
+        },
+        {
+          "x": -183.24,
+          "z": -7.31
+        },
+        {
+          "x": -143.26,
+          "z": -11.49
+        },
+        {
+          "x": -126.92,
+          "z": -13.19
+        },
+        {
+          "x": -97.45,
+          "z": -16.26
+        },
+        {
+          "x": -92.22,
+          "z": -16.84
+        },
+        {
+          "x": -80.07,
+          "z": -18.18
+        },
+        {
+          "x": -67.22,
+          "z": -19.6
+        },
+        {
+          "x": -64.8,
+          "z": -19.87
+        },
+        {
+          "x": -31.83,
+          "z": -23.37
+        },
+        {
+          "x": 27.34,
+          "z": -29.63
+        },
+        {
+          "x": 55.78,
+          "z": -32.65
+        },
+        {
+          "x": 107.05,
+          "z": -38.08
+        },
+        {
+          "x": 112.91,
+          "z": -38.71
+        },
+        {
+          "x": 125.22,
+          "z": -39.99
+        }
+      ],
+      "roadSegments": [
+        {
+          "from": "10827447159",
+          "to": "3463621768",
+          "name": "Ebertstraße",
+          "way": "320420916",
+          "oneway": 1,
+          "roadIndex": 2995,
+          "length": 7.30458759958426,
+          "start": {
+            "x": -680.53,
+            "z": 44.36
+          },
+          "end": {
+            "x": -683.12,
+            "z": 37.53
+          }
+        },
+        {
+          "from": "3463621768",
+          "to": "5169132304",
+          "name": "Ebertstraße",
+          "way": "122365339",
+          "oneway": 1,
+          "roadIndex": 2810,
+          "length": 6.1062672722376075,
+          "start": {
+            "x": -683.12,
+            "z": 37.53
+          },
+          "end": {
+            "x": -684.2,
+            "z": 31.52
+          }
+        },
+        {
+          "from": "5169132304",
+          "to": "3463621770",
+          "name": "Ebertstraße",
+          "way": "122365339",
+          "oneway": 1,
+          "roadIndex": 2811,
+          "length": 5.892987357868671,
+          "start": {
+            "x": -684.2,
+            "z": 31.52
+          },
+          "end": {
+            "x": -684.72,
+            "z": 25.65
+          }
+        },
+        {
+          "from": "3463621770",
+          "to": "10224499348",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2812,
+          "length": 6.596279254246284,
+          "start": {
+            "x": -684.72,
+            "z": 25.65
+          },
+          "end": {
+            "x": -683.94,
+            "z": 19.1
+          }
+        },
+        {
+          "from": "10224499348",
+          "to": "3463621773",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2813,
+          "length": 7.490327095661468,
+          "start": {
+            "x": -683.94,
+            "z": 19.1
+          },
+          "end": {
+            "x": -681.91,
+            "z": 11.89
+          }
+        },
+        {
+          "from": "3463621773",
+          "to": "3803606234",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2814,
+          "length": 4.97004024128576,
+          "start": {
+            "x": -681.91,
+            "z": 11.89
+          },
+          "end": {
+            "x": -679.98,
+            "z": 7.31
+          }
+        },
+        {
+          "from": "3803606234",
+          "to": "1447899965",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2815,
+          "length": 4.392322847879026,
+          "start": {
+            "x": -679.98,
+            "z": 7.31
+          },
+          "end": {
+            "x": -677.76,
+            "z": 3.52
+          }
+        },
+        {
+          "from": "1447899965",
+          "to": "3803606361",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2816,
+          "length": 6.310031695641462,
+          "start": {
+            "x": -677.76,
+            "z": 3.52
+          },
+          "end": {
+            "x": -673.99,
+            "z": -1.54
+          }
+        },
+        {
+          "from": "3803606361",
+          "to": "1447899966",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2817,
+          "length": 7.14893698391589,
+          "start": {
+            "x": -673.99,
+            "z": -1.54
+          },
+          "end": {
+            "x": -668.91,
+            "z": -6.57
+          }
+        },
+        {
+          "from": "1447899966",
+          "to": "1447899967",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2818,
+          "length": 7.661964500048215,
+          "start": {
+            "x": -668.91,
+            "z": -6.57
+          },
+          "end": {
+            "x": -663.32,
+            "z": -11.81
+          }
+        },
+        {
+          "from": "1447899967",
+          "to": "3803606430",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2819,
+          "length": 7.09213649050836,
+          "start": {
+            "x": -663.32,
+            "z": -11.81
+          },
+          "end": {
+            "x": -659.1,
+            "z": -17.51
+          }
+        },
+        {
+          "from": "3803606430",
+          "to": "1447899968",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2820,
+          "length": 8.17521253546355,
+          "start": {
+            "x": -659.1,
+            "z": -17.51
+          },
+          "end": {
+            "x": -655.4,
+            "z": -24.8
+          }
+        },
+        {
+          "from": "1447899968",
+          "to": "3803606196",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2821,
+          "length": 7.1464816518339935,
+          "start": {
+            "x": -655.4,
+            "z": -24.8
+          },
+          "end": {
+            "x": -654.01,
+            "z": -31.81
+          }
+        },
+        {
+          "from": "3803606196",
+          "to": "8317596693",
+          "name": "Ebertstraße",
+          "way": "131577613",
+          "oneway": 1,
+          "roadIndex": 2822,
+          "length": 4.707918860813125,
+          "start": {
+            "x": -654.01,
+            "z": -31.81
+          },
+          "end": {
+            "x": -653.34,
+            "z": -36.47
+          }
+        },
+        {
+          "from": "8317596693",
+          "to": "1447899969",
+          "name": "Ebertstraße",
+          "way": "894814132",
+          "oneway": 1,
+          "roadIndex": 3098,
+          "length": 3.7886805090954927,
+          "start": {
+            "x": -653.34,
+            "z": -36.47
+          },
+          "end": {
+            "x": -652.8,
+            "z": -40.22
+          }
+        },
+        {
+          "from": "1447899969",
+          "to": "3803606201",
+          "name": "Ebertstraße",
+          "way": "894814132",
+          "oneway": 1,
+          "roadIndex": 3099,
+          "length": 7.158561307972433,
+          "start": {
+            "x": -652.8,
+            "z": -40.22
+          },
+          "end": {
+            "x": -653.15,
+            "z": -47.37
+          }
+        },
+        {
+          "from": "3803606201",
+          "to": "5054469383",
+          "name": "Ebertstraße",
+          "way": "894814132",
+          "oneway": 1,
+          "roadIndex": 3100,
+          "length": 3.644461551450364,
+          "start": {
+            "x": -653.15,
+            "z": -47.37
+          },
+          "end": {
+            "x": -653.65,
+            "z": -50.98
+          }
+        },
+        {
+          "from": "5054469383",
+          "to": "1447899971",
+          "name": "Ebertstraße",
+          "way": "1462815720",
+          "oneway": 1,
+          "roadIndex": 3375,
+          "length": 3.422426040106642,
+          "start": {
+            "x": -653.65,
+            "z": -50.98
+          },
+          "end": {
+            "x": -654.12,
+            "z": -54.37
+          }
+        },
+        {
+          "from": "1447899971",
+          "to": "539322994",
+          "name": "Ebertstraße",
+          "way": "1462815720",
+          "oneway": 1,
+          "roadIndex": 3376,
+          "length": 24.120748330016635,
+          "start": {
+            "x": -654.12,
+            "z": -54.37
+          },
+          "end": {
+            "x": -659.6,
+            "z": -77.86
+          }
+        },
+        {
+          "from": "539322994",
+          "to": "13417954392",
+          "name": "Ebertstraße",
+          "way": "1462815720",
+          "oneway": 1,
+          "roadIndex": 3377,
+          "length": 14.765317470342456,
+          "start": {
+            "x": -659.6,
+            "z": -77.86
+          },
+          "end": {
+            "x": -663.95,
+            "z": -91.97
+          }
+        },
+        {
+          "from": "13417954392",
+          "to": "1447899972",
+          "name": "Ebertstraße",
+          "way": "527714921",
+          "oneway": 1,
+          "roadIndex": 3048,
+          "length": 10.494417563638287,
+          "start": {
+            "x": -663.95,
+            "z": -91.97
+          },
+          "end": {
+            "x": -666.87,
+            "z": -102.05
+          }
+        },
+        {
+          "from": "1447899972",
+          "to": "1447899973",
+          "name": "Ebertstraße",
+          "way": "527714921",
+          "oneway": 1,
+          "roadIndex": 3049,
+          "length": 16.851863398449442,
+          "start": {
+            "x": -666.87,
+            "z": -102.05
+          },
+          "end": {
+            "x": -672.25,
+            "z": -118.02
+          }
+        },
+        {
+          "from": "1447899973",
+          "to": "5824657590",
+          "name": "Ebertstraße",
+          "way": "527714921",
+          "oneway": 1,
+          "roadIndex": 3050,
+          "length": 9.27604441559009,
+          "start": {
+            "x": -672.25,
+            "z": -118.02
+          },
+          "end": {
+            "x": -674.76,
+            "z": -126.95
+          }
+        },
+        {
+          "from": "5824657590",
+          "to": "5824657589",
+          "name": "Ebertstraße",
+          "way": "527714921",
+          "oneway": 1,
+          "roadIndex": 3051,
+          "length": 4.197344398545355,
+          "start": {
+            "x": -674.76,
+            "z": -126.95
+          },
+          "end": {
+            "x": -676,
+            "z": -130.96
+          }
+        },
+        {
+          "from": "5824657589",
+          "to": "1447899974",
+          "name": "Ebertstraße",
+          "way": "527714921",
+          "oneway": 1,
+          "roadIndex": 3052,
+          "length": 11.58559881922382,
+          "start": {
+            "x": -676,
+            "z": -130.96
+          },
+          "end": {
+            "x": -679.45,
+            "z": -142.02
+          }
+        },
+        {
+          "from": "1447899974",
+          "to": "5824657592",
+          "name": "Dorotheenstraße",
+          "way": "68711084",
+          "oneway": 0,
+          "roadIndex": 2733,
+          "length": 9.90178266778266,
+          "start": {
+            "x": -679.45,
+            "z": -142.02
+          },
+          "end": {
+            "x": -670.02,
+            "z": -145.04
+          }
+        },
+        {
+          "from": "5824657592",
+          "to": "5824657591",
+          "name": "Dorotheenstraße",
+          "way": "68711084",
+          "oneway": 0,
+          "roadIndex": 2734,
+          "length": 6.886101945222669,
+          "start": {
+            "x": -670.02,
+            "z": -145.04
+          },
+          "end": {
+            "x": -663.72,
+            "z": -147.82
+          }
+        },
+        {
+          "from": "5824657591",
+          "to": "175652814",
+          "name": "Dorotheenstraße",
+          "way": "68711084",
+          "oneway": 0,
+          "roadIndex": 2735,
+          "length": 14.137230987714716,
+          "start": {
+            "x": -663.72,
+            "z": -147.82
+          },
+          "end": {
+            "x": -650.14,
+            "z": -151.75
+          }
+        },
+        {
+          "from": "175652814",
+          "to": "12077445807",
+          "name": "Dorotheenstraße",
+          "way": "1304142218",
+          "oneway": 0,
+          "roadIndex": 3333,
+          "length": 3.0251776807321686,
+          "start": {
+            "x": -650.14,
+            "z": -151.75
+          },
+          "end": {
+            "x": -647.15,
+            "z": -152.21
+          }
+        },
+        {
+          "from": "12077445807",
+          "to": "12077445802",
+          "name": "Dorotheenstraße",
+          "way": "1304142218",
+          "oneway": 0,
+          "roadIndex": 3334,
+          "length": 59.21449231395978,
+          "start": {
+            "x": -647.15,
+            "z": -152.21
+          },
+          "end": {
+            "x": -588.3,
+            "z": -158.77
+          }
+        },
+        {
+          "from": "12077445802",
+          "to": "538810542",
+          "name": "Dorotheenstraße",
+          "way": "176273730",
+          "oneway": 0,
+          "roadIndex": 2904,
+          "length": 126.99406364078595,
+          "start": {
+            "x": -588.3,
+            "z": -158.77
+          },
+          "end": {
+            "x": -462.09,
+            "z": -172.86
+          }
+        },
+        {
+          "from": "538810542",
+          "to": "10889595198",
+          "name": "Dorotheenstraße",
+          "way": "176273730",
+          "oneway": 0,
+          "roadIndex": 2905,
+          "length": 6.140985262968788,
+          "start": {
+            "x": -462.09,
+            "z": -172.86
+          },
+          "end": {
+            "x": -455.95,
+            "z": -172.97
+          }
+        },
+        {
+          "from": "10889595198",
+          "to": "5394001567",
+          "name": "Dorotheenstraße",
+          "way": "176273730",
+          "oneway": 0,
+          "roadIndex": 2906,
+          "length": 2.7486905973571822,
+          "start": {
+            "x": -455.95,
+            "z": -172.97
+          },
+          "end": {
+            "x": -453.22,
+            "z": -173.29
+          }
+        },
+        {
+          "from": "5394001567",
+          "to": "6400342990",
+          "name": "Dorotheenstraße",
+          "way": "176273730",
+          "oneway": 0,
+          "roadIndex": 2907,
+          "length": 9.443945150200769,
+          "start": {
+            "x": -453.22,
+            "z": -173.29
+          },
+          "end": {
+            "x": -443.82,
+            "z": -174.2
+          }
+        },
+        {
+          "from": "6400342990",
+          "to": "5394001566",
+          "name": "Wilhelmstraße",
+          "way": "437325055",
+          "oneway": 0,
+          "roadIndex": 3036,
+          "length": 7.0433230793425885,
+          "start": {
+            "x": -443.82,
+            "z": -174.2
+          },
+          "end": {
+            "x": -443.04,
+            "z": -167.2
+          }
+        },
+        {
+          "from": "5394001566",
+          "to": "5394001568",
+          "name": "Wilhelmstraße",
+          "way": "437325055",
+          "oneway": 0,
+          "roadIndex": 3037,
+          "length": 2.36222352879654,
+          "start": {
+            "x": -443.04,
+            "z": -167.2
+          },
+          "end": {
+            "x": -442.8,
+            "z": -164.85
+          }
+        },
+        {
+          "from": "5394001568",
+          "to": "4351377008",
+          "name": "Wilhelmstraße",
+          "way": "437325055",
+          "oneway": 0,
+          "roadIndex": 3038,
+          "length": 40.56262811998256,
+          "start": {
+            "x": -442.8,
+            "z": -164.85
+          },
+          "end": {
+            "x": -438.02,
+            "z": -124.57
+          }
+        },
+        {
+          "from": "4351377008",
+          "to": "10889595189",
+          "name": "Wilhelmstraße",
+          "way": "1125869405",
+          "oneway": 0,
+          "roadIndex": 3165,
+          "length": 26.77887413615441,
+          "start": {
+            "x": -438.02,
+            "z": -124.57
+          },
+          "end": {
+            "x": -434.93,
+            "z": -97.97
+          }
+        },
+        {
+          "from": "10889595189",
+          "to": "10889595185",
+          "name": "Wilhelmstraße",
+          "way": "1125869405",
+          "oneway": 0,
+          "roadIndex": 3166,
+          "length": 26.50837226236269,
+          "start": {
+            "x": -434.93,
+            "z": -97.97
+          },
+          "end": {
+            "x": -431.86,
+            "z": -71.64
+          }
+        },
+        {
+          "from": "10889595185",
+          "to": "10889595182",
+          "name": "Wilhelmstraße",
+          "way": "1125869405",
+          "oneway": 0,
+          "roadIndex": 3167,
+          "length": 2.678002987302289,
+          "start": {
+            "x": -431.86,
+            "z": -71.64
+          },
+          "end": {
+            "x": -431.55,
+            "z": -68.98
+          }
+        },
+        {
+          "from": "10889595182",
+          "to": "10295337942",
+          "name": "Wilhelmstraße",
+          "way": "1125869405",
+          "oneway": 0,
+          "roadIndex": 3168,
+          "length": 4.590697114818189,
+          "start": {
+            "x": -431.55,
+            "z": -68.98
+          },
+          "end": {
+            "x": -431.02,
+            "z": -64.42
+          }
+        },
+        {
+          "from": "10295337942",
+          "to": "3767875469",
+          "name": "Wilhelmstraße",
+          "way": "108031933",
+          "oneway": 0,
+          "roadIndex": 2802,
+          "length": 35.04558888077071,
+          "start": {
+            "x": -431.02,
+            "z": -64.42
+          },
+          "end": {
+            "x": -427.05,
+            "z": -29.6
+          }
+        },
+        {
+          "from": "3767875469",
+          "to": "3767874554",
+          "name": "Wilhelmstraße",
+          "way": "108031933",
+          "oneway": 0,
+          "roadIndex": 2803,
+          "length": 7.412428751765516,
+          "start": {
+            "x": -427.05,
+            "z": -29.6
+          },
+          "end": {
+            "x": -426.09,
+            "z": -22.25
+          }
+        },
+        {
+          "from": "3767874554",
+          "to": "21487180",
+          "name": "Wilhelmstraße",
+          "way": "108031933",
+          "oneway": 0,
+          "roadIndex": 2804,
+          "length": 9.826418472668461,
+          "start": {
+            "x": -426.09,
+            "z": -22.25
+          },
+          "end": {
+            "x": -424.4,
+            "z": -12.57
+          }
+        },
+        {
+          "from": "21487180",
+          "to": "450169257",
+          "name": "Wilhelmstraße",
+          "way": "38912785",
+          "oneway": 0,
+          "roadIndex": 2713,
+          "length": 10.909743351701723,
+          "start": {
+            "x": -424.4,
+            "z": -12.57
+          },
+          "end": {
+            "x": -421.51,
+            "z": -2.05
+          }
+        },
+        {
+          "from": "450169257",
+          "to": "9710833646",
+          "name": "Wilhelmstraße",
+          "way": "38912785",
+          "oneway": 0,
+          "roadIndex": 2714,
+          "length": 4.26251099705326,
+          "start": {
+            "x": -421.51,
+            "z": -2.05
+          },
+          "end": {
+            "x": -420.38,
+            "z": 2.06
+          }
+        },
+        {
+          "from": "9710833646",
+          "to": "25662552",
+          "name": "Wilhelmstraße",
+          "way": "38912785",
+          "oneway": 0,
+          "roadIndex": 2715,
+          "length": 16.40186879596346,
+          "start": {
+            "x": -420.38,
+            "z": 2.06
+          },
+          "end": {
+            "x": -416.05,
+            "z": 17.88
+          }
+        },
+        {
+          "from": "25662552",
+          "to": "3767874519",
+          "name": "Unter den Linden",
+          "way": "24240246",
+          "oneway": 1,
+          "roadIndex": 2654,
+          "length": 13.37852383486309,
+          "start": {
+            "x": -416.05,
+            "z": 17.88
+          },
+          "end": {
+            "x": -402.73,
+            "z": 16.63
+          }
+        },
+        {
+          "from": "3767874519",
+          "to": "13580896816",
+          "name": "Unter den Linden",
+          "way": "24240246",
+          "oneway": 1,
+          "roadIndex": 2655,
+          "length": 36.99018518472167,
+          "start": {
+            "x": -402.73,
+            "z": 16.63
+          },
+          "end": {
+            "x": -365.96,
+            "z": 12.6
+          }
+        },
+        {
+          "from": "13580896816",
+          "to": "10880725079",
+          "name": "Unter den Linden",
+          "way": "1480712650",
+          "oneway": 1,
+          "roadIndex": 3509,
+          "length": 21.618108150344653,
+          "start": {
+            "x": -365.96,
+            "z": 12.6
+          },
+          "end": {
+            "x": -344.47,
+            "z": 10.25
+          }
+        },
+        {
+          "from": "10880725079",
+          "to": "271388393",
+          "name": "Unter den Linden",
+          "way": "1125871007",
+          "oneway": 1,
+          "roadIndex": 3169,
+          "length": 34.154288164153016,
+          "start": {
+            "x": -344.47,
+            "z": 10.25
+          },
+          "end": {
+            "x": -310.52,
+            "z": 6.52
+          }
+        },
+        {
+          "from": "271388393",
+          "to": "10295306601",
+          "name": "Unter den Linden",
+          "way": "1125871007",
+          "oneway": 1,
+          "roadIndex": 3170,
+          "length": 35.711404340910484,
+          "start": {
+            "x": -310.52,
+            "z": 6.52
+          },
+          "end": {
+            "x": -275.02,
+            "z": 2.64
+          }
+        },
+        {
+          "from": "10295306601",
+          "to": "2055808885",
+          "name": "Unter den Linden",
+          "way": "1125871262",
+          "oneway": 1,
+          "roadIndex": 3171,
+          "length": 8.772684879784494,
+          "start": {
+            "x": -275.02,
+            "z": 2.64
+          },
+          "end": {
+            "x": -266.3,
+            "z": 1.68
+          }
+        },
+        {
+          "from": "2055808885",
+          "to": "2441580788",
+          "name": "Unter den Linden",
+          "way": "1125871262",
+          "oneway": 1,
+          "roadIndex": 3172,
+          "length": 25.3308112779674,
+          "start": {
+            "x": -266.3,
+            "z": 1.68
+          },
+          "end": {
+            "x": -241.12,
+            "z": -1.08
+          }
+        },
+        {
+          "from": "2441580788",
+          "to": "10295361013",
+          "name": "Unter den Linden",
+          "way": "1125871417",
+          "oneway": 1,
+          "roadIndex": 3173,
+          "length": 10.029406762117087,
+          "start": {
+            "x": -241.12,
+            "z": -1.08
+          },
+          "end": {
+            "x": -231.15,
+            "z": -2.17
+          }
+        },
+        {
+          "from": "10295361013",
+          "to": "2055808886",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3174,
+          "length": 3.9832775449370916,
+          "start": {
+            "x": -231.15,
+            "z": -2.17
+          },
+          "end": {
+            "x": -227.19,
+            "z": -2.6
+          }
+        },
+        {
+          "from": "2055808886",
+          "to": "13291324524",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3175,
+          "length": 13.258431279755543,
+          "start": {
+            "x": -227.19,
+            "z": -2.6
+          },
+          "end": {
+            "x": -214.01,
+            "z": -4.04
+          }
+        },
+        {
+          "from": "13291324524",
+          "to": "11361216614",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3176,
+          "length": 2.2528204544525767,
+          "start": {
+            "x": -214.01,
+            "z": -4.04
+          },
+          "end": {
+            "x": -211.77,
+            "z": -4.28
+          }
+        },
+        {
+          "from": "11361216614",
+          "to": "25664742",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3177,
+          "length": 7.765565014858865,
+          "start": {
+            "x": -211.77,
+            "z": -4.28
+          },
+          "end": {
+            "x": -204.05,
+            "z": -5.12
+          }
+        },
+        {
+          "from": "25664742",
+          "to": "11361216615",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3178,
+          "length": 8.276913676002685,
+          "start": {
+            "x": -204.05,
+            "z": -5.12
+          },
+          "end": {
+            "x": -195.82,
+            "z": -6
+          }
+        },
+        {
+          "from": "11361216615",
+          "to": "13291324525",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3179,
+          "length": 1.8099999999999827,
+          "start": {
+            "x": -195.82,
+            "z": -6
+          },
+          "end": {
+            "x": -194.02,
+            "z": -6.19
+          }
+        },
+        {
+          "from": "13291324525",
+          "to": "10295337943",
+          "name": "Unter den Linden",
+          "way": "1125871619",
+          "oneway": 1,
+          "roadIndex": 3180,
+          "length": 10.838025650458667,
+          "start": {
+            "x": -194.02,
+            "z": -6.19
+          },
+          "end": {
+            "x": -183.24,
+            "z": -7.31
+          }
+        },
+        {
+          "from": "10295337943",
+          "to": "3980157313",
+          "name": "Unter den Linden",
+          "way": "1170522574",
+          "oneway": 1,
+          "roadIndex": 3294,
+          "length": 40.19792034421683,
+          "start": {
+            "x": -183.24,
+            "z": -7.31
+          },
+          "end": {
+            "x": -143.26,
+            "z": -11.49
+          }
+        },
+        {
+          "from": "3980157313",
+          "to": "2055808887",
+          "name": "Unter den Linden",
+          "way": "236092221",
+          "oneway": 1,
+          "roadIndex": 2952,
+          "length": 16.428195275196835,
+          "start": {
+            "x": -143.26,
+            "z": -11.49
+          },
+          "end": {
+            "x": -126.92,
+            "z": -13.19
+          }
+        },
+        {
+          "from": "2055808887",
+          "to": "3767874535",
+          "name": "Unter den Linden",
+          "way": "236092221",
+          "oneway": 1,
+          "roadIndex": 2953,
+          "length": 29.629475189412318,
+          "start": {
+            "x": -126.92,
+            "z": -13.19
+          },
+          "end": {
+            "x": -97.45,
+            "z": -16.26
+          }
+        },
+        {
+          "from": "3767874535",
+          "to": "3767874536",
+          "name": "Unter den Linden",
+          "way": "236092221",
+          "oneway": 1,
+          "roadIndex": 2954,
+          "length": 5.262062333344223,
+          "start": {
+            "x": -97.45,
+            "z": -16.26
+          },
+          "end": {
+            "x": -92.22,
+            "z": -16.84
+          }
+        },
+        {
+          "from": "3767874536",
+          "to": "25661397",
+          "name": "Unter den Linden",
+          "way": "236092221",
+          "oneway": 1,
+          "roadIndex": 2955,
+          "length": 12.223669661766884,
+          "start": {
+            "x": -92.22,
+            "z": -16.84
+          },
+          "end": {
+            "x": -80.07,
+            "z": -18.18
+          }
+        },
+        {
+          "from": "25661397",
+          "to": "3767874549",
+          "name": "Unter den Linden",
+          "way": "342968607",
+          "oneway": 1,
+          "roadIndex": 3015,
+          "length": 12.928221068654413,
+          "start": {
+            "x": -80.07,
+            "z": -18.18
+          },
+          "end": {
+            "x": -67.22,
+            "z": -19.6
+          }
+        },
+        {
+          "from": "3767874549",
+          "to": "3895407131",
+          "name": "Unter den Linden",
+          "way": "342968607",
+          "oneway": 1,
+          "roadIndex": 3016,
+          "length": 2.4350154003619786,
+          "start": {
+            "x": -67.22,
+            "z": -19.6
+          },
+          "end": {
+            "x": -64.8,
+            "z": -19.87
+          }
+        },
+        {
+          "from": "3895407131",
+          "to": "10880725067",
+          "name": "Unter den Linden",
+          "way": "342968607",
+          "oneway": 1,
+          "roadIndex": 3017,
+          "length": 33.15525448552612,
+          "start": {
+            "x": -64.8,
+            "z": -19.87
+          },
+          "end": {
+            "x": -31.83,
+            "z": -23.37
+          }
+        },
+        {
+          "from": "10880725067",
+          "to": "10880725068",
+          "name": "Unter den Linden",
+          "way": "1170522571",
+          "oneway": 1,
+          "roadIndex": 3293,
+          "length": 59.5002226886589,
+          "start": {
+            "x": -31.83,
+            "z": -23.37
+          },
+          "end": {
+            "x": 27.34,
+            "z": -29.63
+          }
+        },
+        {
+          "from": "10880725068",
+          "to": "10880725066",
+          "name": "Unter den Linden",
+          "way": "1170522570",
+          "oneway": 1,
+          "roadIndex": 4298,
+          "length": 28.599895104702746,
+          "start": {
+            "x": 27.34,
+            "z": -29.63
+          },
+          "end": {
+            "x": 55.78,
+            "z": -32.65
+          }
+        },
+        {
+          "from": "10880725066",
+          "to": "6583929464",
+          "name": "Unter den Linden",
+          "way": "1170522572",
+          "oneway": 1,
+          "roadIndex": 4299,
+          "length": 51.556743496850146,
+          "start": {
+            "x": 55.78,
+            "z": -32.65
+          },
+          "end": {
+            "x": 107.05,
+            "z": -38.08
+          }
+        },
+        {
+          "from": "6583929464",
+          "to": "6583929463",
+          "name": "Unter den Linden",
+          "way": "1170522572",
+          "oneway": 1,
+          "roadIndex": 4300,
+          "length": 5.8937678949887395,
+          "start": {
+            "x": 107.05,
+            "z": -38.08
+          },
+          "end": {
+            "x": 112.91,
+            "z": -38.71
+          }
+        },
+        {
+          "from": "6583929463",
+          "to": "2264199819",
+          "name": "Unter den Linden",
+          "way": "1170522572",
+          "oneway": 1,
+          "roadIndex": 4301,
+          "length": 12.37636861118802,
+          "start": {
+            "x": 112.91,
+            "z": -38.71
+          },
+          "end": {
+            "x": 125.22,
+            "z": -39.99
+          }
+        }
+      ],
+      "index": 0,
+      "remaining": 900,
+      "elapsed": 0,
+      "reward": 0,
+      "holdRemaining": 0,
+      "phase": "route"
+    },
+    "result": null,
+    "police": [],
+    "rivals": [],
+    "collisionCooldown": 0,
+    "cheated": false,
+    "expedition": {
+      "active": true,
+      "completed": false,
+      "stage": 0,
+      "phase": "route",
+      "remaining": 900
+    },
+    "navigationOrigin": {
+      "x": -680.53,
+      "z": 44.36
+    },
+    "navigationIssue": null
+  },
+  "actualFailure": {
+    "region": "berlin",
+    "state": {
+      "x": -660.1038741395138,
+      "z": -138.76582553189868,
+      "heading": 5.533464039852264,
+      "speed": -0.06727500000041624,
+      "inCar": true,
+      "car": 0,
+      "carX": -660.1038741395138,
+      "carZ": -138.76582553189868,
+      "carHeading": 5.533464039852264,
+      "health": 100,
+      "vehicle": 84.54184949384754,
+      "cash": 1500,
+      "armor": 0,
+      "wanted": 0,
+      "heat": 0,
+      "level": 1,
+      "completed": 0,
+      "bestTime": null,
+      "owned": [
+        0
+      ],
+      "energy": [
+        96.78896962304353,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "tuning": 0,
+      "property": false,
+      "elapsed": 254.55700000004063,
+      "clock": 19.06420555554223,
+      "weather": "clear",
+      "city": "hamburg",
+      "language": "en",
+      "voiceLanguage": "en",
+      "story": {
+        "step": 5,
+        "active": false,
+        "repaired": false,
+        "upgraded": false,
+        "reputation": 0,
+        "completed": true
+      },
+      "harbor": {
+        "completed": false,
+        "bestTime": null
+      },
+      "discoveries": [],
+      "exploration": null,
+      "discoveryNotice": null,
+      "mission": {
+        "id": 1,
+        "title": "Mitte exhibition courier",
+        "type": "delivery",
+        "points": [
+          {
+            "x": -680.53,
+            "z": 44.36
+          },
+          {
+            "x": -683.12,
+            "z": 37.53
+          },
+          {
+            "x": -684.2,
+            "z": 31.52
+          },
+          {
+            "x": -684.72,
+            "z": 25.65
+          },
+          {
+            "x": -683.94,
+            "z": 19.1
+          },
+          {
+            "x": -681.91,
+            "z": 11.89
+          },
+          {
+            "x": -679.98,
+            "z": 7.31
+          },
+          {
+            "x": -677.76,
+            "z": 3.52
+          },
+          {
+            "x": -673.99,
+            "z": -1.54
+          },
+          {
+            "x": -668.91,
+            "z": -6.57
+          },
+          {
+            "x": -663.32,
+            "z": -11.81
+          },
+          {
+            "x": -659.1,
+            "z": -17.51
+          },
+          {
+            "x": -655.4,
+            "z": -24.8
+          },
+          {
+            "x": -654.01,
+            "z": -31.81
+          },
+          {
+            "x": -653.34,
+            "z": -36.47
+          },
+          {
+            "x": -652.8,
+            "z": -40.22
+          },
+          {
+            "x": -653.15,
+            "z": -47.37
+          },
+          {
+            "x": -653.65,
+            "z": -50.98
+          },
+          {
+            "x": -654.12,
+            "z": -54.37
+          },
+          {
+            "x": -659.6,
+            "z": -77.86
+          },
+          {
+            "x": -663.95,
+            "z": -91.97
+          },
+          {
+            "x": -666.87,
+            "z": -102.05
+          },
+          {
+            "x": -672.25,
+            "z": -118.02
+          },
+          {
+            "x": -674.76,
+            "z": -126.95
+          },
+          {
+            "x": -676,
+            "z": -130.96
+          },
+          {
+            "x": -679.45,
+            "z": -142.02
+          },
+          {
+            "x": -670.02,
+            "z": -145.04
+          },
+          {
+            "x": -663.72,
+            "z": -147.82
+          },
+          {
+            "x": -650.14,
+            "z": -151.75
+          },
+          {
+            "x": -647.15,
+            "z": -152.21
+          },
+          {
+            "x": -588.3,
+            "z": -158.77
+          },
+          {
+            "x": -462.09,
+            "z": -172.86
+          },
+          {
+            "x": -455.95,
+            "z": -172.97
+          },
+          {
+            "x": -453.22,
+            "z": -173.29
+          },
+          {
+            "x": -443.82,
+            "z": -174.2
+          },
+          {
+            "x": -443.04,
+            "z": -167.2
+          },
+          {
+            "x": -442.8,
+            "z": -164.85
+          },
+          {
+            "x": -438.02,
+            "z": -124.57
+          },
+          {
+            "x": -434.93,
+            "z": -97.97
+          },
+          {
+            "x": -431.86,
+            "z": -71.64
+          },
+          {
+            "x": -431.55,
+            "z": -68.98
+          },
+          {
+            "x": -431.02,
+            "z": -64.42
+          },
+          {
+            "x": -427.05,
+            "z": -29.6
+          },
+          {
+            "x": -426.09,
+            "z": -22.25
+          },
+          {
+            "x": -424.4,
+            "z": -12.57
+          },
+          {
+            "x": -421.51,
+            "z": -2.05
+          },
+          {
+            "x": -420.38,
+            "z": 2.06
+          },
+          {
+            "x": -416.05,
+            "z": 17.88
+          },
+          {
+            "x": -402.73,
+            "z": 16.63
+          },
+          {
+            "x": -365.96,
+            "z": 12.6
+          },
+          {
+            "x": -344.47,
+            "z": 10.25
+          },
+          {
+            "x": -310.52,
+            "z": 6.52
+          },
+          {
+            "x": -275.02,
+            "z": 2.64
+          },
+          {
+            "x": -266.3,
+            "z": 1.68
+          },
+          {
+            "x": -241.12,
+            "z": -1.08
+          },
+          {
+            "x": -231.15,
+            "z": -2.17
+          },
+          {
+            "x": -227.19,
+            "z": -2.6
+          },
+          {
+            "x": -214.01,
+            "z": -4.04
+          },
+          {
+            "x": -211.77,
+            "z": -4.28
+          },
+          {
+            "x": -204.05,
+            "z": -5.12
+          },
+          {
+            "x": -195.82,
+            "z": -6
+          },
+          {
+            "x": -194.02,
+            "z": -6.19
+          },
+          {
+            "x": -183.24,
+            "z": -7.31
+          },
+          {
+            "x": -143.26,
+            "z": -11.49
+          },
+          {
+            "x": -126.92,
+            "z": -13.19
+          },
+          {
+            "x": -97.45,
+            "z": -16.26
+          },
+          {
+            "x": -92.22,
+            "z": -16.84
+          },
+          {
+            "x": -80.07,
+            "z": -18.18
+          },
+          {
+            "x": -67.22,
+            "z": -19.6
+          },
+          {
+            "x": -64.8,
+            "z": -19.87
+          },
+          {
+            "x": -31.83,
+            "z": -23.37
+          },
+          {
+            "x": 27.34,
+            "z": -29.63
+          },
+          {
+            "x": 55.78,
+            "z": -32.65
+          },
+          {
+            "x": 107.05,
+            "z": -38.08
+          },
+          {
+            "x": 112.91,
+            "z": -38.71
+          },
+          {
+            "x": 125.22,
+            "z": -39.99
+          }
+        ],
+        "roadSegments": [
+          {
+            "from": "10827447159",
+            "to": "3463621768",
+            "name": "Ebertstraße",
+            "way": "320420916",
+            "oneway": 1,
+            "roadIndex": 2995,
+            "length": 7.30458759958426,
+            "start": {
+              "x": -680.53,
+              "z": 44.36
+            },
+            "end": {
+              "x": -683.12,
+              "z": 37.53
+            }
+          },
+          {
+            "from": "3463621768",
+            "to": "5169132304",
+            "name": "Ebertstraße",
+            "way": "122365339",
+            "oneway": 1,
+            "roadIndex": 2810,
+            "length": 6.1062672722376075,
+            "start": {
+              "x": -683.12,
+              "z": 37.53
+            },
+            "end": {
+              "x": -684.2,
+              "z": 31.52
+            }
+          },
+          {
+            "from": "5169132304",
+            "to": "3463621770",
+            "name": "Ebertstraße",
+            "way": "122365339",
+            "oneway": 1,
+            "roadIndex": 2811,
+            "length": 5.892987357868671,
+            "start": {
+              "x": -684.2,
+              "z": 31.52
+            },
+            "end": {
+              "x": -684.72,
+              "z": 25.65
+            }
+          },
+          {
+            "from": "3463621770",
+            "to": "10224499348",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2812,
+            "length": 6.596279254246284,
+            "start": {
+              "x": -684.72,
+              "z": 25.65
+            },
+            "end": {
+              "x": -683.94,
+              "z": 19.1
+            }
+          },
+          {
+            "from": "10224499348",
+            "to": "3463621773",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2813,
+            "length": 7.490327095661468,
+            "start": {
+              "x": -683.94,
+              "z": 19.1
+            },
+            "end": {
+              "x": -681.91,
+              "z": 11.89
+            }
+          },
+          {
+            "from": "3463621773",
+            "to": "3803606234",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2814,
+            "length": 4.97004024128576,
+            "start": {
+              "x": -681.91,
+              "z": 11.89
+            },
+            "end": {
+              "x": -679.98,
+              "z": 7.31
+            }
+          },
+          {
+            "from": "3803606234",
+            "to": "1447899965",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2815,
+            "length": 4.392322847879026,
+            "start": {
+              "x": -679.98,
+              "z": 7.31
+            },
+            "end": {
+              "x": -677.76,
+              "z": 3.52
+            }
+          },
+          {
+            "from": "1447899965",
+            "to": "3803606361",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2816,
+            "length": 6.310031695641462,
+            "start": {
+              "x": -677.76,
+              "z": 3.52
+            },
+            "end": {
+              "x": -673.99,
+              "z": -1.54
+            }
+          },
+          {
+            "from": "3803606361",
+            "to": "1447899966",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2817,
+            "length": 7.14893698391589,
+            "start": {
+              "x": -673.99,
+              "z": -1.54
+            },
+            "end": {
+              "x": -668.91,
+              "z": -6.57
+            }
+          },
+          {
+            "from": "1447899966",
+            "to": "1447899967",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2818,
+            "length": 7.661964500048215,
+            "start": {
+              "x": -668.91,
+              "z": -6.57
+            },
+            "end": {
+              "x": -663.32,
+              "z": -11.81
+            }
+          },
+          {
+            "from": "1447899967",
+            "to": "3803606430",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2819,
+            "length": 7.09213649050836,
+            "start": {
+              "x": -663.32,
+              "z": -11.81
+            },
+            "end": {
+              "x": -659.1,
+              "z": -17.51
+            }
+          },
+          {
+            "from": "3803606430",
+            "to": "1447899968",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2820,
+            "length": 8.17521253546355,
+            "start": {
+              "x": -659.1,
+              "z": -17.51
+            },
+            "end": {
+              "x": -655.4,
+              "z": -24.8
+            }
+          },
+          {
+            "from": "1447899968",
+            "to": "3803606196",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2821,
+            "length": 7.1464816518339935,
+            "start": {
+              "x": -655.4,
+              "z": -24.8
+            },
+            "end": {
+              "x": -654.01,
+              "z": -31.81
+            }
+          },
+          {
+            "from": "3803606196",
+            "to": "8317596693",
+            "name": "Ebertstraße",
+            "way": "131577613",
+            "oneway": 1,
+            "roadIndex": 2822,
+            "length": 4.707918860813125,
+            "start": {
+              "x": -654.01,
+              "z": -31.81
+            },
+            "end": {
+              "x": -653.34,
+              "z": -36.47
+            }
+          },
+          {
+            "from": "8317596693",
+            "to": "1447899969",
+            "name": "Ebertstraße",
+            "way": "894814132",
+            "oneway": 1,
+            "roadIndex": 3098,
+            "length": 3.7886805090954927,
+            "start": {
+              "x": -653.34,
+              "z": -36.47
+            },
+            "end": {
+              "x": -652.8,
+              "z": -40.22
+            }
+          },
+          {
+            "from": "1447899969",
+            "to": "3803606201",
+            "name": "Ebertstraße",
+            "way": "894814132",
+            "oneway": 1,
+            "roadIndex": 3099,
+            "length": 7.158561307972433,
+            "start": {
+              "x": -652.8,
+              "z": -40.22
+            },
+            "end": {
+              "x": -653.15,
+              "z": -47.37
+            }
+          },
+          {
+            "from": "3803606201",
+            "to": "5054469383",
+            "name": "Ebertstraße",
+            "way": "894814132",
+            "oneway": 1,
+            "roadIndex": 3100,
+            "length": 3.644461551450364,
+            "start": {
+              "x": -653.15,
+              "z": -47.37
+            },
+            "end": {
+              "x": -653.65,
+              "z": -50.98
+            }
+          },
+          {
+            "from": "5054469383",
+            "to": "1447899971",
+            "name": "Ebertstraße",
+            "way": "1462815720",
+            "oneway": 1,
+            "roadIndex": 3375,
+            "length": 3.422426040106642,
+            "start": {
+              "x": -653.65,
+              "z": -50.98
+            },
+            "end": {
+              "x": -654.12,
+              "z": -54.37
+            }
+          },
+          {
+            "from": "1447899971",
+            "to": "539322994",
+            "name": "Ebertstraße",
+            "way": "1462815720",
+            "oneway": 1,
+            "roadIndex": 3376,
+            "length": 24.120748330016635,
+            "start": {
+              "x": -654.12,
+              "z": -54.37
+            },
+            "end": {
+              "x": -659.6,
+              "z": -77.86
+            }
+          },
+          {
+            "from": "539322994",
+            "to": "13417954392",
+            "name": "Ebertstraße",
+            "way": "1462815720",
+            "oneway": 1,
+            "roadIndex": 3377,
+            "length": 14.765317470342456,
+            "start": {
+              "x": -659.6,
+              "z": -77.86
+            },
+            "end": {
+              "x": -663.95,
+              "z": -91.97
+            }
+          },
+          {
+            "from": "13417954392",
+            "to": "1447899972",
+            "name": "Ebertstraße",
+            "way": "527714921",
+            "oneway": 1,
+            "roadIndex": 3048,
+            "length": 10.494417563638287,
+            "start": {
+              "x": -663.95,
+              "z": -91.97
+            },
+            "end": {
+              "x": -666.87,
+              "z": -102.05
+            }
+          },
+          {
+            "from": "1447899972",
+            "to": "1447899973",
+            "name": "Ebertstraße",
+            "way": "527714921",
+            "oneway": 1,
+            "roadIndex": 3049,
+            "length": 16.851863398449442,
+            "start": {
+              "x": -666.87,
+              "z": -102.05
+            },
+            "end": {
+              "x": -672.25,
+              "z": -118.02
+            }
+          },
+          {
+            "from": "1447899973",
+            "to": "5824657590",
+            "name": "Ebertstraße",
+            "way": "527714921",
+            "oneway": 1,
+            "roadIndex": 3050,
+            "length": 9.27604441559009,
+            "start": {
+              "x": -672.25,
+              "z": -118.02
+            },
+            "end": {
+              "x": -674.76,
+              "z": -126.95
+            }
+          },
+          {
+            "from": "5824657590",
+            "to": "5824657589",
+            "name": "Ebertstraße",
+            "way": "527714921",
+            "oneway": 1,
+            "roadIndex": 3051,
+            "length": 4.197344398545355,
+            "start": {
+              "x": -674.76,
+              "z": -126.95
+            },
+            "end": {
+              "x": -676,
+              "z": -130.96
+            }
+          },
+          {
+            "from": "5824657589",
+            "to": "1447899974",
+            "name": "Ebertstraße",
+            "way": "527714921",
+            "oneway": 1,
+            "roadIndex": 3052,
+            "length": 11.58559881922382,
+            "start": {
+              "x": -676,
+              "z": -130.96
+            },
+            "end": {
+              "x": -679.45,
+              "z": -142.02
+            }
+          },
+          {
+            "from": "1447899974",
+            "to": "5824657592",
+            "name": "Dorotheenstraße",
+            "way": "68711084",
+            "oneway": 0,
+            "roadIndex": 2733,
+            "length": 9.90178266778266,
+            "start": {
+              "x": -679.45,
+              "z": -142.02
+            },
+            "end": {
+              "x": -670.02,
+              "z": -145.04
+            }
+          },
+          {
+            "from": "5824657592",
+            "to": "5824657591",
+            "name": "Dorotheenstraße",
+            "way": "68711084",
+            "oneway": 0,
+            "roadIndex": 2734,
+            "length": 6.886101945222669,
+            "start": {
+              "x": -670.02,
+              "z": -145.04
+            },
+            "end": {
+              "x": -663.72,
+              "z": -147.82
+            }
+          },
+          {
+            "from": "5824657591",
+            "to": "175652814",
+            "name": "Dorotheenstraße",
+            "way": "68711084",
+            "oneway": 0,
+            "roadIndex": 2735,
+            "length": 14.137230987714716,
+            "start": {
+              "x": -663.72,
+              "z": -147.82
+            },
+            "end": {
+              "x": -650.14,
+              "z": -151.75
+            }
+          },
+          {
+            "from": "175652814",
+            "to": "12077445807",
+            "name": "Dorotheenstraße",
+            "way": "1304142218",
+            "oneway": 0,
+            "roadIndex": 3333,
+            "length": 3.0251776807321686,
+            "start": {
+              "x": -650.14,
+              "z": -151.75
+            },
+            "end": {
+              "x": -647.15,
+              "z": -152.21
+            }
+          },
+          {
+            "from": "12077445807",
+            "to": "12077445802",
+            "name": "Dorotheenstraße",
+            "way": "1304142218",
+            "oneway": 0,
+            "roadIndex": 3334,
+            "length": 59.21449231395978,
+            "start": {
+              "x": -647.15,
+              "z": -152.21
+            },
+            "end": {
+              "x": -588.3,
+              "z": -158.77
+            }
+          },
+          {
+            "from": "12077445802",
+            "to": "538810542",
+            "name": "Dorotheenstraße",
+            "way": "176273730",
+            "oneway": 0,
+            "roadIndex": 2904,
+            "length": 126.99406364078595,
+            "start": {
+              "x": -588.3,
+              "z": -158.77
+            },
+            "end": {
+              "x": -462.09,
+              "z": -172.86
+            }
+          },
+          {
+            "from": "538810542",
+            "to": "10889595198",
+            "name": "Dorotheenstraße",
+            "way": "176273730",
+            "oneway": 0,
+            "roadIndex": 2905,
+            "length": 6.140985262968788,
+            "start": {
+              "x": -462.09,
+              "z": -172.86
+            },
+            "end": {
+              "x": -455.95,
+              "z": -172.97
+            }
+          },
+          {
+            "from": "10889595198",
+            "to": "5394001567",
+            "name": "Dorotheenstraße",
+            "way": "176273730",
+            "oneway": 0,
+            "roadIndex": 2906,
+            "length": 2.7486905973571822,
+            "start": {
+              "x": -455.95,
+              "z": -172.97
+            },
+            "end": {
+              "x": -453.22,
+              "z": -173.29
+            }
+          },
+          {
+            "from": "5394001567",
+            "to": "6400342990",
+            "name": "Dorotheenstraße",
+            "way": "176273730",
+            "oneway": 0,
+            "roadIndex": 2907,
+            "length": 9.443945150200769,
+            "start": {
+              "x": -453.22,
+              "z": -173.29
+            },
+            "end": {
+              "x": -443.82,
+              "z": -174.2
+            }
+          },
+          {
+            "from": "6400342990",
+            "to": "5394001566",
+            "name": "Wilhelmstraße",
+            "way": "437325055",
+            "oneway": 0,
+            "roadIndex": 3036,
+            "length": 7.0433230793425885,
+            "start": {
+              "x": -443.82,
+              "z": -174.2
+            },
+            "end": {
+              "x": -443.04,
+              "z": -167.2
+            }
+          },
+          {
+            "from": "5394001566",
+            "to": "5394001568",
+            "name": "Wilhelmstraße",
+            "way": "437325055",
+            "oneway": 0,
+            "roadIndex": 3037,
+            "length": 2.36222352879654,
+            "start": {
+              "x": -443.04,
+              "z": -167.2
+            },
+            "end": {
+              "x": -442.8,
+              "z": -164.85
+            }
+          },
+          {
+            "from": "5394001568",
+            "to": "4351377008",
+            "name": "Wilhelmstraße",
+            "way": "437325055",
+            "oneway": 0,
+            "roadIndex": 3038,
+            "length": 40.56262811998256,
+            "start": {
+              "x": -442.8,
+              "z": -164.85
+            },
+            "end": {
+              "x": -438.02,
+              "z": -124.57
+            }
+          },
+          {
+            "from": "4351377008",
+            "to": "10889595189",
+            "name": "Wilhelmstraße",
+            "way": "1125869405",
+            "oneway": 0,
+            "roadIndex": 3165,
+            "length": 26.77887413615441,
+            "start": {
+              "x": -438.02,
+              "z": -124.57
+            },
+            "end": {
+              "x": -434.93,
+              "z": -97.97
+            }
+          },
+          {
+            "from": "10889595189",
+            "to": "10889595185",
+            "name": "Wilhelmstraße",
+            "way": "1125869405",
+            "oneway": 0,
+            "roadIndex": 3166,
+            "length": 26.50837226236269,
+            "start": {
+              "x": -434.93,
+              "z": -97.97
+            },
+            "end": {
+              "x": -431.86,
+              "z": -71.64
+            }
+          },
+          {
+            "from": "10889595185",
+            "to": "10889595182",
+            "name": "Wilhelmstraße",
+            "way": "1125869405",
+            "oneway": 0,
+            "roadIndex": 3167,
+            "length": 2.678002987302289,
+            "start": {
+              "x": -431.86,
+              "z": -71.64
+            },
+            "end": {
+              "x": -431.55,
+              "z": -68.98
+            }
+          },
+          {
+            "from": "10889595182",
+            "to": "10295337942",
+            "name": "Wilhelmstraße",
+            "way": "1125869405",
+            "oneway": 0,
+            "roadIndex": 3168,
+            "length": 4.590697114818189,
+            "start": {
+              "x": -431.55,
+              "z": -68.98
+            },
+            "end": {
+              "x": -431.02,
+              "z": -64.42
+            }
+          },
+          {
+            "from": "10295337942",
+            "to": "3767875469",
+            "name": "Wilhelmstraße",
+            "way": "108031933",
+            "oneway": 0,
+            "roadIndex": 2802,
+            "length": 35.04558888077071,
+            "start": {
+              "x": -431.02,
+              "z": -64.42
+            },
+            "end": {
+              "x": -427.05,
+              "z": -29.6
+            }
+          },
+          {
+            "from": "3767875469",
+            "to": "3767874554",
+            "name": "Wilhelmstraße",
+            "way": "108031933",
+            "oneway": 0,
+            "roadIndex": 2803,
+            "length": 7.412428751765516,
+            "start": {
+              "x": -427.05,
+              "z": -29.6
+            },
+            "end": {
+              "x": -426.09,
+              "z": -22.25
+            }
+          },
+          {
+            "from": "3767874554",
+            "to": "21487180",
+            "name": "Wilhelmstraße",
+            "way": "108031933",
+            "oneway": 0,
+            "roadIndex": 2804,
+            "length": 9.826418472668461,
+            "start": {
+              "x": -426.09,
+              "z": -22.25
+            },
+            "end": {
+              "x": -424.4,
+              "z": -12.57
+            }
+          },
+          {
+            "from": "21487180",
+            "to": "450169257",
+            "name": "Wilhelmstraße",
+            "way": "38912785",
+            "oneway": 0,
+            "roadIndex": 2713,
+            "length": 10.909743351701723,
+            "start": {
+              "x": -424.4,
+              "z": -12.57
+            },
+            "end": {
+              "x": -421.51,
+              "z": -2.05
+            }
+          },
+          {
+            "from": "450169257",
+            "to": "9710833646",
+            "name": "Wilhelmstraße",
+            "way": "38912785",
+            "oneway": 0,
+            "roadIndex": 2714,
+            "length": 4.26251099705326,
+            "start": {
+              "x": -421.51,
+              "z": -2.05
+            },
+            "end": {
+              "x": -420.38,
+              "z": 2.06
+            }
+          },
+          {
+            "from": "9710833646",
+            "to": "25662552",
+            "name": "Wilhelmstraße",
+            "way": "38912785",
+            "oneway": 0,
+            "roadIndex": 2715,
+            "length": 16.40186879596346,
+            "start": {
+              "x": -420.38,
+              "z": 2.06
+            },
+            "end": {
+              "x": -416.05,
+              "z": 17.88
+            }
+          },
+          {
+            "from": "25662552",
+            "to": "3767874519",
+            "name": "Unter den Linden",
+            "way": "24240246",
+            "oneway": 1,
+            "roadIndex": 2654,
+            "length": 13.37852383486309,
+            "start": {
+              "x": -416.05,
+              "z": 17.88
+            },
+            "end": {
+              "x": -402.73,
+              "z": 16.63
+            }
+          },
+          {
+            "from": "3767874519",
+            "to": "13580896816",
+            "name": "Unter den Linden",
+            "way": "24240246",
+            "oneway": 1,
+            "roadIndex": 2655,
+            "length": 36.99018518472167,
+            "start": {
+              "x": -402.73,
+              "z": 16.63
+            },
+            "end": {
+              "x": -365.96,
+              "z": 12.6
+            }
+          },
+          {
+            "from": "13580896816",
+            "to": "10880725079",
+            "name": "Unter den Linden",
+            "way": "1480712650",
+            "oneway": 1,
+            "roadIndex": 3509,
+            "length": 21.618108150344653,
+            "start": {
+              "x": -365.96,
+              "z": 12.6
+            },
+            "end": {
+              "x": -344.47,
+              "z": 10.25
+            }
+          },
+          {
+            "from": "10880725079",
+            "to": "271388393",
+            "name": "Unter den Linden",
+            "way": "1125871007",
+            "oneway": 1,
+            "roadIndex": 3169,
+            "length": 34.154288164153016,
+            "start": {
+              "x": -344.47,
+              "z": 10.25
+            },
+            "end": {
+              "x": -310.52,
+              "z": 6.52
+            }
+          },
+          {
+            "from": "271388393",
+            "to": "10295306601",
+            "name": "Unter den Linden",
+            "way": "1125871007",
+            "oneway": 1,
+            "roadIndex": 3170,
+            "length": 35.711404340910484,
+            "start": {
+              "x": -310.52,
+              "z": 6.52
+            },
+            "end": {
+              "x": -275.02,
+              "z": 2.64
+            }
+          },
+          {
+            "from": "10295306601",
+            "to": "2055808885",
+            "name": "Unter den Linden",
+            "way": "1125871262",
+            "oneway": 1,
+            "roadIndex": 3171,
+            "length": 8.772684879784494,
+            "start": {
+              "x": -275.02,
+              "z": 2.64
+            },
+            "end": {
+              "x": -266.3,
+              "z": 1.68
+            }
+          },
+          {
+            "from": "2055808885",
+            "to": "2441580788",
+            "name": "Unter den Linden",
+            "way": "1125871262",
+            "oneway": 1,
+            "roadIndex": 3172,
+            "length": 25.3308112779674,
+            "start": {
+              "x": -266.3,
+              "z": 1.68
+            },
+            "end": {
+              "x": -241.12,
+              "z": -1.08
+            }
+          },
+          {
+            "from": "2441580788",
+            "to": "10295361013",
+            "name": "Unter den Linden",
+            "way": "1125871417",
+            "oneway": 1,
+            "roadIndex": 3173,
+            "length": 10.029406762117087,
+            "start": {
+              "x": -241.12,
+              "z": -1.08
+            },
+            "end": {
+              "x": -231.15,
+              "z": -2.17
+            }
+          },
+          {
+            "from": "10295361013",
+            "to": "2055808886",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3174,
+            "length": 3.9832775449370916,
+            "start": {
+              "x": -231.15,
+              "z": -2.17
+            },
+            "end": {
+              "x": -227.19,
+              "z": -2.6
+            }
+          },
+          {
+            "from": "2055808886",
+            "to": "13291324524",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3175,
+            "length": 13.258431279755543,
+            "start": {
+              "x": -227.19,
+              "z": -2.6
+            },
+            "end": {
+              "x": -214.01,
+              "z": -4.04
+            }
+          },
+          {
+            "from": "13291324524",
+            "to": "11361216614",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3176,
+            "length": 2.2528204544525767,
+            "start": {
+              "x": -214.01,
+              "z": -4.04
+            },
+            "end": {
+              "x": -211.77,
+              "z": -4.28
+            }
+          },
+          {
+            "from": "11361216614",
+            "to": "25664742",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3177,
+            "length": 7.765565014858865,
+            "start": {
+              "x": -211.77,
+              "z": -4.28
+            },
+            "end": {
+              "x": -204.05,
+              "z": -5.12
+            }
+          },
+          {
+            "from": "25664742",
+            "to": "11361216615",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3178,
+            "length": 8.276913676002685,
+            "start": {
+              "x": -204.05,
+              "z": -5.12
+            },
+            "end": {
+              "x": -195.82,
+              "z": -6
+            }
+          },
+          {
+            "from": "11361216615",
+            "to": "13291324525",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3179,
+            "length": 1.8099999999999827,
+            "start": {
+              "x": -195.82,
+              "z": -6
+            },
+            "end": {
+              "x": -194.02,
+              "z": -6.19
+            }
+          },
+          {
+            "from": "13291324525",
+            "to": "10295337943",
+            "name": "Unter den Linden",
+            "way": "1125871619",
+            "oneway": 1,
+            "roadIndex": 3180,
+            "length": 10.838025650458667,
+            "start": {
+              "x": -194.02,
+              "z": -6.19
+            },
+            "end": {
+              "x": -183.24,
+              "z": -7.31
+            }
+          },
+          {
+            "from": "10295337943",
+            "to": "3980157313",
+            "name": "Unter den Linden",
+            "way": "1170522574",
+            "oneway": 1,
+            "roadIndex": 3294,
+            "length": 40.19792034421683,
+            "start": {
+              "x": -183.24,
+              "z": -7.31
+            },
+            "end": {
+              "x": -143.26,
+              "z": -11.49
+            }
+          },
+          {
+            "from": "3980157313",
+            "to": "2055808887",
+            "name": "Unter den Linden",
+            "way": "236092221",
+            "oneway": 1,
+            "roadIndex": 2952,
+            "length": 16.428195275196835,
+            "start": {
+              "x": -143.26,
+              "z": -11.49
+            },
+            "end": {
+              "x": -126.92,
+              "z": -13.19
+            }
+          },
+          {
+            "from": "2055808887",
+            "to": "3767874535",
+            "name": "Unter den Linden",
+            "way": "236092221",
+            "oneway": 1,
+            "roadIndex": 2953,
+            "length": 29.629475189412318,
+            "start": {
+              "x": -126.92,
+              "z": -13.19
+            },
+            "end": {
+              "x": -97.45,
+              "z": -16.26
+            }
+          },
+          {
+            "from": "3767874535",
+            "to": "3767874536",
+            "name": "Unter den Linden",
+            "way": "236092221",
+            "oneway": 1,
+            "roadIndex": 2954,
+            "length": 5.262062333344223,
+            "start": {
+              "x": -97.45,
+              "z": -16.26
+            },
+            "end": {
+              "x": -92.22,
+              "z": -16.84
+            }
+          },
+          {
+            "from": "3767874536",
+            "to": "25661397",
+            "name": "Unter den Linden",
+            "way": "236092221",
+            "oneway": 1,
+            "roadIndex": 2955,
+            "length": 12.223669661766884,
+            "start": {
+              "x": -92.22,
+              "z": -16.84
+            },
+            "end": {
+              "x": -80.07,
+              "z": -18.18
+            }
+          },
+          {
+            "from": "25661397",
+            "to": "3767874549",
+            "name": "Unter den Linden",
+            "way": "342968607",
+            "oneway": 1,
+            "roadIndex": 3015,
+            "length": 12.928221068654413,
+            "start": {
+              "x": -80.07,
+              "z": -18.18
+            },
+            "end": {
+              "x": -67.22,
+              "z": -19.6
+            }
+          },
+          {
+            "from": "3767874549",
+            "to": "3895407131",
+            "name": "Unter den Linden",
+            "way": "342968607",
+            "oneway": 1,
+            "roadIndex": 3016,
+            "length": 2.4350154003619786,
+            "start": {
+              "x": -67.22,
+              "z": -19.6
+            },
+            "end": {
+              "x": -64.8,
+              "z": -19.87
+            }
+          },
+          {
+            "from": "3895407131",
+            "to": "10880725067",
+            "name": "Unter den Linden",
+            "way": "342968607",
+            "oneway": 1,
+            "roadIndex": 3017,
+            "length": 33.15525448552612,
+            "start": {
+              "x": -64.8,
+              "z": -19.87
+            },
+            "end": {
+              "x": -31.83,
+              "z": -23.37
+            }
+          },
+          {
+            "from": "10880725067",
+            "to": "10880725068",
+            "name": "Unter den Linden",
+            "way": "1170522571",
+            "oneway": 1,
+            "roadIndex": 3293,
+            "length": 59.5002226886589,
+            "start": {
+              "x": -31.83,
+              "z": -23.37
+            },
+            "end": {
+              "x": 27.34,
+              "z": -29.63
+            }
+          },
+          {
+            "from": "10880725068",
+            "to": "10880725066",
+            "name": "Unter den Linden",
+            "way": "1170522570",
+            "oneway": 1,
+            "roadIndex": 4298,
+            "length": 28.599895104702746,
+            "start": {
+              "x": 27.34,
+              "z": -29.63
+            },
+            "end": {
+              "x": 55.78,
+              "z": -32.65
+            }
+          },
+          {
+            "from": "10880725066",
+            "to": "6583929464",
+            "name": "Unter den Linden",
+            "way": "1170522572",
+            "oneway": 1,
+            "roadIndex": 4299,
+            "length": 51.556743496850146,
+            "start": {
+              "x": 55.78,
+              "z": -32.65
+            },
+            "end": {
+              "x": 107.05,
+              "z": -38.08
+            }
+          },
+          {
+            "from": "6583929464",
+            "to": "6583929463",
+            "name": "Unter den Linden",
+            "way": "1170522572",
+            "oneway": 1,
+            "roadIndex": 4300,
+            "length": 5.8937678949887395,
+            "start": {
+              "x": 107.05,
+              "z": -38.08
+            },
+            "end": {
+              "x": 112.91,
+              "z": -38.71
+            }
+          },
+          {
+            "from": "6583929463",
+            "to": "2264199819",
+            "name": "Unter den Linden",
+            "way": "1170522572",
+            "oneway": 1,
+            "roadIndex": 4301,
+            "length": 12.37636861118802,
+            "start": {
+              "x": 112.91,
+              "z": -38.71
+            },
+            "end": {
+              "x": 125.22,
+              "z": -39.99
+            }
+          }
+        ],
+        "index": 28,
+        "remaining": 645.4430000002164,
+        "elapsed": 254.55700000004063,
+        "reward": 0,
+        "holdRemaining": 0,
+        "phase": "route"
+      },
+      "result": null,
+      "police": [],
+      "rivals": [],
+      "collisionCooldown": 0,
+      "cheated": false,
+      "expedition": {
+        "active": true,
+        "completed": false,
+        "stage": 0,
+        "phase": "route",
+        "remaining": 645.4430000002164
+      },
+      "navigationOrigin": {
+        "x": -680.53,
+        "z": 44.36
+      },
+      "navigationIssue": null
+    },
+    "render": {
+      "renderer": "Three.js WebGLRenderer",
+      "cameraMode": "chase",
+      "vehicleWheels": [
+        {
+          "front": true,
+          "steer": 0,
+          "roll": -2.7938816394175174
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -2.7938816394175174
+        },
+        {
+          "front": true,
+          "steer": 0,
+          "roll": -2.7938816394175174
+        },
+        {
+          "front": false,
+          "steer": 0,
+          "roll": -2.7938816394175174
+        }
+      ],
+      "guidanceTarget": {
+        "x": -650.14,
+        "z": -151.75,
+        "visible": true
+      },
+      "characters": {
+        "state": "ready",
+        "active": 1,
+        "allocated": 5,
+        "playerName": "Isaac",
+        "detailedPedestrianLimit": 2,
+        "models": [
+          "adigun-man-mobile",
+          "behulah-woman-mobile"
+        ],
+        "materialMode": "compact diffuse",
+        "actors": [
+          {
+            "role": "Isaac",
+            "sex": 0,
+            "clip": "seated-driver",
+            "time": 254.55700000000172,
+            "visible": true,
+            "position": [
+              -660.5866663521364,
+              0.15,
+              -139.01038979631804
+            ],
+            "scale": 0.85,
+            "head": [
+              -0.08033603119208778,
+              0.09580968099637226,
+              -0.006784920464575615,
+              0.9921293222024873
+            ]
+          }
+        ],
+        "cameraDistance": 25.635220317231706,
+        "cameraHeight": 16
+      },
+      "region": "Berlin Mitte OSM district",
+      "width": 390,
+      "height": 844,
+      "buildings": 3826,
+      "roadSegments": 4626,
+      "parks": 21,
+      "streetFeatures": {
+        "tree": 3890,
+        "lamp": 1881,
+        "bench": 1022
+      },
+      "landmarkProfiles": [],
+      "storyCharacters": 0,
+      "traffic": 36,
+      "pedestrians": 48,
+      "streetSigns": 138,
+      "signalHeads": 163,
+      "ambient": {
+        "cars": 36,
+        "walkers": 48,
+        "walkableSegments": 3692,
+        "sourceControls": 276,
+        "populationCenter": {
+          "x": -680.53,
+          "z": 44.36
+        },
+        "refreshes": 1,
+        "recycledCars": 34,
+        "recycledPeople": 45,
+        "residentCars": 29,
+        "residentWalkers": 48,
+        "nearbyCars": 10,
+        "nearbyWalkers": 31,
+        "seconds": 254.55700000002435,
+        "carMeters": 38431.29218242963,
+        "walkMeters": 14882.738872249818,
+        "stoppedSeconds": 1683.968199998974,
+        "carsSample": [
+          {
+            "id": 0,
+            "x": -1028.0553905227111,
+            "z": 61.45698561159898,
+            "speed": 10.771139162126929,
+            "reason": "",
+            "from": "770164874",
+            "to": "3425667215"
+          },
+          {
+            "id": 1,
+            "x": -510.7954349314833,
+            "z": -13.413462893762095,
+            "speed": 0,
+            "reason": "queue",
+            "from": "1348731995",
+            "to": "10716594083"
+          },
+          {
+            "id": 2,
+            "x": -413.0667160030492,
+            "z": 271.6500686621446,
+            "speed": 0,
+            "reason": "obstruction",
+            "from": "3269806218",
+            "to": "3345447278"
+          },
+          {
+            "id": 3,
+            "x": -710.4541675813806,
+            "z": 40.58126552405414,
+            "speed": 5.652736669203416,
+            "reason": "",
+            "from": "3803606192",
+            "to": "858908920"
+          },
+          {
+            "id": 4,
+            "x": -509.8582996088163,
+            "z": -3.860141643273294,
+            "speed": 0,
+            "reason": "queue",
+            "from": "1348731995",
+            "to": "10716594083"
+          },
+          {
+            "id": 5,
+            "x": -511.36,
+            "z": -18.38,
+            "speed": 0,
+            "reason": "end",
+            "from": "10716594083",
+            "to": "8502757265"
+          },
+          {
+            "id": 6,
+            "x": -326.12,
+            "z": -299.14,
+            "speed": 0,
+            "reason": "end",
+            "from": "1663267108",
+            "to": "13676065443"
+          },
+          {
+            "id": 7,
+            "x": -80.72255668750127,
+            "z": 120.6872751053973,
+            "speed": 5.555555555555555,
+            "reason": "",
+            "from": "5693810080",
+            "to": "5693810077"
+          },
+          {
+            "id": 8,
+            "x": -504.79216890123973,
+            "z": -3.526232767173594,
+            "speed": 0,
+            "reason": "queue",
+            "from": "4237649443",
+            "to": "1348731995"
+          },
+          {
+            "id": 9,
+            "x": -205.97,
+            "z": -721.27,
+            "speed": 0,
+            "reason": "end",
+            "from": "9163209610",
+            "to": "10777153794"
+          },
+          {
+            "id": 10,
+            "x": -510.30758573444996,
+            "z": -8.440242924004465,
+            "speed": 0,
+            "reason": "queue",
+            "from": "1348731995",
+            "to": "10716594083"
+          },
+          {
+            "id": 11,
+            "x": -1179.04,
+            "z": 77.5,
+            "speed": 0,
+            "reason": "end",
+            "from": "5824663474",
+            "to": "3803582447"
+          },
+          {
+            "id": 12,
+            "x": -1045.9721572358,
+            "z": 763.7622423844348,
+            "speed": 5.922295555555582,
+            "reason": "",
+            "from": "1729388170",
+            "to": "5162952730"
+          },
+          {
+            "id": 13,
+            "x": -1174.0779612155766,
+            "z": 76.8846850515837,
+            "speed": 0,
+            "reason": "queue",
+            "from": "5256354894",
+            "to": "5824663474"
+          },
+          {
+            "id": 14,
+            "x": -552.1,
+            "z": -491.05,
+            "speed": 0,
+            "reason": "end",
+            "from": "9566521501",
+            "to": "14390892516"
+          },
+          {
+            "id": 15,
+            "x": 265.92980753644736,
+            "z": 183.5921782975599,
+            "speed": 5.649112169523378,
+            "reason": "",
+            "from": "5984014358",
+            "to": "5984014360"
+          },
+          {
+            "id": 16,
+            "x": 68.39701214834577,
+            "z": 598.4388656253004,
+            "speed": 8.333333333333334,
+            "reason": "",
+            "from": "2448311565",
+            "to": "13095076414"
+          },
+          {
+            "id": 17,
+            "x": -676.649564652967,
+            "z": 554.0803163924116,
+            "speed": 7.363337598973885,
+            "reason": "",
+            "from": "884669854",
+            "to": "25664333"
+          },
+          {
+            "id": 18,
+            "x": -684.4611785002045,
+            "z": 544.3588412571452,
+            "speed": 10.268521905411035,
+            "reason": "",
+            "from": "11650818975",
+            "to": "10763852571"
+          },
+          {
+            "id": 19,
+            "x": -652.5007442592585,
+            "z": 193.43919378165202,
+            "speed": 0.4141908090098241,
+            "reason": "signal",
+            "from": "175652803",
+            "to": "3803637406"
+          },
+          {
+            "id": 20,
+            "x": -567.63,
+            "z": -650.31,
+            "speed": 0,
+            "reason": "end",
+            "from": "12254478528",
+            "to": "12254478529"
+          },
+          {
+            "id": 21,
+            "x": -712.518133402056,
+            "z": -614.9437296714358,
+            "speed": 5.555555555555555,
+            "reason": "",
+            "from": "21487159",
+            "to": "8098179369"
+          },
+          {
+            "id": 22,
+            "x": 138.63031952239834,
+            "z": 791.0018195844542,
+            "speed": 8.333333333333334,
+            "reason": "",
+            "from": "672803786",
+            "to": "10556640773"
+          },
+          {
+            "id": 23,
+            "x": 29.203594699388795,
+            "z": -226.733173842636,
+            "speed": 5.555555555555555,
+            "reason": "",
+            "from": "6967775511",
+            "to": "6967775508"
+          },
+          {
+            "id": 24,
+            "x": -557.0992516200711,
+            "z": -491.03044621269856,
+            "speed": 0,
+            "reason": "queue",
+            "from": "9566521501",
+            "to": "14390892516"
+          },
+          {
+            "id": 25,
+            "x": -770.255307524226,
+            "z": 627.7971364528872,
+            "speed": 1.9444444444444444,
+            "reason": "",
+            "from": "1711812129",
+            "to": "1711812145"
+          },
+          {
+            "id": 26,
+            "x": -499.26260976344616,
+            "z": 540.6918639451097,
+            "speed": 1.3888888888888888,
+            "reason": "",
+            "from": "603619404",
+            "to": "11395341045"
+          },
+          {
+            "id": 27,
+            "x": -1011.3880379147466,
+            "z": 618.2521324487059,
+            "speed": 5.555555555555555,
+            "reason": "",
+            "from": "13438132452",
+            "to": "13438118999"
+          },
+          {
+            "id": 28,
+            "x": -22.869129454237548,
+            "z": 508.6014242447847,
+            "speed": 0.2779828351246813,
+            "reason": "signal",
+            "from": "25661969",
+            "to": "11027489737"
+          },
+          {
+            "id": 29,
+            "x": -1006.8252984793445,
+            "z": 613.4635125251372,
+            "speed": 0.2044474053803781,
+            "reason": "junction",
+            "from": "13438132440",
+            "to": "13438132441"
+          },
+          {
+            "id": 30,
+            "x": -642.2766256833143,
+            "z": 632.5113837021656,
+            "speed": 4.256740000000026,
+            "reason": "",
+            "from": "884669846",
+            "to": "13468543932"
+          },
+          {
+            "id": 31,
+            "x": -651.2725283434334,
+            "z": 384.5814885955404,
+            "speed": 5.646443259225241,
+            "reason": "",
+            "from": "5410016047",
+            "to": "5170704251"
+          },
+          {
+            "id": 32,
+            "x": -148.2708589785378,
+            "z": 849.7168499686376,
+            "speed": 8.333333333333334,
+            "reason": "",
+            "from": "4150930667",
+            "to": "1480406865"
+          },
+          {
+            "id": 33,
+            "x": -234.14491055990274,
+            "z": 549.2364651996369,
+            "speed": 5.555555555555555,
+            "reason": "",
+            "from": "3073854015",
+            "to": "13099120889"
+          },
+          {
+            "id": 34,
+            "x": -927.4049570326869,
+            "z": 63.399847006772845,
+            "speed": 7.339818012434989,
+            "reason": "",
+            "from": "417709064",
+            "to": "14265492557"
+          },
+          {
+            "id": 35,
+            "x": -444.49024063609147,
+            "z": 457.8598309709009,
+            "speed": 8.333333333333334,
+            "reason": "",
+            "from": "545161596",
+            "to": "13101278429"
+          }
+        ],
+        "peopleSample": [
+          {
+            "id": 0,
+            "x": -547.8650523718469,
+            "z": 75.21251967253284,
+            "gait": 1549.8360609178037,
+            "speed": 1.3117413279833272
+          },
+          {
+            "id": 1,
+            "x": -677.231564867034,
+            "z": -77.01567141066991,
+            "gait": 1236.214258684194,
+            "speed": 1.0555024181609043
+          },
+          {
+            "id": 2,
+            "x": -722.1592485948346,
+            "z": 118.93423639081006,
+            "gait": 1496.0816644768267,
+            "speed": 1.2617190988268703
+          },
+          {
+            "id": 3,
+            "x": -731.9114097571695,
+            "z": -2.5505941120790805,
+            "gait": 1467.6726659050348,
+            "speed": 1.2392414287081919
+          },
+          {
+            "id": 4,
+            "x": -870.4206283350638,
+            "z": 50.74793838695071,
+            "gait": 1456.6810615429988,
+            "speed": 1.202970191068016
+          }
+        ]
+      },
+      "drawCalls": 78,
+      "triangles": 57224,
+      "berlinGuidance": {
+        "key": "friedrich",
+        "goal": {
+          "key": "friedrich",
+          "node": "2264199819",
+          "point": {
+            "x": 125.22,
+            "z": -39.99
+          },
+          "label": "Friedrichstraße / Unter den Linden",
+          "sourceStreet": "Unter den Linden",
+          "connectedStreets": [
+            "Unter den Linden",
+            "Friedrichstraße"
+          ]
+        },
+        "street": "Dorotheenstraße",
+        "nearRoad": true,
+        "streetOffset": 9.70254104412142,
+        "mode": "route",
+        "routeAvailable": true,
+        "routeMeters": 962.6739533510101,
+        "directMeters": 791.5113713668319,
+        "carMeters": 791.5113713668319,
+        "maneuver": {
+          "street": "Wilhelmstraße",
+          "meters": 223.9340151021321,
+          "kind": "right"
+        },
+        "issue": null
+      },
+      "localStreetPlates": [
+        {
+          "key": "gate",
+          "x": -674.4145755579503,
+          "z": 43.15259083423142,
+          "sourceWay": "320420916",
+          "sourceRoad": "Ebertstraße",
+          "names": [
+            "Ebertstraße"
+          ],
+          "visible": false,
+          "worldPosition": [
+            -674.4145755579503,
+            0,
+            43.15259083423142
+          ],
+          "signWidth": 2.8,
+          "signHeight": 0.44,
+          "poleHeight": 3.2,
+          "boardOffsets": [
+            {
+              "x": 0.0019043148183758506,
+              "z": -0.15998866705199002,
+              "depthTest": true
+            }
+          ],
+          "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+        },
+        {
+          "key": "friedrich",
+          "x": 128.68031759020914,
+          "z": -44.872098977375316,
+          "sourceWay": "461526152",
+          "sourceRoad": "Unter den Linden",
+          "names": [
+            "Unter den Linden",
+            "Friedrichstraße"
+          ],
+          "visible": false,
+          "worldPosition": [
+            128.68031759020914,
+            0,
+            -44.872098977375316
+          ],
+          "signWidth": 2.8,
+          "signHeight": 0.44,
+          "poleHeight": 3.2,
+          "boardOffsets": [
+            {
+              "x": -0.1592787178669526,
+              "z": -0.015175310035044026,
+              "depthTest": true
+            },
+            {
+              "x": -0.1592787178669526,
+              "z": -0.015175310035044026,
+              "depthTest": true
+            }
+          ],
+          "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+        },
+        {
+          "key": "market",
+          "x": 356.9116624290382,
+          "z": 177.48860984147527,
+          "sourceWay": "1463158891",
+          "sourceRoad": "Französische Straße",
+          "names": [
+            "Französische Straße"
+          ],
+          "visible": false,
+          "worldPosition": [
+            356.9116624290382,
+            0,
+            177.48860984147527
+          ],
+          "signWidth": 2.8,
+          "signHeight": 0.44,
+          "poleHeight": 3.2,
+          "boardOffsets": [
+            {
+              "x": -0.15366178998275376,
+              "z": -0.044587602529134344,
+              "depthTest": true
+            }
+          ],
+          "source": "retained local OSM road geometry; original game plate, not a surveyed sign"
+        }
+      ]
+    },
+    "voice": {
+      "src": "",
+      "time": 0,
+      "paused": true
+    }
+  }
+}
